@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<meta name="robots" content="noindex, nofollow">
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.40">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; Molecular Layer Deposition – Atomic Layer Processing</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/04-ale.html" rel="next">
+<link href="../chapters/02-ald-fundamentals.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-8e9df8aa299073b81e18bb442ee6b7ea.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../assets/quiz.css">
+</head>
+
+<body class="nav-sidebar floating">
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · alp-text @ main (6487425) · built 2026-12-13 13:22 UTC · not live</div>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/03-mld.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Molecular Layer Deposition</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Atomic Layer Processing</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-introduction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Introduction to Atomic Layer Processing</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01b-fundamentals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Fundamentals of Atomic Layer Processing</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-ald-fundamentals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Atomic Layer Deposition</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-mld.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Molecular Layer Deposition</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-ale.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Atomic Layer Etching</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-asd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Area-Selective Deposition</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../resources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Community Resources</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#sec-mld-principles" id="toc-sec-mld-principles" class="nav-link active" data-scroll-target="#sec-mld-principles"><span class="header-section-number">4.1</span> Principles of MLD</a>
+  <ul class="collapse">
+  <li><a href="#sec-mld-film-types" id="toc-sec-mld-film-types" class="nav-link" data-scroll-target="#sec-mld-film-types"><span class="header-section-number">4.1.1</span> Organic and hybrid films</a></li>
+  <li><a href="#sec-bifunctional" id="toc-sec-bifunctional" class="nav-link" data-scroll-target="#sec-bifunctional"><span class="header-section-number">4.1.2</span> Bifunctional monomers</a></li>
+  <li><a href="#sec-double-reaction-sim" id="toc-sec-double-reaction-sim" class="nav-link" data-scroll-target="#sec-double-reaction-sim"><span class="header-section-number">4.1.3</span> Double reactions in practice: the site-loss simulator</a></li>
+  <li><a href="#sec-mld-trends" id="toc-sec-mld-trends" class="nav-link" data-scroll-target="#sec-mld-trends"><span class="header-section-number">4.1.4</span> Unusual trends: GPC that falls with temperature</a></li>
+  <li><a href="#sec-mld-qcm" id="toc-sec-mld-qcm" class="nav-link" data-scroll-target="#sec-mld-qcm"><span class="header-section-number">4.1.5</span> Measuring saturation with a quartz crystal microbalance</a></li>
+  </ul></li>
+  <li><a href="#sec-mld-processes" id="toc-sec-mld-processes" class="nav-link" data-scroll-target="#sec-mld-processes"><span class="header-section-number">4.2</span> MLD processes: worked mechanisms</a>
+  <ul class="collapse">
+  <li><a href="#sec-mld-alucone" id="toc-sec-mld-alucone" class="nav-link" data-scroll-target="#sec-mld-alucone"><span class="header-section-number">4.2.1</span> Alucone</a></li>
+  <li><a href="#sec-mld-tcne" id="toc-sec-mld-tcne" class="nav-link" data-scroll-target="#sec-mld-tcne"><span class="header-section-number">4.2.2</span> Tetracyanoethylene films</a></li>
+  <li><a href="#sec-mld-alq3" id="toc-sec-mld-alq3" class="nav-link" data-scroll-target="#sec-mld-alq3"><span class="header-section-number">4.2.3</span> Alq<sub>3</sub></a></li>
+  <li><a href="#sec-mld-kevlar" id="toc-sec-mld-kevlar" class="nav-link" data-scroll-target="#sec-mld-kevlar"><span class="header-section-number">4.2.4</span> Poly(<em>p</em>-phenylene terephthalamide) (“Kevlar”)</a></li>
+  <li><a href="#sec-mld-pedot" id="toc-sec-mld-pedot" class="nav-link" data-scroll-target="#sec-mld-pedot"><span class="header-section-number">4.2.5</span> PEDOT</a></li>
+  <li><a href="#sec-mld-resists" id="toc-sec-mld-resists" class="nav-link" data-scroll-target="#sec-mld-resists"><span class="header-section-number">4.2.6</span> Metalcone resists for lithography</a></li>
+  </ul></li>
+  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">4.3</span> Check your understanding</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading"><span class="header-section-number">4.4</span> Further reading</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Molecular Layer Deposition</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>After this chapter you should be able to:</p>
+<ol type="1">
+<li>Define MLD, and tell a purely organic MLD process from a hybrid (metalcone) process.</li>
+<li>Explain why a bifunctional organic precursor can react twice with a surface, and name the three design strategies that prevent it: rigid backbones, heterobifunctional precursors, and ring-opening or ABC sequences.</li>
+<li>Explain why the GPC of many MLD processes falls as the temperature rises, and why purge times in MLD are often far longer than in ALD.</li>
+<li>Use QCM mass gains from the two half-cycles to tell single reactions from double reactions.</li>
+<li>Walk through the surface chemistry of five MLD processes: alucone, M(TCNE)<sub>x</sub>, Alq<sub>3</sub>, poly(<em>p</em>-phenylene terephthalamide) (“Kevlar”), and PEDOT.</li>
+<li>Explain how metalcone films work as lithography resists, and why a less cross-linked film can pattern better.</li>
+</ol>
+</div>
+</div>
+<p>MLD follows a similar process to ALD: two or more precursors are dosed one at a time, each reaction self-limits, and the film grows by a fixed thickness in each cycle. What is different from ALD is the size and the chemistry of what is added. At least one precursor is an organic molecule, so each cycle adds a molecular fragment rather than a fraction of a monolayer of an inorganic solid. The training, the vocabulary, and often the reactor carry over directly from ALD <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Where the fundamentals are
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Saturation curves and dose:</strong> <a href="01b-fundamentals.html#sec-saturation-curve" class="quarto-xref"><span>Section 2.1.3</span></a> and <a href="01b-fundamentals.html#sec-dose" class="quarto-xref"><span>Section 2.1.4</span></a>. Every MLD half-reaction must pass the same test as an ALD half-reaction (<a href="02-ald-fundamentals.html#sec-what-makes-ald" class="quarto-xref"><span>Section 3.1.1</span></a>).</li>
+<li><strong>Process windows:</strong> <a href="01b-fundamentals.html#sec-process-windows" class="quarto-xref"><span>Section 2.1.6</span></a>. MLD windows are usually narrower than ALD windows.</li>
+<li><strong>The TMA half-reaction:</strong> <a href="02-ald-fundamentals.html#sec-tma-model" class="quarto-xref"><span>Section 3.1</span></a> and <a href="01b-fundamentals.html#sec-hydroxyl-reaction" class="quarto-xref"><span>Section 2.5.1</span></a>. The metal half-cycle of most metalcone processes is the same chemistry as a corresponding ALD cycle.</li>
+<li><strong>Back-bonding and the chelate effect</strong> (found in the TCNE process): <a href="01b-fundamentals.html#sec-ligand-bonding" class="quarto-xref"><span>Section 2.2.2</span></a> and <a href="01b-fundamentals.html#sec-chelate" class="quarto-xref"><span>Section 2.2.2.3</span></a>.</li>
+<li><strong>Ligand exchange</strong> (found in the Alq<sub>3</sub> process): <a href="01b-fundamentals.html#sec-ligand-exchange" class="quarto-xref"><span>Section 2.5.6</span></a>.</li>
+<li><strong>History of MLD:</strong> <a href="01-introduction.html#sec-history-mld" class="quarto-xref"><span>Section 1.4</span></a>.</li>
+</ul>
+</div>
+</div>
+<section id="sec-mld-principles" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="sec-mld-principles"><span class="header-section-number">4.1</span> Principles of MLD</h2>
+<section id="sec-mld-film-types" class="level3" data-number="4.1.1">
+<h3 data-number="4.1.1" class="anchored" data-anchor-id="sec-mld-film-types"><span class="header-section-number">4.1.1</span> Organic and hybrid films</h3>
+<p>MLD processes fall into two families <span class="citation" data-cites="Sundberg2014 George2009">(<a href="../references.html#ref-Sundberg2014" role="doc-biblioref">Sundberg and Karppinen 2014</a>; <a href="../references.html#ref-George2009" role="doc-biblioref">George, Yoon, and Dameron 2009</a>)</span>:</p>
+<ul>
+<li><strong>Organic MLD.</strong> Both precursors are organic, and the film is an organic polymer. The first MLD films, the polyimides of <span class="citation" data-cites="Yoshimura1991">Yoshimura, Tatsuura, and Sotoyama (<a href="../references.html#ref-Yoshimura1991" role="doc-biblioref">1991</a>)</span>, were made this way, and so are polyamides such as nylon and poly(<em>p</em>-phenylene terephthalamide) (<a href="#sec-mld-kevlar" class="quarto-xref"><span>Section 4.2.4</span></a>). The chemistry is a step-growth polymerization split into two half-reactions.</li>
+<li><strong>Hybrid MLD.</strong> One precursor is a typical ALD metal precursor and the other is an organic linker. The films are inorganic–organic hybrids. With diols as the linker they are called <strong>metalcones</strong>: alucone from aluminum, zincone from zinc, titanicone from titanium, and so on <span class="citation" data-cites="Dameron2008 Sundberg2014">(<a href="../references.html#ref-Dameron2008" role="doc-biblioref">Dameron et al. 2008</a>; <a href="../references.html#ref-Sundberg2014" role="doc-biblioref">Sundberg and Karppinen 2014</a>)</span>. Steven George, whose group introduced alucone, coined the name <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</li>
+</ul>
+<p>The organic part does not have to be a simple diol. Carboxylic acids, amines, aromatic rings, epoxides, and redox-active monomers have all been used, and the reactions they take part in go well beyond Brønsted acid–base chemistry. Ring-opening, ligand exchange, coordination, and oxidative coupling all appear in <a href="#sec-mld-processes" class="quarto-xref"><span>Section 4.2</span></a>.</p>
+<p>Two practical differences from ALD can be seen when using the larger, organic precursors:</p>
+<ul>
+<li><strong>GPC is larger and much more variable.</strong> A single organic fragment can be several Ångströms long, so GPCs of 3–5 Å are common, and some multistep processes grow by more than 20 Å per cycle (<a href="#tbl-mld-gpc" class="quarto-xref">Table&nbsp;<span>4.1</span></a>). ALD oxides typically grow by about 1 Å <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</li>
+<li><strong>The process window is narrow.</strong> Organic precursors tend to condense at low temperature and to decompose at moderate temperature (<a href="01b-fundamentals.html#sec-process-windows" class="quarto-xref"><span>Section 2.1.6</span></a>). Many organic precursors are also only weakly bound to the surface before they react, which, as <a href="#sec-mld-trends" class="quarto-xref"><span>Section 4.1.4</span></a> shows, makes the GPC sensitive to temperature.</li>
+</ul>
+</section>
+<section id="sec-bifunctional" class="level3" data-number="4.1.2">
+<h3 data-number="4.1.2" class="anchored" data-anchor-id="sec-bifunctional"><span class="header-section-number">4.1.2</span> Bifunctional monomers</h3>
+<p>In ALD the second precursor is usually a small molecule such as water or ammonia. When water reacts with a surface methyl group, the new hydroxyl it leaves behind defines the surface, ready for the next metal pulse. An MLD linker does the same job across a much longer molecule: one end reacts with the surface and the other end must survive, unreacted, as the new surface group. A linker with two identical reactive ends, such as ethylene glycol, is <strong>homobifunctional</strong>.</p>
+<p>There is nothing in a homobifunctional molecule that tells it which end should react and which should remain as the new surface group. If the backbone is long and flexible enough, and a second reactive group is close by on the surface, the molecule can bend around and react at both ends (<a href="#fig-double-reaction" class="quarto-xref">Figure&nbsp;<span>4.1</span></a>, panel b). This is a <strong>double reaction</strong> <span class="citation" data-cites="George2009 Barry2022">(<a href="../references.html#ref-George2009" role="doc-biblioref">George, Yoon, and Dameron 2009</a>; <a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</p>
+<div id="fig-double-reaction" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-double-reaction-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<svg viewbox="0 0 640 210" role="img" aria-label="Single and double reaction of a diol with a methyl-terminated surface" style="max-width:640px;width:100%;font-family:'Source Sans 3',sans-serif">
+  <defs>
+    <marker id="dr-arr" markerwidth="8" markerheight="8" refx="6" refy="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4D4D4D"></path></marker>
+  </defs>
+  <!-- panel a -->
+  <text x="20" y="22" font-size="15" font-weight="600">a) Single reaction</text>
+  <rect x="20" y="160" width="280" height="22" fill="#EDEDED" stroke="#8C8C8C"></rect>
+  <g font-size="13" text-anchor="middle">
+    <circle cx="80" cy="150" r="11" fill="#4D4D4D"></circle><text x="80" y="155" fill="white">Al</text>
+    <circle cx="200" cy="150" r="11" fill="#4D4D4D"></circle><text x="200" y="155" fill="white">Al</text>
+    <line x1="80" y1="139" x2="80" y2="120" stroke="#000" stroke-width="2"></line>
+    <circle cx="80" cy="112" r="9" fill="#E91C24"></circle><text x="80" y="116" fill="white">O</text>
+    <path d="M80,103 C80,85 95,80 95,65 C95,50 80,45 80,35" fill="none" stroke="#000" stroke-width="2.5"></path>
+    <circle cx="80" cy="30" r="9" fill="#E91C24"></circle><text x="80" y="34" fill="white">O</text>
+    <text x="92" y="35" font-size="13" text-anchor="start">H</text>
+    <line x1="200" y1="139" x2="200" y2="122" stroke="#000" stroke-width="2"></line>
+    <text x="200" y="117">CH₃</text>
+  </g>
+  <text x="20" y="200" font-size="12.5" fill="#4D4D4D">One end bonds; the free –OH becomes the next site.</text>
+  <!-- panel b -->
+  <text x="340" y="22" font-size="15" font-weight="600">b) Double reaction</text>
+  <rect x="340" y="160" width="280" height="22" fill="#EDEDED" stroke="#8C8C8C"></rect>
+  <g font-size="13" text-anchor="middle">
+    <circle cx="420" cy="150" r="11" fill="#4D4D4D"></circle><text x="420" y="155" fill="white">Al</text>
+    <circle cx="540" cy="150" r="11" fill="#4D4D4D"></circle><text x="540" y="155" fill="white">Al</text>
+    <line x1="420" y1="139" x2="420" y2="122" stroke="#000" stroke-width="2"></line>
+    <line x1="540" y1="139" x2="540" y2="122" stroke="#000" stroke-width="2"></line>
+    <circle cx="420" cy="114" r="9" fill="#E91C24"></circle><text x="420" y="118" fill="white">O</text>
+    <circle cx="540" cy="114" r="9" fill="#E91C24"></circle><text x="540" y="118" fill="white">O</text>
+    <path d="M427,107 C450,60 510,60 533,107" fill="none" stroke="#000" stroke-width="2.5"></path>
+  </g>
+  <text x="340" y="200" font-size="12.5" fill="#4D4D4D">Both ends bond; two sites are used and none is left.</text>
+</svg>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-double-reaction-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4.1: A homobifunctional diol on a methyl-terminated (TMA-dosed) surface. (a) A single reaction leaves a hydroxyl for the next metal pulse. (b) A flexible linker that reaches a second surface methyl can react at both ends; the surface loses two sites and cannot continue to grow. Schematic, not to scale; methane by-products not shown.
+</figcaption>
+</figure>
+</div>
+<p>A double reaction consumes two surface groups and leaves no reactive group behind, so the site count falls in every cycle in which double reactions happen. Unless something in the cycle makes new sites, the GPC falls from one cycle to the next. ALD has no simple analogue of this failure: a water molecule that reacts twice still leaves hydroxyls behind <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</p>
+<p>There are three ways to design the problem out:</p>
+<ol type="1">
+<li><strong>Stiffen the backbone.</strong> An aromatic ring or a C=C double bond holds the two reactive ends apart, so the molecule cannot bend back to the surface. The <em>para</em>-phenylene monomers of Kevlar (<a href="#sec-mld-kevlar" class="quarto-xref"><span>Section 4.2.4</span></a>) and the double bond of tetracyanoethylene (<a href="#sec-mld-tcne" class="quarto-xref"><span>Section 4.2.2</span></a>) work this way <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</li>
+<li><strong>Make the two ends chemically different.</strong> A <strong>heterobifunctional</strong> precursor carries two different groups, only one of which reacts with the current surface. Glycidol, with a hydroxyl and an epoxide, is an example (<a href="#sec-mld-alucone" class="quarto-xref"><span>Section 4.2.1</span></a>): the hydroxyl reacts in the organic pulse, and the epoxide reacts only in the next metal pulse <span class="citation" data-cites="Lee2011">(<a href="../references.html#ref-Lee2011" role="doc-biblioref">Lee et al. 2011</a>)</span>.</li>
+<li><strong>Split the cycle into more steps.</strong> An <strong>ABC process</strong> uses three precursors so that no single step needs a homobifunctional molecule. TMA, ethanolamine, and maleic anhydride is a well-known example. The hydroxyl end of ethanolamine reacts with surface Al–CH<sub>3</sub> and leaves an amine; the amine opens the anhydride ring and leaves a carboxylic acid; the acid reacts with the next TMA <span class="citation" data-cites="Yoon2009">(<a href="../references.html#ref-Yoon2009" role="doc-biblioref">Yoon et al. 2009</a>)</span>. Each step uses a molecule whose two ends cannot both react with the surface it meets.</li>
+</ol>
+<p>Branching helps too. TMA is trifunctional, so an aluminum centre that bonds through one oxygen still carries two methyl groups. A triol such as glycerol cross-links the film more than a diol does and leaves spare hydroxyls behind, which can replace sites lost to double reactions <span class="citation" data-cites="Sundberg2014">(<a href="../references.html#ref-Sundberg2014" role="doc-biblioref">Sundberg and Karppinen 2014</a>)</span>. Simulation 4.1 includes this as a way to regenerate surface sites. Cross-linking is not always what you want, though: in metalcone lithography resists, highly networked film was worse for patterning (<a href="#sec-mld-resists" class="quarto-xref"><span>Section 4.2.6</span></a>).</p>
+</section>
+<section id="sec-double-reaction-sim" class="level3" data-number="4.1.3">
+<h3 data-number="4.1.3" class="anchored" data-anchor-id="sec-double-reaction-sim"><span class="header-section-number">4.1.3</span> Double reactions in practice: the site-loss simulator</h3>
+<p>The simulation below follows the reactive groups on a small patch of surface through repeated cycles. In each organic half-cycle, every reactive site takes up one linker molecule. If a neighbouring site is still reactive, the linker may react at both ends (the double-reaction probability), and both sites are lost. The metal half-cycle then reacts with every remaining site and, with the regeneration probability, also creates a new reactive group on a neighbouring site that is not reactive.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 4.1: Double reactions and site loss in MLD</span></p>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="109" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 108;"><span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a>mldLinkers <span class="op">=</span> [</span>
+<span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">name</span><span class="op">:</span> <span class="st">"Ethylene glycol (flexible C₂ diol)"</span><span class="op">,</span> <span class="dt">M</span><span class="op">:</span> <span class="dv">62</span><span class="op">,</span> <span class="dt">p</span><span class="op">:</span> <span class="fl">0.2</span>}<span class="op">,</span></span>
+<span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">name</span><span class="op">:</span> <span class="st">"Longer flexible diol (e.g. 1,6-hexanediol)"</span><span class="op">,</span> <span class="dt">M</span><span class="op">:</span> <span class="dv">118</span><span class="op">,</span> <span class="dt">p</span><span class="op">:</span> <span class="fl">0.45</span>}<span class="op">,</span></span>
+<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">name</span><span class="op">:</span> <span class="st">"Rigid aromatic diol (e.g. hydroquinone)"</span><span class="op">,</span> <span class="dt">M</span><span class="op">:</span> <span class="dv">110</span><span class="op">,</span> <span class="dt">p</span><span class="op">:</span> <span class="fl">0.03</span>}<span class="op">,</span></span>
+<span id="cb1-113"><a href="#cb1-113" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">name</span><span class="op">:</span> <span class="st">"Heterobifunctional (e.g. glycidol)"</span><span class="op">,</span> <span class="dt">M</span><span class="op">:</span> <span class="dv">74</span><span class="op">,</span> <span class="dt">p</span><span class="op">:</span> <span class="dv">0</span>}<span class="op">,</span></span>
+<span id="cb1-114"><a href="#cb1-114" aria-hidden="true" tabindex="-1"></a>  {<span class="dt">name</span><span class="op">:</span> <span class="st">"Custom"</span><span class="op">,</span> <span class="dt">M</span><span class="op">:</span> <span class="dv">80</span><span class="op">,</span> <span class="dt">p</span><span class="op">:</span> <span class="fl">0.3</span>}</span>
+<span id="cb1-115"><a href="#cb1-115" aria-hidden="true" tabindex="-1"></a>]</span>
+<span id="cb1-116"><a href="#cb1-116" aria-hidden="true" tabindex="-1"></a>viewof mldLinker <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">select</span>(mldLinkers<span class="op">,</span> {<span class="dt">label</span><span class="op">:</span> <span class="st">"Organic precursor"</span><span class="op">,</span> <span class="dt">format</span><span class="op">:</span> d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">name</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> mldLinkers[<span class="dv">0</span>]})</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb2" data-startfrom="121" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 120;"><span id="cb2-121"><a href="#cb2-121" aria-hidden="true" tabindex="-1"></a>viewof mldP <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">0</span><span class="op">,</span> <span class="dv">1</span>]<span class="op">,</span> {<span class="dt">step</span><span class="op">:</span> <span class="fl">0.01</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> mldLinker<span class="op">.</span><span class="at">p</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Double-reaction probability"</span>})</span>
+<span id="cb2-122"><a href="#cb2-122" aria-hidden="true" tabindex="-1"></a>viewof mldRegen <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">0</span><span class="op">,</span> <span class="dv">1</span>]<span class="op">,</span> {<span class="dt">step</span><span class="op">:</span> <span class="fl">0.01</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="fl">0.5</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Site regeneration by the metal precursor"</span>})</span>
+<span id="cb2-123"><a href="#cb2-123" aria-hidden="true" tabindex="-1"></a>viewof mldDensity <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="fl">0.2</span><span class="op">,</span> <span class="dv">1</span>]<span class="op">,</span> {<span class="dt">step</span><span class="op">:</span> <span class="fl">0.05</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Starting fraction of reactive sites"</span>})</span>
+<span id="cb2-124"><a href="#cb2-124" aria-hidden="true" tabindex="-1"></a>viewof mldGPC0 <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="fl">0.5</span><span class="op">,</span> <span class="dv">6</span>]<span class="op">,</span> {<span class="dt">step</span><span class="op">:</span> <span class="fl">0.1</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="fl">4.0</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Ideal GPC (Å)"</span>})</span>
+<span id="cb2-125"><a href="#cb2-125" aria-hidden="true" tabindex="-1"></a>viewof mldCycle <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">1</span><span class="op">,</span> <span class="dv">60</span>]<span class="op">,</span> {<span class="dt">step</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="dv">20</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Show cycle"</span>})</span>
+<span id="cb2-126"><a href="#cb2-126" aria-hidden="true" tabindex="-1"></a>viewof mldSeed <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">button</span>(<span class="st">"New random surface"</span><span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">reduce</span><span class="op">:</span> v <span class="kw">=&gt;</span> v <span class="op">+</span> <span class="dv">1</span>})</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-5" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-6" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb3" data-startfrom="130" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 129;"><span id="cb3-130"><a href="#cb3-130" aria-hidden="true" tabindex="-1"></a>mldRun <span class="op">=</span> {</span>
+<span id="cb3-131"><a href="#cb3-131" aria-hidden="true" tabindex="-1"></a>  <span class="co">// Seeded random numbers (mulberry32) so a surface is reproducible</span></span>
+<span id="cb3-132"><a href="#cb3-132" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> s <span class="op">=</span> (mldSeed <span class="op">*</span> <span class="dv">2654435761</span>) <span class="op">&gt;&gt;&gt;</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb3-133"><a href="#cb3-133" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> rand <span class="op">=</span> () <span class="kw">=&gt;</span> { s <span class="op">=</span> (s <span class="op">+</span> <span class="bn">0x6D2B79F5</span>) <span class="op">&gt;&gt;&gt;</span> <span class="dv">0</span><span class="op">;</span> <span class="kw">let</span> t <span class="op">=</span> s<span class="op">;</span></span>
+<span id="cb3-134"><a href="#cb3-134" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">imul</span>(t <span class="op">^</span> (t <span class="op">&gt;&gt;&gt;</span> <span class="dv">15</span>)<span class="op">,</span> t <span class="op">|</span> <span class="dv">1</span>)<span class="op">;</span> t <span class="op">^=</span> t <span class="op">+</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">imul</span>(t <span class="op">^</span> (t <span class="op">&gt;&gt;&gt;</span> <span class="dv">7</span>)<span class="op">,</span> t <span class="op">|</span> <span class="dv">61</span>)<span class="op">;</span></span>
+<span id="cb3-135"><a href="#cb3-135" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> ((t <span class="op">^</span> (t <span class="op">&gt;&gt;&gt;</span> <span class="dv">14</span>)) <span class="op">&gt;&gt;&gt;</span> <span class="dv">0</span>) <span class="op">/</span> <span class="dv">4294967296</span><span class="op">;</span> }<span class="op">;</span></span>
+<span id="cb3-136"><a href="#cb3-136" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> L <span class="op">=</span> <span class="dv">40</span><span class="op">,</span> N <span class="op">=</span> L <span class="op">*</span> L<span class="op">,</span> nCycles <span class="op">=</span> <span class="dv">60</span><span class="op">;</span></span>
+<span id="cb3-137"><a href="#cb3-137" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> nbr <span class="op">=</span> (i) <span class="kw">=&gt;</span> { <span class="kw">const</span> x <span class="op">=</span> i <span class="op">%</span> L<span class="op">,</span> y <span class="op">=</span> (i <span class="op">/</span> L) <span class="op">|</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb3-138"><a href="#cb3-138" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> [((x <span class="op">+</span> <span class="dv">1</span>) <span class="op">%</span> L) <span class="op">+</span> y <span class="op">*</span> L<span class="op">,</span> ((x <span class="op">-</span> <span class="dv">1</span> <span class="op">+</span> L) <span class="op">%</span> L) <span class="op">+</span> y <span class="op">*</span> L<span class="op">,</span> x <span class="op">+</span> ((y <span class="op">+</span> <span class="dv">1</span>) <span class="op">%</span> L) <span class="op">*</span> L<span class="op">,</span> x <span class="op">+</span> ((y <span class="op">-</span> <span class="dv">1</span> <span class="op">+</span> L) <span class="op">%</span> L) <span class="op">*</span> L]<span class="op">;</span> }<span class="op">;</span></span>
+<span id="cb3-139"><a href="#cb3-139" aria-hidden="true" tabindex="-1"></a>  <span class="co">// 0 = never reactive, 1 = reactive, 2 = lost to a double reaction</span></span>
+<span id="cb3-140"><a href="#cb3-140" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> st <span class="op">=</span> <span class="kw">new</span> <span class="bu">Uint8Array</span>(N)<span class="op">;</span></span>
+<span id="cb3-141"><a href="#cb3-141" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> N<span class="op">;</span> i<span class="op">++</span>) st[i] <span class="op">=</span> <span class="fu">rand</span>() <span class="op">&lt;</span> mldDensity <span class="op">?</span> <span class="dv">1</span> <span class="op">:</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb3-142"><a href="#cb3-142" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> snaps <span class="op">=</span> []<span class="op">,</span> rows <span class="op">=</span> []<span class="op">;</span></span>
+<span id="cb3-143"><a href="#cb3-143" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> Mlink <span class="op">=</span> mldLinker<span class="op">.</span><span class="at">M</span><span class="op">,</span> mMetal <span class="op">=</span> <span class="dv">28</span><span class="op">;</span>          <span class="co">// half a TMA per site: (72 − 16)/2, two methyls per Al</span></span>
+<span id="cb3-144"><a href="#cb3-144" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> thick <span class="op">=</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb3-145"><a href="#cb3-145" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (<span class="kw">let</span> c <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> c <span class="op">&lt;=</span> nCycles<span class="op">;</span> c<span class="op">++</span>) {</span>
+<span id="cb3-146"><a href="#cb3-146" aria-hidden="true" tabindex="-1"></a>    <span class="co">// --- organic half-cycle ---</span></span>
+<span id="cb3-147"><a href="#cb3-147" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> live <span class="op">=</span> []<span class="op">;</span> <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> N<span class="op">;</span> i<span class="op">++</span>) <span class="cf">if</span> (st[i] <span class="op">===</span> <span class="dv">1</span>) live<span class="op">.</span><span class="fu">push</span>(i)<span class="op">;</span></span>
+<span id="cb3-148"><a href="#cb3-148" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> nStart <span class="op">=</span> live<span class="op">.</span><span class="at">length</span><span class="op">;</span>                     <span class="co">// Al–CH₃ groups made by the previous metal pulse</span></span>
+<span id="cb3-149"><a href="#cb3-149" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">let</span> k <span class="op">=</span> live<span class="op">.</span><span class="at">length</span> <span class="op">-</span> <span class="dv">1</span><span class="op">;</span> k <span class="op">&gt;</span> <span class="dv">0</span><span class="op">;</span> k<span class="op">--</span>) { <span class="kw">const</span> j <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">floor</span>(<span class="fu">rand</span>() <span class="op">*</span> (k <span class="op">+</span> <span class="dv">1</span>))<span class="op">;</span> [live[k]<span class="op">,</span> live[j]] <span class="op">=</span> [live[j]<span class="op">,</span> live[k]]<span class="op">;</span> }</span>
+<span id="cb3-150"><a href="#cb3-150" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> used <span class="op">=</span> <span class="kw">new</span> <span class="bu">Uint8Array</span>(N)<span class="op">;</span></span>
+<span id="cb3-151"><a href="#cb3-151" aria-hidden="true" tabindex="-1"></a>    <span class="kw">let</span> nSingle <span class="op">=</span> <span class="dv">0</span><span class="op">,</span> nDouble <span class="op">=</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb3-152"><a href="#cb3-152" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">const</span> i <span class="kw">of</span> live) {</span>
+<span id="cb3-153"><a href="#cb3-153" aria-hidden="true" tabindex="-1"></a>      <span class="cf">if</span> (used[i]) <span class="cf">continue</span><span class="op">;</span></span>
+<span id="cb3-154"><a href="#cb3-154" aria-hidden="true" tabindex="-1"></a>      used[i] <span class="op">=</span> <span class="dv">1</span><span class="op">;</span></span>
+<span id="cb3-155"><a href="#cb3-155" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> free <span class="op">=</span> <span class="fu">nbr</span>(i)<span class="op">.</span><span class="fu">filter</span>(j <span class="kw">=&gt;</span> st[j] <span class="op">===</span> <span class="dv">1</span> <span class="op">&amp;&amp;</span> <span class="op">!</span>used[j])<span class="op">;</span></span>
+<span id="cb3-156"><a href="#cb3-156" aria-hidden="true" tabindex="-1"></a>      <span class="cf">if</span> (free<span class="op">.</span><span class="at">length</span> <span class="op">&amp;&amp;</span> <span class="fu">rand</span>() <span class="op">&lt;</span> mldP) {</span>
+<span id="cb3-157"><a href="#cb3-157" aria-hidden="true" tabindex="-1"></a>        <span class="kw">const</span> j <span class="op">=</span> free[<span class="bu">Math</span><span class="op">.</span><span class="fu">floor</span>(<span class="fu">rand</span>() <span class="op">*</span> free<span class="op">.</span><span class="at">length</span>)]<span class="op">;</span></span>
+<span id="cb3-158"><a href="#cb3-158" aria-hidden="true" tabindex="-1"></a>        used[j] <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> st[i] <span class="op">=</span> <span class="dv">2</span><span class="op">;</span> st[j] <span class="op">=</span> <span class="dv">2</span><span class="op">;</span> nDouble<span class="op">++;</span></span>
+<span id="cb3-159"><a href="#cb3-159" aria-hidden="true" tabindex="-1"></a>      } <span class="cf">else</span> nSingle<span class="op">++;</span></span>
+<span id="cb3-160"><a href="#cb3-160" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb3-161"><a href="#cb3-161" aria-hidden="true" tabindex="-1"></a>    <span class="co">// --- metal half-cycle ---</span></span>
+<span id="cb3-162"><a href="#cb3-162" aria-hidden="true" tabindex="-1"></a>    <span class="kw">let</span> nMetal <span class="op">=</span> <span class="dv">0</span><span class="op">,</span> nRegen <span class="op">=</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb3-163"><a href="#cb3-163" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> live2 <span class="op">=</span> []<span class="op">;</span> <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> N<span class="op">;</span> i<span class="op">++</span>) <span class="cf">if</span> (st[i] <span class="op">===</span> <span class="dv">1</span>) live2<span class="op">.</span><span class="fu">push</span>(i)<span class="op">;</span></span>
+<span id="cb3-164"><a href="#cb3-164" aria-hidden="true" tabindex="-1"></a>    nMetal <span class="op">=</span> live2<span class="op">.</span><span class="at">length</span><span class="op">;</span></span>
+<span id="cb3-165"><a href="#cb3-165" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">const</span> i <span class="kw">of</span> live2) {</span>
+<span id="cb3-166"><a href="#cb3-166" aria-hidden="true" tabindex="-1"></a>      <span class="cf">if</span> (<span class="fu">rand</span>() <span class="op">&lt;</span> mldRegen) {</span>
+<span id="cb3-167"><a href="#cb3-167" aria-hidden="true" tabindex="-1"></a>        <span class="kw">const</span> lost <span class="op">=</span> <span class="fu">nbr</span>(i)<span class="op">.</span><span class="fu">filter</span>(j <span class="kw">=&gt;</span> st[j] <span class="op">!==</span> <span class="dv">1</span>)<span class="op">;</span></span>
+<span id="cb3-168"><a href="#cb3-168" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> (lost<span class="op">.</span><span class="at">length</span>) { st[lost[<span class="bu">Math</span><span class="op">.</span><span class="fu">floor</span>(<span class="fu">rand</span>() <span class="op">*</span> lost<span class="op">.</span><span class="at">length</span>)]] <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> nRegen<span class="op">++;</span> }</span>
+<span id="cb3-169"><a href="#cb3-169" aria-hidden="true" tabindex="-1"></a>      }</span>
+<span id="cb3-170"><a href="#cb3-170" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb3-171"><a href="#cb3-171" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> added <span class="op">=</span> <span class="fl">0.5</span> <span class="op">*</span> nMetal <span class="op">+</span> nSingle <span class="op">+</span> nDouble<span class="op">;</span>    <span class="co">// fragments added this cycle</span></span>
+<span id="cb3-172"><a href="#cb3-172" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> gpc <span class="op">=</span> mldGPC0 <span class="op">*</span> added <span class="op">/</span> (<span class="fl">1.5</span> <span class="op">*</span> N)<span class="op">;</span></span>
+<span id="cb3-173"><a href="#cb3-173" aria-hidden="true" tabindex="-1"></a>    thick <span class="op">+=</span> gpc<span class="op">;</span></span>
+<span id="cb3-174"><a href="#cb3-174" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> dmOrg <span class="op">=</span> (Mlink <span class="op">-</span> <span class="dv">16</span>) <span class="op">*</span> nSingle <span class="op">+</span> (Mlink <span class="op">-</span> <span class="dv">32</span>) <span class="op">*</span> nDouble<span class="op">;</span></span>
+<span id="cb3-175"><a href="#cb3-175" aria-hidden="true" tabindex="-1"></a>    rows<span class="op">.</span><span class="fu">push</span>({<span class="dt">cycle</span><span class="op">:</span> c<span class="op">,</span> gpc<span class="op">,</span> thick<span class="op">,</span> <span class="dt">ideal</span><span class="op">:</span> mldGPC0 <span class="op">*</span> c<span class="op">,</span> <span class="dt">live</span><span class="op">:</span> nMetal <span class="op">/</span> N<span class="op">,</span></span>
+<span id="cb3-176"><a href="#cb3-176" aria-hidden="true" tabindex="-1"></a>               nSingle<span class="op">,</span> nDouble<span class="op">,</span> nMetal<span class="op">,</span> nRegen<span class="op">,</span></span>
+<span id="cb3-177"><a href="#cb3-177" aria-hidden="true" tabindex="-1"></a>               <span class="dt">R</span><span class="op">:</span> dmOrg <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">?</span> (mMetal <span class="op">*</span> nStart) <span class="op">/</span> dmOrg <span class="op">:</span> <span class="kw">NaN</span><span class="op">,</span></span>
+<span id="cb3-178"><a href="#cb3-178" aria-hidden="true" tabindex="-1"></a>               <span class="dt">fracDouble</span><span class="op">:</span> (nSingle <span class="op">+</span> nDouble) <span class="op">?</span> nDouble <span class="op">/</span> (nSingle <span class="op">+</span> nDouble) <span class="op">:</span> <span class="dv">0</span>})<span class="op">;</span></span>
+<span id="cb3-179"><a href="#cb3-179" aria-hidden="true" tabindex="-1"></a>    snaps<span class="op">.</span><span class="fu">push</span>(st<span class="op">.</span><span class="fu">slice</span>())<span class="op">;</span></span>
+<span id="cb3-180"><a href="#cb3-180" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb3-181"><a href="#cb3-181" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> {L<span class="op">,</span> N<span class="op">,</span> rows<span class="op">,</span> snaps<span class="op">,</span> <span class="dt">R0</span><span class="op">:</span> mMetal <span class="op">/</span> (Mlink <span class="op">-</span> <span class="dv">16</span>)}<span class="op">;</span></span>
+<span id="cb3-182"><a href="#cb3-182" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb4" data-startfrom="187" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 186;"><span id="cb4-187"><a href="#cb4-187" aria-hidden="true" tabindex="-1"></a>{</span>
+<span id="cb4-188"><a href="#cb4-188" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> {L<span class="op">,</span> snaps} <span class="op">=</span> mldRun<span class="op">,</span> sz <span class="op">=</span> <span class="dv">8</span><span class="op">;</span></span>
+<span id="cb4-189"><a href="#cb4-189" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> g <span class="op">=</span> snaps[mldCycle <span class="op">-</span> <span class="dv">1</span>]<span class="op">;</span></span>
+<span id="cb4-190"><a href="#cb4-190" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> col <span class="op">=</span> [<span class="st">"#EDEDED"</span><span class="op">,</span> <span class="st">"#E91C24"</span><span class="op">,</span> <span class="st">"#000000"</span>]<span class="op">;</span></span>
+<span id="cb4-191"><a href="#cb4-191" aria-hidden="true" tabindex="-1"></a>  <span class="kw">let</span> cells <span class="op">=</span> <span class="st">""</span><span class="op">;</span></span>
+<span id="cb4-192"><a href="#cb4-192" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> g<span class="op">.</span><span class="at">length</span><span class="op">;</span> i<span class="op">++</span>)</span>
+<span id="cb4-193"><a href="#cb4-193" aria-hidden="true" tabindex="-1"></a>    cells <span class="op">+=</span> <span class="vs">`&lt;rect x="</span><span class="sc">${</span>(i <span class="op">%</span> L) <span class="op">*</span> sz<span class="sc">}</span><span class="vs">" y="</span><span class="sc">${</span>((i <span class="op">/</span> L) <span class="op">|</span> <span class="dv">0</span>) <span class="op">*</span> sz<span class="sc">}</span><span class="vs">" width="</span><span class="sc">${</span>sz <span class="op">-</span> <span class="fl">0.6</span><span class="sc">}</span><span class="vs">" height="</span><span class="sc">${</span>sz <span class="op">-</span> <span class="fl">0.6</span><span class="sc">}</span><span class="vs">" fill="</span><span class="sc">${</span>col[g[i]]<span class="sc">}</span><span class="vs">"/&gt;`</span><span class="op">;</span></span>
+<span id="cb4-194"><a href="#cb4-194" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> W <span class="op">=</span> L <span class="op">*</span> sz<span class="op">;</span></span>
+<span id="cb4-195"><a href="#cb4-195" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> r <span class="op">=</span> mldRun<span class="op">.</span><span class="at">rows</span>[mldCycle <span class="op">-</span> <span class="dv">1</span>]<span class="op">;</span></span>
+<span id="cb4-196"><a href="#cb4-196" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> gridSvg <span class="op">=</span> <span class="vs">`&lt;svg viewBox="0 0 </span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">50</span><span class="sc">}</span><span class="vs"> </span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">46</span><span class="sc">}</span><span class="vs">" style="width:100%;max-width:380px" role="img" aria-label="Map of surface sites after cycle </span><span class="sc">${</span>mldCycle<span class="sc">}</span><span class="vs">"&gt;</span></span>
+<span id="cb4-197"><a href="#cb4-197" aria-hidden="true" tabindex="-1"></a><span class="vs">    </span><span class="sc">${</span>cells<span class="sc">}</span></span>
+<span id="cb4-198"><a href="#cb4-198" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;g font-size="13" font-family="Source Sans 3, sans-serif"&gt;</span></span>
+<span id="cb4-199"><a href="#cb4-199" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;rect x="0" y="</span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">10</span><span class="sc">}</span><span class="vs">" width="11" height="11" fill="#E91C24"/&gt;&lt;text x="16" y="</span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">20</span><span class="sc">}</span><span class="vs">"&gt;reactive&lt;/text&gt;</span></span>
+<span id="cb4-200"><a href="#cb4-200" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;rect x="85" y="</span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">10</span><span class="sc">}</span><span class="vs">" width="11" height="11" fill="#000"/&gt;&lt;text x="101" y="</span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">20</span><span class="sc">}</span><span class="vs">"&gt;lost (double reaction)&lt;/text&gt;</span></span>
+<span id="cb4-201"><a href="#cb4-201" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;rect x="235" y="</span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">10</span><span class="sc">}</span><span class="vs">" width="11" height="11" fill="#EDEDED" stroke="#8C8C8C"/&gt;&lt;text x="251" y="</span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">20</span><span class="sc">}</span><span class="vs">"&gt;never reactive&lt;/text&gt;</span></span>
+<span id="cb4-202"><a href="#cb4-202" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;text x="0" y="</span><span class="sc">${</span>W <span class="op">+</span> <span class="dv">40</span><span class="sc">}</span><span class="vs">" fill="#4D4D4D"&gt;Surface after cycle </span><span class="sc">${</span>mldCycle<span class="sc">}</span><span class="vs">&lt;/text&gt;</span></span>
+<span id="cb4-203"><a href="#cb4-203" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;/g&gt;&lt;/svg&gt;`</span><span class="op">;</span></span>
+<span id="cb4-204"><a href="#cb4-204" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> pct <span class="op">=</span> (x) <span class="kw">=&gt;</span> (<span class="dv">100</span> <span class="op">*</span> x)<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">0</span>) <span class="op">+</span> <span class="st">" %"</span><span class="op">;</span></span>
+<span id="cb4-205"><a href="#cb4-205" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> card <span class="op">=</span> <span class="vs">`&lt;div class="map-card"&gt;</span></span>
+<span id="cb4-206"><a href="#cb4-206" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div class="map-card-title"&gt;Cycle </span><span class="sc">${</span>mldCycle<span class="sc">}</span><span class="vs">&lt;/div&gt;</span></span>
+<span id="cb4-207"><a href="#cb4-207" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;ul&gt;</span></span>
+<span id="cb4-208"><a href="#cb4-208" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;li&gt;Reactive sites: &lt;b&gt;</span><span class="sc">${</span><span class="fu">pct</span>(r<span class="op">.</span><span class="at">live</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt; of the surface&lt;/li&gt;</span></span>
+<span id="cb4-209"><a href="#cb4-209" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;li&gt;GPC this cycle: &lt;b&gt;</span><span class="sc">${</span>r<span class="op">.</span><span class="at">gpc</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">2</span>)<span class="sc">}</span><span class="vs"> Å&lt;/b&gt; (ideal </span><span class="sc">${</span>mldGPC0<span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="sc">}</span><span class="vs"> Å)&lt;/li&gt;</span></span>
+<span id="cb4-210"><a href="#cb4-210" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;li&gt;Thickness: &lt;b&gt;</span><span class="sc">${</span>r<span class="op">.</span><span class="at">thick</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="sc">}</span><span class="vs"> Å&lt;/b&gt; (ideal </span><span class="sc">${</span>r<span class="op">.</span><span class="at">ideal</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">1</span>)<span class="sc">}</span><span class="vs"> Å)&lt;/li&gt;</span></span>
+<span id="cb4-211"><a href="#cb4-211" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;li&gt;Linkers that reacted twice: &lt;b&gt;</span><span class="sc">${</span><span class="fu">pct</span>(r<span class="op">.</span><span class="at">fracDouble</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt;&lt;/li&gt;</span></span>
+<span id="cb4-212"><a href="#cb4-212" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;li&gt;QCM mass ratio Δm&lt;sub&gt;metal&lt;/sub&gt;/Δm&lt;sub&gt;organic&lt;/sub&gt;: &lt;b&gt;</span><span class="sc">${</span><span class="pp">isNaN</span>(r<span class="op">.</span><span class="at">R</span>) <span class="op">?</span> <span class="st">"–"</span> <span class="op">:</span> r<span class="op">.</span><span class="at">R</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">2</span>)<span class="sc">}</span><span class="vs">&lt;/b&gt;</span></span>
+<span id="cb4-213"><a href="#cb4-213" aria-hidden="true" tabindex="-1"></a><span class="vs">        (all single: </span><span class="sc">${</span>mldRun<span class="op">.</span><span class="at">R0</span><span class="op">.</span><span class="fu">toFixed</span>(<span class="dv">2</span>)<span class="sc">}</span><span class="vs">)&lt;/li&gt;</span></span>
+<span id="cb4-214"><a href="#cb4-214" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;/ul&gt;&lt;/div&gt;`</span><span class="op">;</span></span>
+<span id="cb4-215"><a href="#cb4-215" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> <span class="fu">html</span><span class="vs">`&lt;div style="display:flex;flex-wrap:wrap;gap:1.25rem;align-items:flex-start"&gt;</span></span>
+<span id="cb4-216"><a href="#cb4-216" aria-hidden="true" tabindex="-1"></a><span class="vs">    &lt;div&gt;</span><span class="sc">${</span><span class="fu">html</span>([gridSvg])<span class="sc">}</span><span class="vs">&lt;/div&gt;&lt;div style="flex:1;min-width:240px"&gt;</span><span class="sc">${</span><span class="fu">html</span>([card])<span class="sc">}</span><span class="vs">&lt;/div&gt;&lt;/div&gt;`</span><span class="op">;</span></span>
+<span id="cb4-217"><a href="#cb4-217" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-4" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb5" data-startfrom="222" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 221;"><span id="cb5-222"><a href="#cb5-222" aria-hidden="true" tabindex="-1"></a>{</span>
+<span id="cb5-223"><a href="#cb5-223" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> rows <span class="op">=</span> mldRun<span class="op">.</span><span class="at">rows</span><span class="op">;</span></span>
+<span id="cb5-224"><a href="#cb5-224" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> ideal <span class="op">=</span> rows<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> ({<span class="dt">cycle</span><span class="op">:</span> d<span class="op">.</span><span class="at">cycle</span><span class="op">,</span> <span class="dt">gpc</span><span class="op">:</span> mldGPC0}))<span class="op">;</span></span>
+<span id="cb5-225"><a href="#cb5-225" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> cur <span class="op">=</span> rows[mldCycle <span class="op">-</span> <span class="dv">1</span>]<span class="op">;</span></span>
+<span id="cb5-226"><a href="#cb5-226" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> Plot<span class="op">.</span><span class="fu">plot</span>({</span>
+<span id="cb5-227"><a href="#cb5-227" aria-hidden="true" tabindex="-1"></a>    <span class="dt">width</span><span class="op">:</span> <span class="dv">680</span><span class="op">,</span> <span class="dt">height</span><span class="op">:</span> <span class="dv">260</span><span class="op">,</span> <span class="dt">marginLeft</span><span class="op">:</span> <span class="dv">55</span><span class="op">,</span></span>
+<span id="cb5-228"><a href="#cb5-228" aria-hidden="true" tabindex="-1"></a>    <span class="dt">x</span><span class="op">:</span> {<span class="dt">label</span><span class="op">:</span> <span class="st">"Cycle"</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> [<span class="dv">0</span><span class="op">,</span> <span class="dv">60</span>]}<span class="op">,</span></span>
+<span id="cb5-229"><a href="#cb5-229" aria-hidden="true" tabindex="-1"></a>    <span class="dt">y</span><span class="op">:</span> {<span class="dt">label</span><span class="op">:</span> <span class="st">"GPC (Å)"</span><span class="op">,</span> <span class="dt">domain</span><span class="op">:</span> [<span class="dv">0</span><span class="op">,</span> mldGPC0 <span class="op">*</span> <span class="fl">1.08</span>]<span class="op">,</span> <span class="dt">grid</span><span class="op">:</span> <span class="kw">true</span>}<span class="op">,</span></span>
+<span id="cb5-230"><a href="#cb5-230" aria-hidden="true" tabindex="-1"></a>    <span class="dt">marks</span><span class="op">:</span> [</span>
+<span id="cb5-231"><a href="#cb5-231" aria-hidden="true" tabindex="-1"></a>      Plot<span class="op">.</span><span class="fu">line</span>(ideal<span class="op">,</span> {<span class="dt">x</span><span class="op">:</span> <span class="st">"cycle"</span><span class="op">,</span> <span class="dt">y</span><span class="op">:</span> <span class="st">"gpc"</span><span class="op">,</span> <span class="dt">stroke</span><span class="op">:</span> <span class="st">"#8C8C8C"</span><span class="op">,</span> <span class="dt">strokeDasharray</span><span class="op">:</span> <span class="st">"5,4"</span>})<span class="op">,</span></span>
+<span id="cb5-232"><a href="#cb5-232" aria-hidden="true" tabindex="-1"></a>      Plot<span class="op">.</span><span class="fu">line</span>(rows<span class="op">,</span> {<span class="dt">x</span><span class="op">:</span> <span class="st">"cycle"</span><span class="op">,</span> <span class="dt">y</span><span class="op">:</span> <span class="st">"gpc"</span><span class="op">,</span> <span class="dt">stroke</span><span class="op">:</span> <span class="st">"#E91C24"</span><span class="op">,</span> <span class="dt">strokeWidth</span><span class="op">:</span> <span class="fl">2.5</span>})<span class="op">,</span></span>
+<span id="cb5-233"><a href="#cb5-233" aria-hidden="true" tabindex="-1"></a>      Plot<span class="op">.</span><span class="fu">dot</span>([cur]<span class="op">,</span> {<span class="dt">x</span><span class="op">:</span> <span class="st">"cycle"</span><span class="op">,</span> <span class="dt">y</span><span class="op">:</span> <span class="st">"gpc"</span><span class="op">,</span> <span class="dt">r</span><span class="op">:</span> <span class="dv">5</span><span class="op">,</span> <span class="dt">fill</span><span class="op">:</span> <span class="st">"#000"</span>})<span class="op">,</span></span>
+<span id="cb5-234"><a href="#cb5-234" aria-hidden="true" tabindex="-1"></a>      Plot<span class="op">.</span><span class="fu">text</span>([{<span class="dt">cycle</span><span class="op">:</span> <span class="dv">58</span><span class="op">,</span> <span class="dt">gpc</span><span class="op">:</span> mldGPC0}]<span class="op">,</span> {<span class="dt">x</span><span class="op">:</span> <span class="st">"cycle"</span><span class="op">,</span> <span class="dt">y</span><span class="op">:</span> <span class="st">"gpc"</span><span class="op">,</span> <span class="dt">text</span><span class="op">:</span> () <span class="kw">=&gt;</span> <span class="st">"ideal"</span><span class="op">,</span> <span class="dt">dy</span><span class="op">:</span> <span class="op">-</span><span class="dv">8</span><span class="op">,</span> <span class="dt">fill</span><span class="op">:</span> <span class="st">"#4D4D4D"</span><span class="op">,</span> <span class="dt">fontSize</span><span class="op">:</span> <span class="dv">13</span>})</span>
+<span id="cb5-235"><a href="#cb5-235" aria-hidden="true" tabindex="-1"></a>    ]</span>
+<span id="cb5-236"><a href="#cb5-236" aria-hidden="true" tabindex="-1"></a>  })<span class="op">;</span></span>
+<span id="cb5-237"><a href="#cb5-237" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-5" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<p><strong>Things to try.</strong></p>
+<ul>
+<li>Start with ethylene glycol and set the regeneration to 0. The GPC falls quickly and then stops falling. Look at the map: the reactive sites that survive are isolated, with no reactive neighbour to double-react with. Growth slows to about a tenth of the ideal value but does not stop.</li>
+<li>Set the regeneration to 0.5. The GPC now settles at a steady value below the ideal: the metal step makes sites as fast as the linker step destroys them. Real alucone films grow linearly with cycle number <span class="citation" data-cites="Dameron2008">(<a href="../references.html#ref-Dameron2008" role="doc-biblioref">Dameron et al. 2008</a>)</span>. Linear growth is the signature of this kind of balance, not proof that no double reactions happen.</li>
+<li>Choose the longer flexible diol. With the same regeneration, the film stops growing altogether. Regeneration puts new sites next to old ones, which gives the next linker a partner to double-react with, so above a critical double-reaction probability the losses win.</li>
+<li>Switch to the rigid diol, then the heterobifunctional precursor. The GPC stays close to the ideal value.</li>
+<li>With ethylene glycol, lower the starting fraction of reactive sites to 0.4. With regeneration, the GPC climbs to the same steady value as before: the steady state is set by the chemistry, not by the starting surface. Without regeneration, a smaller fraction of the sites is lost, because fewer of them have a reactive neighbour.</li>
+<li>Watch the QCM mass ratio. It rises above the all-single value as double reactions take over, which is the basis of the measurement in <a href="#sec-mld-qcm" class="quarto-xref"><span>Section 4.1.5</span></a>.</li>
+</ul>
+<div class="assumptions">
+<p><strong>Assumptions.</strong> A 40 × 40 square lattice with periodic edges; each cell is one reactive group, and a double reaction needs a reactive nearest neighbour. Every reactive site reacts in every half-cycle (both steps are saturated), and the double-reaction probability is the same for every linker that has a reactive neighbour. The probabilities in the presets are illustrative, not measured values. Regeneration is the probability that the metal precursor on a reactive site also creates a reactive group on one neighbouring site that has none; it stands in for the second and third methyl groups of TMA, or for a trifunctional linker. New sites are only ever created next to existing ones. GPC is taken as proportional to the number of fragments added, scaled so that a perfect cycle on a full surface gives the ideal GPC. In the organic step each cell is one Al–CH<sub>3</sub> group. The QCM ratio assumes TMA binds through one oxygen and so supplies two methyl groups (+56 g mol<sup>−1</sup> per TMA, 28 per cell), and that a linker of molar mass <em>M</em> adds <em>M</em> − 16 (single) or <em>M</em> − 32 (double, using two cells), as in <a href="#sec-mld-qcm" class="quarto-xref"><span>Section 4.1.5</span></a>; infiltration, desorption, steric crowding, and three-dimensional growth are ignored.</p>
+</div>
+</div>
+</section>
+<section id="sec-mld-trends" class="level3" data-number="4.1.4">
+<h3 data-number="4.1.4" class="anchored" data-anchor-id="sec-mld-trends"><span class="header-section-number">4.1.4</span> Unusual trends: GPC that falls with temperature</h3>
+<p>In a well-behaved ALD process, the GPC is roughly constant across the window (<a href="01b-fundamentals.html#sec-ald-window" class="quarto-xref"><span>Section 2.1.6.1</span></a>). Many MLD processes behave differently. Their GPC falls steadily as the temperature rises, often with no flat region at all.</p>
+<div id="tbl-mld-gpc" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-mld-gpc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;4.1: GPC of some MLD processes at two temperatures.
+</figcaption>
+<div aria-describedby="tbl-mld-gpc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Process</th>
+<th style="text-align: left;">Temperature</th>
+<th style="text-align: left;">GPC</th>
+<th style="text-align: left;">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alucone (TMA + ethylene glycol)</td>
+<td style="text-align: left;">85 °C</td>
+<td style="text-align: left;">4.0 Å</td>
+<td style="text-align: left;"><span class="citation" data-cites="Dameron2008">Dameron et al. (<a href="../references.html#ref-Dameron2008" role="doc-biblioref">2008</a>)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">175 °C</td>
+<td style="text-align: left;">0.4 Å</td>
+<td style="text-align: left;"><span class="citation" data-cites="Dameron2008">Dameron et al. (<a href="../references.html#ref-Dameron2008" role="doc-biblioref">2008</a>)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Alucone, long purge (MLD component only)</td>
+<td style="text-align: left;">100 °C</td>
+<td style="text-align: left;">3.0 Å</td>
+<td style="text-align: left;"><span class="citation" data-cites="Jain2021">Jain and Poodt (<a href="../references.html#ref-Jain2021" role="doc-biblioref">2021</a>)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">150 °C</td>
+<td style="text-align: left;">1.1 Å</td>
+<td style="text-align: left;"><span class="citation" data-cites="Jain2021">Jain and Poodt (<a href="../references.html#ref-Jain2021" role="doc-biblioref">2021</a>)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TMA + ethanolamine + maleic anhydride (ABC)</td>
+<td style="text-align: left;">90 °C</td>
+<td style="text-align: left;">23 Å</td>
+<td style="text-align: left;"><span class="citation" data-cites="GeorgeYoon2008">George and Yoon (<a href="../references.html#ref-GeorgeYoon2008" role="doc-biblioref">2008</a>)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">150 °C</td>
+<td style="text-align: left;">8 Å</td>
+<td style="text-align: left;"><span class="citation" data-cites="GeorgeYoon2008">George and Yoon (<a href="../references.html#ref-GeorgeYoon2008" role="doc-biblioref">2008</a>)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>A tenfold drop in GPC over 90 °C, as for alucone, does not show the high-temperature edge of an ALD window. Several causes contribute, and more than one usually operates at once:</p>
+<ul>
+<li><strong>Weakly bound intermediates.</strong> Many organic precursors are first physisorbed to the surface by hydrogen bonds, π-stacking, or other weak interactions before (or instead of) chemisorbing. These states have low adsorption energies, so their surface lifetime falls steeply with temperature (<a href="01b-fundamentals.html#sec-ka-kd" class="quarto-xref"><span>Section 2.1.1</span></a>). The Alq<sub>3</sub> and PEDOT processes in <a href="#sec-mld-processes" class="quarto-xref"><span>Section 4.2</span></a> are examples of low-temperature, physisorption-driven deposition <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</li>
+<li><strong>Infiltration and outgassing.</strong> Hybrid MLD films are not dense; alucone has a density of about 1.5 g cm<sup>−3</sup> <span class="citation" data-cites="GeorgeYoon2008">(<a href="../references.html#ref-GeorgeYoon2008" role="doc-biblioref">George and Yoon 2008</a>)</span>. TMA can diffuse into the film during its pulse and diffuse out again slowly. If the purge is too short, the TMA that escapes during the next organic pulse reacts in the gas phase or at the surface as a CVD component to growth, and adds to the apparent GPC. For alucone at 150 °C, the GPC falls from about 3.6 Å with an 8 s purge to about 1.1 Å with a ~100 s TMA purge. Less TMA infiltrates at higher temperature and lower TMA pressure, which by itself makes the measured GPC fall with temperature <span class="citation" data-cites="Jain2021">(<a href="../references.html#ref-Jain2021" role="doc-biblioref">Jain and Poodt 2021</a>)</span>.</li>
+<li><strong>Changes in reaction pathway.</strong> At higher temperature, the balance between single and double reactions, or between surface reaction and desorption, can shift. The surface then carries fewer reactive groups into the next cycle.</li>
+</ul>
+<p>The infiltration result changes how an MLD process should be qualified. A saturation curve run at ALD-style purge times can look self-limiting while having a CVD component, because the extra growth comes from precursor stored <em>inside</em> the film rather than from the gas phase. A <strong>purge-time series</strong> is as important in MLD as the dose series.</p>
+</section>
+<section id="sec-mld-qcm" class="level3" data-number="4.1.5">
+<h3 data-number="4.1.5" class="anchored" data-anchor-id="sec-mld-qcm"><span class="header-section-number">4.1.5</span> Measuring saturation with a quartz crystal microbalance</h3>
+<p>A quartz crystal microbalance (QCM) measures the mass gained or lost on a resonating quartz crystal from the shift in its resonance frequency. For a thin, rigid, uniform film, the Sauerbrey relation gives</p>
+<p><span id="eq-sauerbrey"><span class="math display">\[
+\Delta f = -\frac{2 f_0^2}{A\sqrt{\rho_q \mu_q}}\,\Delta m
+\qquad(4.1)\]</span></span></p>
+<p>where <em>f</em><sub>0</sub> is the resonant frequency, <em>A</em> the electrode area, and ρ<sub>q</sub> and μ<sub>q</sub> the density and shear modulus of quartz. Mass changes far smaller than one monolayer can be followed in real time within a single half-cycle, so a QCM is the workhorse for developing MLD processes <span class="citation" data-cites="Dameron2008 Lee2011 Kao2014">(<a href="../references.html#ref-Dameron2008" role="doc-biblioref">Dameron et al. 2008</a>; <a href="../references.html#ref-Lee2011" role="doc-biblioref">Lee et al. 2011</a>; <a href="../references.html#ref-Kao2014" role="doc-biblioref">Kao et al. 2014</a>)</span>.</p>
+<p>A QCM can be used to measure several aspects of MLD:</p>
+<ol type="1">
+<li><strong>Saturation curves in one experiment.</strong> The dose of one precursor can be changed from cycle to cycle while the mass gain is recorded, which builds the saturation curve (<a href="01b-fundamentals.html#sec-saturation-curve" class="quarto-xref"><span>Section 2.1.3</span></a>) without running a separate film for each point.</li>
+<li><strong>The mass change in each half-cycle.</strong> The ratio of the two mass gains can tell you how the surface reaction proceeded (see the worked example below).</li>
+<li><strong>What happens during the purge.</strong> Infiltration shows up as a mass gain during the precursor pulse that is larger than surface saturation can account for, followed by a slow mass loss during the purge that levels off at a non-zero value <span class="citation" data-cites="Jain2021">(<a href="../references.html#ref-Jain2021" role="doc-biblioref">Jain and Poodt 2021</a>)</span>. A flat trace during the purge means nothing is degassing from the infiltrated state.</li>
+</ol>
+<p><strong>Worked example: single or double reaction?</strong> Suppose each TMA bonds through one surface oxygen and loses one methane. Its contribution per aluminum is the mass of Al(CH<sub>3</sub>)<sub>3</sub> less one CH<sub>4</sub>: 72 − 16 = 56 g mol<sup>−1</sup>. In the ethylene glycol pulse (<em>M</em> = 62 g mol<sup>−1</sup>), a single reaction swaps one methyl for one –OCH<sub>2</sub>CH<sub>2</sub>OH and releases one CH<sub>4</sub>, so each linker adds 62 − 16 = 46 g mol<sup>−1</sup>. A double reaction releases two CH<sub>4</sub> per linker, so each linker adds only 62 − 32 = 30 g mol<sup>−1</sup>, and it uses two methyl groups to do so. Per TMA bonded through one oxygen (two methyl groups available):</p>
+<ul>
+<li><strong>All single reactions:</strong> two EG molecules react, Δm<sub>EG</sub> = 2 × 46 = 92, and the ratio Δm<sub>TMA</sub>/Δm<sub>EG</sub> = 56/92 ≈ 0.61.</li>
+<li><strong>All double reactions:</strong> one EG molecule reacts, Δm<sub>EG</sub> = 30, and the ratio is 56/30 ≈ 1.87.</li>
+</ul>
+<p>A measured ratio between these values most likely reflects a mixture of single and double reactions. The calculation is idealized: it assumes TMA reacts with one oxygen only (compare <a href="01b-fundamentals.html#sec-hydroxyl-reaction" class="quarto-xref"><span>Section 2.5.1</span></a>), that no precursor is trapped in the film, and that the film obeys <a href="#eq-sauerbrey" class="quarto-xref">Eq.&nbsp;<span>4.1</span></a>. In practice, these ratios are cross-checked with in situ infrared spectroscopy, which sees the hydroxyl and methyl groups directly <span class="citation" data-cites="Dameron2008">(<a href="../references.html#ref-Dameron2008" role="doc-biblioref">Dameron et al. 2008</a>)</span>.</p>
+<div class="callout callout-style-simple callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+When the Sauerbrey model fails
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Polymers and hybrid films can be soft. A film that is not rigid can more easily dissipate vibrational energy and no longer follows <a href="#eq-sauerbrey" class="quarto-xref">Eq.&nbsp;<span>4.1</span></a>, so thick MLD films can give mass readings that are incorrect. QCM crystals are also very sensitive to temperature and pressure transients during pulses. Running inert-gas “blank” pulses at the start and checking the QCM growth against film thickness measured on a substrate will help diagnose temperature and pressure sensitivities.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-mld-processes" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sec-mld-processes"><span class="header-section-number">4.2</span> MLD processes: worked mechanisms</h2>
+<p>The first five processes below each show a different kind of chemistry that MLD can use, and a different way of dealing with the bifunctional-monomer problem of <a href="#sec-bifunctional" class="quarto-xref"><span>Section 4.1.2</span></a>. The sixth, metalcone resists for lithography, is an application that uses the alucone chemistry of <a href="#sec-mld-alucone" class="quarto-xref"><span>Section 4.2.1</span></a>.</p>
+<div id="tbl-mld-processes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-mld-processes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;4.2: Six MLD processes and the chemistry that drives them <span class="citation" data-cites="Barry2022 Shi2022 Than2025">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>; <a href="../references.html#ref-Shi2022" role="doc-biblioref">Shi et al. 2022</a>; <a href="../references.html#ref-Than2025" role="doc-biblioref">Than et al. 2025</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-mld-processes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Film</th>
+<th style="text-align: left;">Precursors</th>
+<th style="text-align: left;">Key surface chemistry</th>
+<th style="text-align: left;">How double reactions are avoided</th>
+<th style="text-align: left;">What limits it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Alucone</td>
+<td style="text-align: left;">TMA + ethylene glycol, or TMA + glycidol</td>
+<td style="text-align: left;">Brønsted acid–base; with glycidol, Lewis-acid epoxide ring-opening (S<sub>N</sub>2)</td>
+<td style="text-align: left;">Not avoided with EG; heterobifunctional glycidol</td>
+<td style="text-align: left;">Double reactions; TMA infiltration; GPC falls with <em>T</em></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">V(TCNE)<sub>x</sub>, Co(TCNE)<sub>x</sub></td>
+<td style="text-align: left;">Metal carbonyl + tetracyanoethylene</td>
+<td style="text-align: left;">CO loss; coordination and back-bonding; chelate effect</td>
+<td style="text-align: left;">Rigid C=C backbone</td>
+<td style="text-align: left;">Metal nucleation (Co islands); air sensitivity of precursors</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Alq<sub>3</sub></td>
+<td style="text-align: left;">TMA + 8-hydroxyquinoline</td>
+<td style="text-align: left;">Ligand exchange; π-stacking</td>
+<td style="text-align: left;">— (ligand exchange, not chain growth)</td>
+<td style="text-align: left;">Etching by excess TMA; physisorption; GPC falls with <em>T</em></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Poly(<em>p</em>-phenylene terephthalamide)</td>
+<td style="text-align: left;">Terephthaloyl chloride + <em>p</em>-phenylenediamine</td>
+<td style="text-align: left;">Condensation (Brønsted acid–base), HCl by-product</td>
+<td style="text-align: left;">Rigid <em>para</em>-phenylene monomers</td>
+<td style="text-align: left;">HCl by-product; need for an amine-terminated start surface</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">PEDOT</td>
+<td style="text-align: left;">EDOT + MoCl<sub>5</sub></td>
+<td style="text-align: left;">Single-electron oxidation and oxidative coupling</td>
+<td style="text-align: left;">One monomer; coupling happens only in the oxidant pulse</td>
+<td style="text-align: left;">Chloride retained; physisorbed EDOT; GPC falls with <em>T</em></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hafnicone and alucone resists</td>
+<td style="text-align: left;">TDMAHf or TMA + ethylene glycol (± glycerol or methanol)</td>
+<td style="text-align: left;">Brønsted acid–base growth; radiation-driven M–O–C cleavage and densification</td>
+<td style="text-align: left;">Not avoided; network density is tuned on purpose</td>
+<td style="text-align: left;">Low EUV sensitivity</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<section id="sec-mld-alucone" class="level3" data-number="4.2.1">
+<h3 data-number="4.2.1" class="anchored" data-anchor-id="sec-mld-alucone"><span class="header-section-number">4.2.1</span> Alucone</h3>
+<p><strong>TMA and ethylene glycol.</strong> The metal half-cycle is the same as in alumina ALD (<a href="02-ald-fundamentals.html#sec-process-alumina" class="quarto-xref"><span>Section 3.6.1</span></a>): TMA reacts with surface hydroxyls by Brønsted acid–base exchange, releases methane, and leaves a methyl-terminated surface. In the second half-cycle, ethylene glycol takes the place of water:</p>
+<p><span id="eq-alucone-a"><span class="math display">\[
+\text{A:}\quad \|\!-\!\text{OH}^* + \text{Al(CH}_3)_3 \rightarrow \|\!-\!\text{O–Al(CH}_3)_2^* + \text{CH}_4
+\qquad(4.2)\]</span></span></p>
+<p><span id="eq-alucone-b"><span class="math display">\[
+\text{B:}\quad \|\!-\!\text{Al–CH}_3^* + \text{HOCH}_2\text{CH}_2\text{OH} \rightarrow \|\!-\!\text{Al–OCH}_2\text{CH}_2\text{OH}^* + \text{CH}_4
+\qquad(4.3)\]</span></span></p>
+<p>The film is approximately (Al–O–CH<sub>2</sub>CH<sub>2</sub>–O)<sub>n</sub>, poly(aluminum ethylene glycol) <span class="citation" data-cites="Dameron2008">(<a href="../references.html#ref-Dameron2008" role="doc-biblioref">Dameron et al. 2008</a>)</span>. Its GPC of up to about 4 Å is high compared with alumina ALD (about 1 Å) because each cycle adds the whole length of the glycol. The double reaction competes with <a href="#eq-alucone-b" class="quarto-xref">Eq.&nbsp;<span>4.3</span></a>:</p>
+<p><span id="eq-alucone-double"><span class="math display">\[
+2\,\|\!-\!\text{Al–CH}_3^* + \text{HOCH}_2\text{CH}_2\text{OH} \rightarrow \|\!-\!\text{Al–OCH}_2\text{CH}_2\text{O–Al}\!-\!\| + 2\,\text{CH}_4
+\qquad(4.4)\]</span></span></p>
+<p>Ethylene glycol is short, but its C–C bond rotates freely, so the second hydroxyl can reach a neighbouring methyl group.</p>
+<p><strong>TMA and glycidol.</strong> Glycidol has one hydroxyl and one epoxide, so it is heterobifunctional. In its own pulse, only the hydroxyl reacts, by the same acid–base exchange as <a href="#eq-alucone-b" class="quarto-xref">Eq.&nbsp;<span>4.3</span></a>. The epoxide survives and becomes the reactive group for the next TMA pulse. Its chemistry in that pulse is interesting <span class="citation" data-cites="Lee2011 Barry2022">(<a href="../references.html#ref-Lee2011" role="doc-biblioref">Lee et al. 2011</a>; <a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>:</p>
+<ol type="1">
+<li><strong>Lewis acid–base adduct.</strong> The electron-poor aluminum of an incoming TMA accepts a lone pair from the epoxide oxygen.</li>
+<li><strong>Ring-opening by methyl transfer.</strong> A methyl group on aluminum attacks the less hindered ring carbon. This is an S<sub>N</sub>2 reaction: the methyl is the nucleophile, and the leaving group is the epoxide oxygen, which is already coordinated to aluminum. As the C–O bond breaks, the oxygen becomes a covalent alkoxide on aluminum, and the methyl ends up bonded to carbon, making a new C–C bond.</li>
+<li><strong>Cascade.</strong> Each newly bound aluminum still carries methyl groups, so it can pass one to the next epoxide nearby. All of this happens in the TMA pulse.</li>
+</ol>
+<p>Both oxygens of glycidol end up covalently bonded to an aluminum, and aluminum is strongly oxophilic, so the reaction has a large thermodynamic driving force. Ring-opening also adds carbon in the metal step, not just the organic step, which is one way of getting more film per cycle. Lewis-acid-driven epoxide opening of this kind depends on the strong Al–O interaction <span class="citation" data-cites="Lee2011">(<a href="../references.html#ref-Lee2011" role="doc-biblioref">Lee et al. 2011</a>)</span>.</p>
+<p>The lesson of alucone is that the metal half-cycle of ALD transfers to MLD unchanged, and all of the new chemistry is a result of the organic half-cycle.</p>
+</section>
+<section id="sec-mld-tcne" class="level3" data-number="4.2.2">
+<h3 data-number="4.2.2" class="anchored" data-anchor-id="sec-mld-tcne"><span class="header-section-number">4.2.2</span> Tetracyanoethylene films</h3>
+<p>Metal tetracyanoethylene compounds M(TCNE)<sub>x</sub>, where M is V or Co, are organic-based magnets; V(TCNE)<sub>x</sub> was the first organic-based magnet to order above room temperature. MLD gives smooth, pinhole-free films of these materials <span class="citation" data-cites="Kao2014">(<a href="../references.html#ref-Kao2014" role="doc-biblioref">Kao et al. 2014</a>)</span>. The metal precursors are carbonyls such as V(CO)<sub>6</sub>, and the organic precursor is TCNE, (NC)<sub>2</sub>C=C(CN)<sub>2</sub> <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</p>
+<ol type="1">
+<li><strong>Nucleation of the carbonyl.</strong> A metal carbonyl loses CO on the surface. This is a CVD-like step that tends to deposit metal, and the metal stays zero-valent unless the surface has many accessible hydroxyls. Substrates are often pre-treated to control this step. Metallic cobalt islands found in MLD Co(TCNE)<sub>x</sub> films highlight this reactivity <span class="citation" data-cites="Kao2014">(<a href="../references.html#ref-Kao2014" role="doc-biblioref">Kao et al. 2014</a>)</span>.</li>
+<li><strong>TCNE displaces CO.</strong> A nitrile nitrogen coordinates to the metal. Both CO and R–C≡N are <strong>L</strong> ligands that back-bond (<a href="01b-fundamentals.html#sec-ligand-bonding" class="quarto-xref"><span>Section 2.2.2</span></a>). CO is the stronger ligand in a symmetric M(CO)<sub>6</sub> octahedron, but once one CO has gone, the remaining M–CO bonds are weaker, and TCNE can coordinate. A TCNE that binds through more than one nitrile benefits from the chelate effect (<a href="01b-fundamentals.html#sec-chelate" class="quarto-xref"><span>Section 2.2.2.3</span></a>), which favours releasing more CO.</li>
+<li><strong>The Le Chatelier principle.</strong> In solution, CO and nitrile would reach an equilibrium. In an MLD reactor, the released CO is pumped away, so the exchange runs to completion due to loss of the CO from the thermodynamic system. This is a classic example of Le Chatelier’s principle.</li>
+<li><strong>The next metal pulse</strong> loses CO and binds to the nitrile groups left pointing away from the surface, and the cycle repeats.</li>
+</ol>
+<p>TCNE cannot undergo a double reaction. The C=C double bond holds the four nitriles in a plane, and the molecule cannot bend to put nitriles from both ends on the surface at once <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</p>
+</section>
+<section id="sec-mld-alq3" class="level3" data-number="4.2.3">
+<h3 data-number="4.2.3" class="anchored" data-anchor-id="sec-mld-alq3"><span class="header-section-number">4.2.3</span> Alq<sub>3</sub></h3>
+<p>Tris(8-hydroxyquinolinato)aluminum(III), Alq<sub>3</sub>, is an electron-transport and emitting material used in the first efficient organic light-emitting diodes (OLEDs). It is a discrete six-coordinate molecule, not a polymer. Its films are usually grown by evaporation or co-condensation, and its useful photoluminescence depends on the molecules packing into the right crystalline phase <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>. MLD from TMA and 8-hydroxyquinoline (Hq) gives conformal, highly luminescent Alq<sub>3</sub> layers, including on curved and porous substrates <span class="citation" data-cites="Raupke2014">(<a href="../references.html#ref-Raupke2014" role="doc-biblioref">Räupke et al. 2014</a>)</span>.</p>
+<p>Hq is bifunctional (a phenol and a pyridine nitrogen), but both ends bind the <em>same</em> aluminum in Alq<sub>3</sub>, so the film cannot grow as a chain. <span class="citation" data-cites="Barry2022">Barry (<a href="../references.html#ref-Barry2022" role="doc-biblioref">2022</a>)</span> proposes instead, though this has not yet been tested, that each TMA pulse works by <strong>ligand exchange</strong> (<a href="01b-fundamentals.html#sec-ligand-exchange" class="quarto-xref"><span>Section 2.5.6</span></a>). Two observations support this. Excess TMA etches the film:</p>
+<p><span id="eq-alq3-etch"><span class="math display">\[
+\|\!-\!\text{Alq}_3 + \text{Al(CH}_3)_3 \rightarrow \|\, + \text{q}_2\text{AlCH}_3 + \text{qAl(CH}_3)_2
+\qquad(4.5)\]</span></span></p>
+<p>and the GPC falls significantly as the temperature rises. The proposed picture is that methyl–quinolinate exchange produces species such as qAl(CH<sub>3</sub>)<sub>2</sub>, which stay on the surface because their quinolinate rings π-stack with those of the film. π-Stacking stabilizes the adsorbed species by only about 10 kJ mol<sup>−1</sup>, so this is a physisorbed, reversible state, and a weak, reversible adsorption explains the temperature dependence. The following Hq pulse replaces the methyls and rebuilds Alq<sub>3</sub> <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</p>
+<p>The lesson of Alq<sub>3</sub> is that a large organic molecule brings new kinds of surface bonding with it. A process can be “self-limiting” in practice while relying on a physisorbed state that would not necessarily give an ALD window (<a href="01b-fundamentals.html#sec-ka-kd" class="quarto-xref"><span>Section 2.1.1</span></a>).</p>
+</section>
+<section id="sec-mld-kevlar" class="level3" data-number="4.2.4">
+<h3 data-number="4.2.4" class="anchored" data-anchor-id="sec-mld-kevlar"><span class="header-section-number">4.2.4</span> Poly(<em>p</em>-phenylene terephthalamide) (“Kevlar”)</h3>
+<p>Kevlar is poly(<em>p</em>-phenylene terephthalamide) (PPTA). Its strength comes partly from the polymer chains crystallizing when the fibre is drawn. In solution it is made by condensing terephthaloyl chloride with <em>p</em>-phenylenediamine, which alternate along the chain <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>. That alternation translates directly into an organic MLD process <span class="citation" data-cites="Adamczyk2008">(<a href="../references.html#ref-Adamczyk2008" role="doc-biblioref">Adamczyk, Dameron, and George 2008</a>)</span>:</p>
+<p><span id="eq-ppta-a"><span class="math display">\[
+\text{A:}\quad \|\!-\!\text{NH}_2^* + \text{ClOC–C}_6\text{H}_4\text{–COCl} \rightarrow \|\!-\!\text{NH–CO–C}_6\text{H}_4\text{–COCl}^* + \text{HCl}
+\qquad(4.6)\]</span></span></p>
+<p><span id="eq-ppta-b"><span class="math display">\[
+\text{B:}\quad \|\!-\!\text{COCl}^* + \text{H}_2\text{N–C}_6\text{H}_4\text{–NH}_2 \rightarrow \|\!-\!\text{CO–NH–C}_6\text{H}_4\text{–NH}_2^* + \text{HCl}
+\qquad(4.7)\]</span></span></p>
+<p>Both half-reactions are Brønsted acid–base condensations that release HCl, much like a metal chloride reacting with a hydroxylated surface in ALD. The growing film needs an amine-terminated surface to start from; <span class="citation" data-cites="Adamczyk2008">Adamczyk, Dameron, and George (<a href="../references.html#ref-Adamczyk2008" role="doc-biblioref">2008</a>)</span> prepared one with 3-aminopropyltrimethoxysilane or ethanolamine and followed growth at 145 °C by in situ FTIR.</p>
+<p>Both monomers contain a <em>para</em>-phenylene ring, so the two reactive ends point in opposite directions and cannot both reach the surface. This is the rigid-backbone strategy of <a href="#sec-bifunctional" class="quarto-xref"><span>Section 4.1.2</span></a>. The authors of the PPTA work went on to propose surface chemistries that avoid bifunctional monomers altogether <span class="citation" data-cites="Adamczyk2008">(<a href="../references.html#ref-Adamczyk2008" role="doc-biblioref">Adamczyk, Dameron, and George 2008</a>)</span>. Note too that HCl is an acidic by-product: a surface amine can trap it as an ammonium chloride, which ties up a site until the HCl desorbs.</p>
+<p>The broader lesson is that a step-growth polymerization can become an MLD process if both monomers meet usual precursor requirements: volatile at a low temperature (a low onset of volatility, T<sub>V</sub>) and stable to a higher one (a high onset of decomposition, T<sub>D</sub>) (<a href="01b-fundamentals.html#sec-thermolysis" class="quarto-xref"><span>Section 2.4</span></a>).</p>
+</section>
+<section id="sec-mld-pedot" class="level3" data-number="4.2.5">
+<h3 data-number="4.2.5" class="anchored" data-anchor-id="sec-mld-pedot"><span class="header-section-number">4.2.5</span> PEDOT</h3>
+<p>Poly(3,4-ethylenedioxythiophene) (PEDOT) is a conductive polymer used in flexible electronics. Unlike PPTA, it is built from a single monomer, EDOT, and grows by oxidative coupling. In <strong>oxidative MLD (oMLD)</strong>, the monomer and an oxidant, MoCl<sub>5</sub>, are dosed in turn <span class="citation" data-cites="Atanasov2014">(<a href="../references.html#ref-Atanasov2014" role="doc-biblioref">Atanasov et al. 2014</a>)</span>:</p>
+<ol type="1">
+<li><strong>EDOT pulse.</strong> EDOT adsorbs on the growing film, probably held by hydrogen bonding. This is likely a physisorbed state <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>.</li>
+<li><strong>MoCl<sub>5</sub> pulse.</strong> MoCl<sub>5</sub> oxidizes EDOT. Two oxidized EDOT units couple at their 2- and 5-positions and lose a proton each. A coupled unit can be oxidized again and couple again, so the chain grows and cross-links to the layer below. The half-reactions are</li>
+</ol>
+<p><span id="eq-pedot-redox"><span class="math display">\[
+\text{MoCl}_5 + e^- \rightarrow \text{MoCl}_4 + \text{Cl}^-
+\qquad\qquad
+\text{EDOT} \rightarrow \text{EDOT}^{\bullet+} + e^-
+\qquad(4.8)\]</span></span></p>
+<p>The choice of oxidant is elegant: MoCl<sub>5</sub> and its reduced form MoCl<sub>4</sub> are both volatile, so the oxidant and its by-product can both leave in the gas phase <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>. The chloride ions do not. They stay in the film as the counter-ions that balance the positive charge on oxidized PEDOT, and they are the dopant that makes PEDOT conductive. A chloride-free film would be insulating.</p>
+<p>Again the GPC falls noticeably as the temperature rises, as expected for a physisorbed monomer <span class="citation" data-cites="Barry2022">(<a href="../references.html#ref-Barry2022" role="doc-biblioref">Barry 2022</a>)</span>. With ReCl<sub>5</sub> as the oxidant, growth falls sharply above about 200 °C and no film forms beyond that <span class="citation" data-cites="Ghafourisaleh2021">(<a href="../references.html#ref-Ghafourisaleh2021" role="doc-biblioref">Ghafourisaleh et al. 2021</a>)</span>. The temperature also defines the film structure: MoCl<sub>5</sub>/EDOT films grown at about 150 °C are strongly textured and routinely exceed 1000 S cm<sup>−1</sup>, with the best above 3000 S cm<sup>−1</sup>, and they coat high-aspect-ratio structures conformally <span class="citation" data-cites="Atanasov2014">(<a href="../references.html#ref-Atanasov2014" role="doc-biblioref">Atanasov et al. 2014</a>)</span>.</p>
+<p>oMLD shows that MLD does not need linear chain growth. The first pulse delivers a layer of monomer, the second makes the bonds, and the “self-limiting” step is the supply of monomer that the oxidant can reach.</p>
+</section>
+<section id="sec-mld-resists" class="level3" data-number="4.2.6">
+<h3 data-number="4.2.6" class="anchored" data-anchor-id="sec-mld-resists"><span class="header-section-number">4.2.6</span> Metalcone resists for lithography</h3>
+<p>Extreme-ultraviolet (EUV) lithography at 13.5 nm delivers a low photon flux to a wafer, so resists need to absorb strongly and respond to small doses. One approach is to put metal atoms, which absorb EUV well, into a thin organic–inorganic film. MLD can grow such films from the vapour, without solvent, with sub-nanometre control of thickness, and conformally. This makes metalcones a test bed for “dry” resists. Electron-beam lithography (EBL) can be used as a proxy for EUV, because it is easier to access and it also works mainly through secondary electrons <span class="citation" data-cites="Shi2022 Than2025">(<a href="../references.html#ref-Shi2022" role="doc-biblioref">Shi et al. 2022</a>; <a href="../references.html#ref-Than2025" role="doc-biblioref">Than et al. 2025</a>)</span>.</p>
+<p><strong>Growth.</strong> Hafnicone is grown from tetrakis(dimethylamido)hafnium(IV) (TDMAHf) and ethylene glycol at 100 °C, with a GPC of about 1.5 Å. The metal half-cycle is a Brønsted acid–base reaction, as for TMA, except that the leaving group is dimethylamine instead of methane <span class="citation" data-cites="Shi2022">(<a href="../references.html#ref-Shi2022" role="doc-biblioref">Shi et al. 2022</a>)</span>. Alucone resists use the TMA/ethylene glycol chemistry of <a href="#sec-mld-alucone" class="quarto-xref"><span>Section 4.2.1</span></a>, at a GPC of about 2.5 Å <span class="citation" data-cites="Than2025">(<a href="../references.html#ref-Than2025" role="doc-biblioref">Than et al. 2025</a>)</span>.</p>
+<p><strong>What exposure does.</strong> Both films are <strong>negative-tone</strong> resists: dilute HCl dissolves unexposed film, and exposed film stays. For hafnicone, XPS and FTIR show the change in connectivity <span class="citation" data-cites="Shi2022">(<a href="../references.html#ref-Shi2022" role="doc-biblioref">Shi et al. 2022</a>)</span>:</p>
+<ol type="1">
+<li>The C–O bonds of the glycolate break; the C–O signal in XPS disappears after exposure.</li>
+<li>Carbon leaves the film. The Hf:C:O ratio falls from about 1:4.4:4.4 as deposited to about 1:2.6:4.0 after e-beam exposure. Some of the carbon that stays is converted to carboxylate.</li>
+<li>Hafnium oxide forms. About 15 % of the oxygen is in HfO<sub>2</sub>-like environments after e-beam exposure, and the oxide domains aggregate into nanoparticles that do not dissolve in HCl.</li>
+</ol>
+<p>The general picture for metalcone resists is therefore M–O–C bond cleavage, loss of volatile organic fragments, and densification into metal-oxide clusters that resist the developer <span class="citation" data-cites="Than2025">(<a href="../references.html#ref-Than2025" role="doc-biblioref">Than et al. 2025</a>)</span>. Hafnicone could be resolved as 50 nm lines with a 100 nm pitch at a dose of about 400 µC cm<sup>−2</sup> (50 keV), developed in 3 M HCl <span class="citation" data-cites="Shi2022">(<a href="../references.html#ref-Shi2022" role="doc-biblioref">Shi et al. 2022</a>)</span>.</p>
+<p><strong>Network density.</strong> <span class="citation" data-cites="Than2025">Than et al. (<a href="../references.html#ref-Than2025" role="doc-biblioref">2025</a>)</span> grew three alucone resists from TMA with linkers of different functionality: glycerol (three hydroxyls, the most cross-linked film, GPC about 5.1 Å), ethylene glycol (two hydroxyls, GPC about 2.5 Å), and a three-step cycle of TMA, methanol, and ethylene glycol (GPC about 2.1 Å). Methanol has only one hydroxyl, so it capped aluminum sites and deliberately lowered the network density.</p>
+<div id="tbl-alucone-resists" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-alucone-resists-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;4.3: E-beam patterning of three alucone resists with different network densities <span class="citation" data-cites="Than2025">(<a href="../references.html#ref-Than2025" role="doc-biblioref">Than et al. 2025</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-alucone-resists-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Film</th>
+<th style="text-align: left;">Linker functionality</th>
+<th style="text-align: left;">E-beam dose to clear (mC cm<sup>−2</sup>)</th>
+<th style="text-align: left;">Contrast (γ)</th>
+<th style="text-align: left;">Best half pitch (HCl developer)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Al–MeOH–EG</td>
+<td style="text-align: left;">1 and 2 (least networked)</td>
+<td style="text-align: left;">88</td>
+<td style="text-align: left;">3.7</td>
+<td style="text-align: left;">18 nm</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Al–EG</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">slightly above Al–MeOH–EG</td>
+<td style="text-align: left;">1.8</td>
+<td style="text-align: left;">24 nm</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Al–GL</td>
+<td style="text-align: left;">3 (most networked)</td>
+<td style="text-align: left;">342</td>
+<td style="text-align: left;">2.1</td>
+<td style="text-align: left;">28 nm</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The least networked film did best on every measure. With a dilute tetramethylammonium hydroxide developer, it resolved 14 nm half pitch with 1.6 nm line-edge roughness. The authors give three reasons <span class="citation" data-cites="Than2025">(<a href="../references.html#ref-Than2025" role="doc-biblioref">Than et al. 2025</a>)</span>:</p>
+<ul>
+<li><strong>Fewer bonds to break.</strong> A fragment networked through a single bond leaves after one cleavage; a glycerolate tied at three points needs three bonds broken.</li>
+<li><strong>Less recombination.</strong> In a dense network, radical fragments are held close together and re-form bonds (a cage effect), so fewer cleavage events are productive.</li>
+<li><strong>Easier transport.</strong> Liberated fragments diffuse out, and developer diffuses in, more easily through a less connected network, which also reduces bridging between lines.</li>
+</ul>
+<p>Under an EUV (13.5 nm) flood exposure, the Al–MeOH–EG film changed in the same way as under the electron beam and stayed negative-tone. Its sensitivity, however, was about 2000 mJ cm<sup>−2</sup>, compared with about 40–100 mJ cm<sup>−2</sup> for commercial metal-containing EUV resists. Poor absorption was ruled out, and the outgassing was mostly H<sub>2</sub> <span class="citation" data-cites="Than2025">(<a href="../references.html#ref-Than2025" role="doc-biblioref">Than et al. 2025</a>)</span>. MLD metalcone resists need further development: the film absorbs enough, but too little of the absorbed energy ends up breaking the right bonds.</p>
+<p>The lesson for MLD process design is that the “right” amount of cross-linking depends on the application. For a tough barrier or a film that must keep growing, branching linkers are an asset (<a href="#sec-bifunctional" class="quarto-xref"><span>Section 4.1.2</span></a>). For a resist, where exposure has to destroy the network, a monofunctional capping reagent such as methanol becomes a design tool.</p>
+</section>
+</section>
+<section id="check-your-understanding" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">4.3</span> Check your understanding</h2>
+<div class="quiz">
+<p>Glycidol and ethylene glycol both have two oxygen-containing groups. Why does glycidol avoid the double reactions that ethylene glycol suffers?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Glycidol is too large to reach a second surface site.</label></li>
+<li><label><input type="checkbox" checked="">Its hydroxyl and epoxide are different groups: only the hydroxyl reacts with surface Al–CH<sub>3</sub> in the glycidol pulse, and the epoxide waits for the next TMA pulse.</label></li>
+<li><label><input type="checkbox">The epoxide ring makes the molecule rigid, like a <em>para</em>-phenylene ring.</label></li>
+<li><label><input type="checkbox">Glycidol reacts only by physisorption, so it cannot form two covalent bonds.</label></li>
+</ul>
+<div class="explanation">
+<p>Glycidol is heterobifunctional (<a href="#sec-bifunctional" class="quarto-xref"><span>Section 4.1.2</span></a>). The epoxide opens only when TMA, a strong Lewis acid, coordinates to it (<a href="#sec-mld-alucone" class="quarto-xref"><span>Section 4.2.1</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>An alucone process grows at 4.0 Å at 85 °C and 0.4 Å at 175 °C. A colleague calls 175 °C “above the ALD window”. What is the best reply?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Agreed: precursor decomposition at 175 °C removes material.</label></li>
+<li><label><input type="checkbox">Agreed: the high-temperature desorption edge of the window is reached at about 100 °C.</label></li>
+<li><label><input type="checkbox" checked="">The steady fall over the whole range is typical of MLD. It can come from weakly bound intermediates, from less TMA infiltrating and outgassing at higher temperature, and from changes in surface reactions. The process needs dose and purge-time series at each temperature before calling any of it a window.</label></li>
+<li><label><input type="checkbox">The difference is within the error of ex situ thickness measurements.</label></li>
+</ul>
+<div class="explanation">
+<p>See <a href="#sec-mld-trends" class="quarto-xref"><span>Section 4.1.4</span></a> and <a href="#tbl-mld-gpc" class="quarto-xref">Table&nbsp;<span>4.1</span></a>. With short purges, part of the low-temperature GPC can be CVD from infiltrated TMA <span class="citation" data-cites="Jain2021">(<a href="../references.html#ref-Jain2021" role="doc-biblioref">Jain and Poodt 2021</a>)</span>.</p>
+</div>
+</div>
+<div class="quiz">
+<p>In TMA/ethylene glycol MLD, the QCM shows a mass gain of 56 ng cm<sup>−2</sup> in the TMA pulse and 31 ng cm<sup>−2</sup> in the EG pulse. Assuming TMA bonds through one oxygen, what does the ratio suggest?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Nearly all EG molecules react once.</label></li>
+<li><label><input type="checkbox" checked="">Most EG molecules react twice: the ratio, about 1.8, is close to the all-double value of 1.87, far from the all-single value of 0.61.</label></li>
+<li><label><input type="checkbox">TMA is reacting with two hydroxyls.</label></li>
+<li><label><input type="checkbox">The QCM must be wrong, because the EG pulse should always gain more mass than the TMA pulse.</label></li>
+</ul>
+<div class="explanation">
+<p>A single reaction adds 46 g mol<sup>−1</sup> per EG and two EG react per Al; a double reaction adds 30 g mol<sup>−1</sup> and one EG reacts per Al (<a href="#sec-mld-qcm" class="quarto-xref"><span>Section 4.1.5</span></a>). Before believing the result, check for TMA infiltration and for a non-rigid film.</p>
+</div>
+</div>
+<div class="quiz">
+<p>Why do both monomers in PPTA (“Kevlar”) MLD resist double reactions?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">HCl blocks the second reactive group.</label></li>
+<li><label><input type="checkbox">Acid chlorides react only with amines in the gas phase.</label></li>
+<li><label><input type="checkbox" checked="">Each monomer has a <em>para</em>-phenylene ring that holds its two reactive groups on opposite sides, so both ends cannot reach the surface.</label></li>
+<li><label><input type="checkbox">The amine-terminated starting surface has too few sites for double reactions.</label></li>
+</ul>
+<div class="explanation">
+<p>This is the rigid-backbone strategy (<a href="#sec-bifunctional" class="quarto-xref"><span>Section 4.1.2</span></a>, <a href="#sec-mld-kevlar" class="quarto-xref"><span>Section 4.2.4</span></a>). TCNE uses the same idea with a C=C double bond.</p>
+</div>
+</div>
+<div class="quiz">
+<p>In MoCl<sub>5</sub>/EDOT oMLD, chloride ends up in the PEDOT film. Which statement is right?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Chloride comes from incomplete purging of MoCl<sub>5</sub> and can be removed with longer purges.</label></li>
+<li><label><input type="checkbox" checked="">Chloride is the counter-ion for oxidized PEDOT. It cannot leave as a volatile product, and it is also the dopant that makes the film conductive.</label></li>
+<li><label><input type="checkbox">Chloride leaves as HCl in the next EDOT pulse.</label></li>
+<li><label><input type="checkbox">Chloride is incorporated only above 200 °C.</label></li>
+</ul>
+<div class="explanation">
+<p>The reduced oxidant, MoCl<sub>4</sub>, is volatile, but the Cl<sup>−</sup> released by the reduction balances the positive charge on the polymer (<a href="#sec-mld-pedot" class="quarto-xref"><span>Section 4.2.5</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>In Simulation 4.1, with ethylene glycol and no site regeneration, why does the GPC level off instead of falling to zero?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The double-reaction probability decreases as the film grows.</label></li>
+<li><label><input type="checkbox" checked="">The sites that survive end up isolated, with no reactive neighbour, so they can no longer double-react.</label></li>
+<li><label><input type="checkbox">The metal precursor regenerates sites.</label></li>
+<li><label><input type="checkbox">The simulation stops counting lost sites after 20 cycles.</label></li>
+</ul>
+<div class="explanation">
+<p>A double reaction needs two reactive groups within reach. As sites are lost, the survivors are spread out, and each one reacts singly from then on. On a real surface the reach of a linker sets how sparse “isolated” has to be.</p>
+</div>
+</div>
+<div class="quiz">
+<p>Three alucone resists are grown with glycerol, with ethylene glycol, and with methanol plus ethylene glycol. Which is likely to need the lowest e-beam dose to pattern, and why?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The glycerol film, because it contains the most carbon to remove.</label></li>
+<li><label><input type="checkbox">The glycerol film, because a denser network absorbs more energy.</label></li>
+<li><label><input type="checkbox" checked="">The methanol/ethylene glycol film, because its fragments are bound at fewer points, recombine less, and diffuse out more easily.</label></li>
+<li><label><input type="checkbox">All three need the same dose, because the dose depends only on aluminum content.</label></li>
+</ul>
+<div class="explanation">
+<p>The least networked film cleared at 88 mC cm<sup>−2</sup> against 342 mC cm<sup>−2</sup> for the glycerol film, with better contrast and resolution (<a href="#sec-mld-resists" class="quarto-xref"><span>Section 4.2.6</span></a>, <a href="#tbl-alucone-resists" class="quarto-xref">Table&nbsp;<span>4.3</span></a>).</p>
+</div>
+</div>
+</section>
+<section id="further-reading" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">4.4</span> Further reading</h2>
+<ul>
+<li><span class="citation" data-cites="Sundberg2014">Sundberg and Karppinen (<a href="../references.html#ref-Sundberg2014" role="doc-biblioref">2014</a>)</span>: a broad review of organic and hybrid MLD, with a history of the field. Open access.</li>
+<li><span class="citation" data-cites="George2009">George, Yoon, and Dameron (<a href="../references.html#ref-George2009" role="doc-biblioref">2009</a>)</span>: surface chemistry of organic and hybrid MLD, including double reactions and ABC sequences.</li>
+<li><span class="citation" data-cites="Dameron2008">Dameron et al. (<a href="../references.html#ref-Dameron2008" role="doc-biblioref">2008</a>)</span>: the alucone paper, with QCM and FTIR analysis of the TMA/ethylene glycol reactions.</li>
+<li><span class="citation" data-cites="Jain2021">Jain and Poodt (<a href="../references.html#ref-Jain2021" role="doc-biblioref">2021</a>)</span>: why purge times matter in alucone MLD. Open access.</li>
+<li><span class="citation" data-cites="Atanasov2014">Atanasov et al. (<a href="../references.html#ref-Atanasov2014" role="doc-biblioref">2014</a>)</span>: oxidative MLD of PEDOT.</li>
+<li><span class="citation" data-cites="Than2025">Than et al. (<a href="../references.html#ref-Than2025" role="doc-biblioref">2025</a>)</span>: how network density controls the patterning of MLD alucone resists.</li>
+<li>Chapter 8 of <span class="citation" data-cites="Barry2022">Barry (<a href="../references.html#ref-Barry2022" role="doc-biblioref">2022</a>)</span>: the worked mechanisms in <a href="#sec-mld-processes" class="quarto-xref"><span>Section 4.2</span></a>, in more depth.</li>
+</ul>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Adamczyk2008" class="csl-entry" role="listitem">
+Adamczyk, N. M., A. A. Dameron, and S. M. George. 2008. <span>“Molecular Layer Deposition of Poly(p-Phenylene Terephthalamide) Films Using Terephthaloyl Chloride and p-Phenylenediamine.”</span> <em>Langmuir</em> 24 (5): 2081–89. <a href="https://doi.org/10.1021/la7025279">https://doi.org/10.1021/la7025279</a>.
+</div>
+<div id="ref-Atanasov2014" class="csl-entry" role="listitem">
+Atanasov, Sarah E., Mark D. Losego, Bo Gong, Edward Sachet, Jon-Paul Maria, Philip S. Williams, and Gregory N. Parsons. 2014. <span>“Highly Conductive and Conformal Poly(3,4-Ethylenedioxythiophene) (<span>PEDOT</span>) Thin Films via Oxidative Molecular Layer Deposition.”</span> <em>Chemistry of Materials</em> 26 (11): 3471–78. <a href="https://doi.org/10.1021/cm500825b">https://doi.org/10.1021/cm500825b</a>.
+</div>
+<div id="ref-Barry2022" class="csl-entry" role="listitem">
+Barry, Seán T. 2022. <em>Chemistry of Atomic Layer Deposition</em>. Berlin: De Gruyter. <a href="https://doi.org/10.1515/9783110712537">https://doi.org/10.1515/9783110712537</a>.
+</div>
+<div id="ref-Dameron2008" class="csl-entry" role="listitem">
+Dameron, Arrelaine A., Dragos Seghete, B. B. Burton, S. D. Davidson, Andrew S. Cavanagh, J. A. Bertrand, and Steven M. George. 2008. <span>“Molecular Layer Deposition of Alucone Polymer Films Using Trimethylaluminum and Ethylene Glycol.”</span> <em>Chemistry of Materials</em> 20 (10): 3315–26.
+</div>
+<div id="ref-GeorgeYoon2008" class="csl-entry" role="listitem">
+George, Steven M., and Byunghoon Yoon. 2008. <span>“Molecular Layer Deposition of Organic and Hybrid Organic–Inorganic Polymers.”</span> <em>Material Matters (Sigma-Aldrich)</em> 3 (2): 34. <a href="https://www.sigmaaldrich.com/technical-documents/technical-article/materials-science-and-engineering/solid-state-synthesis/molecular-layer-deposition">https://www.sigmaaldrich.com/technical-documents/technical-article/materials-science-and-engineering/solid-state-synthesis/molecular-layer-deposition</a>.
+</div>
+<div id="ref-George2009" class="csl-entry" role="listitem">
+George, Steven M., Byunghoon Yoon, and Arrelaine A. Dameron. 2009. <span>“Surface Chemistry for Molecular Layer Deposition of Organic and Hybrid Organic–Inorganic Polymers.”</span> <em>Accounts of Chemical Research</em> 42 (4): 498–508. <a href="https://doi.org/10.1021/ar800105q">https://doi.org/10.1021/ar800105q</a>.
+</div>
+<div id="ref-Ghafourisaleh2021" class="csl-entry" role="listitem">
+Ghafourisaleh, Saba, Georgi Popov, Markku Leskelä, Matti Putkonen, and Mikko Ritala. 2021. <span>“Oxidative <span>MLD</span> of Conductive <span>PEDOT</span> Thin Films with <span>EDOT</span> and <span>ReCl5</span> as Precursors.”</span> <em>ACS Omega</em> 6: 17545–54. <a href="https://doi.org/10.1021/acsomega.1c02029">https://doi.org/10.1021/acsomega.1c02029</a>.
+</div>
+<div id="ref-Jain2021" class="csl-entry" role="listitem">
+Jain, Hardik, and Paul Poodt. 2021. <span>“About the Importance of Purge Time in Molecular Layer Deposition of Alucone Films.”</span> <em>Dalton Transactions</em> 50: 5807. <a href="https://doi.org/10.1039/D1DT00623A">https://doi.org/10.1039/D1DT00623A</a>.
+</div>
+<div id="ref-Kao2014" class="csl-entry" role="listitem">
+Kao, Chi-Yueh, Bin Li, Yu Lu, Jung-Woo Yoo, and Arthur J. Epstein. 2014. <span>“Thin Films of Organic-Based Magnetic Materials of Vanadium and Cobalt Tetracyanoethylene by Molecular Layer Deposition.”</span> <em>Journal of Materials Chemistry C</em> 2: 6171. <a href="https://doi.org/10.1039/C4TC00673A">https://doi.org/10.1039/C4TC00673A</a>.
+</div>
+<div id="ref-Lee2011" class="csl-entry" role="listitem">
+Lee, Younghee, Byunghoon Yoon, Andrew S. Cavanagh, and Steven M. George. 2011. <span>“Molecular Layer Deposition of Aluminum Alkoxide Polymer Films Using Trimethylaluminum and Glycidol.”</span> <em>Langmuir</em> 27 (24): 15155–64. <a href="https://doi.org/10.1021/la202391h">https://doi.org/10.1021/la202391h</a>.
+</div>
+<div id="ref-Raupke2014" class="csl-entry" role="listitem">
+Räupke, André, Fabian Albrecht, Julia Maibach, Andreas Behrendt, Andreas Polywka, Ralf Heiderhoff, Jonatan Helzel, et al. 2014. <span>“Conformal and Highly Luminescent Monolayers of <span>Alq3</span> Prepared by Gas-Phase Molecular Layer Deposition.”</span> <em>ACS Applied Materials &amp; Interfaces</em> 6 (2): 1193–99. <a href="https://doi.org/10.1021/am404918g">https://doi.org/10.1021/am404918g</a>.
+</div>
+<div id="ref-Shi2022" class="csl-entry" role="listitem">
+Shi, Jingwei, Ajay Ravi, Nathaniel E. Richey, Huaxin Gong, and Stacey F. Bent. 2022. <span>“Molecular Layer Deposition of a Hafnium-Based Hybrid Thin Film as an Electron Beam Resist.”</span> <em>ACS Applied Materials &amp; Interfaces</em> 14: 27140–48.
+</div>
+<div id="ref-Sundberg2014" class="csl-entry" role="listitem">
+Sundberg, Pia, and Maarit Karppinen. 2014. <span>“Organic and Inorganic–Organic Thin Film Structures by Molecular Layer Deposition: A Review.”</span> <em>Beilstein Journal of Nanotechnology</em> 5: 1104–36. <a href="https://doi.org/10.3762/bjnano.5.123">https://doi.org/10.3762/bjnano.5.123</a>.
+</div>
+<div id="ref-Than2025" class="csl-entry" role="listitem">
+Than, Long Viet, Giulio D’Acunto, Maggy Harake, Honggu Im, Oleg Kostko, and Stacey F. Bent. 2025. <span>“Effect of Networking Density on the Patterning Performance of Molecular Layer Deposited Alucone Electron Beam/<span>EUV</span> Resists.”</span> <em>ACS Applied Materials &amp; Interfaces</em> 17 (40). <a href="https://doi.org/10.1021/acsami.5c13361">https://doi.org/10.1021/acsami.5c13361</a>.
+</div>
+<div id="ref-Yoon2009" class="csl-entry" role="listitem">
+Yoon, Byunghoon, Dragos Seghete, Andrew S. Cavanagh, and Steven M. George. 2009. <span>“Molecular Layer Deposition of Hybrid Organic–Inorganic Alucone Polymer Films Using a Three-Step <span>ABC</span> Reaction Sequence.”</span> <em>Chemistry of Materials</em> 21 (22): 5365–74. <a href="https://doi.org/10.1021/cm9013267">https://doi.org/10.1021/cm9013267</a>.
+</div>
+<div id="ref-Yoshimura1991" class="csl-entry" role="listitem">
+Yoshimura, Tetsuzo, Satoshi Tatsuura, and Wataru Sotoyama. 1991. <span>“Polymer Films Formed with Monolayer Growth Steps by Molecular Layer Deposition.”</span> <em>Applied Physics Letters</em> 59 (4): 482–84. <a href="https://doi.org/10.1063/1.105415">https://doi.org/10.1063/1.105415</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Self-check quizzes. Author them in markdown as:
+//
+// ::: {.quiz}
+// Question text
+//
+// - [ ] wrong option
+// - [x] right option
+//
+// ::: {.explanation}
+// Why.
+// :::
+// :::
+//
+// Ungraded and client-side only: the answer is visible in the page source.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".quiz").forEach((quiz) => {
+    const label = document.createElement("div");
+    label.className = "quiz-label";
+    label.textContent = "Check your understanding";
+    quiz.prepend(label);
+    const options = quiz.querySelectorAll("li");
+    options.forEach((li) => {
+      const box = li.querySelector('input[type="checkbox"]');
+      if (!box) return;
+      li.classList.add("quiz-option");
+      li.dataset.correct = box.checked ? "1" : "0";
+      box.checked = false;
+      li.addEventListener("click", () => {
+        if (quiz.classList.contains("answered")) return;
+        quiz.classList.add("answered");
+        li.classList.add(li.dataset.correct === "1" ? "correct" : "incorrect");
+        options.forEach((o) => { if (o.dataset.correct === "1") o.classList.add("correct"); });
+      });
+    });
+  });
+});
+</script>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Im1sZExpbmtlcnMgPSBbXG4gIHtuYW1lOiBcIkV0aHlsZW5lIGdseWNvbCAoZmxleGlibGUgQ+KCgiBkaW9sKVwiLCBNOiA2MiwgcDogMC4yfSxcbiAge25hbWU6IFwiTG9uZ2VyIGZsZXhpYmxlIGRpb2wgKGUuZy4gMSw2LWhleGFuZWRpb2wpXCIsIE06IDExOCwgcDogMC40NX0sXG4gIHtuYW1lOiBcIlJpZ2lkIGFyb21hdGljIGRpb2wgKGUuZy4gaHlkcm9xdWlub25lKVwiLCBNOiAxMTAsIHA6IDAuMDN9LFxuICB7bmFtZTogXCJIZXRlcm9iaWZ1bmN0aW9uYWwgKGUuZy4gZ2x5Y2lkb2wpXCIsIE06IDc0LCBwOiAwfSxcbiAge25hbWU6IFwiQ3VzdG9tXCIsIE06IDgwLCBwOiAwLjN9XG5dXG52aWV3b2YgbWxkTGlua2VyID0gSW5wdXRzLnNlbGVjdChtbGRMaW5rZXJzLCB7bGFiZWw6IFwiT3JnYW5pYyBwcmVjdXJzb3JcIiwgZm9ybWF0OiBkID0+IGQubmFtZSwgdmFsdWU6IG1sZExpbmtlcnNbMF19KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIG1sZFAgPSBJbnB1dHMucmFuZ2UoWzAsIDFdLCB7c3RlcDogMC4wMSwgdmFsdWU6IG1sZExpbmtlci5wLCBsYWJlbDogXCJEb3VibGUtcmVhY3Rpb24gcHJvYmFiaWxpdHlcIn0pXG52aWV3b2YgbWxkUmVnZW4gPSBJbnB1dHMucmFuZ2UoWzAsIDFdLCB7c3RlcDogMC4wMSwgdmFsdWU6IDAuNSwgbGFiZWw6IFwiU2l0ZSByZWdlbmVyYXRpb24gYnkgdGhlIG1ldGFsIHByZWN1cnNvclwifSlcbnZpZXdvZiBtbGREZW5zaXR5ID0gSW5wdXRzLnJhbmdlKFswLjIsIDFdLCB7c3RlcDogMC4wNSwgdmFsdWU6IDEsIGxhYmVsOiBcIlN0YXJ0aW5nIGZyYWN0aW9uIG9mIHJlYWN0aXZlIHNpdGVzXCJ9KVxudmlld29mIG1sZEdQQzAgPSBJbnB1dHMucmFuZ2UoWzAuNSwgNl0sIHtzdGVwOiAwLjEsIHZhbHVlOiA0LjAsIGxhYmVsOiBcIklkZWFsIEdQQyAow4UpXCJ9KVxudmlld29mIG1sZEN5Y2xlID0gSW5wdXRzLnJhbmdlKFsxLCA2MF0sIHtzdGVwOiAxLCB2YWx1ZTogMjAsIGxhYmVsOiBcIlNob3cgY3ljbGVcIn0pXG52aWV3b2YgbWxkU2VlZCA9IElucHV0cy5idXR0b24oXCJOZXcgcmFuZG9tIHN1cmZhY2VcIiwge3ZhbHVlOiAxLCByZWR1Y2U6IHYgPT4gdiArIDF9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0zIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoibWxkUnVuID0ge1xuICAvLyBTZWVkZWQgcmFuZG9tIG51bWJlcnMgKG11bGJlcnJ5MzIpIHNvIGEgc3VyZmFjZSBpcyByZXByb2R1Y2libGVcbiAgbGV0IHMgPSAobWxkU2VlZCAqIDI2NTQ0MzU3NjEpID4+PiAwO1xuICBjb25zdCByYW5kID0gKCkgPT4geyBzID0gKHMgKyAweDZEMkI3OUY1KSA+Pj4gMDsgbGV0IHQgPSBzO1xuICAgIHQgPSBNYXRoLmltdWwodCBeICh0ID4+PiAxNSksIHQgfCAxKTsgdCBePSB0ICsgTWF0aC5pbXVsKHQgXiAodCA+Pj4gNyksIHQgfCA2MSk7XG4gICAgcmV0dXJuICgodCBeICh0ID4+PiAxNCkpID4+PiAwKSAvIDQyOTQ5NjcyOTY7IH07XG4gIGNvbnN0IEwgPSA0MCwgTiA9IEwgKiBMLCBuQ3ljbGVzID0gNjA7XG4gIGNvbnN0IG5iciA9IChpKSA9PiB7IGNvbnN0IHggPSBpICUgTCwgeSA9IChpIC8gTCkgfCAwO1xuICAgIHJldHVybiBbKCh4ICsgMSkgJSBMKSArIHkgKiBMLCAoKHggLSAxICsgTCkgJSBMKSArIHkgKiBMLCB4ICsgKCh5ICsgMSkgJSBMKSAqIEwsIHggKyAoKHkgLSAxICsgTCkgJSBMKSAqIExdOyB9O1xuICAvLyAwID0gbmV2ZXIgcmVhY3RpdmUsIDEgPSByZWFjdGl2ZSwgMiA9IGxvc3QgdG8gYSBkb3VibGUgcmVhY3Rpb25cbiAgbGV0IHN0ID0gbmV3IFVpbnQ4QXJyYXkoTik7XG4gIGZvciAobGV0IGkgPSAwOyBpIDwgTjsgaSsrKSBzdFtpXSA9IHJhbmQoKSA8IG1sZERlbnNpdHkgPyAxIDogMDtcbiAgY29uc3Qgc25hcHMgPSBbXSwgcm93cyA9IFtdO1xuICBjb25zdCBNbGluayA9IG1sZExpbmtlci5NLCBtTWV0YWwgPSAyODsgICAgICAgICAgLy8gaGFsZiBhIFRNQSBwZXIgc2l0ZTogKDcyIOKIkiAxNikvMiwgdHdvIG1ldGh5bHMgcGVyIEFsXG4gIGxldCB0aGljayA9IDA7XG4gIGZvciAobGV0IGMgPSAxOyBjIDw9IG5DeWNsZXM7IGMrKykge1xuICAgIC8vIC0tLSBvcmdhbmljIGhhbGYtY3ljbGUgLS0tXG4gICAgY29uc3QgbGl2ZSA9IFtdOyBmb3IgKGxldCBpID0gMDsgaSA8IE47IGkrKykgaWYgKHN0W2ldID09PSAxKSBsaXZlLnB1c2goaSk7XG4gICAgY29uc3QgblN0YXJ0ID0gbGl2ZS5sZW5ndGg7ICAgICAgICAgICAgICAgICAgICAgLy8gQWzigJNDSOKCgyBncm91cHMgbWFkZSBieSB0aGUgcHJldmlvdXMgbWV0YWwgcHVsc2VcbiAgICBmb3IgKGxldCBrID0gbGl2ZS5sZW5ndGggLSAxOyBrID4gMDsgay0tKSB7IGNvbnN0IGogPSBNYXRoLmZsb29yKHJhbmQoKSAqIChrICsgMSkpOyBbbGl2ZVtrXSwgbGl2ZVtqXV0gPSBbbGl2ZVtqXSwgbGl2ZVtrXV07IH1cbiAgICBjb25zdCB1c2VkID0gbmV3IFVpbnQ4QXJyYXkoTik7XG4gICAgbGV0IG5TaW5nbGUgPSAwLCBuRG91YmxlID0gMDtcbiAgICBmb3IgKGNvbnN0IGkgb2YgbGl2ZSkge1xuICAgICAgaWYgKHVzZWRbaV0pIGNvbnRpbnVlO1xuICAgICAgdXNlZFtpXSA9IDE7XG4gICAgICBjb25zdCBmcmVlID0gbmJyKGkpLmZpbHRlcihqID0+IHN0W2pdID09PSAxICYmICF1c2VkW2pdKTtcbiAgICAgIGlmIChmcmVlLmxlbmd0aCAmJiByYW5kKCkgPCBtbGRQKSB7XG4gICAgICAgIGNvbnN0IGogPSBmcmVlW01hdGguZmxvb3IocmFuZCgpICogZnJlZS5sZW5ndGgpXTtcbiAgICAgICAgdXNlZFtqXSA9IDE7IHN0W2ldID0gMjsgc3Rbal0gPSAyOyBuRG91YmxlKys7XG4gICAgICB9IGVsc2UgblNpbmdsZSsrO1xuICAgIH1cbiAgICAvLyAtLS0gbWV0YWwgaGFsZi1jeWNsZSAtLS1cbiAgICBsZXQgbk1ldGFsID0gMCwgblJlZ2VuID0gMDtcbiAgICBjb25zdCBsaXZlMiA9IFtdOyBmb3IgKGxldCBpID0gMDsgaSA8IE47IGkrKykgaWYgKHN0W2ldID09PSAxKSBsaXZlMi5wdXNoKGkpO1xuICAgIG5NZXRhbCA9IGxpdmUyLmxlbmd0aDtcbiAgICBmb3IgKGNvbnN0IGkgb2YgbGl2ZTIpIHtcbiAgICAgIGlmIChyYW5kKCkgPCBtbGRSZWdlbikge1xuICAgICAgICBjb25zdCBsb3N0ID0gbmJyKGkpLmZpbHRlcihqID0+IHN0W2pdICE9PSAxKTtcbiAgICAgICAgaWYgKGxvc3QubGVuZ3RoKSB7IHN0W2xvc3RbTWF0aC5mbG9vcihyYW5kKCkgKiBsb3N0Lmxlbmd0aCldXSA9IDE7IG5SZWdlbisrOyB9XG4gICAgICB9XG4gICAgfVxuICAgIGNvbnN0IGFkZGVkID0gMC41ICogbk1ldGFsICsgblNpbmdsZSArIG5Eb3VibGU7ICAgIC8vIGZyYWdtZW50cyBhZGRlZCB0aGlzIGN5Y2xlXG4gICAgY29uc3QgZ3BjID0gbWxkR1BDMCAqIGFkZGVkIC8gKDEuNSAqIE4pO1xuICAgIHRoaWNrICs9IGdwYztcbiAgICBjb25zdCBkbU9yZyA9IChNbGluayAtIDE2KSAqIG5TaW5nbGUgKyAoTWxpbmsgLSAzMikgKiBuRG91YmxlO1xuICAgIHJvd3MucHVzaCh7Y3ljbGU6IGMsIGdwYywgdGhpY2ssIGlkZWFsOiBtbGRHUEMwICogYywgbGl2ZTogbk1ldGFsIC8gTixcbiAgICAgICAgICAgICAgIG5TaW5nbGUsIG5Eb3VibGUsIG5NZXRhbCwgblJlZ2VuLFxuICAgICAgICAgICAgICAgUjogZG1PcmcgPiAwID8gKG1NZXRhbCAqIG5TdGFydCkgLyBkbU9yZyA6IE5hTixcbiAgICAgICAgICAgICAgIGZyYWNEb3VibGU6IChuU2luZ2xlICsgbkRvdWJsZSkgPyBuRG91YmxlIC8gKG5TaW5nbGUgKyBuRG91YmxlKSA6IDB9KTtcbiAgICBzbmFwcy5wdXNoKHN0LnNsaWNlKCkpO1xuICB9XG4gIHJldHVybiB7TCwgTiwgcm93cywgc25hcHMsIFIwOiBtTWV0YWwgLyAoTWxpbmsgLSAxNil9O1xufVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC00IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoie1xuICBjb25zdCB7TCwgc25hcHN9ID0gbWxkUnVuLCBzeiA9IDg7XG4gIGNvbnN0IGcgPSBzbmFwc1ttbGRDeWNsZSAtIDFdO1xuICBjb25zdCBjb2wgPSBbXCIjRURFREVEXCIsIFwiI0U5MUMyNFwiLCBcIiMwMDAwMDBcIl07XG4gIGxldCBjZWxscyA9IFwiXCI7XG4gIGZvciAobGV0IGkgPSAwOyBpIDwgZy5sZW5ndGg7IGkrKylcbiAgICBjZWxscyArPSBgPHJlY3QgeD1cIiR7KGkgJSBMKSAqIHN6fVwiIHk9XCIkeygoaSAvIEwpIHwgMCkgKiBzen1cIiB3aWR0aD1cIiR7c3ogLSAwLjZ9XCIgaGVpZ2h0PVwiJHtzeiAtIDAuNn1cIiBmaWxsPVwiJHtjb2xbZ1tpXV19XCIvPmA7XG4gIGNvbnN0IFcgPSBMICogc3o7XG4gIGNvbnN0IHIgPSBtbGRSdW4ucm93c1ttbGRDeWNsZSAtIDFdO1xuICBjb25zdCBncmlkU3ZnID0gYDxzdmcgdmlld0JveD1cIjAgMCAke1cgKyA1MH0gJHtXICsgNDZ9XCIgc3R5bGU9XCJ3aWR0aDoxMDAlO21heC13aWR0aDozODBweFwiIHJvbGU9XCJpbWdcIiBhcmlhLWxhYmVsPVwiTWFwIG9mIHN1cmZhY2Ugc2l0ZXMgYWZ0ZXIgY3ljbGUgJHttbGRDeWNsZX1cIj5cbiAgICAke2NlbGxzfVxuICAgIDxnIGZvbnQtc2l6ZT1cIjEzXCIgZm9udC1mYW1pbHk9XCJTb3VyY2UgU2FucyAzLCBzYW5zLXNlcmlmXCI+XG4gICAgICA8cmVjdCB4PVwiMFwiIHk9XCIke1cgKyAxMH1cIiB3aWR0aD1cIjExXCIgaGVpZ2h0PVwiMTFcIiBmaWxsPVwiI0U5MUMyNFwiLz48dGV4dCB4PVwiMTZcIiB5PVwiJHtXICsgMjB9XCI+cmVhY3RpdmU8L3RleHQ+XG4gICAgICA8cmVjdCB4PVwiODVcIiB5PVwiJHtXICsgMTB9XCIgd2lkdGg9XCIxMVwiIGhlaWdodD1cIjExXCIgZmlsbD1cIiMwMDBcIi8+PHRleHQgeD1cIjEwMVwiIHk9XCIke1cgKyAyMH1cIj5sb3N0IChkb3VibGUgcmVhY3Rpb24pPC90ZXh0PlxuICAgICAgPHJlY3QgeD1cIjIzNVwiIHk9XCIke1cgKyAxMH1cIiB3aWR0aD1cIjExXCIgaGVpZ2h0PVwiMTFcIiBmaWxsPVwiI0VERURFRFwiIHN0cm9rZT1cIiM4QzhDOENcIi8+PHRleHQgeD1cIjI1MVwiIHk9XCIke1cgKyAyMH1cIj5uZXZlciByZWFjdGl2ZTwvdGV4dD5cbiAgICAgIDx0ZXh0IHg9XCIwXCIgeT1cIiR7VyArIDQwfVwiIGZpbGw9XCIjNEQ0RDREXCI+U3VyZmFjZSBhZnRlciBjeWNsZSAke21sZEN5Y2xlfTwvdGV4dD5cbiAgICA8L2c+PC9zdmc+YDtcbiAgY29uc3QgcGN0ID0gKHgpID0+ICgxMDAgKiB4KS50b0ZpeGVkKDApICsgXCIgJVwiO1xuICBjb25zdCBjYXJkID0gYDxkaXYgY2xhc3M9XCJtYXAtY2FyZFwiPlxuICAgIDxkaXYgY2xhc3M9XCJtYXAtY2FyZC10aXRsZVwiPkN5Y2xlICR7bWxkQ3ljbGV9PC9kaXY+XG4gICAgPHVsPlxuICAgICAgPGxpPlJlYWN0aXZlIHNpdGVzOiA8Yj4ke3BjdChyLmxpdmUpfTwvYj4gb2YgdGhlIHN1cmZhY2U8L2xpPlxuICAgICAgPGxpPkdQQyB0aGlzIGN5Y2xlOiA8Yj4ke3IuZ3BjLnRvRml4ZWQoMil9IMOFPC9iPiAoaWRlYWwgJHttbGRHUEMwLnRvRml4ZWQoMSl9IMOFKTwvbGk+XG4gICAgICA8bGk+VGhpY2tuZXNzOiA8Yj4ke3IudGhpY2sudG9GaXhlZCgxKX0gw4U8L2I+IChpZGVhbCAke3IuaWRlYWwudG9GaXhlZCgxKX0gw4UpPC9saT5cbiAgICAgIDxsaT5MaW5rZXJzIHRoYXQgcmVhY3RlZCB0d2ljZTogPGI+JHtwY3Qoci5mcmFjRG91YmxlKX08L2I+PC9saT5cbiAgICAgIDxsaT5RQ00gbWFzcyByYXRpbyDOlG08c3ViPm1ldGFsPC9zdWI+L86UbTxzdWI+b3JnYW5pYzwvc3ViPjogPGI+JHtpc05hTihyLlIpID8gXCLigJNcIiA6IHIuUi50b0ZpeGVkKDIpfTwvYj5cbiAgICAgICAgKGFsbCBzaW5nbGU6ICR7bWxkUnVuLlIwLnRvRml4ZWQoMil9KTwvbGk+XG4gICAgPC91bD48L2Rpdj5gO1xuICByZXR1cm4gaHRtbGA8ZGl2IHN0eWxlPVwiZGlzcGxheTpmbGV4O2ZsZXgtd3JhcDp3cmFwO2dhcDoxLjI1cmVtO2FsaWduLWl0ZW1zOmZsZXgtc3RhcnRcIj5cbiAgICA8ZGl2PiR7aHRtbChbZ3JpZFN2Z10pfTwvZGl2PjxkaXYgc3R5bGU9XCJmbGV4OjE7bWluLXdpZHRoOjI0MHB4XCI+JHtodG1sKFtjYXJkXSl9PC9kaXY+PC9kaXY+YDtcbn1cbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IntcbiAgY29uc3Qgcm93cyA9IG1sZFJ1bi5yb3dzO1xuICBjb25zdCBpZGVhbCA9IHJvd3MubWFwKGQgPT4gKHtjeWNsZTogZC5jeWNsZSwgZ3BjOiBtbGRHUEMwfSkpO1xuICBjb25zdCBjdXIgPSByb3dzW21sZEN5Y2xlIC0gMV07XG4gIHJldHVybiBQbG90LnBsb3Qoe1xuICAgIHdpZHRoOiA2ODAsIGhlaWdodDogMjYwLCBtYXJnaW5MZWZ0OiA1NSxcbiAgICB4OiB7bGFiZWw6IFwiQ3ljbGVcIiwgZG9tYWluOiBbMCwgNjBdfSxcbiAgICB5OiB7bGFiZWw6IFwiR1BDICjDhSlcIiwgZG9tYWluOiBbMCwgbWxkR1BDMCAqIDEuMDhdLCBncmlkOiB0cnVlfSxcbiAgICBtYXJrczogW1xuICAgICAgUGxvdC5saW5lKGlkZWFsLCB7eDogXCJjeWNsZVwiLCB5OiBcImdwY1wiLCBzdHJva2U6IFwiIzhDOEM4Q1wiLCBzdHJva2VEYXNoYXJyYXk6IFwiNSw0XCJ9KSxcbiAgICAgIFBsb3QubGluZShyb3dzLCB7eDogXCJjeWNsZVwiLCB5OiBcImdwY1wiLCBzdHJva2U6IFwiI0U5MUMyNFwiLCBzdHJva2VXaWR0aDogMi41fSksXG4gICAgICBQbG90LmRvdChbY3VyXSwge3g6IFwiY3ljbGVcIiwgeTogXCJncGNcIiwgcjogNSwgZmlsbDogXCIjMDAwXCJ9KSxcbiAgICAgIFBsb3QudGV4dChbe2N5Y2xlOiA1OCwgZ3BjOiBtbGRHUEMwfV0sIHt4OiBcImN5Y2xlXCIsIHk6IFwiZ3BjXCIsIHRleHQ6ICgpID0+IFwiaWRlYWxcIiwgZHk6IC04LCBmaWxsOiBcIiM0RDRENERcIiwgZm9udFNpemU6IDEzfSlcbiAgICBdXG4gIH0pO1xufVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdtbGRMaW5rZXInKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnbWxkUCcpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdtbGRSZWdlbicpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdtbGREZW5zaXR5JykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ21sZEdQQzAnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnbWxkQ3ljbGUnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnbWxkU2VlZCcpIn1dfQ==
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../chapters";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("https:\/\/atomiclayerprocessing\.ca");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/02-ald-fundamentals.html" class="pagination-link" aria-label="Atomic Layer Deposition">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Atomic Layer Deposition</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/04-ale.html" class="pagination-link" aria-label="Atomic Layer Etching">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Atomic Layer Etching</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Seán Barry · Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
