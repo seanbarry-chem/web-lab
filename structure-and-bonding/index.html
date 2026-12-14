@@ -76,7 +76,7 @@ ul.task-list li input[type="checkbox"] {
 </head>
 
 <body class="nav-sidebar floating">
-<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · structure-and-bonding @ main (c85f023) · built 2026-12-14 13:09 UTC · not live</div>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · structure-and-bonding @ main (f4625a6) · built 2026-12-14 13:15 UTC · not live</div>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -210,6 +210,23 @@ ul.task-list li input[type="checkbox"] {
 <div class="ai-note">
 <p><strong>Use of AI.</strong> This resource is written with the help of an AI assistant (Claude, by Anthropic). I set the outline, sources, and rules for each chapter. The AI assistant drafts the text, simulations, and figures from my research notes and the primary literature. For changes or new additions, I identify the topic and add it to the chapter; the AI assistant adds interactive elements and ties it to the bibliography. I review and copy-edit the website regularly.</p>
 </div>
+<script>
+// Put the site logo beside the book title on this page only.
+document.addEventListener("DOMContentLoaded", () => {
+  const header = document.getElementById("title-block-header");
+  const title = header && header.querySelector(".quarto-title");
+  if (!title) return;
+  const text = document.createElement("div");
+  text.className = "title-text";
+  while (title.firstChild) text.appendChild(title.firstChild);
+  const img = document.createElement("img");
+  img.src = "assets/logo.png";
+  img.alt = "Structure and Bonding logo";
+  img.className = "title-logo";
+  title.append(img, text);
+  header.classList.add("title-with-logo");
+});
+</script>
 
 
 </section>
