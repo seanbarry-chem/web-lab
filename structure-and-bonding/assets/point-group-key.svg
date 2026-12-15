@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1202 554" width="1202" height="554" font-family="Source Sans 3, Segoe UI, system-ui, sans-serif" role="img" aria-labelledby="pg-title">
+<title id="pg-title">Dichotomous key for assigning a molecular point group</title>
+<style>.pg-edge{fill:none;stroke:#8C8C8C;stroke-width:1.4}.pg-ans{font-size:11px;fill:#4D4D4D;font-weight:600}.pg-node text{font-size:12.5px}.pg-leaf text{font-weight:700}</style>
+<path id="pg-e-linear" class="pg-edge" d="M96.0,153.5 H108.0 V153.5 H130.0"/>
+<path id="pg-e-ilin" class="pg-edge" d="M218.0,153.5 H230.0 V43.0 H252.0"/>
+<text class="pg-ans" x="236.0" y="39.0">Y</text>
+<path id="pg-e-multi" class="pg-edge" d="M218.0,153.5 H230.0 V264.1 H252.0"/>
+<text class="pg-ans" x="236.0" y="260.1">N</text>
+<path id="pg-e-Dinfh" class="pg-edge" d="M340.0,43.0 H352.0 V25.0 H389.0"/>
+<text class="pg-ans" x="358.0" y="21.0">Y</text>
+<path id="pg-e-Cinfv" class="pg-edge" d="M340.0,43.0 H352.0 V61.0 H389.0"/>
+<text class="pg-ans" x="358.0" y="57.0">N</text>
+<path id="pg-e-ihigh" class="pg-edge" d="M340.0,264.1 H352.0 V142.0 H374.0"/>
+<text class="pg-ans" x="358.0" y="138.0">Y</text>
+<path id="pg-e-cn" class="pg-edge" d="M340.0,264.1 H352.0 V386.1 H374.0"/>
+<text class="pg-ans" x="358.0" y="382.1">N</text>
+<path id="pg-e-c5" class="pg-edge" d="M462.0,142.0 H474.0 V115.0 H496.0"/>
+<text class="pg-ans" x="480.0" y="111.0">Y</text>
+<path id="pg-e-Td" class="pg-edge" d="M462.0,142.0 H474.0 V169.0 H511.0"/>
+<text class="pg-ans" x="480.0" y="165.0">N</text>
+<path id="pg-e-Ih" class="pg-edge" d="M584.0,115.0 H596.0 V97.0 H633.0"/>
+<text class="pg-ans" x="602.0" y="93.0">Y</text>
+<path id="pg-e-Oh" class="pg-edge" d="M584.0,115.0 H596.0 V133.0 H633.0"/>
+<text class="pg-ans" x="602.0" y="129.0">N</text>
+<path id="pg-e-pick" class="pg-edge" d="M462.0,386.1 H474.0 V288.2 H488.0"/>
+<text class="pg-ans" x="480.0" y="284.2">Y</text>
+<path id="pg-e-sigma" class="pg-edge" d="M462.0,386.1 H474.0 V484.0 H496.0"/>
+<text class="pg-ans" x="480.0" y="480.0">N</text>
+<path id="pg-e-c2perp" class="pg-edge" d="M592.0,288.2 H604.0 V288.2 H618.0"/>
+<path id="pg-e-shD" class="pg-edge" d="M706.0,288.2 H718.0 V232.0 H740.0"/>
+<text class="pg-ans" x="724.0" y="228.0">Y</text>
+<path id="pg-e-shC" class="pg-edge" d="M706.0,288.2 H718.0 V344.5 H740.0"/>
+<text class="pg-ans" x="724.0" y="340.5">N</text>
+<path id="pg-e-Dnh" class="pg-edge" d="M828.0,232.0 H840.0 V205.0 H877.0"/>
+<text class="pg-ans" x="846.0" y="201.0">Y</text>
+<path id="pg-e-sd" class="pg-edge" d="M828.0,232.0 H840.0 V259.0 H862.0"/>
+<text class="pg-ans" x="846.0" y="255.0">N</text>
+<path id="pg-e-Dnd" class="pg-edge" d="M950.0,259.0 H962.0 V241.0 H999.0"/>
+<text class="pg-ans" x="968.0" y="237.0">Y</text>
+<path id="pg-e-Dn" class="pg-edge" d="M950.0,259.0 H962.0 V277.0 H999.0"/>
+<text class="pg-ans" x="968.0" y="273.0">N</text>
+<path id="pg-e-Cnh" class="pg-edge" d="M828.0,344.5 H840.0 V313.0 H877.0"/>
+<text class="pg-ans" x="846.0" y="309.0">Y</text>
+<path id="pg-e-sv" class="pg-edge" d="M828.0,344.5 H840.0 V376.0 H862.0"/>
+<text class="pg-ans" x="846.0" y="372.0">N</text>
+<path id="pg-e-Cnv" class="pg-edge" d="M950.0,376.0 H962.0 V349.0 H999.0"/>
+<text class="pg-ans" x="968.0" y="345.0">Y</text>
+<path id="pg-e-s2n" class="pg-edge" d="M950.0,376.0 H962.0 V403.0 H984.0"/>
+<text class="pg-ans" x="968.0" y="399.0">N</text>
+<path id="pg-e-S2n" class="pg-edge" d="M1072.0,403.0 H1084.0 V385.0 H1121.0"/>
+<text class="pg-ans" x="1090.0" y="381.0">Y</text>
+<path id="pg-e-Cn" class="pg-edge" d="M1072.0,403.0 H1084.0 V421.0 H1121.0"/>
+<text class="pg-ans" x="1090.0" y="417.0">N</text>
+<path id="pg-e-Cs" class="pg-edge" d="M584.0,484.0 H596.0 V457.0 H633.0"/>
+<text class="pg-ans" x="602.0" y="453.0">Y</text>
+<path id="pg-e-ilow" class="pg-edge" d="M584.0,484.0 H596.0 V511.0 H618.0"/>
+<text class="pg-ans" x="602.0" y="507.0">N</text>
+<path id="pg-e-Ci" class="pg-edge" d="M706.0,511.0 H718.0 V493.0 H755.0"/>
+<text class="pg-ans" x="724.0" y="489.0">Y</text>
+<path id="pg-e-C1" class="pg-edge" d="M706.0,511.0 H718.0 V529.0 H755.0"/>
+<text class="pg-ans" x="724.0" y="525.0">N</text>
+<g id="pg-start" class="pg-node pg-step"><rect x="8.0" y="140.5" width="88" height="26" rx="2" fill="#4D4D4D" stroke="#4D4D4D" stroke-width="1.2"/><text x="52.0" y="157.8" text-anchor="middle" fill="#FFFFFF">Molecule</text></g>
+<g id="pg-linear" class="pg-node pg-q"><rect x="130.0" y="140.5" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="174.0" y="157.8" text-anchor="middle" fill="#000000">Linear?</text></g>
+<g id="pg-ilin" class="pg-node pg-q"><rect x="252.0" y="30.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="296.0" y="47.3" text-anchor="middle" fill="#000000">i?</text></g>
+<g id="pg-multi" class="pg-node pg-q"><rect x="252.0" y="251.1" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="296.0" y="268.4" text-anchor="middle" fill="#000000">&gt;1 C<tspan dy="3.5" font-size="0.78em">n</tspan><tspan dy="-3.5">​</tspan>, n&gt;2?</text></g>
+<g id="pg-ihigh" class="pg-node pg-q"><rect x="374.0" y="129.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="418.0" y="146.3" text-anchor="middle" fill="#000000">i?</text></g>
+<g id="pg-c5" class="pg-node pg-q"><rect x="496.0" y="102.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="540.0" y="119.3" text-anchor="middle" fill="#000000">C<tspan dy="3.5" font-size="0.78em">5</tspan><tspan dy="-3.5">​</tspan>?</text></g>
+<g id="pg-cn" class="pg-node pg-q"><rect x="374.0" y="373.1" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="418.0" y="390.4" text-anchor="middle" fill="#000000">Any C<tspan dy="3.5" font-size="0.78em">n</tspan><tspan dy="-3.5">​</tspan>?</text></g>
+<g id="pg-pick" class="pg-node pg-step"><rect x="488.0" y="275.2" width="104" height="26" rx="2" fill="#4D4D4D" stroke="#4D4D4D" stroke-width="1.2"/><text x="540.0" y="292.6" text-anchor="middle" fill="#FFFFFF" font-size="11px">Take highest C<tspan dy="3.5" font-size="0.78em">n</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-c2perp" class="pg-node pg-q"><rect x="618.0" y="275.2" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="662.0" y="292.6" text-anchor="middle" fill="#000000">n C<tspan dy="3.5" font-size="0.78em">2</tspan><tspan dy="-3.5">​</tspan> ⊥ C<tspan dy="3.5" font-size="0.78em">n</tspan><tspan dy="-3.5">​</tspan>?</text></g>
+<g id="pg-shD" class="pg-node pg-q"><rect x="740.0" y="219.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="784.0" y="236.3" text-anchor="middle" fill="#000000">σ<tspan dy="3.5" font-size="0.78em">h</tspan><tspan dy="-3.5">​</tspan>?</text></g>
+<g id="pg-sd" class="pg-node pg-q"><rect x="862.0" y="246.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="906.0" y="263.3" text-anchor="middle" fill="#000000">n σ<tspan dy="3.5" font-size="0.78em">d</tspan><tspan dy="-3.5">​</tspan>?</text></g>
+<g id="pg-shC" class="pg-node pg-q"><rect x="740.0" y="331.5" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="784.0" y="348.8" text-anchor="middle" fill="#000000">σ<tspan dy="3.5" font-size="0.78em">h</tspan><tspan dy="-3.5">​</tspan>?</text></g>
+<g id="pg-sv" class="pg-node pg-q"><rect x="862.0" y="363.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="906.0" y="380.3" text-anchor="middle" fill="#000000">n σ<tspan dy="3.5" font-size="0.78em">v</tspan><tspan dy="-3.5">​</tspan>?</text></g>
+<g id="pg-s2n" class="pg-node pg-q"><rect x="984.0" y="390.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="1028.0" y="407.3" text-anchor="middle" fill="#000000">S<tspan dy="3.5" font-size="0.78em">2n</tspan><tspan dy="-3.5">​</tspan>?</text></g>
+<g id="pg-sigma" class="pg-node pg-q"><rect x="496.0" y="471.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="540.0" y="488.3" text-anchor="middle" fill="#000000">σ?</text></g>
+<g id="pg-ilow" class="pg-node pg-q"><rect x="618.0" y="498.0" width="88" height="26" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="662.0" y="515.3" text-anchor="middle" fill="#000000">i?</text></g>
+<g id="pg-Dinfh" class="pg-node pg-leaf"><rect x="389.0" y="12.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="418.0" y="29.3" text-anchor="middle" fill="#000000">D<tspan dy="3.5" font-size="0.78em">∞h</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Cinfv" class="pg-node pg-leaf"><rect x="389.0" y="48.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="418.0" y="65.3" text-anchor="middle" fill="#000000">C<tspan dy="3.5" font-size="0.78em">∞v</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Ih" class="pg-node pg-leaf"><rect x="633.0" y="84.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="662.0" y="101.3" text-anchor="middle" fill="#000000">I<tspan dy="3.5" font-size="0.78em">h</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Oh" class="pg-node pg-leaf"><rect x="633.0" y="120.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="662.0" y="137.3" text-anchor="middle" fill="#000000">O<tspan dy="3.5" font-size="0.78em">h</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Td" class="pg-node pg-leaf"><rect x="511.0" y="156.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="540.0" y="173.3" text-anchor="middle" fill="#000000">T<tspan dy="3.5" font-size="0.78em">d</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Dnh" class="pg-node pg-leaf"><rect x="877.0" y="192.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="906.0" y="209.3" text-anchor="middle" fill="#000000">D<tspan dy="3.5" font-size="0.78em">nh</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Dnd" class="pg-node pg-leaf"><rect x="999.0" y="228.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="1028.0" y="245.3" text-anchor="middle" fill="#000000">D<tspan dy="3.5" font-size="0.78em">nd</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Dn" class="pg-node pg-leaf"><rect x="999.0" y="264.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="1028.0" y="281.3" text-anchor="middle" fill="#000000">D<tspan dy="3.5" font-size="0.78em">n</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Cnh" class="pg-node pg-leaf"><rect x="877.0" y="300.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="906.0" y="317.3" text-anchor="middle" fill="#000000">C<tspan dy="3.5" font-size="0.78em">nh</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Cnv" class="pg-node pg-leaf"><rect x="999.0" y="336.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="1028.0" y="353.3" text-anchor="middle" fill="#000000">C<tspan dy="3.5" font-size="0.78em">nv</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-S2n" class="pg-node pg-leaf"><rect x="1121.0" y="372.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="1150.0" y="389.3" text-anchor="middle" fill="#000000">S<tspan dy="3.5" font-size="0.78em">2n</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Cn" class="pg-node pg-leaf"><rect x="1121.0" y="408.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="1150.0" y="425.3" text-anchor="middle" fill="#000000">C<tspan dy="3.5" font-size="0.78em">n</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Cs" class="pg-node pg-leaf"><rect x="633.0" y="444.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="662.0" y="461.3" text-anchor="middle" fill="#000000">C<tspan dy="3.5" font-size="0.78em">s</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-Ci" class="pg-node pg-leaf"><rect x="755.0" y="480.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="784.0" y="497.3" text-anchor="middle" fill="#000000">C<tspan dy="3.5" font-size="0.78em">i</tspan><tspan dy="-3.5">​</tspan></text></g>
+<g id="pg-C1" class="pg-node pg-leaf"><rect x="755.0" y="516.0" width="58" height="26" rx="13" fill="#EDEDED" stroke="#4D4D4D" stroke-width="1.2"/><text x="784.0" y="533.3" text-anchor="middle" fill="#000000">C<tspan dy="3.5" font-size="0.78em">1</tspan><tspan dy="-3.5">​</tspan></text></g>
+</svg>
