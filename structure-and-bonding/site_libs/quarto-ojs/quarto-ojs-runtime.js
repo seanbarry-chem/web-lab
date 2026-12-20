@@ -204,13 +204,13 @@ function dependency(name, version, main) {
 }
 
 const d3 = dependency("d3", "7.8.5", "dist/d3.min.js");
-const inputs = dependency("@observablehq/inputs", "0.10.6", "dist/inputs.min.js");
+const inputs = {version: "@observablehq/inputs@0.10.6/dist/inputs.min.js", resolve: () => new URL("../../vendor/npm/@observablehq/inputs@0.10.6/dist/inputs.min.js", import.meta.url).href};
 const plot = dependency("@observablehq/plot", "0.6.11", "dist/plot.umd.min.js");
 const graphviz = dependency("@observablehq/graphviz", "0.2.1", "dist/graphviz.min.js");
 const highlight = dependency("@observablehq/highlight.js", "2.0.0", "highlight.min.js");
 const katex = dependency("@observablehq/katex", "0.11.1", "dist/katex.min.js");
 const lodash = dependency("lodash", "4.17.21", "lodash.min.js");
-const htl = dependency("htl", "0.3.1", "dist/htl.min.js");
+const htl = {version: "htl@0.3.1/dist/htl.min.js", resolve: () => new URL("../../vendor/npm/htl@0.3.1/dist/htl.min.js", import.meta.url).href};
 const jszip = dependency("jszip", "3.10.1", "dist/jszip.min.js");
 const marked = dependency("marked", "0.3.12", "marked.min.js");
 const sql = dependency("sql.js", "1.8.0", "dist/sql-wasm.js");
@@ -278,6 +278,7 @@ function resolveFrom(origin = "https://cdn.jsdelivr.net/npm/", mains = ["unpkg",
   }
 
   return async function resolve(name, base) {
+    if (name === "htl" || name === htl.version) return htl.resolve();
     if (name.startsWith(origin)) name = name.substring(origin.length);
     if (/^(\w+:)|\/\//i.test(name)) return name;
     if (/^[.]{0,2}\//i.test(name)) return new URL(name, base == null ? location : base).href;
