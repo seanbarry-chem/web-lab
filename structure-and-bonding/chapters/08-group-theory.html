@@ -85,7 +85,7 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../chapters/13-mo-diagrams.html" rel="next">
+<link href="../chapters/09-crystal-field.html" rel="next">
 <link href="../chapters/07-symmetry.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -159,7 +159,7 @@ window.Quarto = {
 </head>
 
 <body class="nav-sidebar floating">
-<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · structure-and-bonding @ main (a8138a5) · built 2026-12-27 19:08 UTC · not live</div>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · structure-and-bonding @ main (1f0c939) · built 2026-12-27 20:08 UTC · not live</div>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -256,8 +256,14 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../chapters/09-crystal-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Crystal Field Theory</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../chapters/13-mo-diagrams.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Building Molecular Orbital Diagrams</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Building Molecular Orbital Diagrams</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -347,7 +353,7 @@ Learning outcomes
 </ol>
 </div>
 </div>
-<p><a href="07-symmetry.html#sec-sym-matrices" class="quarto-xref"><span>Section 7.4</span></a> showed that each symmetry operation can be written as a matrix, and that the trace of each matrix, its character, carries most of the information. This chapter turns that observation into a working tool. A <strong>character table</strong> lists every way that a function, an orbital, or a vibration can behave under the operations of a point group, and the <strong>reduction formula</strong> sorts any set of orbitals into those types. The molecular orbital recipe of <a href="13-mo-diagrams.html#sec-recipe-steps" class="quarto-xref"><span>Section 9.4.1</span></a> uses both at every step.</p>
+<p><a href="07-symmetry.html#sec-sym-matrices" class="quarto-xref"><span>Section 7.4</span></a> showed that each symmetry operation can be written as a matrix, and that the trace of each matrix, its character, carries most of the information. This chapter turns that observation into a working tool. A <strong>character table</strong> lists every way that a function, an orbital, or a vibration can behave under the operations of a point group, and the <strong>reduction formula</strong> sorts any set of orbitals into those types. The molecular orbital recipe of <a href="13-mo-diagrams.html#sec-recipe-steps" class="quarto-xref"><span>Section 10.4.1</span></a> uses both at every step.</p>
 <div class="callout callout-style-simple callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -440,7 +446,7 @@ Table&nbsp;8.1: The representation of the two H 1s orbitals of water.
 \begin{pmatrix} \blacksquare &amp; \blacksquare &amp; 0 \\ \blacksquare &amp; \blacksquare &amp; 0 \\ 0 &amp; 0 &amp; \blacksquare \end{pmatrix}.
 \qquad(8.1)\]</span></span></p>
 <p>No choice of axes can break the 2 × 2 block into two 1 × 1 blocks, because C<sub>3</sub> turns every direction in the <em>xy</em> plane through 120°, so no single direction in that plane can be kept apart from the others. A representation that cannot be broken down further is <strong>irreducible</strong>. The 2 × 2 block is the two-dimensional irreducible representation E, and the <em>z</em> block is A<sub>1</sub>.</p>
-<p>The basis of the H 1s orbitals of water is also reducible, but its matrices are not diagonal: C<sub>2</sub> swaps the two orbitals. Choosing new basis functions, the sum and difference of the two orbitals, makes every matrix diagonal, with the sum behaving as A<sub>1</sub> and the difference as B<sub>1</sub>. That change of basis is exactly what building a SALC does (<a href="13-mo-diagrams.html#sec-salc-methods" class="quarto-xref"><span>Section 9.3</span></a>).</p>
+<p>The basis of the H 1s orbitals of water is also reducible, but its matrices are not diagonal: C<sub>2</sub> swaps the two orbitals. Choosing new basis functions, the sum and difference of the two orbitals, makes every matrix diagonal, with the sum behaving as A<sub>1</sub> and the difference as B<sub>1</sub>. That change of basis is exactly what building a SALC does (<a href="13-mo-diagrams.html#sec-salc-methods" class="quarto-xref"><span>Section 10.3</span></a>).</p>
 </section>
 <section id="sec-gt-rules" class="level3" data-number="8.3.2">
 <h3 data-number="8.3.2" class="anchored" data-anchor-id="sec-gt-rules"><span class="header-section-number">8.3.2</span> The rules for irreducible representations</h3>
@@ -591,7 +597,7 @@ n(\mathrm{B}_1) &amp;= \tfrac{1}{4}\left[1(1)(2) + 1(-1)(0) + 1(1)(2) + 1(-1)(0)
 n(\mathrm{B}_2) &amp;= \tfrac{1}{4}\left[1(1)(2) + 1(-1)(0) + 1(-1)(2) + 1(1)(0)\right] = 0.
 \end{aligned}
 \qquad(8.5)\]</span></span></p>
-<p>So Γ<sub>H&nbsp;1s</sub> = A<sub>1</sub> + B<sub>1</sub>: the two H 1s orbitals make one SALC of a<sub>1</sub> symmetry and one of b<sub>1</sub> symmetry. The total dimension, 1 + 1 = 2, matches the number of orbitals in the basis, which is a check worth doing every time. The same procedure gives Γ = A<sub>1</sub> + E for the three H 1s orbitals of ammonia, and Γ = A<sub>1g</sub> + E<sub>g</sub> + T<sub>1u</sub> for the six σ orbitals of an octahedral complex, the starting point of <a href="13-mo-diagrams.html#sec-mo-ml6" class="quarto-xref"><span>Section 9.7</span></a>.</p>
+<p>So Γ<sub>H&nbsp;1s</sub> = A<sub>1</sub> + B<sub>1</sub>: the two H 1s orbitals make one SALC of a<sub>1</sub> symmetry and one of b<sub>1</sub> symmetry. The total dimension, 1 + 1 = 2, matches the number of orbitals in the basis, which is a check worth doing every time. The same procedure gives Γ = A<sub>1</sub> + E for the three H 1s orbitals of ammonia, and Γ = A<sub>1g</sub> + E<sub>g</sub> + T<sub>1u</sub> for the six σ orbitals of an octahedral complex, the starting point of <a href="13-mo-diagrams.html#sec-mo-ml6" class="quarto-xref"><span>Section 10.7</span></a>.</p>
 <div class="sim-box column-page">
 <p><span class="sim-title">Exercise 8.3: Reduce it</span></p>
 <div class="cell">
@@ -1495,8 +1501,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../chapters/13-mo-diagrams.html" class="pagination-link" aria-label="Building Molecular Orbital Diagrams">
-        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Building Molecular Orbital Diagrams</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/09-crystal-field.html" class="pagination-link" aria-label="Crystal Field Theory">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Crystal Field Theory</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
