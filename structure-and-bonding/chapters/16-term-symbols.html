@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<meta name="robots" content="noindex, nofollow">
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.40">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>13&nbsp; Microstates and Term Symbols – Structure and Bonding</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../references.html" rel="next">
+<link href="../chapters/15-molecular-motion.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1edee2d57ec671c4c1ffa23965c1da3a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+  <script src="../vendor/npm/mathjax@3.2.2/es5/tex-svg-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../assets/quiz.css">
+</head>
+
+<body class="nav-sidebar floating">
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · structure-and-bonding @ main (6d30e8f) · built 2026-12-28 16:05 UTC · not live</div>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/16-term-symbols.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Microstates and Term Symbols</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Structure and Bonding</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-elements-and-ions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Elements, Ions, and Oxidation States</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-naming-complexes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Naming Coordination Compounds</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-electron-counting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Electron Counting</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-coordination-geometry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Coordination Number and Geometry</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-isomerism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Isomerism</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-thermodynamics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Thermodynamics of Complexes</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-symmetry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Symmetry and Point Groups</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-group-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Group Theory and Character Tables</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-crystal-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Crystal Field Theory</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-mo-diagrams.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Building Molecular Orbital Diagrams</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-mo-complexes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Molecular Orbitals of Metal Complexes</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-molecular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Symmetry and Molecular Motion</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-term-symbols.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Microstates and Term Symbols</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#sec-many-electron-qn" id="toc-sec-many-electron-qn" class="nav-link active" data-scroll-target="#sec-many-electron-qn"><span class="header-section-number">13.1</span> Quantum numbers for many-electron atoms</a>
+  <ul>
+  <li><a href="#sec-config-to-level" id="toc-sec-config-to-level" class="nav-link" data-scroll-target="#sec-config-to-level"><span class="header-section-number">13.1.1</span> From configuration to level</a></li>
+  <li><a href="#sec-ml-ms" id="toc-sec-ml-ms" class="nav-link" data-scroll-target="#sec-ml-ms"><span class="header-section-number">13.1.2</span> The quantum numbers of a microstate</a></li>
+  <li><a href="#sec-l-s-j" id="toc-sec-l-s-j" class="nav-link" data-scroll-target="#sec-l-s-j"><span class="header-section-number">13.1.3</span> The quantum numbers of a term</a></li>
+  </ul></li>
+  <li><a href="#sec-russell-saunders" id="toc-sec-russell-saunders" class="nav-link" data-scroll-target="#sec-russell-saunders"><span class="header-section-number">13.2</span> Russell–Saunders coupling</a></li>
+  <li><a href="#sec-microstates" id="toc-sec-microstates" class="nav-link" data-scroll-target="#sec-microstates"><span class="header-section-number">13.3</span> Counting and charting microstates</a>
+  <ul>
+  <li><a href="#sec-count-microstates" id="toc-sec-count-microstates" class="nav-link" data-scroll-target="#sec-count-microstates"><span class="header-section-number">13.3.1</span> How many microstates?</a></li>
+  <li><a href="#sec-chart-p2" id="toc-sec-chart-p2" class="nav-link" data-scroll-target="#sec-chart-p2"><span class="header-section-number">13.3.2</span> Charting the microstates of p<sup>2</sup></a></li>
+  <li><a href="#sec-resolve-terms" id="toc-sec-resolve-terms" class="nav-link" data-scroll-target="#sec-resolve-terms"><span class="header-section-number">13.3.3</span> Resolving the chart into terms</a></li>
+  <li><a href="#sec-dn-terms" id="toc-sec-dn-terms" class="nav-link" data-scroll-target="#sec-dn-terms"><span class="header-section-number">13.3.4</span> The terms of d<sup><em>n</em></sup></a></li>
+  </ul></li>
+  <li><a href="#sec-hund" id="toc-sec-hund" class="nav-link" data-scroll-target="#sec-hund"><span class="header-section-number">13.4</span> Term symbols and Hund’s rules for the ground state</a>
+  <ul>
+  <li><a href="#sec-hund-rules" id="toc-sec-hund-rules" class="nav-link" data-scroll-target="#sec-hund-rules"><span class="header-section-number">13.4.1</span> Hund’s rules</a></li>
+  <li><a href="#sec-hund-shortcut" id="toc-sec-hund-shortcut" class="nav-link" data-scroll-target="#sec-hund-shortcut"><span class="header-section-number">13.4.2</span> A faster way to the ground term</a></li>
+  </ul></li>
+  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">13.5</span> Check your understanding</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading"><span class="header-section-number">13.6</span> Further reading</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Microstates and Term Symbols</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>After this chapter you should be able to:</p>
+<ol type="1">
+<li>Tell an electron configuration, a microstate, a term, and a level apart, and name the quantum numbers that describe each.</li>
+<li>Explain Russell–Saunders coupling and when it applies.</li>
+<li>Count the microstates of a p<sup><em>n</em></sup> or d<sup><em>n</em></sup> configuration, chart them by <em>M</em><sub><em>L</em></sub> and <em>M</em><sub><em>S</em></sub>, and resolve the chart into terms.</li>
+<li>Write a term symbol, <sup>2<em>S</em>+1</sup><em>L</em><sub><em>J</em></sub>, and list the levels of a term.</li>
+<li>Find the ground term of any atom or ion with Hund’s rules, by the full method and by the shortcut.</li>
+</ol>
+</div>
+</div>
+<p>Crystal field theory (Chapter 9) and the MO diagrams of Chapter 11 describe the energies of <em>orbitals</em>, one electron at a time. But an electronic spectrum measures the energy of a whole <em>atom or ion</em> as it changes from one state to another, and when two or more electrons share a partly filled shell, the way they arrange themselves changes the energy. A d<sup>2</sup> ion does not have one energy; it has five, called terms, because the two electrons repel each other differently depending on how their orbital and spin motions line up. This chapter shows how to find those terms and label them. Chapter 14 then follows what happens to them in a ligand field.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What you need first
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This chapter assumes that you know the four quantum numbers of a single electron, the Pauli principle, and Hund’s rule of maximum multiplicity for filling orbitals, and that you can write the electron configuration of a transition-metal ion (<a href="01-elements-and-ions.html#sec-which-ions" class="quarto-xref"><span>Section 1.2</span></a>).</p>
+</div>
+</div>
+<section id="sec-many-electron-qn" class="level2" data-number="13.1">
+<h2 data-number="13.1" class="anchored" data-anchor-id="sec-many-electron-qn"><span class="header-section-number">13.1</span> Quantum numbers for many-electron atoms</h2>
+<section id="sec-config-to-level" class="level3" data-number="13.1.1">
+<h3 data-number="13.1.1" class="anchored" data-anchor-id="sec-config-to-level"><span class="header-section-number">13.1.1</span> From configuration to level</h3>
+<p>Four descriptions of an atom or ion are needed, each more detailed than the last <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>:</p>
+<ul>
+<li>An <strong>electron configuration</strong>, such as 2p<sup>2</sup> or 3d<sup>6</sup>, says how many electrons are in each subshell. It says nothing about which orbitals they occupy or how their spins point. Filled subshells can be left out: every closed shell contributes nothing to the quantities below.</li>
+<li>A <strong>microstate</strong> is one particular way of placing the electrons: which <em>m</em><sub><em>l</em></sub> each one has, and which <em>m</em><sub><em>s</em></sub>. A 2p<sup>2</sup> configuration has 15 of them.</li>
+<li>A <strong>term</strong> is a group of microstates that have the same energy when electron–electron repulsion is taken into account.</li>
+<li>A <strong>level</strong> is part of a term, split off by spin–orbit coupling.</li>
+</ul>
+</section>
+<section id="sec-ml-ms" class="level3" data-number="13.1.2">
+<h3 data-number="13.1.2" class="anchored" data-anchor-id="sec-ml-ms"><span class="header-section-number">13.1.2</span> The quantum numbers of a microstate</h3>
+<p>A single electron has orbital and spin angular momentum, described by <em>l</em> and <em>m</em><sub><em>l</em></sub>, and <em>s</em> = ½ and <em>m</em><sub><em>s</em></sub> = ±½. For several electrons, the <em>z</em> components simply add:</p>
+<p><span id="eq-ml-ms"><span class="math display">\[
+M_L = \sum_i m_{l,i}, \qquad M_S = \sum_i m_{s,i}.
+\qquad(13.1)\]</span></span></p>
+<p><strong>Each microstate has one value of <em>M</em><sub><em>L</em></sub> and one of <em>M</em><sub><em>S</em></sub>.</strong> For the 2p<sup>2</sup> microstate with one electron in <em>m</em><sub><em>l</em></sub> = +1 (spin up) and one in <em>m</em><sub><em>l</em></sub> = 0 (spin down), written (+1<sup>+</sup>, 0<sup>−</sup>), <em>M</em><sub><em>L</em></sub> = +1 + 0 = 1 and <em>M</em><sub><em>S</em></sub> = ½ − ½ = 0.</p>
+</section>
+<section id="sec-l-s-j" class="level3" data-number="13.1.3">
+<h3 data-number="13.1.3" class="anchored" data-anchor-id="sec-l-s-j"><span class="header-section-number">13.1.3</span> The quantum numbers of a term</h3>
+<p>A term has a total orbital angular momentum quantum number <em>L</em> and a total spin quantum number <em>S</em>. Just as <em>m</em><sub><em>l</em></sub> runs from +<em>l</em> to −<em>l</em>, the microstates of one term have every <em>M</em><sub><em>L</em></sub> from +<em>L</em> to −<em>L</em> and every <em>M</em><sub><em>S</em></sub> from +<em>S</em> to −<em>S</em>. A term therefore contains</p>
+<p><span id="eq-term-degeneracy"><span class="math display">\[
+(2L + 1)(2S + 1)
+\qquad(13.2)\]</span></span></p>
+<p>microstates. <em>L</em> is written as a capital letter, using the same sequence as for orbitals (the letter J is skipped):</p>
+<div id="tbl-l-letters" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-l-letters-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;13.1: Letters for the total orbital angular momentum, <em>L</em>.
+</figcaption>
+<div aria-describedby="tbl-l-letters-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><em>L</em></th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Letter</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: center;">P</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">G</td>
+<td style="text-align: center;">H</td>
+<td style="text-align: center;">I</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The <strong>spin multiplicity</strong>, 2<em>S</em> + 1, is written as a superscript before the letter: singlet (<em>S</em> = 0), doublet (½), triplet (1), quartet (3/2), quintet (2), sextet (5/2). A <sup>3</sup>P term (“triplet P”) has <em>L</em> = 1 and <em>S</em> = 1, and holds (3)(3) = 9 microstates.</p>
+<p>The last quantum number, <em>J</em>, describes the <strong>total</strong> angular momentum, orbital and spin together. It takes every value from <em>L</em> + <em>S</em> down to |<em>L</em> − <em>S</em>| in steps of 1, and it is written as a subscript. The full <strong>term symbol</strong> is</p>
+<p><span id="eq-term-symbol"><span class="math display">\[
+{}^{2S+1}L_J.
+\qquad(13.3)\]</span></span></p>
+<p>The <sup>3</sup>P term contains three levels, <sup>3</sup>P<sub>2</sub>, <sup>3</sup>P<sub>1</sub>, and <sup>3</sup>P<sub>0</sub>. Each level holds 2<em>J</em> + 1 microstates: 5 + 3 + 1 = 9, as it must.</p>
+</section>
+</section>
+<section id="sec-russell-saunders" class="level2" data-number="13.2">
+<h2 data-number="13.2" class="anchored" data-anchor-id="sec-russell-saunders"><span class="header-section-number">13.2</span> Russell–Saunders coupling</h2>
+<p>Adding the <em>m</em><sub><em>l</em></sub> values together and the <em>m</em><sub><em>s</em></sub> values together, and only then combining <em>L</em> with <em>S</em>, assumes an order of importance among the interactions in the atom:</p>
+<ol type="1">
+<li><strong>Electron–electron repulsion</strong> depends on how the electrons’ orbital motions are arranged (their total <em>L</em>) and, through the Pauli principle, on how their spins are arranged (their total <em>S</em>). It splits a configuration into <strong>terms</strong>.</li>
+<li><strong>Spin–orbit coupling</strong>, the interaction of each electron’s spin with its own orbital motion, is weaker. It splits each term into <strong>levels</strong> of different <em>J</em>.</li>
+</ol>
+<p>This scheme is called <strong>Russell–Saunders</strong> or <strong><em>LS</em> coupling</strong> <span class="citation" data-cites="RussellSaunders1925">(<a href="../references.html#ref-RussellSaunders1925" role="doc-biblioref">Russell and Saunders 1925</a>)</span>. It works well for the lighter elements, including the first-row transition metals, whose spin–orbit coupling is small compared with the repulsion between d electrons. For heavy atoms, spin–orbit coupling becomes as large as the repulsion, and each electron’s own <em>l</em> and <em>s</em> must be combined first into a <em>j</em>; this <strong><em>jj</em> coupling</strong> is needed for the heaviest elements and for the 5d metals in some cases. Throughout this resource, terms are written in the Russell–Saunders scheme.</p>
+<p>The size of the two effects shows the hierarchy. In carbon (2p<sup>2</sup>), the three terms lie at 0 (<sup>3</sup>P), 10 193 (<sup>1</sup>D), and 21 648 cm<sup>−1</sup> (<sup>1</sup>S), but the three levels of the <sup>3</sup>P term are only 16 and 43 cm<sup>−1</sup> above <sup>3</sup>P<sub>0</sub> <span class="citation" data-cites="NISTHandbook">(<a href="../references.html#ref-NISTHandbook" role="doc-biblioref">Sansonetti and Martin 2005</a>)</span>. Repulsion separates terms by thousands of wavenumbers; spin–orbit coupling separates levels by tens.</p>
+</section>
+<section id="sec-microstates" class="level2 page-columns page-full" data-number="13.3">
+<h2 data-number="13.3" class="anchored" data-anchor-id="sec-microstates"><span class="header-section-number">13.3</span> Counting and charting microstates</h2>
+<section id="sec-count-microstates" class="level3" data-number="13.3.1">
+<h3 data-number="13.3.1" class="anchored" data-anchor-id="sec-count-microstates"><span class="header-section-number">13.3.1</span> How many microstates?</h3>
+<p>A subshell with angular momentum <em>l</em> has 2<em>l</em> + 1 orbitals and therefore <em>N</em> = 2(2<em>l</em> + 1) spin-orbitals: 6 for p, 10 for d, and 14 for f.&nbsp;Placing <em>n</em> electrons in them, at most one per spin-orbital (the Pauli principle), can be done in</p>
+<p><span id="eq-microstate-count"><span class="math display">\[
+\text{number of microstates} = \frac{N!}{n!\,(N - n)!}
+\qquad(13.4)\]</span></span></p>
+<p>ways. For p<sup>2</sup>, 6!/(2! 4!) = 15. For d<sup>2</sup>, 10!/(2! 8!) = 45, and for d<sup>5</sup>, 10!/(5! 5!) = 252.</p>
+<p>The formula is symmetric in <em>n</em> and <em>N</em> − <em>n</em>: p<sup>2</sup> and p<sup>4</sup> have the same number of microstates, and so do d<sup>3</sup> and d<sup>7</sup>. A subshell with <em>n</em> electrons behaves like one with <em>n</em> <strong>holes</strong>, and the two give exactly the same terms.</p>
+</section>
+<section id="sec-chart-p2" class="level3" data-number="13.3.2">
+<h3 data-number="13.3.2" class="anchored" data-anchor-id="sec-chart-p2"><span class="header-section-number">13.3.2</span> Charting the microstates of p<sup>2</sup></h3>
+<p>The method is to list every microstate, work out its <em>M</em><sub><em>L</em></sub> and <em>M</em><sub><em>S</em></sub>, and count how many fall in each box of a table <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>.</p>
+<p><strong>Step 1: the range.</strong> The largest <em>M</em><sub><em>L</em></sub> comes from putting both electrons in <em>m</em><sub><em>l</em></sub> = +1 (with opposite spins), so <em>M</em><sub><em>L</em></sub> runs from +2 to −2. The largest <em>M</em><sub><em>S</em></sub> comes from two parallel spins, so <em>M</em><sub><em>S</em></sub> runs from +1 to −1.</p>
+<p><strong>Step 2: list them.</strong> With <em>M</em><sub><em>S</em></sub> = +1 both spins are up, so the electrons must be in different orbitals: (+1<sup>+</sup>, 0<sup>+</sup>), (+1<sup>+</sup>, −1<sup>+</sup>), and (0<sup>+</sup>, −1<sup>+</sup>), with <em>M</em><sub><em>L</em></sub> = 1, 0, and −1. <em>M</em><sub><em>L</em></sub> = ±2 is impossible with <em>M</em><sub><em>S</em></sub> = 1, because it would put two electrons with the same spin in one orbital. The <em>M</em><sub><em>S</em></sub> = −1 column is the mirror image. With <em>M</em><sub><em>S</em></sub> = 0 there are nine, including the three with both electrons in one orbital.</p>
+<p><strong>Step 3: chart them.</strong></p>
+<div id="tbl-p2-chart" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-p2-chart-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;13.2: The 15 microstates of p<sup>2</sup>, counted by <em>M</em><sub><em>L</em></sub> and <em>M</em><sub><em>S</em></sub>.
+</figcaption>
+<div aria-describedby="tbl-p2-chart-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><em>M</em><sub><em>L</em></sub> \ <em>M</em><sub><em>S</em></sub></th>
+<th style="text-align: center;">+1</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">−1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">+2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">+1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">−2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-resolve-terms" class="level3 page-columns page-full" data-number="13.3.3">
+<h3 data-number="13.3.3" class="anchored" data-anchor-id="sec-resolve-terms"><span class="header-section-number">13.3.3</span> Resolving the chart into terms</h3>
+<p>Every term contributes one microstate to every box from <em>M</em><sub><em>L</em></sub> = +<em>L</em> to −<em>L</em> and <em>M</em><sub><em>S</em></sub> = +<em>S</em> to −<em>S</em>. So the chart can be taken apart one term at a time:</p>
+<ol type="1">
+<li>Find the <strong>largest <em>M</em><sub><em>L</em></sub></strong> that still has microstates. Of its boxes, take the <strong>largest <em>M</em><sub><em>S</em></sub></strong>. These are <em>L</em> and <em>S</em> of a term.</li>
+<li><strong>Remove</strong> one microstate from every box with |<em>M</em><sub><em>L</em></sub>| ≤ <em>L</em> and |<em>M</em><sub><em>S</em></sub>| ≤ <em>S</em>: (2<em>L</em> + 1)(2<em>S</em> + 1) of them.</li>
+<li>Repeat until the chart is empty.</li>
+</ol>
+<p>For p<sup>2</sup>: the largest <em>M</em><sub><em>L</em></sub> is 2, with only <em>M</em><sub><em>S</em></sub> = 0, so the first term has <em>L</em> = 2 and <em>S</em> = 0. It is <sup>1</sup>D, and it takes 5 microstates (one from each box of the <em>M</em><sub><em>S</em></sub> = 0 column). The largest <em>M</em><sub><em>L</em></sub> left is 1, now with <em>M</em><sub><em>S</em></sub> = +1: a <sup>3</sup>P term, taking 9 microstates from the 3 × 3 block in the middle. One microstate is left, at <em>M</em><sub><em>L</em></sub> = 0 and <em>M</em><sub><em>S</em></sub> = 0: a <sup>1</sup>S term. The check is 5 + 9 + 1 = 15.</p>
+<p>Adding <em>J</em>: <sup>1</sup>D has <em>L</em> = 2 and <em>S</em> = 0, so <em>J</em> = 2 only (<sup>1</sup>D<sub>2</sub>). <sup>3</sup>P has <em>L</em> = 1 and <em>S</em> = 1, so <em>J</em> = 2, 1, or 0. <sup>1</sup>S gives <em>J</em> = 0. The p<sup>2</sup> configuration has five levels: <sup>1</sup>D<sub>2</sub>, <sup>3</sup>P<sub>2</sub>, <sup>3</sup>P<sub>1</sub>, <sup>3</sup>P<sub>0</sub>, and <sup>1</sup>S<sub>0</sub>.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 13.1: Build a microstate and chart them all</span></p>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="131" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 130;"><span id="cb1-131"><a href="#cb1-131" aria-hidden="true" tabindex="-1"></a>viewof msCfg <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">select</span>(tsLib<span class="op">.</span><span class="at">configs</span><span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="st">"p2"</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Configuration"</span><span class="op">,</span> <span class="dt">format</span><span class="op">:</span> d <span class="kw">=&gt;</span> tsLib<span class="op">.</span><span class="fu">cfgLabel</span>(d)})</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb2" data-startfrom="136" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 135;"><span id="cb2-136"><a href="#cb2-136" aria-hidden="true" tabindex="-1"></a>tsLib<span class="op">.</span><span class="fu">builder</span>(msCfg)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Every combination of <em>n</em> electrons in the 2(2<em>l</em> + 1) spin-orbitals is generated and counted, so the chart is exact. Microstates are written as (<em>m</em><sub><em>l</em></sub> with spin as a superscript), with <sup>+</sup> for <em>m</em><sub><em>s</em></sub> = +½ and <sup>−</sup> for −½.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>In p<sup>2</sup>, try to make a microstate with <em>M</em><sub><em>L</em></sub> = 2 and <em>M</em><sub><em>S</em></sub> = 1. Why can’t you?</li>
+<li>Click the centre box of the p<sup>2</sup> chart (<em>M</em><sub><em>L</em></sub> = 0, <em>M</em><sub><em>S</em></sub> = 0). Which of its three microstates has both electrons in one orbital?</li>
+<li>Compare the charts of p<sup>2</sup> and p<sup>4</sup>, and of d<sup>2</sup> and d<sup>8</sup>. What do you notice?</li>
+</ul>
+</section>
+<section id="sec-dn-terms" class="level3 page-columns page-full" data-number="13.3.4">
+<h3 data-number="13.3.4" class="anchored" data-anchor-id="sec-dn-terms"><span class="header-section-number">13.3.4</span> The terms of d<sup><em>n</em></sup></h3>
+<p>The same steps work for d electrons; only the charts are larger. Simulation 13.2 takes any chart apart term by term, and <a href="#tbl-dn-terms" class="quarto-xref">Table&nbsp;<span>13.3</span></a> collects the results.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 13.2: Take the chart apart into terms</span></p>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb3" data-startfrom="159" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 158;"><span id="cb3-159"><a href="#cb3-159" aria-hidden="true" tabindex="-1"></a>viewof exCfg <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">select</span>(tsLib<span class="op">.</span><span class="at">configs</span><span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="st">"d2"</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Configuration"</span><span class="op">,</span> <span class="dt">format</span><span class="op">:</span> d <span class="kw">=&gt;</span> tsLib<span class="op">.</span><span class="fu">cfgLabel</span>(d)})</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb4" data-startfrom="164" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 163;"><span id="cb4-164"><a href="#cb4-164" aria-hidden="true" tabindex="-1"></a>viewof exStep <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">range</span>([<span class="dv">0</span><span class="op">,</span> tsLib<span class="op">.</span><span class="fu">nTerms</span>(exCfg)]<span class="op">,</span> {<span class="dt">step</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">value</span><span class="op">:</span> <span class="dv">0</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Terms removed"</span>})</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb5" data-startfrom="169" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 168;"><span id="cb5-169"><a href="#cb5-169" aria-hidden="true" tabindex="-1"></a>tsLib<span class="op">.</span><span class="fu">extractor</span>(exCfg<span class="op">,</span> exStep)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-5" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>At each step the term is taken from the largest <em>M</em><sub><em>L</em></sub> left and, within it, the largest <em>M</em><sub><em>S</em></sub>, exactly as in <a href="#sec-resolve-terms" class="quarto-xref"><span>Section 13.3.3</span></a>. When the same term appears more than once (two <sup>2</sup>D terms in d<sup>3</sup>, for example), the chart cannot say which microstates belong to which; only the number of each term is meaningful.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Take d<sup>2</sup> apart and check the five terms in <a href="#tbl-dn-terms" class="quarto-xref">Table&nbsp;<span>13.3</span></a>.</li>
+<li>In d<sup>5</sup>, how many microstates does the first term take, and what is it?</li>
+<li>How many times does <sup>2</sup>D appear in d<sup>5</sup>?</li>
+</ul>
+<div id="tbl-dn-terms" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-dn-terms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;13.3: The Russell–Saunders terms of the d<sup><em>n</em></sup> configurations, in order of spin multiplicity and then <em>L</em>. Only the first is placed by Hund’s rules; the order of the rest is not a prediction of energy.
+</figcaption>
+<div aria-describedby="tbl-dn-terms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 38%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Configuration</th>
+<th style="text-align: center;">Microstates</th>
+<th style="text-align: left;">Terms (ground term first)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">d<sup>1</sup>, d<sup>9</sup></td>
+<td style="text-align: center;">10</td>
+<td style="text-align: left;"><sup>2</sup>D</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">d<sup>2</sup>, d<sup>8</sup></td>
+<td style="text-align: center;">45</td>
+<td style="text-align: left;"><sup>3</sup>F, <sup>3</sup>P, <sup>1</sup>G, <sup>1</sup>D, <sup>1</sup>S</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">d<sup>3</sup>, d<sup>7</sup></td>
+<td style="text-align: center;">120</td>
+<td style="text-align: left;"><sup>4</sup>F, <sup>4</sup>P, <sup>2</sup>H, <sup>2</sup>G, <sup>2</sup>F, <sup>2</sup>D (×2), <sup>2</sup>P</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">d<sup>4</sup>, d<sup>6</sup></td>
+<td style="text-align: center;">210</td>
+<td style="text-align: left;"><sup>5</sup>D, <sup>3</sup>H, <sup>3</sup>G, <sup>3</sup>F (×2), <sup>3</sup>D, <sup>3</sup>P (×2), <sup>1</sup>I, <sup>1</sup>G (×2), <sup>1</sup>F, <sup>1</sup>D (×2), <sup>1</sup>S (×2)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">d<sup>5</sup></td>
+<td style="text-align: center;">252</td>
+<td style="text-align: left;"><sup>6</sup>S, <sup>4</sup>G, <sup>4</sup>F, <sup>4</sup>D, <sup>4</sup>P, <sup>2</sup>I, <sup>2</sup>H, <sup>2</sup>G (×2), <sup>2</sup>F (×2), <sup>2</sup>D (×3), <sup>2</sup>P, <sup>2</sup>S</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">d<sup>10</sup></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><sup>1</sup>S</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-hund" class="level2 page-columns page-full" data-number="13.4">
+<h2 data-number="13.4" class="anchored" data-anchor-id="sec-hund"><span class="header-section-number">13.4</span> Term symbols and Hund’s rules for the ground state</h2>
+<section id="sec-hund-rules" class="level3" data-number="13.4.1">
+<h3 data-number="13.4.1" class="anchored" data-anchor-id="sec-hund-rules"><span class="header-section-number">13.4.1</span> Hund’s rules</h3>
+<p>The terms of a configuration have different energies, and three rules, found by Friedrich Hund from atomic spectra, pick out the lowest <span class="citation" data-cites="Hund1925">(<a href="../references.html#ref-Hund1925" role="doc-biblioref">Hund 1925</a>)</span>:</p>
+<ol type="1">
+<li><strong>The ground term has the largest spin multiplicity</strong>, 2<em>S</em> + 1.</li>
+<li><strong>If two or more terms share that multiplicity, the one with the largest <em>L</em> is lowest.</strong></li>
+<li><strong>For the ground term’s levels:</strong> if the subshell is less than half full, the level with the <strong>smallest <em>J</em></strong> is lowest; if it is more than half full, the level with the <strong>largest <em>J</em></strong> is lowest. (A half-filled subshell has <em>L</em> = 0 and only one level.)</li>
+</ol>
+<p>For carbon (2p<sup>2</sup>), rule 1 picks <sup>3</sup>P from <sup>3</sup>P, <sup>1</sup>D, and <sup>1</sup>S, and the 2p subshell is less than half full, so rule 3 makes <sup>3</sup>P<sub>0</sub> the ground level. Both are confirmed by the atomic spectrum: <sup>3</sup>P lies below <sup>1</sup>D and <sup>1</sup>S, and the <sup>3</sup>P levels lie in the order <em>J</em> = 0 &lt; 1 &lt; 2 <span class="citation" data-cites="NISTHandbook">(<a href="../references.html#ref-NISTHandbook" role="doc-biblioref">Sansonetti and Martin 2005</a>)</span>.</p>
+<p>The rules come with a warning. They place the <strong>ground term</strong> reliably, but they are not a recipe for ordering the excited terms. In <a href="#tbl-dn-terms" class="quarto-xref">Table&nbsp;<span>13.3</span></a>, everything after the first entry is listed by multiplicity and <em>L</em> for convenience only; the real order of the excited terms of d<sup><em>n</em></sup> ions has to be measured, and it is described with the Racah parameters in Chapter 14.</p>
+</section>
+<section id="sec-hund-shortcut" class="level3 page-columns page-full" data-number="13.4.2">
+<h3 data-number="13.4.2" class="anchored" data-anchor-id="sec-hund-shortcut"><span class="header-section-number">13.4.2</span> A faster way to the ground term</h3>
+<p>Charting every microstate is not needed to find the ground term alone. Draw one box for each <em>m</em><sub><em>l</em></sub> value, largest on the left, and fill them by the rules for building an atom:</p>
+<ol type="1">
+<li>Put one electron in each box, from the left, all spins parallel, before pairing any. This makes <em>S</em> as large as possible (rule 1).</li>
+<li>Filling from the left puts the electrons in the largest <em>m</em><sub><em>l</em></sub> values, which makes <em>L</em> as large as possible (rule 2). Add up the <em>m</em><sub><em>l</em></sub> values of the electrons to get <em>L</em>.</li>
+<li>Use rule 3 to choose <em>J</em>.</li>
+</ol>
+<p><strong>Cr<sup>3+</sup> (3d<sup>3</sup>).</strong> Three electrons go in <em>m</em><sub><em>l</em></sub> = +2, +1, and 0, all spin up. <em>L</em> = 2 + 1 + 0 = 3 (F), <em>S</em> = 3/2 (quartet), and the subshell is less than half full, so <em>J</em> = <em>L</em> − <em>S</em> = 3/2. The ground term is <sup>4</sup>F<sub>3/2</sub>.</p>
+<p><strong>Cu<sup>2+</sup> (3d<sup>9</sup>).</strong> Five spin-up electrons and four spin-down ones leave one hole, in <em>m</em><sub><em>l</em></sub> = −2. <em>L</em> = 2(2) + 2(1) + 2(0) + 2(−1) + 1(−2) = 2 (D), <em>S</em> = ½ (doublet), and the subshell is more than half full, so <em>J</em> = <em>L</em> + <em>S</em> = 5/2. The ground term is <sup>2</sup>D<sub>5/2</sub>.</p>
+<p><strong>Fe<sup>3+</sup> and Mn<sup>2+</sup> (3d<sup>5</sup>).</strong> One electron in each box, all spin up: <em>L</em> = 2 + 1 + 0 − 1 − 2 = 0 (S) and <em>S</em> = 5/2 (sextet). The ground term is <sup>6</sup>S<sub>5/2</sub>. This is the only d<sup><em>n</em></sup> ground term with <em>L</em> = 0, which matters in Chapter 14: a <sup>6</sup>S ion has no other sextet to go to, so its d–d bands are spin forbidden and very weak.</p>
+<div id="tbl-dn-ground" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-dn-ground-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;13.4: Ground terms of the free d<sup><em>n</em></sup> ions. Notice the pattern: d<sup><em>n</em></sup> and d<sup>10−<em>n</em></sup> have the same term, but the opposite <em>J</em>.
+</figcaption>
+<div aria-describedby="tbl-dn-ground-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">d<sup><em>n</em></sup></th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Ground term</td>
+<td style="text-align: center;"><sup>2</sup>D<sub>3/2</sub></td>
+<td style="text-align: center;"><sup>3</sup>F<sub>2</sub></td>
+<td style="text-align: center;"><sup>4</sup>F<sub>3/2</sub></td>
+<td style="text-align: center;"><sup>5</sup>D<sub>0</sub></td>
+<td style="text-align: center;"><sup>6</sup>S<sub>5/2</sub></td>
+<td style="text-align: center;"><sup>5</sup>D<sub>4</sub></td>
+<td style="text-align: center;"><sup>4</sup>F<sub>9/2</sub></td>
+<td style="text-align: center;"><sup>3</sup>F<sub>4</sub></td>
+<td style="text-align: center;"><sup>2</sup>D<sub>5/2</sub></td>
+<td style="text-align: center;"><sup>1</sup>S<sub>0</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Example</td>
+<td style="text-align: center;">Ti<sup>3+</sup></td>
+<td style="text-align: center;">V<sup>3+</sup></td>
+<td style="text-align: center;">Cr<sup>3+</sup></td>
+<td style="text-align: center;">Mn<sup>3+</sup></td>
+<td style="text-align: center;">Fe<sup>3+</sup></td>
+<td style="text-align: center;">Fe<sup>2+</sup></td>
+<td style="text-align: center;">Co<sup>2+</sup></td>
+<td style="text-align: center;">Ni<sup>2+</sup></td>
+<td style="text-align: center;">Cu<sup>2+</sup></td>
+<td style="text-align: center;">Zn<sup>2+</sup></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The pattern in <a href="#tbl-dn-ground" class="quarto-xref">Table&nbsp;<span>13.4</span></a> is the <strong>hole formalism</strong> at work: d<sup>8</sup> behaves like d<sup>2</sup> with two positive holes in place of two electrons, so it has the same terms, but rule 3 reverses their levels.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 13.3: Find the ground term</span></p>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb6" data-startfrom="236" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 235;"><span id="cb6-236"><a href="#cb6-236" aria-hidden="true" tabindex="-1"></a>viewof gsIon <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">select</span>(tsLib<span class="op">.</span><span class="at">ions</span><span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">name</span>)<span class="op">,</span> {<span class="dt">value</span><span class="op">:</span> <span class="st">"Cr³⁺ (3d³)"</span><span class="op">,</span> <span class="dt">label</span><span class="op">:</span> <span class="st">"Atom or ion"</span>})</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-6" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb7" data-startfrom="241" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 240;"><span id="cb7-241"><a href="#cb7-241" aria-hidden="true" tabindex="-1"></a>tsLib<span class="op">.</span><span class="fu">ground</span>(gsIon)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-7" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>The boxes are filled by Hund’s rules for the free atom or ion, with Russell–Saunders coupling. The level diagram is schematic: its spacings follow the Landé interval rule, which holds only approximately (in carbon, the <sup>3</sup>P levels lie 16 and 43 cm<sup>−1</sup> above <sup>3</sup>P<sub>0</sub> rather than in the ratio 1 : 3 <span class="citation" data-cites="NISTHandbook">(<a href="../references.html#ref-NISTHandbook" role="doc-biblioref">Sansonetti and Martin 2005</a>)</span>). In the lanthanides the 4f electrons are shielded from the ligands, so these free-ion ground terms also describe their complexes well.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Find the ground terms of Ti<sup>3+</sup> and Cu<sup>2+</sup>. Why are they the same term with different <em>J</em>?</li>
+<li>Find the ground term of Gd<sup>3+</sup>. Why does it have the largest spin multiplicity of any ion in the list?</li>
+<li>Compare Ce<sup>3+</sup> and Yb<sup>3+</sup> (f<sup>1</sup> and f<sup>13</sup>).</li>
+</ul>
+</section>
+</section>
+<section id="check-your-understanding" class="level2" data-number="13.5">
+<h2 data-number="13.5" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">13.5</span> Check your understanding</h2>
+<div class="quiz">
+<p>How many microstates does a d<sup>3</sup> configuration have?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">30</label></li>
+<li><label><input type="checkbox">45</label></li>
+<li><label><input type="checkbox" checked="">120</label></li>
+<li><label><input type="checkbox">252</label></li>
+</ul>
+<div class="explanation">
+<p>10!/(3! 7!) = 120 (<a href="#eq-microstate-count" class="quarto-xref">Eq.&nbsp;<span>13.4</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>How many microstates belong to a <sup>3</sup>F term?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">7</label></li>
+<li><label><input type="checkbox">9</label></li>
+<li><label><input type="checkbox" checked="">21</label></li>
+<li><label><input type="checkbox">3</label></li>
+</ul>
+<div class="explanation">
+<p><em>L</em> = 3 and <em>S</em> = 1, so (2<em>L</em> + 1)(2<em>S</em> + 1) = 7 × 3 = 21 (<a href="#eq-term-degeneracy" class="quarto-xref">Eq.&nbsp;<span>13.2</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Which levels make up a <sup>4</sup>F term?</p>
+<ul class="task-list">
+<li><label><input type="checkbox"><sup>4</sup>F<sub>3</sub> only.</label></li>
+<li><label><input type="checkbox" checked=""><sup>4</sup>F<sub>9/2</sub>, <sup>4</sup>F<sub>7/2</sub>, <sup>4</sup>F<sub>5/2</sub>, and <sup>4</sup>F<sub>3/2</sub>.</label></li>
+<li><label><input type="checkbox"><sup>4</sup>F<sub>4</sub>, <sup>4</sup>F<sub>3</sub>, and <sup>4</sup>F<sub>2</sub>.</label></li>
+<li><label><input type="checkbox"><sup>4</sup>F<sub>3/2</sub> only.</label></li>
+</ul>
+<div class="explanation">
+<p><em>L</em> = 3 and <em>S</em> = 3/2, so <em>J</em> runs from <em>L</em> + <em>S</em> = 9/2 down to <em>L</em> − <em>S</em> = 3/2 in steps of 1 (<a href="#sec-l-s-j" class="quarto-xref"><span>Section 13.1.3</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>What is the ground term of Ni<sup>2+</sup> (3d<sup>8</sup>)?</p>
+<ul class="task-list">
+<li><label><input type="checkbox"><sup>3</sup>F<sub>2</sub></label></li>
+<li><label><input type="checkbox" checked=""><sup>3</sup>F<sub>4</sub></label></li>
+<li><label><input type="checkbox"><sup>1</sup>G<sub>4</sub></label></li>
+<li><label><input type="checkbox"><sup>3</sup>P<sub>2</sub></label></li>
+</ul>
+<div class="explanation">
+<p>Two unpaired electrons give <em>S</em> = 1, the holes in <em>m</em><sub><em>l</em></sub> = −1 and −2 give <em>L</em> = 3, and the subshell is more than half full, so <em>J</em> = <em>L</em> + <em>S</em> = 4 (<a href="#tbl-dn-ground" class="quarto-xref">Table&nbsp;<span>13.4</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>When does Russell–Saunders coupling fail?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">When the subshell is more than half full.</label></li>
+<li><label><input type="checkbox">For any ion with a <sup>1</sup>S ground term.</label></li>
+<li><label><input type="checkbox" checked="">For heavy atoms, where spin–orbit coupling becomes as strong as the repulsion between electrons.</label></li>
+<li><label><input type="checkbox">For first-row transition-metal ions.</label></li>
+</ul>
+<div class="explanation">
+<p>The scheme assumes that repulsion splits the terms and spin–orbit coupling only splits the levels of each term. In heavy atoms, <em>jj</em> coupling is needed instead (<a href="#sec-russell-saunders" class="quarto-xref"><span>Section 13.2</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>d<sup>2</sup> has the terms <sup>3</sup>F, <sup>3</sup>P, <sup>1</sup>G, <sup>1</sup>D, and <sup>1</sup>S. What can Hund’s rules tell you about their order?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The full order, from <sup>3</sup>F up to <sup>1</sup>S.</label></li>
+<li><label><input type="checkbox" checked="">Only that <sup>3</sup>F is lowest.</label></li>
+<li><label><input type="checkbox">Only that <sup>1</sup>S is highest.</label></li>
+<li><label><input type="checkbox">Nothing, because d<sup>2</sup> is less than half full.</label></li>
+</ul>
+<div class="explanation">
+<p>Hund’s rules place the ground term reliably, but not the excited terms (<a href="#sec-hund-rules" class="quarto-xref"><span>Section 13.4.1</span></a>).</p>
+</div>
+</div>
+</section>
+<section id="further-reading" class="level2" data-number="13.6">
+<h2 data-number="13.6" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">13.6</span> Further reading</h2>
+<ul>
+<li><span class="citation" data-cites="Miessler2014">Miessler, Fischer, and Tarr (<a href="../references.html#ref-Miessler2014" role="doc-biblioref">2014</a>)</span>: microstates, term symbols, and Hund’s rules for transition-metal ions, with worked charts.</li>
+<li><span class="citation" data-cites="Cotton1990">Cotton (<a href="../references.html#ref-Cotton1990" role="doc-biblioref">1990</a>)</span>: the link between term symbols and the symmetry of atoms and complexes.</li>
+<li><span class="citation" data-cites="NISTHandbook">Sansonetti and Martin (<a href="../references.html#ref-NISTHandbook" role="doc-biblioref">2005</a>)</span>: measured energy levels of the elements, for checking any term symbol against an atomic spectrum.</li>
+</ul>
+<div class="cell hidden">
+<div class="sourceCode cell-code hidden" id="cb8" data-startfrom="344" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 343;"><span id="cb8-344"><a href="#cb8-344" aria-hidden="true" tabindex="-1"></a>tsLib <span class="op">=</span> {</span>
+<span id="cb8-345"><a href="#cb8-345" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> RED <span class="op">=</span> <span class="st">"#E91C24"</span><span class="op">,</span> GREY <span class="op">=</span> <span class="st">"#8C8C8C"</span><span class="op">,</span> DARK <span class="op">=</span> <span class="st">"#4D4D4D"</span><span class="op">,</span> INK <span class="op">=</span> <span class="st">"#1A1A1A"</span><span class="op">,</span> LIGHT <span class="op">=</span> <span class="st">"#F4F4F4"</span><span class="op">,</span> PALE <span class="op">=</span> <span class="st">"#FDE3E4"</span><span class="op">;</span></span>
+<span id="cb8-346"><a href="#cb8-346" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> LET <span class="op">=</span> <span class="st">"SPDFGHIKLMNOQRTU"</span><span class="op">;</span></span>
+<span id="cb8-347"><a href="#cb8-347" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> frac <span class="op">=</span> x <span class="kw">=&gt;</span> <span class="bu">Number</span><span class="op">.</span><span class="fu">isInteger</span>(x) <span class="op">?</span> <span class="vs">`</span><span class="sc">${</span>x<span class="sc">}</span><span class="vs">`</span> <span class="op">:</span> <span class="vs">`</span><span class="sc">${</span><span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> x)<span class="sc">}</span><span class="vs">/2`</span><span class="op">;</span></span>
+<span id="cb8-348"><a href="#cb8-348" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> fracH <span class="op">=</span> x <span class="kw">=&gt;</span> <span class="bu">Number</span><span class="op">.</span><span class="fu">isInteger</span>(x) <span class="op">?</span> <span class="vs">`</span><span class="sc">${</span>x<span class="sc">}</span><span class="vs">`</span> <span class="op">:</span> <span class="vs">`&lt;sup&gt;</span><span class="sc">${</span><span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> x)<span class="sc">}</span><span class="vs">&lt;/sup&gt;⁄&lt;sub&gt;2&lt;/sub&gt;`</span><span class="op">;</span></span>
+<span id="cb8-349"><a href="#cb8-349" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> sgn <span class="op">=</span> x <span class="kw">=&gt;</span> (x <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">?</span> <span class="st">"+"</span> <span class="op">:</span> x <span class="op">&lt;</span> <span class="dv">0</span> <span class="op">?</span> <span class="st">"−"</span> <span class="op">:</span> <span class="st">""</span>) <span class="op">+</span> <span class="fu">frac</span>(<span class="bu">Math</span><span class="op">.</span><span class="fu">abs</span>(x))<span class="op">;</span></span>
+<span id="cb8-350"><a href="#cb8-350" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> lOf <span class="op">=</span> b <span class="kw">=&gt;</span> ({<span class="dt">p</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">d</span><span class="op">:</span> <span class="dv">2</span><span class="op">,</span> <span class="dt">f</span><span class="op">:</span> <span class="dv">3</span>}[b])<span class="op">;</span></span>
+<span id="cb8-351"><a href="#cb8-351" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> configs <span class="op">=</span> [<span class="op">...</span>[<span class="dv">1</span><span class="op">,</span> <span class="dv">2</span><span class="op">,</span> <span class="dv">3</span><span class="op">,</span> <span class="dv">4</span><span class="op">,</span> <span class="dv">5</span><span class="op">,</span> <span class="dv">6</span>]<span class="op">.</span><span class="fu">map</span>(n <span class="kw">=&gt;</span> <span class="vs">`p</span><span class="sc">${</span>n<span class="sc">}</span><span class="vs">`</span>)<span class="op">,</span> <span class="op">...</span>[<span class="dv">1</span><span class="op">,</span> <span class="dv">2</span><span class="op">,</span> <span class="dv">3</span><span class="op">,</span> <span class="dv">4</span><span class="op">,</span> <span class="dv">5</span><span class="op">,</span> <span class="dv">6</span><span class="op">,</span> <span class="dv">7</span><span class="op">,</span> <span class="dv">8</span><span class="op">,</span> <span class="dv">9</span><span class="op">,</span> <span class="dv">10</span>]<span class="op">.</span><span class="fu">map</span>(n <span class="kw">=&gt;</span> <span class="vs">`d</span><span class="sc">${</span>n<span class="sc">}</span><span class="vs">`</span>)]<span class="op">;</span></span>
+<span id="cb8-352"><a href="#cb8-352" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> supN <span class="op">=</span> n <span class="kw">=&gt;</span> <span class="bu">String</span>(n)<span class="op">.</span><span class="fu">split</span>(<span class="st">""</span>)<span class="op">.</span><span class="fu">map</span>(c <span class="kw">=&gt;</span> <span class="st">"⁰¹²³⁴⁵⁶⁷⁸⁹"</span>[<span class="op">+</span>c])<span class="op">.</span><span class="fu">join</span>(<span class="st">""</span>)<span class="op">;</span></span>
+<span id="cb8-353"><a href="#cb8-353" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> cfgLabel <span class="op">=</span> c <span class="kw">=&gt;</span> <span class="vs">`</span><span class="sc">${</span>c[<span class="dv">0</span>]<span class="sc">}${</span><span class="fu">supN</span>(<span class="op">+</span>c<span class="op">.</span><span class="fu">slice</span>(<span class="dv">1</span>))<span class="sc">}</span><span class="vs">`</span><span class="op">;</span></span>
+<span id="cb8-354"><a href="#cb8-354" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> binom <span class="op">=</span> (a<span class="op">,</span> b) <span class="kw">=&gt;</span> { <span class="kw">let</span> r <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> i <span class="op">&lt;=</span> b<span class="op">;</span> i<span class="op">++</span>) r <span class="op">=</span> r <span class="op">*</span> (a <span class="op">-</span> b <span class="op">+</span> i) <span class="op">/</span> i<span class="op">;</span> <span class="cf">return</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(r)<span class="op">;</span> }<span class="op">;</span></span>
+<span id="cb8-355"><a href="#cb8-355" aria-hidden="true" tabindex="-1"></a>  <span class="co">// spin-orbitals: index k -&gt; (ml, ms)</span></span>
+<span id="cb8-356"><a href="#cb8-356" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> spinOrbitals <span class="op">=</span> l <span class="kw">=&gt;</span> { <span class="kw">const</span> s <span class="op">=</span> []<span class="op">;</span> <span class="cf">for</span> (<span class="kw">let</span> ml <span class="op">=</span> l<span class="op">;</span> ml <span class="op">&gt;=</span> <span class="op">-</span>l<span class="op">;</span> ml<span class="op">--</span>) { s<span class="op">.</span><span class="fu">push</span>([ml<span class="op">,</span> <span class="fl">0.5</span>])<span class="op">;</span> s<span class="op">.</span><span class="fu">push</span>([ml<span class="op">,</span> <span class="op">-</span><span class="fl">0.5</span>])<span class="op">;</span> } <span class="cf">return</span> s<span class="op">;</span> }<span class="op">;</span></span>
+<span id="cb8-357"><a href="#cb8-357" aria-hidden="true" tabindex="-1"></a>  <span class="kw">function</span> <span class="fu">combos</span>(N<span class="op">,</span> n) {</span>
+<span id="cb8-358"><a href="#cb8-358" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> out <span class="op">=</span> []<span class="op">,</span> c <span class="op">=</span> []<span class="op">;</span></span>
+<span id="cb8-359"><a href="#cb8-359" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> rec <span class="op">=</span> start <span class="kw">=&gt;</span> { <span class="cf">if</span> (c<span class="op">.</span><span class="at">length</span> <span class="op">===</span> n) { out<span class="op">.</span><span class="fu">push</span>(c<span class="op">.</span><span class="fu">slice</span>())<span class="op">;</span> <span class="cf">return</span><span class="op">;</span> } <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> start<span class="op">;</span> i <span class="op">&lt;</span> N<span class="op">;</span> i<span class="op">++</span>) { c<span class="op">.</span><span class="fu">push</span>(i)<span class="op">;</span> <span class="fu">rec</span>(i <span class="op">+</span> <span class="dv">1</span>)<span class="op">;</span> c<span class="op">.</span><span class="fu">pop</span>()<span class="op">;</span> } }<span class="op">;</span></span>
+<span id="cb8-360"><a href="#cb8-360" aria-hidden="true" tabindex="-1"></a>    <span class="fu">rec</span>(<span class="dv">0</span>)<span class="op">;</span> <span class="cf">return</span> out<span class="op">;</span></span>
+<span id="cb8-361"><a href="#cb8-361" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb8-362"><a href="#cb8-362" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> cache <span class="op">=</span> {}<span class="op">;</span></span>
+<span id="cb8-363"><a href="#cb8-363" aria-hidden="true" tabindex="-1"></a>  <span class="kw">function</span> <span class="fu">micro</span>(cfg) {</span>
+<span id="cb8-364"><a href="#cb8-364" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (cache[cfg]) <span class="cf">return</span> cache[cfg]<span class="op">;</span></span>
+<span id="cb8-365"><a href="#cb8-365" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> l <span class="op">=</span> <span class="fu">lOf</span>(cfg[<span class="dv">0</span>])<span class="op">,</span> n <span class="op">=</span> <span class="op">+</span>cfg<span class="op">.</span><span class="fu">slice</span>(<span class="dv">1</span>)<span class="op">,</span> so <span class="op">=</span> <span class="fu">spinOrbitals</span>(l)<span class="op">;</span></span>
+<span id="cb8-366"><a href="#cb8-366" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> list <span class="op">=</span> <span class="fu">combos</span>(so<span class="op">.</span><span class="at">length</span><span class="op">,</span> n)<span class="op">.</span><span class="fu">map</span>(c <span class="kw">=&gt;</span> ({c<span class="op">,</span> <span class="dt">ML</span><span class="op">:</span> c<span class="op">.</span><span class="fu">reduce</span>((s<span class="op">,</span> k) <span class="kw">=&gt;</span> s <span class="op">+</span> so[k][<span class="dv">0</span>]<span class="op">,</span> <span class="dv">0</span>)<span class="op">,</span> <span class="dt">MS</span><span class="op">:</span> c<span class="op">.</span><span class="fu">reduce</span>((s<span class="op">,</span> k) <span class="kw">=&gt;</span> s <span class="op">+</span> so[k][<span class="dv">1</span>]<span class="op">,</span> <span class="dv">0</span>)}))<span class="op">;</span></span>
+<span id="cb8-367"><a href="#cb8-367" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> Lmax <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(<span class="op">...</span>list<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">ML</span>))<span class="op">,</span> Smax <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(<span class="op">...</span>list<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">MS</span>))<span class="op">;</span></span>
+<span id="cb8-368"><a href="#cb8-368" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> MLs <span class="op">=</span> []<span class="op">;</span> <span class="cf">for</span> (<span class="kw">let</span> x <span class="op">=</span> Lmax<span class="op">;</span> x <span class="op">&gt;=</span> <span class="op">-</span>Lmax<span class="op">;</span> x<span class="op">--</span>) MLs<span class="op">.</span><span class="fu">push</span>(x)<span class="op">;</span></span>
+<span id="cb8-369"><a href="#cb8-369" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> MSs <span class="op">=</span> []<span class="op">;</span> <span class="cf">for</span> (<span class="kw">let</span> x <span class="op">=</span> Smax<span class="op">;</span> x <span class="op">&gt;=</span> <span class="op">-</span>Smax <span class="op">-</span> <span class="fl">1e-9</span><span class="op">;</span> x <span class="op">-=</span> <span class="dv">1</span>) MSs<span class="op">.</span><span class="fu">push</span>(<span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(x <span class="op">*</span> <span class="dv">2</span>) <span class="op">/</span> <span class="dv">2</span>)<span class="op">;</span></span>
+<span id="cb8-370"><a href="#cb8-370" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> key <span class="op">=</span> (a<span class="op">,</span> b) <span class="kw">=&gt;</span> <span class="vs">`</span><span class="sc">${</span>a<span class="sc">}</span><span class="vs">|</span><span class="sc">${</span>b<span class="sc">}</span><span class="vs">`</span><span class="op">;</span></span>
+<span id="cb8-371"><a href="#cb8-371" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> count <span class="op">=</span> {}<span class="op">;</span></span>
+<span id="cb8-372"><a href="#cb8-372" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">const</span> d <span class="kw">of</span> list) count[<span class="fu">key</span>(d<span class="op">.</span><span class="at">ML</span><span class="op">,</span> d<span class="op">.</span><span class="at">MS</span>)] <span class="op">=</span> (count[<span class="fu">key</span>(d<span class="op">.</span><span class="at">ML</span><span class="op">,</span> d<span class="op">.</span><span class="at">MS</span>)] <span class="op">||</span> <span class="dv">0</span>) <span class="op">+</span> <span class="dv">1</span><span class="op">;</span></span>
+<span id="cb8-373"><a href="#cb8-373" aria-hidden="true" tabindex="-1"></a>    <span class="co">// extract terms</span></span>
+<span id="cb8-374"><a href="#cb8-374" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> rem <span class="op">=</span> {<span class="op">...</span>count}<span class="op">,</span> terms <span class="op">=</span> []<span class="op">;</span></span>
+<span id="cb8-375"><a href="#cb8-375" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="op">;;</span>) {</span>
+<span id="cb8-376"><a href="#cb8-376" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> live <span class="op">=</span> <span class="bu">Object</span><span class="op">.</span><span class="fu">entries</span>(rem)<span class="op">.</span><span class="fu">filter</span>(([<span class="op">,</span> v]) <span class="kw">=&gt;</span> v <span class="op">&gt;</span> <span class="dv">0</span>)<span class="op">.</span><span class="fu">map</span>(([k]) <span class="kw">=&gt;</span> k<span class="op">.</span><span class="fu">split</span>(<span class="st">"|"</span>)<span class="op">.</span><span class="fu">map</span>(<span class="bu">Number</span>))<span class="op">;</span></span>
+<span id="cb8-377"><a href="#cb8-377" aria-hidden="true" tabindex="-1"></a>      <span class="cf">if</span> (<span class="op">!</span>live<span class="op">.</span><span class="at">length</span>) <span class="cf">break</span><span class="op">;</span></span>
+<span id="cb8-378"><a href="#cb8-378" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> L <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(<span class="op">...</span>live<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> d[<span class="dv">0</span>]))<span class="op">,</span> S <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(<span class="op">...</span>live<span class="op">.</span><span class="fu">filter</span>(d <span class="kw">=&gt;</span> d[<span class="dv">0</span>] <span class="op">===</span> L)<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> d[<span class="dv">1</span>]))<span class="op">;</span></span>
+<span id="cb8-379"><a href="#cb8-379" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> cells <span class="op">=</span> []<span class="op">;</span></span>
+<span id="cb8-380"><a href="#cb8-380" aria-hidden="true" tabindex="-1"></a>      <span class="cf">for</span> (<span class="kw">let</span> a <span class="op">=</span> <span class="op">-</span>L<span class="op">;</span> a <span class="op">&lt;=</span> L<span class="op">;</span> a<span class="op">++</span>) <span class="cf">for</span> (<span class="kw">let</span> b <span class="op">=</span> <span class="op">-</span>S<span class="op">;</span> b <span class="op">&lt;=</span> S <span class="op">+</span> <span class="fl">1e-9</span><span class="op">;</span> b <span class="op">+=</span> <span class="dv">1</span>) { <span class="kw">const</span> k <span class="op">=</span> <span class="fu">key</span>(a<span class="op">,</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(b <span class="op">*</span> <span class="dv">2</span>) <span class="op">/</span> <span class="dv">2</span>)<span class="op">;</span> rem[k]<span class="op">--;</span> cells<span class="op">.</span><span class="fu">push</span>(k)<span class="op">;</span> }</span>
+<span id="cb8-381"><a href="#cb8-381" aria-hidden="true" tabindex="-1"></a>      terms<span class="op">.</span><span class="fu">push</span>({L<span class="op">,</span> S<span class="op">,</span> cells})<span class="op">;</span></span>
+<span id="cb8-382"><a href="#cb8-382" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb8-383"><a href="#cb8-383" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> (cache[cfg] <span class="op">=</span> {l<span class="op">,</span> n<span class="op">,</span> so<span class="op">,</span> list<span class="op">,</span> MLs<span class="op">,</span> MSs<span class="op">,</span> count<span class="op">,</span> terms<span class="op">,</span> key})<span class="op">;</span></span>
+<span id="cb8-384"><a href="#cb8-384" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb8-385"><a href="#cb8-385" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> termHtml <span class="op">=</span> (S<span class="op">,</span> L<span class="op">,</span> J) <span class="kw">=&gt;</span> <span class="vs">`&lt;sup&gt;</span><span class="sc">${</span><span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> S <span class="op">+</span> <span class="dv">1</span>)<span class="sc">}</span><span class="vs">&lt;/sup&gt;</span><span class="sc">${</span>LET[L]<span class="sc">}${</span>J <span class="op">===</span> <span class="kw">undefined</span> <span class="op">?</span> <span class="st">""</span> <span class="op">:</span> <span class="vs">`&lt;sub&gt;</span><span class="sc">${</span><span class="fu">frac</span>(J)<span class="sc">}</span><span class="vs">&lt;/sub&gt;`</span><span class="sc">}</span><span class="vs">`</span><span class="op">;</span></span>
+<span id="cb8-386"><a href="#cb8-386" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> Js <span class="op">=</span> (L<span class="op">,</span> S) <span class="kw">=&gt;</span> { <span class="kw">const</span> out <span class="op">=</span> []<span class="op">;</span> <span class="cf">for</span> (<span class="kw">let</span> J <span class="op">=</span> L <span class="op">+</span> S<span class="op">;</span> J <span class="op">&gt;=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">abs</span>(L <span class="op">-</span> S) <span class="op">-</span> <span class="fl">1e-9</span><span class="op">;</span> J <span class="op">-=</span> <span class="dv">1</span>) out<span class="op">.</span><span class="fu">push</span>(<span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(J <span class="op">*</span> <span class="dv">2</span>) <span class="op">/</span> <span class="dv">2</span>)<span class="op">;</span> <span class="cf">return</span> out<span class="op">;</span> }<span class="op">;</span></span>
+<span id="cb8-387"><a href="#cb8-387" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> msLabel <span class="op">=</span> (so<span class="op">,</span> c) <span class="kw">=&gt;</span> <span class="st">"("</span> <span class="op">+</span> c<span class="op">.</span><span class="fu">map</span>(k <span class="kw">=&gt;</span> <span class="vs">`</span><span class="sc">${</span><span class="fu">sgn</span>(so[k][<span class="dv">0</span>])<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}${</span>so[k][<span class="dv">1</span>] <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">?</span> <span class="st">"⁺"</span> <span class="op">:</span> <span class="st">"⁻"</span><span class="sc">}</span><span class="vs">`</span>)<span class="op">.</span><span class="fu">join</span>(<span class="st">", "</span>) <span class="op">+</span> <span class="st">")"</span><span class="op">;</span></span>
+<span id="cb8-388"><a href="#cb8-388" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-389"><a href="#cb8-389" aria-hidden="true" tabindex="-1"></a>  <span class="kw">function</span> <span class="fu">chart</span>(m<span class="op">,</span> opt <span class="op">=</span> {}) {</span>
+<span id="cb8-390"><a href="#cb8-390" aria-hidden="true" tabindex="-1"></a>    <span class="co">// opt: hi (cell key) , removed (Set of keys -&gt; counts removed), shade (Set of keys), clickable callback</span></span>
+<span id="cb8-391"><a href="#cb8-391" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> rows <span class="op">=</span> m<span class="op">.</span><span class="at">MLs</span><span class="op">.</span><span class="fu">map</span>(a <span class="kw">=&gt;</span> <span class="vs">`&lt;tr&gt;&lt;th style="text-align:center"&gt;</span><span class="sc">${</span><span class="fu">sgn</span>(a)<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs">&lt;/th&gt;</span><span class="sc">${</span>m<span class="op">.</span><span class="at">MSs</span><span class="op">.</span><span class="fu">map</span>(b <span class="kw">=&gt;</span> {</span>
+<span id="cb8-392"><a href="#cb8-392" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> k <span class="op">=</span> m<span class="op">.</span><span class="fu">key</span>(a<span class="op">,</span> b)<span class="op">,</span> v <span class="op">=</span> (opt<span class="op">.</span><span class="at">counts</span> <span class="op">||</span> m<span class="op">.</span><span class="at">count</span>)[k] <span class="op">||</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb8-393"><a href="#cb8-393" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> bg <span class="op">=</span> opt<span class="op">.</span><span class="at">hi</span> <span class="op">===</span> k <span class="op">?</span> PALE <span class="op">:</span> (opt<span class="op">.</span><span class="at">shade</span> <span class="op">&amp;&amp;</span> opt<span class="op">.</span><span class="at">shade</span><span class="op">.</span><span class="fu">has</span>(k) <span class="op">?</span> <span class="st">"#FBD2D4"</span> <span class="op">:</span> <span class="st">""</span>)<span class="op">;</span></span>
+<span id="cb8-394"><a href="#cb8-394" aria-hidden="true" tabindex="-1"></a>      <span class="cf">return</span> <span class="vs">`&lt;td data-k="</span><span class="sc">${</span>k<span class="sc">}</span><span class="vs">" style="text-align:center;cursor:</span><span class="sc">${</span>opt<span class="op">.</span><span class="at">click</span> <span class="op">?</span> <span class="st">"pointer"</span> <span class="op">:</span> <span class="st">"default"</span><span class="sc">}</span><span class="vs">;</span><span class="sc">${</span>bg <span class="op">?</span> <span class="vs">`background:</span><span class="sc">${</span>bg<span class="sc">}</span><span class="vs">;`</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}${</span>v <span class="op">===</span> <span class="dv">0</span> <span class="op">?</span> <span class="vs">`color:</span><span class="sc">${</span>GREY<span class="sc">}</span><span class="vs">`</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">"&gt;</span><span class="sc">${</span>v<span class="sc">}</span><span class="vs">&lt;/td&gt;`</span><span class="op">;</span></span>
+<span id="cb8-395"><a href="#cb8-395" aria-hidden="true" tabindex="-1"></a>    })<span class="op">.</span><span class="fu">join</span>(<span class="st">""</span>)<span class="sc">}</span><span class="vs">&lt;/tr&gt;`</span>)<span class="op">.</span><span class="fu">join</span>(<span class="st">""</span>)<span class="op">;</span></span>
+<span id="cb8-396"><a href="#cb8-396" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> head <span class="op">=</span> <span class="vs">`&lt;tr&gt;&lt;th style="text-align:center"&gt;&lt;i&gt;M&lt;/i&gt;&lt;sub&gt;L&lt;/sub&gt; </span><span class="sc">\\</span><span class="vs"> &lt;i&gt;M&lt;/i&gt;&lt;sub&gt;S&lt;/sub&gt;&lt;/th&gt;</span><span class="sc">${</span>m<span class="op">.</span><span class="at">MSs</span><span class="op">.</span><span class="fu">map</span>(b <span class="kw">=&gt;</span> <span class="vs">`&lt;th style="text-align:center"&gt;</span><span class="sc">${</span><span class="fu">sgn</span>(b)<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs">&lt;/th&gt;`</span>)<span class="op">.</span><span class="fu">join</span>(<span class="st">""</span>)<span class="sc">}</span><span class="vs">&lt;/tr&gt;`</span><span class="op">;</span></span>
+<span id="cb8-397"><a href="#cb8-397" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="vs">`&lt;table class="table table-sm ts-chart" style="width:auto;font-size:0.9rem;margin-bottom:0.4rem"&gt;&lt;thead&gt;</span><span class="sc">${</span>head<span class="sc">}</span><span class="vs">&lt;/thead&gt;&lt;tbody&gt;</span><span class="sc">${</span>rows<span class="sc">}</span><span class="vs">&lt;/tbody&gt;&lt;/table&gt;`</span><span class="op">;</span></span>
+<span id="cb8-398"><a href="#cb8-398" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb8-399"><a href="#cb8-399" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-400"><a href="#cb8-400" aria-hidden="true" tabindex="-1"></a>  <span class="co">// ---------- Simulation 13.1: build a microstate, and the chart ----------</span></span>
+<span id="cb8-401"><a href="#cb8-401" aria-hidden="true" tabindex="-1"></a>  <span class="kw">function</span> <span class="fu">builder</span>(cfg) {</span>
+<span id="cb8-402"><a href="#cb8-402" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> m <span class="op">=</span> <span class="fu">micro</span>(cfg)<span class="op">;</span></span>
+<span id="cb8-403"><a href="#cb8-403" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> N <span class="op">=</span> m<span class="op">.</span><span class="at">so</span><span class="op">.</span><span class="at">length</span><span class="op">;</span></span>
+<span id="cb8-404"><a href="#cb8-404" aria-hidden="true" tabindex="-1"></a>    <span class="co">// start with a valid microstate: the first combination (Hund-like)</span></span>
+<span id="cb8-405"><a href="#cb8-405" aria-hidden="true" tabindex="-1"></a>    <span class="kw">let</span> occ <span class="op">=</span> <span class="kw">new</span> <span class="bu">Set</span>(m<span class="op">.</span><span class="at">list</span>[<span class="dv">0</span>]<span class="op">.</span><span class="at">c</span>)<span class="op">;</span></span>
+<span id="cb8-406"><a href="#cb8-406" aria-hidden="true" tabindex="-1"></a>    <span class="kw">let</span> selCell <span class="op">=</span> <span class="kw">null</span><span class="op">;</span></span>
+<span id="cb8-407"><a href="#cb8-407" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> wrap <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">createElement</span>(<span class="st">"div"</span>)<span class="op">;</span></span>
+<span id="cb8-408"><a href="#cb8-408" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> draw <span class="op">=</span> () <span class="kw">=&gt;</span> {</span>
+<span id="cb8-409"><a href="#cb8-409" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> ML <span class="op">=</span> [<span class="op">...</span>occ]<span class="op">.</span><span class="fu">reduce</span>((s<span class="op">,</span> k) <span class="kw">=&gt;</span> s <span class="op">+</span> m<span class="op">.</span><span class="at">so</span>[k][<span class="dv">0</span>]<span class="op">,</span> <span class="dv">0</span>)<span class="op">,</span> MS <span class="op">=</span> [<span class="op">...</span>occ]<span class="op">.</span><span class="fu">reduce</span>((s<span class="op">,</span> k) <span class="kw">=&gt;</span> s <span class="op">+</span> m<span class="op">.</span><span class="at">so</span>[k][<span class="dv">1</span>]<span class="op">,</span> <span class="dv">0</span>)<span class="op">;</span></span>
+<span id="cb8-410"><a href="#cb8-410" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> ok <span class="op">=</span> occ<span class="op">.</span><span class="at">size</span> <span class="op">===</span> m<span class="op">.</span><span class="at">n</span><span class="op">;</span></span>
+<span id="cb8-411"><a href="#cb8-411" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> k <span class="op">=</span> m<span class="op">.</span><span class="fu">key</span>(ML<span class="op">,</span> MS)<span class="op">;</span></span>
+<span id="cb8-412"><a href="#cb8-412" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> boxes <span class="op">=</span> []<span class="op">;</span></span>
+<span id="cb8-413"><a href="#cb8-413" aria-hidden="true" tabindex="-1"></a>      <span class="cf">for</span> (<span class="kw">let</span> ml <span class="op">=</span> m<span class="op">.</span><span class="at">l</span><span class="op">;</span> ml <span class="op">&gt;=</span> <span class="op">-</span>m<span class="op">.</span><span class="at">l</span><span class="op">;</span> ml<span class="op">--</span>) {</span>
+<span id="cb8-414"><a href="#cb8-414" aria-hidden="true" tabindex="-1"></a>        <span class="kw">const</span> up <span class="op">=</span> m<span class="op">.</span><span class="at">so</span><span class="op">.</span><span class="fu">findIndex</span>(s <span class="kw">=&gt;</span> s[<span class="dv">0</span>] <span class="op">===</span> ml <span class="op">&amp;&amp;</span> s[<span class="dv">1</span>] <span class="op">&gt;</span> <span class="dv">0</span>)<span class="op">,</span> dn <span class="op">=</span> up <span class="op">+</span> <span class="dv">1</span><span class="op">;</span></span>
+<span id="cb8-415"><a href="#cb8-415" aria-hidden="true" tabindex="-1"></a>        boxes<span class="op">.</span><span class="fu">push</span>(<span class="vs">`&lt;div style="text-align:center"&gt;&lt;div style="display:flex;border:2px solid </span><span class="sc">${</span>INK<span class="sc">}</span><span class="vs">;border-radius:3px;overflow:hidden"&gt;</span></span>
+<span id="cb8-416"><a href="#cb8-416" aria-hidden="true" tabindex="-1"></a><span class="vs">          &lt;button data-so="</span><span class="sc">${</span>up<span class="sc">}</span><span class="vs">" title="spin up" style="width:30px;height:38px;border:none;border-right:1px solid </span><span class="sc">${</span>GREY<span class="sc">}</span><span class="vs">;background:</span><span class="sc">${</span>occ<span class="op">.</span><span class="fu">has</span>(up) <span class="op">?</span> PALE <span class="op">:</span> <span class="st">"white"</span><span class="sc">}</span><span class="vs">;font-size:20px;cursor:pointer"&gt;</span><span class="sc">${</span>occ<span class="op">.</span><span class="fu">has</span>(up) <span class="op">?</span> <span class="st">"↑"</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">&lt;/button&gt;</span></span>
+<span id="cb8-417"><a href="#cb8-417" aria-hidden="true" tabindex="-1"></a><span class="vs">          &lt;button data-so="</span><span class="sc">${</span>dn<span class="sc">}</span><span class="vs">" title="spin down" style="width:30px;height:38px;border:none;background:</span><span class="sc">${</span>occ<span class="op">.</span><span class="fu">has</span>(dn) <span class="op">?</span> PALE <span class="op">:</span> <span class="st">"white"</span><span class="sc">}</span><span class="vs">;font-size:20px;cursor:pointer"&gt;</span><span class="sc">${</span>occ<span class="op">.</span><span class="fu">has</span>(dn) <span class="op">?</span> <span class="st">"↓"</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">&lt;/button&gt;&lt;/div&gt;</span></span>
+<span id="cb8-418"><a href="#cb8-418" aria-hidden="true" tabindex="-1"></a><span class="vs">          &lt;div style="font-size:0.85rem;color:</span><span class="sc">${</span>DARK<span class="sc">}</span><span class="vs">"&gt;&lt;i&gt;m&lt;/i&gt;&lt;sub&gt;l&lt;/sub&gt; = </span><span class="sc">${</span><span class="fu">sgn</span>(ml)<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs">&lt;/div&gt;&lt;/div&gt;`</span>)<span class="op">;</span></span>
+<span id="cb8-419"><a href="#cb8-419" aria-hidden="true" tabindex="-1"></a>      }</span>
+<span id="cb8-420"><a href="#cb8-420" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> total <span class="op">=</span> <span class="fu">binom</span>(N<span class="op">,</span> m<span class="op">.</span><span class="at">n</span>)<span class="op">;</span></span>
+<span id="cb8-421"><a href="#cb8-421" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> cellList <span class="op">=</span> selCell <span class="op">?</span> m<span class="op">.</span><span class="at">list</span><span class="op">.</span><span class="fu">filter</span>(d <span class="kw">=&gt;</span> m<span class="op">.</span><span class="fu">key</span>(d<span class="op">.</span><span class="at">ML</span><span class="op">,</span> d<span class="op">.</span><span class="at">MS</span>) <span class="op">===</span> selCell) <span class="op">:</span> <span class="kw">null</span><span class="op">;</span></span>
+<span id="cb8-422"><a href="#cb8-422" aria-hidden="true" tabindex="-1"></a>      wrap<span class="op">.</span><span class="at">innerHTML</span> <span class="op">=</span> <span class="vs">`&lt;div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:0.4rem"&gt;</span><span class="sc">${</span>boxes<span class="op">.</span><span class="fu">join</span>(<span class="st">""</span>)<span class="sc">}</span><span class="vs">&lt;/div&gt;</span></span>
+<span id="cb8-423"><a href="#cb8-423" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;p style="margin:0.2rem 0 0.6rem"&gt;</span><span class="sc">${</span>ok <span class="op">?</span> <span class="vs">`This microstate: </span><span class="sc">${</span><span class="fu">msLabel</span>(m<span class="op">.</span><span class="at">so</span><span class="op">,</span> [<span class="op">...</span>occ]<span class="op">.</span><span class="fu">sort</span>((a<span class="op">,</span> b) <span class="kw">=&gt;</span> a <span class="op">-</span> b))<span class="sc">}</span><span class="vs">, with &lt;i&gt;M&lt;/i&gt;&lt;sub&gt;L&lt;/sub&gt; = </span><span class="sc">${</span><span class="fu">sgn</span>(ML)<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs"> and &lt;i&gt;M&lt;/i&gt;&lt;sub&gt;S&lt;/sub&gt; = </span><span class="sc">${</span><span class="fu">sgn</span>(MS)<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs">.`</span> <span class="op">:</span> <span class="vs">`&lt;span style="color:</span><span class="sc">${</span>RED<span class="sc">}</span><span class="vs">"&gt;Place exactly </span><span class="sc">${</span>m<span class="op">.</span><span class="at">n</span><span class="sc">}</span><span class="vs"> electron</span><span class="sc">${</span>m<span class="op">.</span><span class="at">n</span> <span class="op">===</span> <span class="dv">1</span> <span class="op">?</span> <span class="st">""</span> <span class="op">:</span> <span class="st">"s"</span><span class="sc">}</span><span class="vs"> (now </span><span class="sc">${</span>occ<span class="op">.</span><span class="at">size</span><span class="sc">}</span><span class="vs">).&lt;/span&gt;`</span><span class="sc">}</span><span class="vs"> Click a half-box to add or remove an electron; each half-box holds one, so the Pauli principle is built in.&lt;/p&gt;</span></span>
+<span id="cb8-424"><a href="#cb8-424" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;div style="display:flex;gap:1.5rem;flex-wrap:wrap;align-items:flex-start"&gt;&lt;div&gt;&lt;div style="font-weight:600;margin-bottom:0.2rem"&gt;All </span><span class="sc">${</span>total<span class="sc">}</span><span class="vs"> microstates of </span><span class="sc">${</span><span class="fu">cfgLabel</span>(cfg)<span class="sc">}</span><span class="vs">, counted by &lt;i&gt;M&lt;/i&gt;&lt;sub&gt;L&lt;/sub&gt; and &lt;i&gt;M&lt;/i&gt;&lt;sub&gt;S&lt;/sub&gt;&lt;/div&gt;</span><span class="sc">${</span><span class="fu">chart</span>(m<span class="op">,</span> {<span class="dt">hi</span><span class="op">:</span> ok <span class="op">?</span> k <span class="op">:</span> <span class="kw">null</span><span class="op">,</span> <span class="dt">click</span><span class="op">:</span> <span class="kw">true</span>})<span class="sc">}</span></span>
+<span id="cb8-425"><a href="#cb8-425" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;div style="font-size:0.85rem;color:</span><span class="sc">${</span>DARK<span class="sc">}</span><span class="vs">"&gt;</span><span class="sc">${</span>N<span class="sc">}</span><span class="vs">!/(</span><span class="sc">${</span>m<span class="op">.</span><span class="at">n</span><span class="sc">}</span><span class="vs">! </span><span class="sc">${</span>N <span class="op">-</span> m<span class="op">.</span><span class="at">n</span><span class="sc">}</span><span class="vs">!) = </span><span class="sc">${</span>total<span class="sc">}</span><span class="vs">. Click a number to list its microstates.&lt;/div&gt;&lt;/div&gt;</span></span>
+<span id="cb8-426"><a href="#cb8-426" aria-hidden="true" tabindex="-1"></a><span class="vs">        &lt;div style="max-width:340px;font-size:0.88rem"&gt;</span><span class="sc">${</span>cellList <span class="op">?</span> <span class="vs">`&lt;b&gt;&lt;i&gt;M&lt;/i&gt;&lt;sub&gt;L&lt;/sub&gt; = </span><span class="sc">${</span><span class="fu">sgn</span>(<span class="op">+</span>selCell<span class="op">.</span><span class="fu">split</span>(<span class="st">"|"</span>)[<span class="dv">0</span>])<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs">, &lt;i&gt;M&lt;/i&gt;&lt;sub&gt;S&lt;/sub&gt; = </span><span class="sc">${</span><span class="fu">sgn</span>(<span class="op">+</span>selCell<span class="op">.</span><span class="fu">split</span>(<span class="st">"|"</span>)[<span class="dv">1</span>])<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs">:&lt;/b&gt; </span><span class="sc">${</span>cellList<span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs"> microstate</span><span class="sc">${</span>cellList<span class="op">.</span><span class="at">length</span> <span class="op">===</span> <span class="dv">1</span> <span class="op">?</span> <span class="st">""</span> <span class="op">:</span> <span class="st">"s"</span><span class="sc">}</span><span class="vs">&lt;br&gt;</span><span class="sc">${</span>cellList<span class="op">.</span><span class="fu">slice</span>(<span class="dv">0</span><span class="op">,</span> <span class="dv">60</span>)<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> <span class="fu">msLabel</span>(m<span class="op">.</span><span class="at">so</span><span class="op">,</span> d<span class="op">.</span><span class="at">c</span>))<span class="op">.</span><span class="fu">join</span>(<span class="st">"&lt;br&gt;"</span>)<span class="sc">}${</span>cellList<span class="op">.</span><span class="at">length</span> <span class="op">&gt;</span> <span class="dv">60</span> <span class="op">?</span> <span class="st">"&lt;br&gt;…"</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">`</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">&lt;/div&gt;&lt;/div&gt;`</span><span class="op">;</span></span>
+<span id="cb8-427"><a href="#cb8-427" aria-hidden="true" tabindex="-1"></a>      wrap<span class="op">.</span><span class="fu">querySelectorAll</span>(<span class="st">"button[data-so]"</span>)<span class="op">.</span><span class="fu">forEach</span>(b <span class="kw">=&gt;</span> b<span class="op">.</span><span class="at">onclick</span> <span class="op">=</span> () <span class="kw">=&gt;</span> { <span class="kw">const</span> s <span class="op">=</span> <span class="op">+</span>b<span class="op">.</span><span class="at">dataset</span><span class="op">.</span><span class="at">so</span><span class="op">;</span> <span class="cf">if</span> (occ<span class="op">.</span><span class="fu">has</span>(s)) occ<span class="op">.</span><span class="fu">delete</span>(s)<span class="op">;</span> <span class="cf">else</span> <span class="cf">if</span> (occ<span class="op">.</span><span class="at">size</span> <span class="op">&lt;</span> m<span class="op">.</span><span class="at">n</span>) occ<span class="op">.</span><span class="fu">add</span>(s)<span class="op">;</span> <span class="fu">draw</span>()<span class="op">;</span> })<span class="op">;</span></span>
+<span id="cb8-428"><a href="#cb8-428" aria-hidden="true" tabindex="-1"></a>      wrap<span class="op">.</span><span class="fu">querySelectorAll</span>(<span class="st">"td[data-k]"</span>)<span class="op">.</span><span class="fu">forEach</span>(td <span class="kw">=&gt;</span> td<span class="op">.</span><span class="at">onclick</span> <span class="op">=</span> () <span class="kw">=&gt;</span> { selCell <span class="op">=</span> td<span class="op">.</span><span class="at">dataset</span><span class="op">.</span><span class="at">k</span><span class="op">;</span> <span class="fu">draw</span>()<span class="op">;</span> })<span class="op">;</span></span>
+<span id="cb8-429"><a href="#cb8-429" aria-hidden="true" tabindex="-1"></a>    }<span class="op">;</span></span>
+<span id="cb8-430"><a href="#cb8-430" aria-hidden="true" tabindex="-1"></a>    <span class="fu">draw</span>()<span class="op">;</span></span>
+<span id="cb8-431"><a href="#cb8-431" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> wrap<span class="op">;</span></span>
+<span id="cb8-432"><a href="#cb8-432" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb8-433"><a href="#cb8-433" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-434"><a href="#cb8-434" aria-hidden="true" tabindex="-1"></a>  <span class="co">// ---------- Simulation 13.2: pull the terms out of the chart ----------</span></span>
+<span id="cb8-435"><a href="#cb8-435" aria-hidden="true" tabindex="-1"></a>  <span class="kw">function</span> <span class="fu">extractor</span>(cfg<span class="op">,</span> step) {</span>
+<span id="cb8-436"><a href="#cb8-436" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> m <span class="op">=</span> <span class="fu">micro</span>(cfg)<span class="op">;</span></span>
+<span id="cb8-437"><a href="#cb8-437" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> k <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">min</span>(step<span class="op">,</span> m<span class="op">.</span><span class="at">terms</span><span class="op">.</span><span class="at">length</span>)<span class="op">;</span></span>
+<span id="cb8-438"><a href="#cb8-438" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> counts <span class="op">=</span> {<span class="op">...</span>m<span class="op">.</span><span class="at">count</span>}<span class="op">;</span></span>
+<span id="cb8-439"><a href="#cb8-439" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> k<span class="op">;</span> i<span class="op">++</span>) <span class="cf">for</span> (<span class="kw">const</span> c <span class="kw">of</span> m<span class="op">.</span><span class="at">terms</span>[i]<span class="op">.</span><span class="at">cells</span>) counts[c]<span class="op">--;</span></span>
+<span id="cb8-440"><a href="#cb8-440" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> next <span class="op">=</span> k <span class="op">&lt;</span> m<span class="op">.</span><span class="at">terms</span><span class="op">.</span><span class="at">length</span> <span class="op">?</span> m<span class="op">.</span><span class="at">terms</span>[k] <span class="op">:</span> <span class="kw">null</span><span class="op">;</span></span>
+<span id="cb8-441"><a href="#cb8-441" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> shade <span class="op">=</span> next <span class="op">?</span> <span class="kw">new</span> <span class="bu">Set</span>(next<span class="op">.</span><span class="at">cells</span>) <span class="op">:</span> <span class="kw">new</span> <span class="bu">Set</span>()<span class="op">;</span></span>
+<span id="cb8-442"><a href="#cb8-442" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> done <span class="op">=</span> m<span class="op">.</span><span class="at">terms</span><span class="op">.</span><span class="fu">slice</span>(<span class="dv">0</span><span class="op">,</span> k)<span class="op">;</span></span>
+<span id="cb8-443"><a href="#cb8-443" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> rows <span class="op">=</span> done<span class="op">.</span><span class="fu">map</span>((t<span class="op">,</span> i) <span class="kw">=&gt;</span> <span class="vs">`&lt;tr&gt;&lt;td&gt;</span><span class="sc">${</span>i <span class="op">+</span> <span class="dv">1</span><span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;td&gt;</span><span class="sc">${</span><span class="fu">termHtml</span>(t<span class="op">.</span><span class="at">S</span><span class="op">,</span> t<span class="op">.</span><span class="at">L</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;td&gt;&lt;i&gt;L&lt;/i&gt; = </span><span class="sc">${</span>t<span class="op">.</span><span class="at">L</span><span class="sc">}</span><span class="vs">, &lt;i&gt;S&lt;/i&gt; = </span><span class="sc">${</span><span class="fu">frac</span>(t<span class="op">.</span><span class="at">S</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;td style="text-align:center"&gt;(</span><span class="sc">${</span><span class="dv">2</span> <span class="op">*</span> t<span class="op">.</span><span class="at">L</span> <span class="op">+</span> <span class="dv">1</span><span class="sc">}</span><span class="vs">)(</span><span class="sc">${</span><span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> t<span class="op">.</span><span class="at">S</span> <span class="op">+</span> <span class="dv">1</span>)<span class="sc">}</span><span class="vs">) = </span><span class="sc">${</span>(<span class="dv">2</span> <span class="op">*</span> t<span class="op">.</span><span class="at">L</span> <span class="op">+</span> <span class="dv">1</span>) <span class="op">*</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> t<span class="op">.</span><span class="at">S</span> <span class="op">+</span> <span class="dv">1</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;td&gt;</span><span class="sc">${</span><span class="fu">Js</span>(t<span class="op">.</span><span class="at">L</span><span class="op">,</span> t<span class="op">.</span><span class="at">S</span>)<span class="op">.</span><span class="fu">map</span>(J <span class="kw">=&gt;</span> <span class="fu">termHtml</span>(t<span class="op">.</span><span class="at">S</span><span class="op">,</span> t<span class="op">.</span><span class="at">L</span><span class="op">,</span> J))<span class="op">.</span><span class="fu">join</span>(<span class="st">", "</span>)<span class="sc">}</span><span class="vs">&lt;/td&gt;&lt;/tr&gt;`</span>)<span class="op">.</span><span class="fu">join</span>(<span class="st">""</span>)<span class="op">;</span></span>
+<span id="cb8-444"><a href="#cb8-444" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> used <span class="op">=</span> done<span class="op">.</span><span class="fu">reduce</span>((s<span class="op">,</span> t) <span class="kw">=&gt;</span> s <span class="op">+</span> (<span class="dv">2</span> <span class="op">*</span> t<span class="op">.</span><span class="at">L</span> <span class="op">+</span> <span class="dv">1</span>) <span class="op">*</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> t<span class="op">.</span><span class="at">S</span> <span class="op">+</span> <span class="dv">1</span>)<span class="op">,</span> <span class="dv">0</span>)<span class="op">;</span></span>
+<span id="cb8-445"><a href="#cb8-445" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> div <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">createElement</span>(<span class="st">"div"</span>)<span class="op">;</span></span>
+<span id="cb8-446"><a href="#cb8-446" aria-hidden="true" tabindex="-1"></a>    div<span class="op">.</span><span class="at">innerHTML</span> <span class="op">=</span> <span class="vs">`&lt;div style="display:flex;gap:1.5rem;flex-wrap:wrap;align-items:flex-start"&gt;</span></span>
+<span id="cb8-447"><a href="#cb8-447" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;div&gt;&lt;div style="font-weight:600;margin-bottom:0.2rem"&gt;Microstates left: </span><span class="sc">${</span>m<span class="op">.</span><span class="at">list</span><span class="op">.</span><span class="at">length</span> <span class="op">-</span> used<span class="sc">}</span><span class="vs"> of </span><span class="sc">${</span>m<span class="op">.</span><span class="at">list</span><span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs">&lt;/div&gt;</span><span class="sc">${</span><span class="fu">chart</span>(m<span class="op">,</span> {counts<span class="op">,</span> shade})<span class="sc">}</span></span>
+<span id="cb8-448"><a href="#cb8-448" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;div style="font-size:0.85rem;color:</span><span class="sc">${</span>DARK<span class="sc">}</span><span class="vs">;max-width:360px"&gt;</span><span class="sc">${</span>next <span class="op">?</span> <span class="vs">`Next: the largest &lt;i&gt;M&lt;/i&gt;&lt;sub&gt;L&lt;/sub&gt; left is </span><span class="sc">${</span>next<span class="op">.</span><span class="at">L</span><span class="sc">}</span><span class="vs">, and its largest &lt;i&gt;M&lt;/i&gt;&lt;sub&gt;S&lt;/sub&gt; is </span><span class="sc">${</span><span class="fu">frac</span>(next<span class="op">.</span><span class="at">S</span>)<span class="sc">}</span><span class="vs">. That is a </span><span class="sc">${</span><span class="fu">termHtml</span>(next<span class="op">.</span><span class="at">S</span><span class="op">,</span> next<span class="op">.</span><span class="at">L</span>)<span class="sc">}</span><span class="vs"> term; the shaded block of (2&lt;i&gt;L&lt;/i&gt; + 1)(2&lt;i&gt;S&lt;/i&gt; + 1) = </span><span class="sc">${</span>(<span class="dv">2</span> <span class="op">*</span> next<span class="op">.</span><span class="at">L</span> <span class="op">+</span> <span class="dv">1</span>) <span class="op">*</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> next<span class="op">.</span><span class="at">S</span> <span class="op">+</span> <span class="dv">1</span>)<span class="sc">}</span><span class="vs"> microstates belongs to it.`</span> <span class="op">:</span> <span class="st">"Every microstate has been assigned to a term."</span><span class="sc">}</span><span class="vs">&lt;/div&gt;&lt;/div&gt;</span></span>
+<span id="cb8-449"><a href="#cb8-449" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;div style="flex:1;min-width:300px"&gt;&lt;table class="table table-sm" style="font-size:0.9rem"&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;#&lt;/th&gt;&lt;th&gt;Term&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th style="text-align:center"&gt;Microstates&lt;/th&gt;&lt;th&gt;Levels (&lt;i&gt;J&lt;/i&gt;)&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;</span><span class="sc">${</span>rows <span class="op">||</span> <span class="vs">`&lt;tr&gt;&lt;td colspan="5" style="color:</span><span class="sc">${</span>GREY<span class="sc">}</span><span class="vs">"&gt;Move the slider to remove the first term.&lt;/td&gt;&lt;/tr&gt;`</span><span class="sc">}</span><span class="vs">&lt;/tbody&gt;&lt;/table&gt;</span></span>
+<span id="cb8-450"><a href="#cb8-450" aria-hidden="true" tabindex="-1"></a><span class="vs">      </span><span class="sc">${</span>k <span class="op">===</span> m<span class="op">.</span><span class="at">terms</span><span class="op">.</span><span class="at">length</span> <span class="op">?</span> <span class="vs">`&lt;p style="font-size:0.9rem"&gt;Check: </span><span class="sc">${</span>m<span class="op">.</span><span class="at">terms</span><span class="op">.</span><span class="fu">map</span>(t <span class="kw">=&gt;</span> (<span class="dv">2</span> <span class="op">*</span> t<span class="op">.</span><span class="at">L</span> <span class="op">+</span> <span class="dv">1</span>) <span class="op">*</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> t<span class="op">.</span><span class="at">S</span> <span class="op">+</span> <span class="dv">1</span>))<span class="op">.</span><span class="fu">join</span>(<span class="st">" + "</span>)<span class="sc">}</span><span class="vs"> = </span><span class="sc">${</span>m<span class="op">.</span><span class="at">list</span><span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs">.&lt;/p&gt;`</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">&lt;/div&gt;&lt;/div&gt;`</span><span class="op">;</span></span>
+<span id="cb8-451"><a href="#cb8-451" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> div<span class="op">;</span></span>
+<span id="cb8-452"><a href="#cb8-452" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb8-453"><a href="#cb8-453" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> nTerms <span class="op">=</span> cfg <span class="kw">=&gt;</span> <span class="fu">micro</span>(cfg)<span class="op">.</span><span class="at">terms</span><span class="op">.</span><span class="at">length</span><span class="op">;</span></span>
+<span id="cb8-454"><a href="#cb8-454" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-455"><a href="#cb8-455" aria-hidden="true" tabindex="-1"></a>  <span class="co">// ---------- Simulation 13.3: ground term by Hund's rules ----------</span></span>
+<span id="cb8-456"><a href="#cb8-456" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> ions <span class="op">=</span> [</span>
+<span id="cb8-457"><a href="#cb8-457" aria-hidden="true" tabindex="-1"></a>    {<span class="dt">name</span><span class="op">:</span> <span class="st">"C (2p²)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"p"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">2</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"N (2p³)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"p"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">3</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"O (2p⁴)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"p"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">4</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"F (2p⁵)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"p"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">5</span>}<span class="op">,</span></span>
+<span id="cb8-458"><a href="#cb8-458" aria-hidden="true" tabindex="-1"></a>    {<span class="dt">name</span><span class="op">:</span> <span class="st">"Ti³⁺ (3d¹)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">1</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"V³⁺ (3d²)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">2</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Cr³⁺ (3d³)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">3</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Mn³⁺ (3d⁴)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">4</span>}<span class="op">,</span></span>
+<span id="cb8-459"><a href="#cb8-459" aria-hidden="true" tabindex="-1"></a>    {<span class="dt">name</span><span class="op">:</span> <span class="st">"Fe³⁺ (3d⁵)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">5</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Fe²⁺ (3d⁶)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">6</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Co²⁺ (3d⁷)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">7</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Ni²⁺ (3d⁸)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">8</span>}<span class="op">,</span></span>
+<span id="cb8-460"><a href="#cb8-460" aria-hidden="true" tabindex="-1"></a>    {<span class="dt">name</span><span class="op">:</span> <span class="st">"Cu²⁺ (3d⁹)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">9</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Zn²⁺ (3d¹⁰)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"d"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">10</span>}<span class="op">,</span></span>
+<span id="cb8-461"><a href="#cb8-461" aria-hidden="true" tabindex="-1"></a>    {<span class="dt">name</span><span class="op">:</span> <span class="st">"Ce³⁺ (4f¹)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">1</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Pr³⁺ (4f²)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">2</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Nd³⁺ (4f³)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">3</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Sm³⁺ (4f⁵)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">5</span>}<span class="op">,</span></span>
+<span id="cb8-462"><a href="#cb8-462" aria-hidden="true" tabindex="-1"></a>    {<span class="dt">name</span><span class="op">:</span> <span class="st">"Eu³⁺ (4f⁶)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">6</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Gd³⁺ (4f⁷)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">7</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Tb³⁺ (4f⁸)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">8</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Dy³⁺ (4f⁹)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">9</span>}<span class="op">,</span></span>
+<span id="cb8-463"><a href="#cb8-463" aria-hidden="true" tabindex="-1"></a>    {<span class="dt">name</span><span class="op">:</span> <span class="st">"Ho³⁺ (4f¹⁰)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">10</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Er³⁺ (4f¹¹)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">11</span>}<span class="op">,</span> {<span class="dt">name</span><span class="op">:</span> <span class="st">"Yb³⁺ (4f¹³)"</span><span class="op">,</span> <span class="dt">b</span><span class="op">:</span> <span class="st">"f"</span><span class="op">,</span> <span class="dt">n</span><span class="op">:</span> <span class="dv">13</span>}</span>
+<span id="cb8-464"><a href="#cb8-464" aria-hidden="true" tabindex="-1"></a>  ]<span class="op">;</span></span>
+<span id="cb8-465"><a href="#cb8-465" aria-hidden="true" tabindex="-1"></a>  <span class="kw">function</span> <span class="fu">ground</span>(name) {</span>
+<span id="cb8-466"><a href="#cb8-466" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> ion <span class="op">=</span> ions<span class="op">.</span><span class="fu">find</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">name</span> <span class="op">===</span> name)<span class="op">,</span> l <span class="op">=</span> <span class="fu">lOf</span>(ion<span class="op">.</span><span class="at">b</span>)<span class="op">,</span> n <span class="op">=</span> ion<span class="op">.</span><span class="at">n</span><span class="op">,</span> nOrb <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> l <span class="op">+</span> <span class="dv">1</span><span class="op">;</span></span>
+<span id="cb8-467"><a href="#cb8-467" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> occ <span class="op">=</span> []<span class="op">;</span>   <span class="co">// per ml: [up, down]</span></span>
+<span id="cb8-468"><a href="#cb8-468" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">let</span> ml <span class="op">=</span> l<span class="op">;</span> ml <span class="op">&gt;=</span> <span class="op">-</span>l<span class="op">;</span> ml<span class="op">--</span>) occ<span class="op">.</span><span class="fu">push</span>([<span class="dv">0</span><span class="op">,</span> <span class="dv">0</span>])<span class="op">;</span></span>
+<span id="cb8-469"><a href="#cb8-469" aria-hidden="true" tabindex="-1"></a>    <span class="kw">let</span> left <span class="op">=</span> n<span class="op">;</span></span>
+<span id="cb8-470"><a href="#cb8-470" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> nOrb <span class="op">&amp;&amp;</span> left <span class="op">&gt;</span> <span class="dv">0</span><span class="op">;</span> i<span class="op">++</span>) { occ[i][<span class="dv">0</span>] <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> left<span class="op">--;</span> }</span>
+<span id="cb8-471"><a href="#cb8-471" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (<span class="kw">let</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> nOrb <span class="op">&amp;&amp;</span> left <span class="op">&gt;</span> <span class="dv">0</span><span class="op">;</span> i<span class="op">++</span>) { occ[i][<span class="dv">1</span>] <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> left<span class="op">--;</span> }</span>
+<span id="cb8-472"><a href="#cb8-472" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> L <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">abs</span>(occ<span class="op">.</span><span class="fu">reduce</span>((s<span class="op">,</span> o<span class="op">,</span> i) <span class="kw">=&gt;</span> s <span class="op">+</span> (l <span class="op">-</span> i) <span class="op">*</span> (o[<span class="dv">0</span>] <span class="op">+</span> o[<span class="dv">1</span>])<span class="op">,</span> <span class="dv">0</span>))<span class="op">;</span></span>
+<span id="cb8-473"><a href="#cb8-473" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> S <span class="op">=</span> occ<span class="op">.</span><span class="fu">reduce</span>((s<span class="op">,</span> o) <span class="kw">=&gt;</span> s <span class="op">+</span> <span class="fl">0.5</span> <span class="op">*</span> (o[<span class="dv">0</span>] <span class="op">-</span> o[<span class="dv">1</span>])<span class="op">,</span> <span class="dv">0</span>)<span class="op">;</span></span>
+<span id="cb8-474"><a href="#cb8-474" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> half <span class="op">=</span> n <span class="op">&lt;</span> nOrb <span class="op">?</span> <span class="st">"less"</span> <span class="op">:</span> n <span class="op">===</span> nOrb <span class="op">?</span> <span class="st">"exactly"</span> <span class="op">:</span> n <span class="op">===</span> <span class="dv">2</span> <span class="op">*</span> nOrb <span class="op">?</span> <span class="st">"full"</span> <span class="op">:</span> <span class="st">"more"</span><span class="op">;</span></span>
+<span id="cb8-475"><a href="#cb8-475" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> J <span class="op">=</span> half <span class="op">===</span> <span class="st">"less"</span> <span class="op">?</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">abs</span>(L <span class="op">-</span> S) <span class="op">:</span> L <span class="op">+</span> S<span class="op">;</span></span>
+<span id="cb8-476"><a href="#cb8-476" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> boxes <span class="op">=</span> occ<span class="op">.</span><span class="fu">map</span>((o<span class="op">,</span> i) <span class="kw">=&gt;</span> <span class="vs">`&lt;div style="text-align:center"&gt;&lt;div style="width:44px;height:38px;border:2px solid </span><span class="sc">${</span>INK<span class="sc">}</span><span class="vs">;border-radius:3px;font-size:20px;line-height:34px"&gt;</span><span class="sc">${</span>o[<span class="dv">0</span>] <span class="op">?</span> <span class="st">"↑"</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}${</span>o[<span class="dv">1</span>] <span class="op">?</span> <span class="st">"↓"</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">&lt;/div&gt;&lt;div style="font-size:0.8rem;color:</span><span class="sc">${</span>DARK<span class="sc">}</span><span class="vs">"&gt;</span><span class="sc">${</span><span class="fu">sgn</span>(l <span class="op">-</span> i)<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs">&lt;/div&gt;&lt;/div&gt;`</span>)<span class="op">.</span><span class="fu">join</span>(<span class="st">""</span>)<span class="op">;</span></span>
+<span id="cb8-477"><a href="#cb8-477" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> mlSum <span class="op">=</span> occ<span class="op">.</span><span class="fu">map</span>((o<span class="op">,</span> i) <span class="kw">=&gt;</span> (o[<span class="dv">0</span>] <span class="op">+</span> o[<span class="dv">1</span>]) <span class="op">?</span> <span class="vs">`</span><span class="sc">${</span>o[<span class="dv">0</span>] <span class="op">+</span> o[<span class="dv">1</span>] <span class="op">===</span> <span class="dv">2</span> <span class="op">?</span> <span class="st">"2"</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">(</span><span class="sc">${</span><span class="fu">sgn</span>(l <span class="op">-</span> i)<span class="op">.</span><span class="fu">replace</span>(<span class="ss">/</span><span class="sc">^$</span><span class="ss">/</span><span class="op">,</span> <span class="st">"0"</span>)<span class="sc">}</span><span class="vs">)`</span> <span class="op">:</span> <span class="st">""</span>)<span class="op">.</span><span class="fu">filter</span>(<span class="bu">Boolean</span>)<span class="op">.</span><span class="fu">join</span>(<span class="st">" + "</span>) <span class="op">||</span> <span class="st">"0"</span><span class="op">;</span></span>
+<span id="cb8-478"><a href="#cb8-478" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> levels <span class="op">=</span> <span class="fu">Js</span>(L<span class="op">,</span> S)<span class="op">;</span></span>
+<span id="cb8-479"><a href="#cb8-479" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> ordered <span class="op">=</span> half <span class="op">===</span> <span class="st">"less"</span> <span class="op">?</span> levels<span class="op">.</span><span class="fu">slice</span>()<span class="op">.</span><span class="fu">reverse</span>() <span class="op">:</span> levels<span class="op">;</span>   <span class="co">// lowest first</span></span>
+<span id="cb8-480"><a href="#cb8-480" aria-hidden="true" tabindex="-1"></a>    <span class="co">// schematic spin–orbit levels: E(J) ∝ ±J(J+1)</span></span>
+<span id="cb8-481"><a href="#cb8-481" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> sgnL <span class="op">=</span> half <span class="op">===</span> <span class="st">"less"</span> <span class="op">?</span> <span class="dv">1</span> <span class="op">:</span> <span class="op">-</span><span class="dv">1</span><span class="op">;</span></span>
+<span id="cb8-482"><a href="#cb8-482" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> <span class="cn">E</span> <span class="op">=</span> levels<span class="op">.</span><span class="fu">map</span>(j <span class="kw">=&gt;</span> sgnL <span class="op">*</span> j <span class="op">*</span> (j <span class="op">+</span> <span class="dv">1</span>))<span class="op">;</span></span>
+<span id="cb8-483"><a href="#cb8-483" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> Emin <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">min</span>(<span class="op">...</span><span class="cn">E</span>)<span class="op">,</span> Emax <span class="op">=</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">max</span>(<span class="op">...</span><span class="cn">E</span>)<span class="op">;</span></span>
+<span id="cb8-484"><a href="#cb8-484" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> W <span class="op">=</span> <span class="dv">300</span><span class="op">,</span> H <span class="op">=</span> <span class="dv">170</span><span class="op">;</span></span>
+<span id="cb8-485"><a href="#cb8-485" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> y <span class="op">=</span> e <span class="kw">=&gt;</span> Emax <span class="op">===</span> Emin <span class="op">?</span> H <span class="op">/</span> <span class="dv">2</span> <span class="op">:</span> <span class="dv">20</span> <span class="op">+</span> (Emax <span class="op">-</span> e) <span class="op">/</span> (Emax <span class="op">-</span> Emin) <span class="op">*</span> (H <span class="op">-</span> <span class="dv">40</span>)<span class="op">;</span></span>
+<span id="cb8-486"><a href="#cb8-486" aria-hidden="true" tabindex="-1"></a>    <span class="kw">let</span> svg <span class="op">=</span> <span class="vs">`&lt;svg viewBox="0 0 </span><span class="sc">${</span>W<span class="sc">}</span><span class="vs"> </span><span class="sc">${</span>H<span class="sc">}</span><span class="vs">" width="100%" style="max-width:</span><span class="sc">${</span>W<span class="sc">}</span><span class="vs">px;font-family:'Source Sans 3',system-ui,sans-serif"&gt;`</span><span class="op">;</span></span>
+<span id="cb8-487"><a href="#cb8-487" aria-hidden="true" tabindex="-1"></a>    levels<span class="op">.</span><span class="fu">forEach</span>((j<span class="op">,</span> i) <span class="kw">=&gt;</span> {</span>
+<span id="cb8-488"><a href="#cb8-488" aria-hidden="true" tabindex="-1"></a>      <span class="kw">const</span> yy <span class="op">=</span> <span class="fu">y</span>(<span class="cn">E</span>[i])<span class="op">,</span> g <span class="op">=</span> j <span class="op">===</span> J<span class="op">;</span></span>
+<span id="cb8-489"><a href="#cb8-489" aria-hidden="true" tabindex="-1"></a>      svg <span class="op">+=</span> <span class="vs">`&lt;line x1="90" y1="</span><span class="sc">${</span>yy<span class="sc">}</span><span class="vs">" x2="170" y2="</span><span class="sc">${</span>yy<span class="sc">}</span><span class="vs">" stroke="</span><span class="sc">${</span>g <span class="op">?</span> RED <span class="op">:</span> INK<span class="sc">}</span><span class="vs">" stroke-width="2.6"/&gt;&lt;text x="180" y="</span><span class="sc">${</span>yy <span class="op">+</span> <span class="dv">4</span><span class="sc">}</span><span class="vs">" font-size="13" fill="</span><span class="sc">${</span>g <span class="op">?</span> RED <span class="op">:</span> INK<span class="sc">}</span><span class="vs">"&gt;J = </span><span class="sc">${</span><span class="fu">frac</span>(j)<span class="sc">}${</span>g <span class="op">?</span> <span class="st">" (ground)"</span> <span class="op">:</span> <span class="st">""</span><span class="sc">}</span><span class="vs">&lt;/text&gt;`</span><span class="op">;</span></span>
+<span id="cb8-490"><a href="#cb8-490" aria-hidden="true" tabindex="-1"></a>    })<span class="op">;</span></span>
+<span id="cb8-491"><a href="#cb8-491" aria-hidden="true" tabindex="-1"></a>    svg <span class="op">+=</span> <span class="vs">`&lt;text x="10" y="</span><span class="sc">${</span>H <span class="op">/</span> <span class="dv">2</span><span class="sc">}</span><span class="vs">" font-size="13"&gt;</span><span class="sc">${</span><span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> S <span class="op">+</span> <span class="dv">1</span>)<span class="sc">}${</span>LET[L]<span class="sc">}</span><span class="vs">&lt;/text&gt;&lt;line x1="40" y1="</span><span class="sc">${</span>H <span class="op">/</span> <span class="dv">2</span><span class="sc">}</span><span class="vs">" x2="88" y2="</span><span class="sc">${</span>H <span class="op">/</span> <span class="dv">2</span><span class="sc">}</span><span class="vs">" stroke="</span><span class="sc">${</span>GREY<span class="sc">}</span><span class="vs">" stroke-dasharray="3 3"/&gt;&lt;/svg&gt;`</span><span class="op">;</span></span>
+<span id="cb8-492"><a href="#cb8-492" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> why <span class="op">=</span> half <span class="op">===</span> <span class="st">"full"</span> <span class="op">?</span> <span class="st">"The shell is full, so L = S = J = 0."</span> <span class="op">:</span></span>
+<span id="cb8-493"><a href="#cb8-493" aria-hidden="true" tabindex="-1"></a>      half <span class="op">===</span> <span class="st">"less"</span> <span class="op">?</span> <span class="vs">`The shell is less than half full, so the level with the lowest &lt;i&gt;J&lt;/i&gt; = |&lt;i&gt;L&lt;/i&gt; − &lt;i&gt;S&lt;/i&gt;| lies lowest.`</span> <span class="op">:</span></span>
+<span id="cb8-494"><a href="#cb8-494" aria-hidden="true" tabindex="-1"></a>      half <span class="op">===</span> <span class="st">"exactly"</span> <span class="op">?</span> <span class="vs">`The shell is exactly half full, so &lt;i&gt;L&lt;/i&gt; = 0 and there is only one level, &lt;i&gt;J&lt;/i&gt; = &lt;i&gt;S&lt;/i&gt;.`</span> <span class="op">:</span></span>
+<span id="cb8-495"><a href="#cb8-495" aria-hidden="true" tabindex="-1"></a>      <span class="vs">`The shell is more than half full, so the level with the highest &lt;i&gt;J&lt;/i&gt; = &lt;i&gt;L&lt;/i&gt; + &lt;i&gt;S&lt;/i&gt; lies lowest (the levels are inverted).`</span><span class="op">;</span></span>
+<span id="cb8-496"><a href="#cb8-496" aria-hidden="true" tabindex="-1"></a>    <span class="kw">const</span> div <span class="op">=</span> <span class="bu">document</span><span class="op">.</span><span class="fu">createElement</span>(<span class="st">"div"</span>)<span class="op">;</span></span>
+<span id="cb8-497"><a href="#cb8-497" aria-hidden="true" tabindex="-1"></a>    div<span class="op">.</span><span class="at">innerHTML</span> <span class="op">=</span> <span class="vs">`&lt;div style="display:flex;gap:1.5rem;flex-wrap:wrap;align-items:flex-start"&gt;&lt;div&gt;</span></span>
+<span id="cb8-498"><a href="#cb8-498" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;div style="display:flex;gap:6px;margin-bottom:0.5rem"&gt;</span><span class="sc">${</span>boxes<span class="sc">}</span><span class="vs">&lt;/div&gt;</span></span>
+<span id="cb8-499"><a href="#cb8-499" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;p style="margin:0.2rem 0"&gt;Rule 1: fill the boxes one electron at a time, from the left, all spins up first: &lt;i&gt;S&lt;/i&gt; = </span><span class="sc">${</span><span class="fu">frac</span>(S)<span class="sc">}</span><span class="vs">, so 2&lt;i&gt;S&lt;/i&gt; + 1 = </span><span class="sc">${</span><span class="bu">Math</span><span class="op">.</span><span class="fu">round</span>(<span class="dv">2</span> <span class="op">*</span> S <span class="op">+</span> <span class="dv">1</span>)<span class="sc">}</span><span class="vs">.&lt;/p&gt;</span></span>
+<span id="cb8-500"><a href="#cb8-500" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;p style="margin:0.2rem 0"&gt;Rule 2: starting from the left puts electrons in the largest &lt;i&gt;m&lt;/i&gt;&lt;sub&gt;&lt;i&gt;l&lt;/i&gt;&lt;/sub&gt; first: &lt;i&gt;L&lt;/i&gt; = |</span><span class="sc">${</span>mlSum<span class="sc">}</span><span class="vs">| = </span><span class="sc">${</span>L<span class="sc">}</span><span class="vs">, a </span><span class="sc">${</span>LET[L]<span class="sc">}</span><span class="vs"> term.&lt;/p&gt;</span></span>
+<span id="cb8-501"><a href="#cb8-501" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;p style="margin:0.2rem 0"&gt;Rule 3: </span><span class="sc">${</span>why<span class="sc">}</span><span class="vs"> &lt;i&gt;J&lt;/i&gt; = </span><span class="sc">${</span><span class="fu">frac</span>(J)<span class="sc">}</span><span class="vs">.&lt;/p&gt;</span></span>
+<span id="cb8-502"><a href="#cb8-502" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;p style="margin:0.4rem 0;font-size:1.25rem"&gt;Ground term: &lt;b&gt;</span><span class="sc">${</span><span class="fu">termHtml</span>(S<span class="op">,</span> L<span class="op">,</span> J)<span class="sc">}</span><span class="vs">&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;</span></span>
+<span id="cb8-503"><a href="#cb8-503" aria-hidden="true" tabindex="-1"></a><span class="vs">      &lt;div&gt;&lt;div style="font-weight:600;font-size:0.9rem"&gt;Levels of the </span><span class="sc">${</span><span class="fu">termHtml</span>(S<span class="op">,</span> L)<span class="sc">}</span><span class="vs"> term (schematic)&lt;/div&gt;</span><span class="sc">${</span>svg<span class="sc">}</span><span class="vs">&lt;div style="font-size:0.82rem;color:</span><span class="sc">${</span>DARK<span class="sc">}</span><span class="vs">;max-width:300px"&gt;Spacings follow the Landé interval rule, E(&lt;i&gt;J&lt;/i&gt;) − E(&lt;i&gt;J&lt;/i&gt; − 1) ∝ &lt;i&gt;J&lt;/i&gt;; real spacings are only roughly in this ratio.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;`</span><span class="op">;</span></span>
+<span id="cb8-504"><a href="#cb8-504" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> div<span class="op">;</span></span>
+<span id="cb8-505"><a href="#cb8-505" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb8-506"><a href="#cb8-506" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-507"><a href="#cb8-507" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> {configs<span class="op">,</span> cfgLabel<span class="op">,</span> builder<span class="op">,</span> extractor<span class="op">,</span> nTerms<span class="op">,</span> ions<span class="op">,</span> ground<span class="op">,</span> micro}<span class="op">;</span></span>
+<span id="cb8-508"><a href="#cb8-508" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-8" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Cotton1990" class="csl-entry" role="listitem">
+Cotton, F. Albert. 1990. <em>Chemical Applications of Group Theory</em>. 3rd ed. New York: Wiley.
+</div>
+<div id="ref-Hund1925" class="csl-entry" role="listitem">
+Hund, F. 1925. <span>“Zur Deutung Verwickelter Spektren, Insbesondere Der Elemente Scandium Bis Nickel.”</span> <em>Zeitschrift f<span>ü</span>r Physik</em> 33: 345–71. <a href="https://doi.org/10.1007/BF01328319">https://doi.org/10.1007/BF01328319</a>.
+</div>
+<div id="ref-Miessler2014" class="csl-entry" role="listitem">
+Miessler, Gary L., Paul J. Fischer, and Donald A. Tarr. 2014. <em>Inorganic Chemistry</em>. 5th ed. Boston: Pearson.
+</div>
+<div id="ref-RussellSaunders1925" class="csl-entry" role="listitem">
+Russell, H. N., and F. A. Saunders. 1925. <span>“New Regularities in the Spectra of the Alkaline Earths.”</span> <em>The Astrophysical Journal</em> 61: 38.
+</div>
+<div id="ref-NISTHandbook" class="csl-entry" role="listitem">
+Sansonetti, J. E., and W. C. Martin. 2005. <span>“Handbook of Basic Atomic Spectroscopic Data.”</span> National Institute of Standards and Technology, online database. <a href="https://physics.nist.gov/PhysRefData/Handbook/">https://physics.nist.gov/PhysRefData/Handbook/</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Self-check quizzes. Author them in markdown as:
+//
+// ::: {.quiz}
+// Question text
+//
+// - [ ] wrong option
+// - [x] right option
+//
+// ::: {.explanation}
+// Why.
+// :::
+// :::
+//
+// Ungraded and client-side only: the answer is visible in the page source.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".quiz").forEach((quiz) => {
+    const label = document.createElement("div");
+    label.className = "quiz-label";
+    label.textContent = "Check your understanding";
+    quiz.prepend(label);
+    const options = quiz.querySelectorAll("li");
+    options.forEach((li) => {
+      const box = li.querySelector('input[type="checkbox"]');
+      if (!box) return;
+      li.classList.add("quiz-option");
+      li.dataset.correct = box.checked ? "1" : "0";
+      box.checked = false;
+      li.addEventListener("click", () => {
+        if (quiz.classList.contains("answered")) return;
+        quiz.classList.add("answered");
+        li.classList.add(li.dataset.correct === "1" ? "correct" : "incorrect");
+        options.forEach((o) => { if (o.dataset.correct === "1") o.classList.add("correct"); });
+      });
+    });
+  });
+});
+</script>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBtc0NmZyA9IElucHV0cy5zZWxlY3QodHNMaWIuY29uZmlncywge3ZhbHVlOiBcInAyXCIsIGxhYmVsOiBcIkNvbmZpZ3VyYXRpb25cIiwgZm9ybWF0OiBkID0+IHRzTGliLmNmZ0xhYmVsKGQpfSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InRzTGliLmJ1aWxkZXIobXNDZmcpXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTMiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZXhDZmcgPSBJbnB1dHMuc2VsZWN0KHRzTGliLmNvbmZpZ3MsIHt2YWx1ZTogXCJkMlwiLCBsYWJlbDogXCJDb25maWd1cmF0aW9uXCIsIGZvcm1hdDogZCA9PiB0c0xpYi5jZmdMYWJlbChkKX0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTQiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZXhTdGVwID0gSW5wdXRzLnJhbmdlKFswLCB0c0xpYi5uVGVybXMoZXhDZmcpXSwge3N0ZXA6IDEsIHZhbHVlOiAwLCBsYWJlbDogXCJUZXJtcyByZW1vdmVkXCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC01IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidHNMaWIuZXh0cmFjdG9yKGV4Q2ZnLCBleFN0ZXApXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTYiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZ3NJb24gPSBJbnB1dHMuc2VsZWN0KHRzTGliLmlvbnMubWFwKGQgPT4gZC5uYW1lKSwge3ZhbHVlOiBcIkNywrPigbogKDNkwrMpXCIsIGxhYmVsOiBcIkF0b20gb3IgaW9uXCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC03IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidHNMaWIuZ3JvdW5kKGdzSW9uKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC04IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidHNMaWIgPSB7XG4gIGNvbnN0IFJFRCA9IFwiI0U5MUMyNFwiLCBHUkVZID0gXCIjOEM4QzhDXCIsIERBUksgPSBcIiM0RDRENERcIiwgSU5LID0gXCIjMUExQTFBXCIsIExJR0hUID0gXCIjRjRGNEY0XCIsIFBBTEUgPSBcIiNGREUzRTRcIjtcbiAgY29uc3QgTEVUID0gXCJTUERGR0hJS0xNTk9RUlRVXCI7XG4gIGNvbnN0IGZyYWMgPSB4ID0+IE51bWJlci5pc0ludGVnZXIoeCkgPyBgJHt4fWAgOiBgJHtNYXRoLnJvdW5kKDIgKiB4KX0vMmA7XG4gIGNvbnN0IGZyYWNIID0geCA9PiBOdW1iZXIuaXNJbnRlZ2VyKHgpID8gYCR7eH1gIDogYDxzdXA+JHtNYXRoLnJvdW5kKDIgKiB4KX08L3N1cD7igYQ8c3ViPjI8L3N1Yj5gO1xuICBjb25zdCBzZ24gPSB4ID0+ICh4ID4gMCA/IFwiK1wiIDogeCA8IDAgPyBcIuKIklwiIDogXCJcIikgKyBmcmFjKE1hdGguYWJzKHgpKTtcbiAgY29uc3QgbE9mID0gYiA9PiAoe3A6IDEsIGQ6IDIsIGY6IDN9W2JdKTtcbiAgY29uc3QgY29uZmlncyA9IFsuLi5bMSwgMiwgMywgNCwgNSwgNl0ubWFwKG4gPT4gYHAke259YCksIC4uLlsxLCAyLCAzLCA0LCA1LCA2LCA3LCA4LCA5LCAxMF0ubWFwKG4gPT4gYGQke259YCldO1xuICBjb25zdCBzdXBOID0gbiA9PiBTdHJpbmcobikuc3BsaXQoXCJcIikubWFwKGMgPT4gXCLigbDCucKywrPigbTigbXigbbigbfigbjigblcIlsrY10pLmpvaW4oXCJcIik7XG4gIGNvbnN0IGNmZ0xhYmVsID0gYyA9PiBgJHtjWzBdfSR7c3VwTigrYy5zbGljZSgxKSl9YDtcbiAgY29uc3QgYmlub20gPSAoYSwgYikgPT4geyBsZXQgciA9IDE7IGZvciAobGV0IGkgPSAxOyBpIDw9IGI7IGkrKykgciA9IHIgKiAoYSAtIGIgKyBpKSAvIGk7IHJldHVybiBNYXRoLnJvdW5kKHIpOyB9O1xuICAvLyBzcGluLW9yYml0YWxzOiBpbmRleCBrIC0+IChtbCwgbXMpXG4gIGNvbnN0IHNwaW5PcmJpdGFscyA9IGwgPT4geyBjb25zdCBzID0gW107IGZvciAobGV0IG1sID0gbDsgbWwgPj0gLWw7IG1sLS0pIHsgcy5wdXNoKFttbCwgMC41XSk7IHMucHVzaChbbWwsIC0wLjVdKTsgfSByZXR1cm4gczsgfTtcbiAgZnVuY3Rpb24gY29tYm9zKE4sIG4pIHtcbiAgICBjb25zdCBvdXQgPSBbXSwgYyA9IFtdO1xuICAgIGNvbnN0IHJlYyA9IHN0YXJ0ID0+IHsgaWYgKGMubGVuZ3RoID09PSBuKSB7IG91dC5wdXNoKGMuc2xpY2UoKSk7IHJldHVybjsgfSBmb3IgKGxldCBpID0gc3RhcnQ7IGkgPCBOOyBpKyspIHsgYy5wdXNoKGkpOyByZWMoaSArIDEpOyBjLnBvcCgpOyB9IH07XG4gICAgcmVjKDApOyByZXR1cm4gb3V0O1xuICB9XG4gIGNvbnN0IGNhY2hlID0ge307XG4gIGZ1bmN0aW9uIG1pY3JvKGNmZykge1xuICAgIGlmIChjYWNoZVtjZmddKSByZXR1cm4gY2FjaGVbY2ZnXTtcbiAgICBjb25zdCBsID0gbE9mKGNmZ1swXSksIG4gPSArY2ZnLnNsaWNlKDEpLCBzbyA9IHNwaW5PcmJpdGFscyhsKTtcbiAgICBjb25zdCBsaXN0ID0gY29tYm9zKHNvLmxlbmd0aCwgbikubWFwKGMgPT4gKHtjLCBNTDogYy5yZWR1Y2UoKHMsIGspID0+IHMgKyBzb1trXVswXSwgMCksIE1TOiBjLnJlZHVjZSgocywgaykgPT4gcyArIHNvW2tdWzFdLCAwKX0pKTtcbiAgICBjb25zdCBMbWF4ID0gTWF0aC5tYXgoLi4ubGlzdC5tYXAoZCA9PiBkLk1MKSksIFNtYXggPSBNYXRoLm1heCguLi5saXN0Lm1hcChkID0+IGQuTVMpKTtcbiAgICBjb25zdCBNTHMgPSBbXTsgZm9yIChsZXQgeCA9IExtYXg7IHggPj0gLUxtYXg7IHgtLSkgTUxzLnB1c2goeCk7XG4gICAgY29uc3QgTVNzID0gW107IGZvciAobGV0IHggPSBTbWF4OyB4ID49IC1TbWF4IC0gMWUtOTsgeCAtPSAxKSBNU3MucHVzaChNYXRoLnJvdW5kKHggKiAyKSAvIDIpO1xuICAgIGNvbnN0IGtleSA9IChhLCBiKSA9PiBgJHthfXwke2J9YDtcbiAgICBjb25zdCBjb3VudCA9IHt9O1xuICAgIGZvciAoY29uc3QgZCBvZiBsaXN0KSBjb3VudFtrZXkoZC5NTCwgZC5NUyldID0gKGNvdW50W2tleShkLk1MLCBkLk1TKV0gfHwgMCkgKyAxO1xuICAgIC8vIGV4dHJhY3QgdGVybXNcbiAgICBjb25zdCByZW0gPSB7Li4uY291bnR9LCB0ZXJtcyA9IFtdO1xuICAgIGZvciAoOzspIHtcbiAgICAgIGNvbnN0IGxpdmUgPSBPYmplY3QuZW50cmllcyhyZW0pLmZpbHRlcigoWywgdl0pID0+IHYgPiAwKS5tYXAoKFtrXSkgPT4gay5zcGxpdChcInxcIikubWFwKE51bWJlcikpO1xuICAgICAgaWYgKCFsaXZlLmxlbmd0aCkgYnJlYWs7XG4gICAgICBjb25zdCBMID0gTWF0aC5tYXgoLi4ubGl2ZS5tYXAoZCA9PiBkWzBdKSksIFMgPSBNYXRoLm1heCguLi5saXZlLmZpbHRlcihkID0+IGRbMF0gPT09IEwpLm1hcChkID0+IGRbMV0pKTtcbiAgICAgIGNvbnN0IGNlbGxzID0gW107XG4gICAgICBmb3IgKGxldCBhID0gLUw7IGEgPD0gTDsgYSsrKSBmb3IgKGxldCBiID0gLVM7IGIgPD0gUyArIDFlLTk7IGIgKz0gMSkgeyBjb25zdCBrID0ga2V5KGEsIE1hdGgucm91bmQoYiAqIDIpIC8gMik7IHJlbVtrXS0tOyBjZWxscy5wdXNoKGspOyB9XG4gICAgICB0ZXJtcy5wdXNoKHtMLCBTLCBjZWxsc30pO1xuICAgIH1cbiAgICByZXR1cm4gKGNhY2hlW2NmZ10gPSB7bCwgbiwgc28sIGxpc3QsIE1McywgTVNzLCBjb3VudCwgdGVybXMsIGtleX0pO1xuICB9XG4gIGNvbnN0IHRlcm1IdG1sID0gKFMsIEwsIEopID0+IGA8c3VwPiR7TWF0aC5yb3VuZCgyICogUyArIDEpfTwvc3VwPiR7TEVUW0xdfSR7SiA9PT0gdW5kZWZpbmVkID8gXCJcIiA6IGA8c3ViPiR7ZnJhYyhKKX08L3N1Yj5gfWA7XG4gIGNvbnN0IEpzID0gKEwsIFMpID0+IHsgY29uc3Qgb3V0ID0gW107IGZvciAobGV0IEogPSBMICsgUzsgSiA+PSBNYXRoLmFicyhMIC0gUykgLSAxZS05OyBKIC09IDEpIG91dC5wdXNoKE1hdGgucm91bmQoSiAqIDIpIC8gMik7IHJldHVybiBvdXQ7IH07XG4gIGNvbnN0IG1zTGFiZWwgPSAoc28sIGMpID0+IFwiKFwiICsgYy5tYXAoayA9PiBgJHtzZ24oc29ba11bMF0pLnJlcGxhY2UoL14kLywgXCIwXCIpfSR7c29ba11bMV0gPiAwID8gXCLigbpcIiA6IFwi4oG7XCJ9YCkuam9pbihcIiwgXCIpICsgXCIpXCI7XG5cbiAgZnVuY3Rpb24gY2hhcnQobSwgb3B0ID0ge30pIHtcbiAgICAvLyBvcHQ6IGhpIChjZWxsIGtleSkgLCByZW1vdmVkIChTZXQgb2Yga2V5cyAtPiBjb3VudHMgcmVtb3ZlZCksIHNoYWRlIChTZXQgb2Yga2V5cyksIGNsaWNrYWJsZSBjYWxsYmFja1xuICAgIGNvbnN0IHJvd3MgPSBtLk1Mcy5tYXAoYSA9PiBgPHRyPjx0aCBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+JHtzZ24oYSkucmVwbGFjZSgvXiQvLCBcIjBcIil9PC90aD4ke20uTVNzLm1hcChiID0+IHtcbiAgICAgIGNvbnN0IGsgPSBtLmtleShhLCBiKSwgdiA9IChvcHQuY291bnRzIHx8IG0uY291bnQpW2tdIHx8IDA7XG4gICAgICBjb25zdCBiZyA9IG9wdC5oaSA9PT0gayA/IFBBTEUgOiAob3B0LnNoYWRlICYmIG9wdC5zaGFkZS5oYXMoaykgPyBcIiNGQkQyRDRcIiA6IFwiXCIpO1xuICAgICAgcmV0dXJuIGA8dGQgZGF0YS1rPVwiJHtrfVwiIHN0eWxlPVwidGV4dC1hbGlnbjpjZW50ZXI7Y3Vyc29yOiR7b3B0LmNsaWNrID8gXCJwb2ludGVyXCIgOiBcImRlZmF1bHRcIn07JHtiZyA/IGBiYWNrZ3JvdW5kOiR7Ymd9O2AgOiBcIlwifSR7diA9PT0gMCA/IGBjb2xvcjoke0dSRVl9YCA6IFwiXCJ9XCI+JHt2fTwvdGQ+YDtcbiAgICB9KS5qb2luKFwiXCIpfTwvdHI+YCkuam9pbihcIlwiKTtcbiAgICBjb25zdCBoZWFkID0gYDx0cj48dGggc3R5bGU9XCJ0ZXh0LWFsaWduOmNlbnRlclwiPjxpPk08L2k+PHN1Yj5MPC9zdWI+IFxcXFwgPGk+TTwvaT48c3ViPlM8L3N1Yj48L3RoPiR7bS5NU3MubWFwKGIgPT4gYDx0aCBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+JHtzZ24oYikucmVwbGFjZSgvXiQvLCBcIjBcIil9PC90aD5gKS5qb2luKFwiXCIpfTwvdHI+YDtcbiAgICByZXR1cm4gYDx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtIHRzLWNoYXJ0XCIgc3R5bGU9XCJ3aWR0aDphdXRvO2ZvbnQtc2l6ZTowLjlyZW07bWFyZ2luLWJvdHRvbTowLjRyZW1cIj48dGhlYWQ+JHtoZWFkfTwvdGhlYWQ+PHRib2R5PiR7cm93c308L3Rib2R5PjwvdGFibGU+YDtcbiAgfVxuXG4gIC8vIC0tLS0tLS0tLS0gU2ltdWxhdGlvbiAxMy4xOiBidWlsZCBhIG1pY3Jvc3RhdGUsIGFuZCB0aGUgY2hhcnQgLS0tLS0tLS0tLVxuICBmdW5jdGlvbiBidWlsZGVyKGNmZykge1xuICAgIGNvbnN0IG0gPSBtaWNybyhjZmcpO1xuICAgIGNvbnN0IE4gPSBtLnNvLmxlbmd0aDtcbiAgICAvLyBzdGFydCB3aXRoIGEgdmFsaWQgbWljcm9zdGF0ZTogdGhlIGZpcnN0IGNvbWJpbmF0aW9uIChIdW5kLWxpa2UpXG4gICAgbGV0IG9jYyA9IG5ldyBTZXQobS5saXN0WzBdLmMpO1xuICAgIGxldCBzZWxDZWxsID0gbnVsbDtcbiAgICBjb25zdCB3cmFwID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgICBjb25zdCBkcmF3ID0gKCkgPT4ge1xuICAgICAgY29uc3QgTUwgPSBbLi4ub2NjXS5yZWR1Y2UoKHMsIGspID0+IHMgKyBtLnNvW2tdWzBdLCAwKSwgTVMgPSBbLi4ub2NjXS5yZWR1Y2UoKHMsIGspID0+IHMgKyBtLnNvW2tdWzFdLCAwKTtcbiAgICAgIGNvbnN0IG9rID0gb2NjLnNpemUgPT09IG0ubjtcbiAgICAgIGNvbnN0IGsgPSBtLmtleShNTCwgTVMpO1xuICAgICAgY29uc3QgYm94ZXMgPSBbXTtcbiAgICAgIGZvciAobGV0IG1sID0gbS5sOyBtbCA+PSAtbS5sOyBtbC0tKSB7XG4gICAgICAgIGNvbnN0IHVwID0gbS5zby5maW5kSW5kZXgocyA9PiBzWzBdID09PSBtbCAmJiBzWzFdID4gMCksIGRuID0gdXAgKyAxO1xuICAgICAgICBib3hlcy5wdXNoKGA8ZGl2IHN0eWxlPVwidGV4dC1hbGlnbjpjZW50ZXJcIj48ZGl2IHN0eWxlPVwiZGlzcGxheTpmbGV4O2JvcmRlcjoycHggc29saWQgJHtJTkt9O2JvcmRlci1yYWRpdXM6M3B4O292ZXJmbG93OmhpZGRlblwiPlxuICAgICAgICAgIDxidXR0b24gZGF0YS1zbz1cIiR7dXB9XCIgdGl0bGU9XCJzcGluIHVwXCIgc3R5bGU9XCJ3aWR0aDozMHB4O2hlaWdodDozOHB4O2JvcmRlcjpub25lO2JvcmRlci1yaWdodDoxcHggc29saWQgJHtHUkVZfTtiYWNrZ3JvdW5kOiR7b2NjLmhhcyh1cCkgPyBQQUxFIDogXCJ3aGl0ZVwifTtmb250LXNpemU6MjBweDtjdXJzb3I6cG9pbnRlclwiPiR7b2NjLmhhcyh1cCkgPyBcIuKGkVwiIDogXCJcIn08L2J1dHRvbj5cbiAgICAgICAgICA8YnV0dG9uIGRhdGEtc289XCIke2RufVwiIHRpdGxlPVwic3BpbiBkb3duXCIgc3R5bGU9XCJ3aWR0aDozMHB4O2hlaWdodDozOHB4O2JvcmRlcjpub25lO2JhY2tncm91bmQ6JHtvY2MuaGFzKGRuKSA/IFBBTEUgOiBcIndoaXRlXCJ9O2ZvbnQtc2l6ZToyMHB4O2N1cnNvcjpwb2ludGVyXCI+JHtvY2MuaGFzKGRuKSA/IFwi4oaTXCIgOiBcIlwifTwvYnV0dG9uPjwvZGl2PlxuICAgICAgICAgIDxkaXYgc3R5bGU9XCJmb250LXNpemU6MC44NXJlbTtjb2xvcjoke0RBUkt9XCI+PGk+bTwvaT48c3ViPmw8L3N1Yj4gPSAke3NnbihtbCkucmVwbGFjZSgvXiQvLCBcIjBcIil9PC9kaXY+PC9kaXY+YCk7XG4gICAgICB9XG4gICAgICBjb25zdCB0b3RhbCA9IGJpbm9tKE4sIG0ubik7XG4gICAgICBjb25zdCBjZWxsTGlzdCA9IHNlbENlbGwgPyBtLmxpc3QuZmlsdGVyKGQgPT4gbS5rZXkoZC5NTCwgZC5NUykgPT09IHNlbENlbGwpIDogbnVsbDtcbiAgICAgIHdyYXAuaW5uZXJIVE1MID0gYDxkaXYgc3R5bGU9XCJkaXNwbGF5OmZsZXg7Z2FwOjZweDtmbGV4LXdyYXA6d3JhcDttYXJnaW4tYm90dG9tOjAuNHJlbVwiPiR7Ym94ZXMuam9pbihcIlwiKX08L2Rpdj5cbiAgICAgICAgPHAgc3R5bGU9XCJtYXJnaW46MC4ycmVtIDAgMC42cmVtXCI+JHtvayA/IGBUaGlzIG1pY3Jvc3RhdGU6ICR7bXNMYWJlbChtLnNvLCBbLi4ub2NjXS5zb3J0KChhLCBiKSA9PiBhIC0gYikpfSwgd2l0aCA8aT5NPC9pPjxzdWI+TDwvc3ViPiA9ICR7c2duKE1MKS5yZXBsYWNlKC9eJC8sIFwiMFwiKX0gYW5kIDxpPk08L2k+PHN1Yj5TPC9zdWI+ID0gJHtzZ24oTVMpLnJlcGxhY2UoL14kLywgXCIwXCIpfS5gIDogYDxzcGFuIHN0eWxlPVwiY29sb3I6JHtSRUR9XCI+UGxhY2UgZXhhY3RseSAke20ubn0gZWxlY3Ryb24ke20ubiA9PT0gMSA/IFwiXCIgOiBcInNcIn0gKG5vdyAke29jYy5zaXplfSkuPC9zcGFuPmB9IENsaWNrIGEgaGFsZi1ib3ggdG8gYWRkIG9yIHJlbW92ZSBhbiBlbGVjdHJvbjsgZWFjaCBoYWxmLWJveCBob2xkcyBvbmUsIHNvIHRoZSBQYXVsaSBwcmluY2lwbGUgaXMgYnVpbHQgaW4uPC9wPlxuICAgICAgICA8ZGl2IHN0eWxlPVwiZGlzcGxheTpmbGV4O2dhcDoxLjVyZW07ZmxleC13cmFwOndyYXA7YWxpZ24taXRlbXM6ZmxleC1zdGFydFwiPjxkaXY+PGRpdiBzdHlsZT1cImZvbnQtd2VpZ2h0OjYwMDttYXJnaW4tYm90dG9tOjAuMnJlbVwiPkFsbCAke3RvdGFsfSBtaWNyb3N0YXRlcyBvZiAke2NmZ0xhYmVsKGNmZyl9LCBjb3VudGVkIGJ5IDxpPk08L2k+PHN1Yj5MPC9zdWI+IGFuZCA8aT5NPC9pPjxzdWI+Uzwvc3ViPjwvZGl2PiR7Y2hhcnQobSwge2hpOiBvayA/IGsgOiBudWxsLCBjbGljazogdHJ1ZX0pfVxuICAgICAgICA8ZGl2IHN0eWxlPVwiZm9udC1zaXplOjAuODVyZW07Y29sb3I6JHtEQVJLfVwiPiR7Tn0hLygke20ubn0hICR7TiAtIG0ubn0hKSA9ICR7dG90YWx9LiBDbGljayBhIG51bWJlciB0byBsaXN0IGl0cyBtaWNyb3N0YXRlcy48L2Rpdj48L2Rpdj5cbiAgICAgICAgPGRpdiBzdHlsZT1cIm1heC13aWR0aDozNDBweDtmb250LXNpemU6MC44OHJlbVwiPiR7Y2VsbExpc3QgPyBgPGI+PGk+TTwvaT48c3ViPkw8L3N1Yj4gPSAke3Nnbigrc2VsQ2VsbC5zcGxpdChcInxcIilbMF0pLnJlcGxhY2UoL14kLywgXCIwXCIpfSwgPGk+TTwvaT48c3ViPlM8L3N1Yj4gPSAke3Nnbigrc2VsQ2VsbC5zcGxpdChcInxcIilbMV0pLnJlcGxhY2UoL14kLywgXCIwXCIpfTo8L2I+ICR7Y2VsbExpc3QubGVuZ3RofSBtaWNyb3N0YXRlJHtjZWxsTGlzdC5sZW5ndGggPT09IDEgPyBcIlwiIDogXCJzXCJ9PGJyPiR7Y2VsbExpc3Quc2xpY2UoMCwgNjApLm1hcChkID0+IG1zTGFiZWwobS5zbywgZC5jKSkuam9pbihcIjxicj5cIil9JHtjZWxsTGlzdC5sZW5ndGggPiA2MCA/IFwiPGJyPuKAplwiIDogXCJcIn1gIDogXCJcIn08L2Rpdj48L2Rpdj5gO1xuICAgICAgd3JhcC5xdWVyeVNlbGVjdG9yQWxsKFwiYnV0dG9uW2RhdGEtc29dXCIpLmZvckVhY2goYiA9PiBiLm9uY2xpY2sgPSAoKSA9PiB7IGNvbnN0IHMgPSArYi5kYXRhc2V0LnNvOyBpZiAob2NjLmhhcyhzKSkgb2NjLmRlbGV0ZShzKTsgZWxzZSBpZiAob2NjLnNpemUgPCBtLm4pIG9jYy5hZGQocyk7IGRyYXcoKTsgfSk7XG4gICAgICB3cmFwLnF1ZXJ5U2VsZWN0b3JBbGwoXCJ0ZFtkYXRhLWtdXCIpLmZvckVhY2godGQgPT4gdGQub25jbGljayA9ICgpID0+IHsgc2VsQ2VsbCA9IHRkLmRhdGFzZXQuazsgZHJhdygpOyB9KTtcbiAgICB9O1xuICAgIGRyYXcoKTtcbiAgICByZXR1cm4gd3JhcDtcbiAgfVxuXG4gIC8vIC0tLS0tLS0tLS0gU2ltdWxhdGlvbiAxMy4yOiBwdWxsIHRoZSB0ZXJtcyBvdXQgb2YgdGhlIGNoYXJ0IC0tLS0tLS0tLS1cbiAgZnVuY3Rpb24gZXh0cmFjdG9yKGNmZywgc3RlcCkge1xuICAgIGNvbnN0IG0gPSBtaWNybyhjZmcpO1xuICAgIGNvbnN0IGsgPSBNYXRoLm1pbihzdGVwLCBtLnRlcm1zLmxlbmd0aCk7XG4gICAgY29uc3QgY291bnRzID0gey4uLm0uY291bnR9O1xuICAgIGZvciAobGV0IGkgPSAwOyBpIDwgazsgaSsrKSBmb3IgKGNvbnN0IGMgb2YgbS50ZXJtc1tpXS5jZWxscykgY291bnRzW2NdLS07XG4gICAgY29uc3QgbmV4dCA9IGsgPCBtLnRlcm1zLmxlbmd0aCA/IG0udGVybXNba10gOiBudWxsO1xuICAgIGNvbnN0IHNoYWRlID0gbmV4dCA/IG5ldyBTZXQobmV4dC5jZWxscykgOiBuZXcgU2V0KCk7XG4gICAgY29uc3QgZG9uZSA9IG0udGVybXMuc2xpY2UoMCwgayk7XG4gICAgY29uc3Qgcm93cyA9IGRvbmUubWFwKCh0LCBpKSA9PiBgPHRyPjx0ZD4ke2kgKyAxfTwvdGQ+PHRkPiR7dGVybUh0bWwodC5TLCB0LkwpfTwvdGQ+PHRkPjxpPkw8L2k+ID0gJHt0Lkx9LCA8aT5TPC9pPiA9ICR7ZnJhYyh0LlMpfTwvdGQ+PHRkIHN0eWxlPVwidGV4dC1hbGlnbjpjZW50ZXJcIj4oJHsyICogdC5MICsgMX0pKCR7TWF0aC5yb3VuZCgyICogdC5TICsgMSl9KSA9ICR7KDIgKiB0LkwgKyAxKSAqIE1hdGgucm91bmQoMiAqIHQuUyArIDEpfTwvdGQ+PHRkPiR7SnModC5MLCB0LlMpLm1hcChKID0+IHRlcm1IdG1sKHQuUywgdC5MLCBKKSkuam9pbihcIiwgXCIpfTwvdGQ+PC90cj5gKS5qb2luKFwiXCIpO1xuICAgIGNvbnN0IHVzZWQgPSBkb25lLnJlZHVjZSgocywgdCkgPT4gcyArICgyICogdC5MICsgMSkgKiBNYXRoLnJvdW5kKDIgKiB0LlMgKyAxKSwgMCk7XG4gICAgY29uc3QgZGl2ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgICBkaXYuaW5uZXJIVE1MID0gYDxkaXYgc3R5bGU9XCJkaXNwbGF5OmZsZXg7Z2FwOjEuNXJlbTtmbGV4LXdyYXA6d3JhcDthbGlnbi1pdGVtczpmbGV4LXN0YXJ0XCI+XG4gICAgICA8ZGl2PjxkaXYgc3R5bGU9XCJmb250LXdlaWdodDo2MDA7bWFyZ2luLWJvdHRvbTowLjJyZW1cIj5NaWNyb3N0YXRlcyBsZWZ0OiAke20ubGlzdC5sZW5ndGggLSB1c2VkfSBvZiAke20ubGlzdC5sZW5ndGh9PC9kaXY+JHtjaGFydChtLCB7Y291bnRzLCBzaGFkZX0pfVxuICAgICAgPGRpdiBzdHlsZT1cImZvbnQtc2l6ZTowLjg1cmVtO2NvbG9yOiR7REFSS307bWF4LXdpZHRoOjM2MHB4XCI+JHtuZXh0ID8gYE5leHQ6IHRoZSBsYXJnZXN0IDxpPk08L2k+PHN1Yj5MPC9zdWI+IGxlZnQgaXMgJHtuZXh0Lkx9LCBhbmQgaXRzIGxhcmdlc3QgPGk+TTwvaT48c3ViPlM8L3N1Yj4gaXMgJHtmcmFjKG5leHQuUyl9LiBUaGF0IGlzIGEgJHt0ZXJtSHRtbChuZXh0LlMsIG5leHQuTCl9IHRlcm07IHRoZSBzaGFkZWQgYmxvY2sgb2YgKDI8aT5MPC9pPiArIDEpKDI8aT5TPC9pPiArIDEpID0gJHsoMiAqIG5leHQuTCArIDEpICogTWF0aC5yb3VuZCgyICogbmV4dC5TICsgMSl9IG1pY3Jvc3RhdGVzIGJlbG9uZ3MgdG8gaXQuYCA6IFwiRXZlcnkgbWljcm9zdGF0ZSBoYXMgYmVlbiBhc3NpZ25lZCB0byBhIHRlcm0uXCJ9PC9kaXY+PC9kaXY+XG4gICAgICA8ZGl2IHN0eWxlPVwiZmxleDoxO21pbi13aWR0aDozMDBweFwiPjx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtXCIgc3R5bGU9XCJmb250LXNpemU6MC45cmVtXCI+PHRoZWFkPjx0cj48dGg+IzwvdGg+PHRoPlRlcm08L3RoPjx0aD48L3RoPjx0aCBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+TWljcm9zdGF0ZXM8L3RoPjx0aD5MZXZlbHMgKDxpPko8L2k+KTwvdGg+PC90cj48L3RoZWFkPjx0Ym9keT4ke3Jvd3MgfHwgYDx0cj48dGQgY29sc3Bhbj1cIjVcIiBzdHlsZT1cImNvbG9yOiR7R1JFWX1cIj5Nb3ZlIHRoZSBzbGlkZXIgdG8gcmVtb3ZlIHRoZSBmaXJzdCB0ZXJtLjwvdGQ+PC90cj5gfTwvdGJvZHk+PC90YWJsZT5cbiAgICAgICR7ayA9PT0gbS50ZXJtcy5sZW5ndGggPyBgPHAgc3R5bGU9XCJmb250LXNpemU6MC45cmVtXCI+Q2hlY2s6ICR7bS50ZXJtcy5tYXAodCA9PiAoMiAqIHQuTCArIDEpICogTWF0aC5yb3VuZCgyICogdC5TICsgMSkpLmpvaW4oXCIgKyBcIil9ID0gJHttLmxpc3QubGVuZ3RofS48L3A+YCA6IFwiXCJ9PC9kaXY+PC9kaXY+YDtcbiAgICByZXR1cm4gZGl2O1xuICB9XG4gIGNvbnN0IG5UZXJtcyA9IGNmZyA9PiBtaWNybyhjZmcpLnRlcm1zLmxlbmd0aDtcblxuICAvLyAtLS0tLS0tLS0tIFNpbXVsYXRpb24gMTMuMzogZ3JvdW5kIHRlcm0gYnkgSHVuZCdzIHJ1bGVzIC0tLS0tLS0tLS1cbiAgY29uc3QgaW9ucyA9IFtcbiAgICB7bmFtZTogXCJDICgycMKyKVwiLCBiOiBcInBcIiwgbjogMn0sIHtuYW1lOiBcIk4gKDJwwrMpXCIsIGI6IFwicFwiLCBuOiAzfSwge25hbWU6IFwiTyAoMnDigbQpXCIsIGI6IFwicFwiLCBuOiA0fSwge25hbWU6IFwiRiAoMnDigbUpXCIsIGI6IFwicFwiLCBuOiA1fSxcbiAgICB7bmFtZTogXCJUacKz4oG6ICgzZMK5KVwiLCBiOiBcImRcIiwgbjogMX0sIHtuYW1lOiBcIlbCs+KBuiAoM2TCsilcIiwgYjogXCJkXCIsIG46IDJ9LCB7bmFtZTogXCJDcsKz4oG6ICgzZMKzKVwiLCBiOiBcImRcIiwgbjogM30sIHtuYW1lOiBcIk1uwrPigbogKDNk4oG0KVwiLCBiOiBcImRcIiwgbjogNH0sXG4gICAge25hbWU6IFwiRmXCs+KBuiAoM2TigbUpXCIsIGI6IFwiZFwiLCBuOiA1fSwge25hbWU6IFwiRmXCsuKBuiAoM2TigbYpXCIsIGI6IFwiZFwiLCBuOiA2fSwge25hbWU6IFwiQ2/CsuKBuiAoM2TigbcpXCIsIGI6IFwiZFwiLCBuOiA3fSwge25hbWU6IFwiTmnCsuKBuiAoM2TigbgpXCIsIGI6IFwiZFwiLCBuOiA4fSxcbiAgICB7bmFtZTogXCJDdcKy4oG6ICgzZOKBuSlcIiwgYjogXCJkXCIsIG46IDl9LCB7bmFtZTogXCJabsKy4oG6ICgzZMK54oGwKVwiLCBiOiBcImRcIiwgbjogMTB9LFxuICAgIHtuYW1lOiBcIkNlwrPigbogKDRmwrkpXCIsIGI6IFwiZlwiLCBuOiAxfSwge25hbWU6IFwiUHLCs+KBuiAoNGbCsilcIiwgYjogXCJmXCIsIG46IDJ9LCB7bmFtZTogXCJOZMKz4oG6ICg0ZsKzKVwiLCBiOiBcImZcIiwgbjogM30sIHtuYW1lOiBcIlNtwrPigbogKDRm4oG1KVwiLCBiOiBcImZcIiwgbjogNX0sXG4gICAge25hbWU6IFwiRXXCs+KBuiAoNGbigbYpXCIsIGI6IFwiZlwiLCBuOiA2fSwge25hbWU6IFwiR2TCs+KBuiAoNGbigbcpXCIsIGI6IFwiZlwiLCBuOiA3fSwge25hbWU6IFwiVGLCs+KBuiAoNGbigbgpXCIsIGI6IFwiZlwiLCBuOiA4fSwge25hbWU6IFwiRHnCs+KBuiAoNGbigbkpXCIsIGI6IFwiZlwiLCBuOiA5fSxcbiAgICB7bmFtZTogXCJIb8Kz4oG6ICg0ZsK54oGwKVwiLCBiOiBcImZcIiwgbjogMTB9LCB7bmFtZTogXCJFcsKz4oG6ICg0ZsK5wrkpXCIsIGI6IFwiZlwiLCBuOiAxMX0sIHtuYW1lOiBcIlliwrPigbogKDRmwrnCsylcIiwgYjogXCJmXCIsIG46IDEzfVxuICBdO1xuICBmdW5jdGlvbiBncm91bmQobmFtZSkge1xuICAgIGNvbnN0IGlvbiA9IGlvbnMuZmluZChkID0+IGQubmFtZSA9PT0gbmFtZSksIGwgPSBsT2YoaW9uLmIpLCBuID0gaW9uLm4sIG5PcmIgPSAyICogbCArIDE7XG4gICAgY29uc3Qgb2NjID0gW107ICAgLy8gcGVyIG1sOiBbdXAsIGRvd25dXG4gICAgZm9yIChsZXQgbWwgPSBsOyBtbCA+PSAtbDsgbWwtLSkgb2NjLnB1c2goWzAsIDBdKTtcbiAgICBsZXQgbGVmdCA9IG47XG4gICAgZm9yIChsZXQgaSA9IDA7IGkgPCBuT3JiICYmIGxlZnQgPiAwOyBpKyspIHsgb2NjW2ldWzBdID0gMTsgbGVmdC0tOyB9XG4gICAgZm9yIChsZXQgaSA9IDA7IGkgPCBuT3JiICYmIGxlZnQgPiAwOyBpKyspIHsgb2NjW2ldWzFdID0gMTsgbGVmdC0tOyB9XG4gICAgY29uc3QgTCA9IE1hdGguYWJzKG9jYy5yZWR1Y2UoKHMsIG8sIGkpID0+IHMgKyAobCAtIGkpICogKG9bMF0gKyBvWzFdKSwgMCkpO1xuICAgIGNvbnN0IFMgPSBvY2MucmVkdWNlKChzLCBvKSA9PiBzICsgMC41ICogKG9bMF0gLSBvWzFdKSwgMCk7XG4gICAgY29uc3QgaGFsZiA9IG4gPCBuT3JiID8gXCJsZXNzXCIgOiBuID09PSBuT3JiID8gXCJleGFjdGx5XCIgOiBuID09PSAyICogbk9yYiA/IFwiZnVsbFwiIDogXCJtb3JlXCI7XG4gICAgY29uc3QgSiA9IGhhbGYgPT09IFwibGVzc1wiID8gTWF0aC5hYnMoTCAtIFMpIDogTCArIFM7XG4gICAgY29uc3QgYm94ZXMgPSBvY2MubWFwKChvLCBpKSA9PiBgPGRpdiBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+PGRpdiBzdHlsZT1cIndpZHRoOjQ0cHg7aGVpZ2h0OjM4cHg7Ym9yZGVyOjJweCBzb2xpZCAke0lOS307Ym9yZGVyLXJhZGl1czozcHg7Zm9udC1zaXplOjIwcHg7bGluZS1oZWlnaHQ6MzRweFwiPiR7b1swXSA/IFwi4oaRXCIgOiBcIlwifSR7b1sxXSA/IFwi4oaTXCIgOiBcIlwifTwvZGl2PjxkaXYgc3R5bGU9XCJmb250LXNpemU6MC44cmVtO2NvbG9yOiR7REFSS31cIj4ke3NnbihsIC0gaSkucmVwbGFjZSgvXiQvLCBcIjBcIil9PC9kaXY+PC9kaXY+YCkuam9pbihcIlwiKTtcbiAgICBjb25zdCBtbFN1bSA9IG9jYy5tYXAoKG8sIGkpID0+IChvWzBdICsgb1sxXSkgPyBgJHtvWzBdICsgb1sxXSA9PT0gMiA/IFwiMlwiIDogXCJcIn0oJHtzZ24obCAtIGkpLnJlcGxhY2UoL14kLywgXCIwXCIpfSlgIDogXCJcIikuZmlsdGVyKEJvb2xlYW4pLmpvaW4oXCIgKyBcIikgfHwgXCIwXCI7XG4gICAgY29uc3QgbGV2ZWxzID0gSnMoTCwgUyk7XG4gICAgY29uc3Qgb3JkZXJlZCA9IGhhbGYgPT09IFwibGVzc1wiID8gbGV2ZWxzLnNsaWNlKCkucmV2ZXJzZSgpIDogbGV2ZWxzOyAgIC8vIGxvd2VzdCBmaXJzdFxuICAgIC8vIHNjaGVtYXRpYyBzcGlu4oCTb3JiaXQgbGV2ZWxzOiBFKEopIOKInSDCsUooSisxKVxuICAgIGNvbnN0IHNnbkwgPSBoYWxmID09PSBcImxlc3NcIiA/IDEgOiAtMTtcbiAgICBjb25zdCBFID0gbGV2ZWxzLm1hcChqID0+IHNnbkwgKiBqICogKGogKyAxKSk7XG4gICAgY29uc3QgRW1pbiA9IE1hdGgubWluKC4uLkUpLCBFbWF4ID0gTWF0aC5tYXgoLi4uRSk7XG4gICAgY29uc3QgVyA9IDMwMCwgSCA9IDE3MDtcbiAgICBjb25zdCB5ID0gZSA9PiBFbWF4ID09PSBFbWluID8gSCAvIDIgOiAyMCArIChFbWF4IC0gZSkgLyAoRW1heCAtIEVtaW4pICogKEggLSA0MCk7XG4gICAgbGV0IHN2ZyA9IGA8c3ZnIHZpZXdCb3g9XCIwIDAgJHtXfSAke0h9XCIgd2lkdGg9XCIxMDAlXCIgc3R5bGU9XCJtYXgtd2lkdGg6JHtXfXB4O2ZvbnQtZmFtaWx5OidTb3VyY2UgU2FucyAzJyxzeXN0ZW0tdWksc2Fucy1zZXJpZlwiPmA7XG4gICAgbGV2ZWxzLmZvckVhY2goKGosIGkpID0+IHtcbiAgICAgIGNvbnN0IHl5ID0geShFW2ldKSwgZyA9IGogPT09IEo7XG4gICAgICBzdmcgKz0gYDxsaW5lIHgxPVwiOTBcIiB5MT1cIiR7eXl9XCIgeDI9XCIxNzBcIiB5Mj1cIiR7eXl9XCIgc3Ryb2tlPVwiJHtnID8gUkVEIDogSU5LfVwiIHN0cm9rZS13aWR0aD1cIjIuNlwiLz48dGV4dCB4PVwiMTgwXCIgeT1cIiR7eXkgKyA0fVwiIGZvbnQtc2l6ZT1cIjEzXCIgZmlsbD1cIiR7ZyA/IFJFRCA6IElOS31cIj5KID0gJHtmcmFjKGopfSR7ZyA/IFwiIChncm91bmQpXCIgOiBcIlwifTwvdGV4dD5gO1xuICAgIH0pO1xuICAgIHN2ZyArPSBgPHRleHQgeD1cIjEwXCIgeT1cIiR7SCAvIDJ9XCIgZm9udC1zaXplPVwiMTNcIj4ke01hdGgucm91bmQoMiAqIFMgKyAxKX0ke0xFVFtMXX08L3RleHQ+PGxpbmUgeDE9XCI0MFwiIHkxPVwiJHtIIC8gMn1cIiB4Mj1cIjg4XCIgeTI9XCIke0ggLyAyfVwiIHN0cm9rZT1cIiR7R1JFWX1cIiBzdHJva2UtZGFzaGFycmF5PVwiMyAzXCIvPjwvc3ZnPmA7XG4gICAgY29uc3Qgd2h5ID0gaGFsZiA9PT0gXCJmdWxsXCIgPyBcIlRoZSBzaGVsbCBpcyBmdWxsLCBzbyBMID0gUyA9IEogPSAwLlwiIDpcbiAgICAgIGhhbGYgPT09IFwibGVzc1wiID8gYFRoZSBzaGVsbCBpcyBsZXNzIHRoYW4gaGFsZiBmdWxsLCBzbyB0aGUgbGV2ZWwgd2l0aCB0aGUgbG93ZXN0IDxpPko8L2k+ID0gfDxpPkw8L2k+IOKIkiA8aT5TPC9pPnwgbGllcyBsb3dlc3QuYCA6XG4gICAgICBoYWxmID09PSBcImV4YWN0bHlcIiA/IGBUaGUgc2hlbGwgaXMgZXhhY3RseSBoYWxmIGZ1bGwsIHNvIDxpPkw8L2k+ID0gMCBhbmQgdGhlcmUgaXMgb25seSBvbmUgbGV2ZWwsIDxpPko8L2k+ID0gPGk+UzwvaT4uYCA6XG4gICAgICBgVGhlIHNoZWxsIGlzIG1vcmUgdGhhbiBoYWxmIGZ1bGwsIHNvIHRoZSBsZXZlbCB3aXRoIHRoZSBoaWdoZXN0IDxpPko8L2k+ID0gPGk+TDwvaT4gKyA8aT5TPC9pPiBsaWVzIGxvd2VzdCAodGhlIGxldmVscyBhcmUgaW52ZXJ0ZWQpLmA7XG4gICAgY29uc3QgZGl2ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgICBkaXYuaW5uZXJIVE1MID0gYDxkaXYgc3R5bGU9XCJkaXNwbGF5OmZsZXg7Z2FwOjEuNXJlbTtmbGV4LXdyYXA6d3JhcDthbGlnbi1pdGVtczpmbGV4LXN0YXJ0XCI+PGRpdj5cbiAgICAgIDxkaXYgc3R5bGU9XCJkaXNwbGF5OmZsZXg7Z2FwOjZweDttYXJnaW4tYm90dG9tOjAuNXJlbVwiPiR7Ym94ZXN9PC9kaXY+XG4gICAgICA8cCBzdHlsZT1cIm1hcmdpbjowLjJyZW0gMFwiPlJ1bGUgMTogZmlsbCB0aGUgYm94ZXMgb25lIGVsZWN0cm9uIGF0IGEgdGltZSwgZnJvbSB0aGUgbGVmdCwgYWxsIHNwaW5zIHVwIGZpcnN0OiA8aT5TPC9pPiA9ICR7ZnJhYyhTKX0sIHNvIDI8aT5TPC9pPiArIDEgPSAke01hdGgucm91bmQoMiAqIFMgKyAxKX0uPC9wPlxuICAgICAgPHAgc3R5bGU9XCJtYXJnaW46MC4ycmVtIDBcIj5SdWxlIDI6IHN0YXJ0aW5nIGZyb20gdGhlIGxlZnQgcHV0cyBlbGVjdHJvbnMgaW4gdGhlIGxhcmdlc3QgPGk+bTwvaT48c3ViPjxpPmw8L2k+PC9zdWI+IGZpcnN0OiA8aT5MPC9pPiA9IHwke21sU3VtfXwgPSAke0x9LCBhICR7TEVUW0xdfSB0ZXJtLjwvcD5cbiAgICAgIDxwIHN0eWxlPVwibWFyZ2luOjAuMnJlbSAwXCI+UnVsZSAzOiAke3doeX0gPGk+SjwvaT4gPSAke2ZyYWMoSil9LjwvcD5cbiAgICAgIDxwIHN0eWxlPVwibWFyZ2luOjAuNHJlbSAwO2ZvbnQtc2l6ZToxLjI1cmVtXCI+R3JvdW5kIHRlcm06IDxiPiR7dGVybUh0bWwoUywgTCwgSil9PC9iPjwvcD48L2Rpdj5cbiAgICAgIDxkaXY+PGRpdiBzdHlsZT1cImZvbnQtd2VpZ2h0OjYwMDtmb250LXNpemU6MC45cmVtXCI+TGV2ZWxzIG9mIHRoZSAke3Rlcm1IdG1sKFMsIEwpfSB0ZXJtIChzY2hlbWF0aWMpPC9kaXY+JHtzdmd9PGRpdiBzdHlsZT1cImZvbnQtc2l6ZTowLjgycmVtO2NvbG9yOiR7REFSS307bWF4LXdpZHRoOjMwMHB4XCI+U3BhY2luZ3MgZm9sbG93IHRoZSBMYW5kw6kgaW50ZXJ2YWwgcnVsZSwgRSg8aT5KPC9pPikg4oiSIEUoPGk+SjwvaT4g4oiSIDEpIOKInSA8aT5KPC9pPjsgcmVhbCBzcGFjaW5ncyBhcmUgb25seSByb3VnaGx5IGluIHRoaXMgcmF0aW8uPC9kaXY+PC9kaXY+PC9kaXY+YDtcbiAgICByZXR1cm4gZGl2O1xuICB9XG5cbiAgcmV0dXJuIHtjb25maWdzLCBjZmdMYWJlbCwgYnVpbGRlciwgZXh0cmFjdG9yLCBuVGVybXMsIGlvbnMsIGdyb3VuZCwgbWljcm99O1xufVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdtc0NmZycpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdleENmZycpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdleFN0ZXAnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnZ3NJb24nKSJ9XX0=
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../chapters";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/15-molecular-motion.html" class="pagination-link" aria-label="Symmetry and Molecular Motion">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Symmetry and Molecular Motion</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../references.html" class="pagination-link" aria-label="References">
+        <span class="nav-page-text">References</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Seán Barry · Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
