@@ -1,0 +1,42 @@
+/* Additions for group.barrylab.ca. Shared styles are in barrylab.css; don't edit those here. */
+h1{font-size:34px}
+h3{font-size:20px}
+.bl-text img{max-width:100%;height:auto}
+.bl-text>section{max-width:none}
+.bl-text section>*,.bl-text section section>*{max-width:36em}
+.bl-text section>*+*{margin-top:1.3em}
+.bl-text section>section{max-width:none}
+.bl-text section{margin-top:2.4em}
+.bl-text section h2{margin-top:0}
+.bl-text ul:not(.bl-rule){padding-left:1.2em}
+.bl-text li+li{margin-top:.35em}
+.bl-text .role{margin-top:.3em;color:var(--grey-70)}
+.bl-text a{overflow-wrap:anywhere}
+figure{margin:0}
+figcaption{margin-top:.4em;font-size:16px;color:var(--grey-70)}
+.bl-menu a[aria-current]{background:var(--grey-10)}
+
+/* People and collaborators: pictures and text on white, no boxes */
+.bl-text .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:28px 24px;max-width:46em}
+.cards p{margin:0;line-height:1.35}
+.cards p+p{margin-top:.35em}
+.cards img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.bl-text .logos{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.logos img{width:150px;height:110px;aspect-ratio:auto;object-fit:contain;object-position:left}
+.bl-text>header{display:none}
+.portrait{float:right;width:200px;margin:0 0 16px 28px}
+.bl-text .portrait+*{margin-top:1.3em}
+.float-end{float:right;margin:0 0 16px 28px}
+
+/* Tables: no vertical lines, striped rows, a line at top and bottom */
+.bl-text table{max-width:46em;width:100%;border-collapse:collapse;border-block:1px solid var(--black);font-size:18px;line-height:1.4}
+th,td{padding:8px 12px;text-align:left;vertical-align:top}
+tbody tr:nth-child(odd){background:var(--grey-10)}
+@media(max-width:760px){
+  .portrait,.float-end{float:none;margin:0}
+  .bl-text .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bl-text .logos{grid-template-columns:1fr}
+  .bl-text section{overflow-x:auto}
+}
+.bl-text>header+h1{margin-top:0}
+.bl-text td a{overflow-wrap:normal;white-space:nowrap}
