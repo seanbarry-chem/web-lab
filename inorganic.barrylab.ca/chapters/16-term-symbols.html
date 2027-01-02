@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>13. Microstates and Term Symbols – Structure and Bonding</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Structure and Bonding, a free, interactive inorganic chemistry textbook by Seán Barry, Carleton University.">
+<link rel="canonical" href="https://inorganic.barrylab.ca/chapters/16-term-symbols.html">
+<link rel="icon" href="../brand/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../brand/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="../barrylab.css">
+<link rel="stylesheet" href="../site_libs/quarto-html/tippy.css">
+<link rel="stylesheet" href="../site_libs/quarto-ojs/quarto-ojs.css">
+<link rel="stylesheet" href="../book.css">
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · inorganic.barrylab.ca @ regular-font-and-pages (932090a) · built 2027-01-02 14:21 UTC · not live</div>
+<header class="bl-logo"><a href="https://barrylab.ca"><img src="../brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<div class="bl-page">
+<nav class="bl-menu" aria-label="Contents">
+<details class="contents" open><summary>Contents</summary>
+<ul><li class="top"><a class="name" href="../index.html"><span>Welcome</span></a></li><li class="top"><span class="name">Chapters</span><ul class="sub"><li class="top"><a class="name" href="../chapters/01-elements-and-ions.html"><span class="n">1</span><span>Elements, Ions, and Oxidation States</span></a></li><li class="top"><a class="name" href="../chapters/02-naming-complexes.html"><span class="n">2</span><span>Naming Coordination Compounds</span></a></li><li class="top"><a class="name" href="../chapters/03-electron-counting.html"><span class="n">3</span><span>Electron Counting</span></a></li><li class="top"><a class="name" href="../chapters/04-coordination-geometry.html"><span class="n">4</span><span>Coordination Number and Geometry</span></a></li><li class="top"><a class="name" href="../chapters/05-isomerism.html"><span class="n">5</span><span>Isomerism</span></a></li><li class="top"><a class="name" href="../chapters/06-thermodynamics.html"><span class="n">6</span><span>Thermodynamics of Complexes</span></a></li><li class="top"><a class="name" href="../chapters/07-symmetry.html"><span class="n">7</span><span>Symmetry and Point Groups</span></a></li><li class="top"><a class="name" href="../chapters/08-group-theory.html"><span class="n">8</span><span>Group Theory and Character Tables</span></a></li><li class="top"><a class="name" href="../chapters/09-crystal-field.html"><span class="n">9</span><span>Crystal Field Theory</span></a></li><li class="top"><a class="name" href="../chapters/13-mo-diagrams.html"><span class="n">10</span><span>Building Molecular Orbital Diagrams</span></a></li><li class="top"><a class="name" href="../chapters/14-mo-complexes.html"><span class="n">11</span><span>Molecular Orbitals of Metal Complexes</span></a></li><li class="top"><a class="name" href="../chapters/15-molecular-motion.html"><span class="n">12</span><span>Symmetry and Molecular Motion</span></a></li><li class="top"><a class="name" href="../chapters/16-term-symbols.html" aria-current=page><span class="n">13</span><span>Microstates and Term Symbols</span></a><ul class="in"><li><a href="#sec-many-electron-qn">13.1 Quantum numbers for many-electron atoms</a></li><li><a href="#sec-russell-saunders">13.2 Russell–Saunders coupling</a></li><li><a href="#sec-microstates">13.3 Counting and charting microstates</a></li><li><a href="#sec-hund">13.4 Term symbols and Hund’s rules for the ground state</a></li><li><a href="#check-your-understanding">13.5 Check your understanding</a></li><li><a href="#further-reading">13.6 Further reading</a></li></ul></li><li class="top"><a class="name" href="../chapters/17-ligand-field-spectroscopy.html"><span class="n">14</span><span>Ligand Field Spectroscopy</span></a></li></ul></li><li class="top"><a class="name" href="../references.html"><span>References</span></a></li><li class="top"><a class="name" href="../search.html">Search</a></li></ul>
+</details>
+</nav>
+<script>if(matchMedia("(max-width:760px)").matches)document.querySelector(".contents").open=false</script>
+<main class="bl-text content" id="quarto-document-content">
+<h1><span class="n">13</span> Microstates and Term Symbols</h1>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>After this chapter you should be able to:</p>
+<ol type="1">
+<li>Tell an electron configuration, a microstate, a term, and a level apart, and name the quantum numbers that describe each.</li>
+<li>Explain Russell–Saunders coupling and when it applies.</li>
+<li>Count the microstates of a p<sup><em>n</em></sup> or d<sup><em>n</em></sup> configuration, chart them by <em>M</em><sub><em>L</em></sub> and <em>M</em><sub><em>S</em></sub>, and resolve the chart into terms.</li>
+<li>Write a term symbol, <sup>2<em>S</em>+1</sup><em>L</em><sub><em>J</em></sub>, and list the levels of a term.</li>
+<li>Find the ground term of any atom or ion with Hund’s rules, by the full method and by the shortcut.</li>
+</ol>
+</div>
+</div>
+<p>Crystal field theory (Chapter 9) and the MO diagrams of Chapter 11 describe the energies of <em>orbitals</em>, one electron at a time. But an electronic spectrum measures the energy of a whole <em>atom or ion</em> as it changes from one state to another, and when two or more electrons share a partly filled shell, the way they arrange themselves changes the energy. A d<sup>2</sup> ion does not have one energy; it has five, called terms, because the two electrons repel each other differently depending on how their orbital and spin motions line up. This chapter shows how to find those terms and label them. Chapter 14 then follows what happens to them in a ligand field.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What you need first
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This chapter assumes that you know the four quantum numbers of a single electron, the Pauli principle, and Hund’s rule of maximum multiplicity for filling orbitals, and that you can write the electron configuration of a transition-metal ion (<a href="01-elements-and-ions.html#sec-which-ions" class="quarto-xref"><span>Section 1.2</span></a>).</p>
+</div>
+</div>
+<section id="sec-many-electron-qn" class="level2" data-number="13.1">
+<h2 data-number="13.1" class="anchored" data-anchor-id="sec-many-electron-qn"><span class="header-section-number">13.1</span> Quantum numbers for many-electron atoms</h2>
+<section id="sec-config-to-level" class="level3" data-number="13.1.1">
+<h3 data-number="13.1.1" class="anchored" data-anchor-id="sec-config-to-level"><span class="header-section-number">13.1.1</span> From configuration to level</h3>
+<p>Four descriptions of an atom or ion are needed, each more detailed than the last <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>:</p>
+<ul>
+<li>An <strong>electron configuration</strong>, such as 2p<sup>2</sup> or 3d<sup>6</sup>, says how many electrons are in each subshell. It says nothing about which orbitals they occupy or how their spins point. Filled subshells can be left out: every closed shell contributes nothing to the quantities below.</li>
+<li>A <strong>microstate</strong> is one particular way of placing the electrons: which <em>m</em><sub><em>l</em></sub> each one has, and which <em>m</em><sub><em>s</em></sub>. A 2p<sup>2</sup> configuration has 15 of them.</li>
+<li>A <strong>term</strong> is a group of microstates that have the same energy when electron–electron repulsion is taken into account.</li>
+<li>A <strong>level</strong> is part of a term, split off by spin–orbit coupling.</li>
+</ul>
+</section>
+<section id="sec-ml-ms" class="level3" data-number="13.1.2">
+<h3 data-number="13.1.2" class="anchored" data-anchor-id="sec-ml-ms"><span class="header-section-number">13.1.2</span> The quantum numbers of a microstate</h3>
+<p>A single electron has orbital and spin angular momentum, described by <em>l</em> and <em>m</em><sub><em>l</em></sub>, and <em>s</em> = ½ and <em>m</em><sub><em>s</em></sub> = ±½. For several electrons, the <em>z</em> components simply add:</p>
+<p><span id="eq-ml-ms"><span class="math display">\[
+M_L = \sum_i m_{l,i}, \qquad M_S = \sum_i m_{s,i}.
+\qquad(13.1)\]</span></span></p>
+<p><strong>Each microstate has one value of <em>M</em><sub><em>L</em></sub> and one of <em>M</em><sub><em>S</em></sub>.</strong> For the 2p<sup>2</sup> microstate with one electron in <em>m</em><sub><em>l</em></sub> = +1 (spin up) and one in <em>m</em><sub><em>l</em></sub> = 0 (spin down), written (+1<sup>+</sup>, 0<sup>−</sup>), <em>M</em><sub><em>L</em></sub> = +1 + 0 = 1 and <em>M</em><sub><em>S</em></sub> = ½ − ½ = 0.</p>
+</section>
+<section id="sec-l-s-j" class="level3" data-number="13.1.3">
+<h3 data-number="13.1.3" class="anchored" data-anchor-id="sec-l-s-j"><span class="header-section-number">13.1.3</span> The quantum numbers of a term</h3>
+<p>A term has a total orbital angular momentum quantum number <em>L</em> and a total spin quantum number <em>S</em>. Just as <em>m</em><sub><em>l</em></sub> runs from +<em>l</em> to −<em>l</em>, the microstates of one term have every <em>M</em><sub><em>L</em></sub> from +<em>L</em> to −<em>L</em> and every <em>M</em><sub><em>S</em></sub> from +<em>S</em> to −<em>S</em>. A term therefore contains</p>
+<p><span id="eq-term-degeneracy"><span class="math display">\[
+(2L + 1)(2S + 1)
+\qquad(13.2)\]</span></span></p>
+<p>microstates. <em>L</em> is written as a capital letter, using the same sequence as for orbitals (the letter J is skipped):</p>
+<div id="tbl-l-letters" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-l-letters-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;13.1: Letters for the total orbital angular momentum, <em>L</em>.
+</figcaption>
+<div aria-describedby="tbl-l-letters-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><em>L</em></th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Letter</td>
+<td style="text-align: center;">S</td>
+<td style="text-align: center;">P</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">G</td>
+<td style="text-align: center;">H</td>
+<td style="text-align: center;">I</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The <strong>spin multiplicity</strong>, 2<em>S</em> + 1, is written as a superscript before the letter: singlet (<em>S</em> = 0), doublet (½), triplet (1), quartet (3/2), quintet (2), sextet (5/2). A <sup>3</sup>P term (“triplet P”) has <em>L</em> = 1 and <em>S</em> = 1, and holds (3)(3) = 9 microstates.</p>
+<p>The last quantum number, <em>J</em>, describes the <strong>total</strong> angular momentum, orbital and spin together. It takes every value from <em>L</em> + <em>S</em> down to |<em>L</em> − <em>S</em>| in steps of 1, and it is written as a subscript. The full <strong>term symbol</strong> is</p>
+<p><span id="eq-term-symbol"><span class="math display">\[
+{}^{2S+1}L_J.
+\qquad(13.3)\]</span></span></p>
+<p>The <sup>3</sup>P term contains three levels, <sup>3</sup>P<sub>2</sub>, <sup>3</sup>P<sub>1</sub>, and <sup>3</sup>P<sub>0</sub>. Each level holds 2<em>J</em> + 1 microstates: 5 + 3 + 1 = 9, as it must.</p>
+</section>
+</section>
+<section id="sec-russell-saunders" class="level2" data-number="13.2">
+<h2 data-number="13.2" class="anchored" data-anchor-id="sec-russell-saunders"><span class="header-section-number">13.2</span> Russell–Saunders coupling</h2>
+<p>Adding the <em>m</em><sub><em>l</em></sub> values together and the <em>m</em><sub><em>s</em></sub> values together, and only then combining <em>L</em> with <em>S</em>, assumes an order of importance among the interactions in the atom:</p>
+<ol type="1">
+<li><strong>Electron–electron repulsion</strong> depends on how the electrons’ orbital motions are arranged (their total <em>L</em>) and, through the Pauli principle, on how their spins are arranged (their total <em>S</em>). It splits a configuration into <strong>terms</strong>.</li>
+<li><strong>Spin–orbit coupling</strong>, the interaction of each electron’s spin with its own orbital motion, is weaker. It splits each term into <strong>levels</strong> of different <em>J</em>.</li>
+</ol>
+<p>This scheme is called <strong>Russell–Saunders</strong> or <strong><em>LS</em> coupling</strong> <span class="citation" data-cites="RussellSaunders1925">(<a href="../references.html#ref-RussellSaunders1925" role="doc-biblioref">Russell and Saunders 1925</a>)</span>. It works well for the lighter elements, including the first-row transition metals, whose spin–orbit coupling is small compared with the repulsion between d electrons. For heavy atoms, spin–orbit coupling becomes as large as the repulsion, and each electron’s own <em>l</em> and <em>s</em> must be combined first into a <em>j</em>; this <strong><em>jj</em> coupling</strong> is needed for the heaviest elements and for the 5d metals in some cases. Throughout this resource, terms are written in the Russell–Saunders scheme.</p>
+<p>The size of the two effects shows the hierarchy. In carbon (2p<sup>2</sup>), the three terms lie at 0 (<sup>3</sup>P), 10 193 (<sup>1</sup>D), and 21 648 cm<sup>−1</sup> (<sup>1</sup>S), but the three levels of the <sup>3</sup>P term are only 16 and 43 cm<sup>−1</sup> above <sup>3</sup>P<sub>0</sub> <span class="citation" data-cites="NISTHandbook">(<a href="../references.html#ref-NISTHandbook" role="doc-biblioref">Sansonetti and Martin 2005</a>)</span>. Repulsion separates terms by thousands of wavenumbers; spin–orbit coupling separates levels by tens.</p>
+</section>
+<section id="sec-microstates" class="level2 page-columns page-full" data-number="13.3">
+<h2 data-number="13.3" class="anchored" data-anchor-id="sec-microstates"><span class="header-section-number">13.3</span> Counting and charting microstates</h2>
+<section id="sec-count-microstates" class="level3" data-number="13.3.1">
+<h3 data-number="13.3.1" class="anchored" data-anchor-id="sec-count-microstates"><span class="header-section-number">13.3.1</span> How many microstates?</h3>
+<p>A subshell with angular momentum <em>l</em> has 2<em>l</em> + 1 orbitals and therefore <em>N</em> = 2(2<em>l</em> + 1) spin-orbitals: 6 for p, 10 for d, and 14 for f.&nbsp;Placing <em>n</em> electrons in them, at most one per spin-orbital (the Pauli principle), can be done in</p>
+<p><span id="eq-microstate-count"><span class="math display">\[
+\text{number of microstates} = \frac{N!}{n!\,(N - n)!}
+\qquad(13.4)\]</span></span></p>
+<p>ways. For p<sup>2</sup>, 6!/(2! 4!) = 15. For d<sup>2</sup>, 10!/(2! 8!) = 45, and for d<sup>5</sup>, 10!/(5! 5!) = 252.</p>
+<p>The formula is symmetric in <em>n</em> and <em>N</em> − <em>n</em>: p<sup>2</sup> and p<sup>4</sup> have the same number of microstates, and so do d<sup>3</sup> and d<sup>7</sup>. A subshell with <em>n</em> electrons behaves like one with <em>n</em> <strong>holes</strong>, and the two give exactly the same terms.</p>
+</section>
+<section id="sec-chart-p2" class="level3" data-number="13.3.2">
+<h3 data-number="13.3.2" class="anchored" data-anchor-id="sec-chart-p2"><span class="header-section-number">13.3.2</span> Charting the microstates of p<sup>2</sup></h3>
+<p>The method is to list every microstate, work out its <em>M</em><sub><em>L</em></sub> and <em>M</em><sub><em>S</em></sub>, and count how many fall in each box of a table <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>.</p>
+<p><strong>Step 1: the range.</strong> The largest <em>M</em><sub><em>L</em></sub> comes from putting both electrons in <em>m</em><sub><em>l</em></sub> = +1 (with opposite spins), so <em>M</em><sub><em>L</em></sub> runs from +2 to −2. The largest <em>M</em><sub><em>S</em></sub> comes from two parallel spins, so <em>M</em><sub><em>S</em></sub> runs from +1 to −1.</p>
+<p><strong>Step 2: list them.</strong> With <em>M</em><sub><em>S</em></sub> = +1 both spins are up, so the electrons must be in different orbitals: (+1<sup>+</sup>, 0<sup>+</sup>), (+1<sup>+</sup>, −1<sup>+</sup>), and (0<sup>+</sup>, −1<sup>+</sup>), with <em>M</em><sub><em>L</em></sub> = 1, 0, and −1. <em>M</em><sub><em>L</em></sub> = ±2 is impossible with <em>M</em><sub><em>S</em></sub> = 1, because it would put two electrons with the same spin in one orbital. The <em>M</em><sub><em>S</em></sub> = −1 column is the mirror image. With <em>M</em><sub><em>S</em></sub> = 0 there are nine, including the three with both electrons in one orbital.</p>
+<p><strong>Step 3: chart them.</strong></p>
+<div id="tbl-p2-chart" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-p2-chart-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;13.2: The 15 microstates of p<sup>2</sup>, counted by <em>M</em><sub><em>L</em></sub> and <em>M</em><sub><em>S</em></sub>.
+</figcaption>
+<div aria-describedby="tbl-p2-chart-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><em>M</em><sub><em>L</em></sub> \ <em>M</em><sub><em>S</em></sub></th>
+<th style="text-align: center;">+1</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">−1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">+2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">+1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">−2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-resolve-terms" class="level3 page-columns page-full" data-number="13.3.3">
+<h3 data-number="13.3.3" class="anchored" data-anchor-id="sec-resolve-terms"><span class="header-section-number">13.3.3</span> Resolving the chart into terms</h3>
+<p>Every term contributes one microstate to every box from <em>M</em><sub><em>L</em></sub> = +<em>L</em> to −<em>L</em> and <em>M</em><sub><em>S</em></sub> = +<em>S</em> to −<em>S</em>. So the chart can be taken apart one term at a time:</p>
+<ol type="1">
+<li>Find the <strong>largest <em>M</em><sub><em>L</em></sub></strong> that still has microstates. Of its boxes, take the <strong>largest <em>M</em><sub><em>S</em></sub></strong>. These are <em>L</em> and <em>S</em> of a term.</li>
+<li><strong>Remove</strong> one microstate from every box with |<em>M</em><sub><em>L</em></sub>| ≤ <em>L</em> and |<em>M</em><sub><em>S</em></sub>| ≤ <em>S</em>: (2<em>L</em> + 1)(2<em>S</em> + 1) of them.</li>
+<li>Repeat until the chart is empty.</li>
+</ol>
+<p>For p<sup>2</sup>: the largest <em>M</em><sub><em>L</em></sub> is 2, with only <em>M</em><sub><em>S</em></sub> = 0, so the first term has <em>L</em> = 2 and <em>S</em> = 0. It is <sup>1</sup>D, and it takes 5 microstates (one from each box of the <em>M</em><sub><em>S</em></sub> = 0 column). The largest <em>M</em><sub><em>L</em></sub> left is 1, now with <em>M</em><sub><em>S</em></sub> = +1: a <sup>3</sup>P term, taking 9 microstates from the 3 × 3 block in the middle. One microstate is left, at <em>M</em><sub><em>L</em></sub> = 0 and <em>M</em><sub><em>S</em></sub> = 0: a <sup>1</sup>S term. The check is 5 + 9 + 1 = 15.</p>
+<p>Adding <em>J</em>: <sup>1</sup>D has <em>L</em> = 2 and <em>S</em> = 0, so <em>J</em> = 2 only (<sup>1</sup>D<sub>2</sub>). <sup>3</sup>P has <em>L</em> = 1 and <em>S</em> = 1, so <em>J</em> = 2, 1, or 0. <sup>1</sup>S gives <em>J</em> = 0. The p<sup>2</sup> configuration has five levels: <sup>1</sup>D<sub>2</sub>, <sup>3</sup>P<sub>2</sub>, <sup>3</sup>P<sub>1</sub>, <sup>3</sup>P<sub>0</sub>, and <sup>1</sup>S<sub>0</sub>.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 13.1: Build a microstate and chart them all</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Every combination of <em>n</em> electrons in the 2(2<em>l</em> + 1) spin-orbitals is generated and counted, so the chart is exact. Microstates are written as (<em>m</em><sub><em>l</em></sub> with spin as a superscript), with <sup>+</sup> for <em>m</em><sub><em>s</em></sub> = +½ and <sup>−</sup> for −½.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>In p<sup>2</sup>, try to make a microstate with <em>M</em><sub><em>L</em></sub> = 2 and <em>M</em><sub><em>S</em></sub> = 1. Why can’t you?</li>
+<li>Click the centre box of the p<sup>2</sup> chart (<em>M</em><sub><em>L</em></sub> = 0, <em>M</em><sub><em>S</em></sub> = 0). Which of its three microstates has both electrons in one orbital?</li>
+<li>Compare the charts of p<sup>2</sup> and p<sup>4</sup>, and of d<sup>2</sup> and d<sup>8</sup>. What do you notice?</li>
+</ul>
+</section>
+<section id="sec-dn-terms" class="level3 page-columns page-full" data-number="13.3.4">
+<h3 data-number="13.3.4" class="anchored" data-anchor-id="sec-dn-terms"><span class="header-section-number">13.3.4</span> The terms of d<sup><em>n</em></sup></h3>
+<p>The same steps work for d electrons; only the charts are larger. Simulation 13.2 takes any chart apart term by term, and <a href="#tbl-dn-terms" class="quarto-xref">Table&nbsp;<span>13.3</span></a> collects the results.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 13.2: Take the chart apart into terms</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-5" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>At each step the term is taken from the largest <em>M</em><sub><em>L</em></sub> left and, within it, the largest <em>M</em><sub><em>S</em></sub>, exactly as in <a href="#sec-resolve-terms" class="quarto-xref"><span>Section 13.3.3</span></a>. When the same term appears more than once (two <sup>2</sup>D terms in d<sup>3</sup>, for example), the chart cannot say which microstates belong to which; only the number of each term is meaningful.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Take d<sup>2</sup> apart and check the five terms in <a href="#tbl-dn-terms" class="quarto-xref">Table&nbsp;<span>13.3</span></a>.</li>
+<li>In d<sup>5</sup>, how many microstates does the first term take, and what is it?</li>
+<li>How many times does <sup>2</sup>D appear in d<sup>5</sup>?</li>
+</ul>
+<div id="tbl-dn-terms" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-dn-terms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;13.3: The Russell–Saunders terms of the d<sup><em>n</em></sup> configurations, in order of spin multiplicity and then <em>L</em>. Only the first is placed by Hund’s rules; the order of the rest is not a prediction of energy.
+</figcaption>
+<div aria-describedby="tbl-dn-terms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 38%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Configuration</th>
+<th style="text-align: center;">Microstates</th>
+<th style="text-align: left;">Terms (ground term first)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">d<sup>1</sup>, d<sup>9</sup></td>
+<td style="text-align: center;">10</td>
+<td style="text-align: left;"><sup>2</sup>D</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">d<sup>2</sup>, d<sup>8</sup></td>
+<td style="text-align: center;">45</td>
+<td style="text-align: left;"><sup>3</sup>F, <sup>3</sup>P, <sup>1</sup>G, <sup>1</sup>D, <sup>1</sup>S</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">d<sup>3</sup>, d<sup>7</sup></td>
+<td style="text-align: center;">120</td>
+<td style="text-align: left;"><sup>4</sup>F, <sup>4</sup>P, <sup>2</sup>H, <sup>2</sup>G, <sup>2</sup>F, <sup>2</sup>D (×2), <sup>2</sup>P</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">d<sup>4</sup>, d<sup>6</sup></td>
+<td style="text-align: center;">210</td>
+<td style="text-align: left;"><sup>5</sup>D, <sup>3</sup>H, <sup>3</sup>G, <sup>3</sup>F (×2), <sup>3</sup>D, <sup>3</sup>P (×2), <sup>1</sup>I, <sup>1</sup>G (×2), <sup>1</sup>F, <sup>1</sup>D (×2), <sup>1</sup>S (×2)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">d<sup>5</sup></td>
+<td style="text-align: center;">252</td>
+<td style="text-align: left;"><sup>6</sup>S, <sup>4</sup>G, <sup>4</sup>F, <sup>4</sup>D, <sup>4</sup>P, <sup>2</sup>I, <sup>2</sup>H, <sup>2</sup>G (×2), <sup>2</sup>F (×2), <sup>2</sup>D (×3), <sup>2</sup>P, <sup>2</sup>S</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">d<sup>10</sup></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><sup>1</sup>S</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-hund" class="level2 page-columns page-full" data-number="13.4">
+<h2 data-number="13.4" class="anchored" data-anchor-id="sec-hund"><span class="header-section-number">13.4</span> Term symbols and Hund’s rules for the ground state</h2>
+<section id="sec-hund-rules" class="level3" data-number="13.4.1">
+<h3 data-number="13.4.1" class="anchored" data-anchor-id="sec-hund-rules"><span class="header-section-number">13.4.1</span> Hund’s rules</h3>
+<p>The terms of a configuration have different energies, and three rules, found by Friedrich Hund from atomic spectra, pick out the lowest <span class="citation" data-cites="Hund1925">(<a href="../references.html#ref-Hund1925" role="doc-biblioref">Hund 1925</a>)</span>:</p>
+<ol type="1">
+<li><strong>The ground term has the largest spin multiplicity</strong>, 2<em>S</em> + 1.</li>
+<li><strong>If two or more terms share that multiplicity, the one with the largest <em>L</em> is lowest.</strong></li>
+<li><strong>For the ground term’s levels:</strong> if the subshell is less than half full, the level with the <strong>smallest <em>J</em></strong> is lowest; if it is more than half full, the level with the <strong>largest <em>J</em></strong> is lowest. (A half-filled subshell has <em>L</em> = 0 and only one level.)</li>
+</ol>
+<p>For carbon (2p<sup>2</sup>), rule 1 picks <sup>3</sup>P from <sup>3</sup>P, <sup>1</sup>D, and <sup>1</sup>S, and the 2p subshell is less than half full, so rule 3 makes <sup>3</sup>P<sub>0</sub> the ground level. Both are confirmed by the atomic spectrum: <sup>3</sup>P lies below <sup>1</sup>D and <sup>1</sup>S, and the <sup>3</sup>P levels lie in the order <em>J</em> = 0 &lt; 1 &lt; 2 <span class="citation" data-cites="NISTHandbook">(<a href="../references.html#ref-NISTHandbook" role="doc-biblioref">Sansonetti and Martin 2005</a>)</span>.</p>
+<p>The rules come with a warning. They place the <strong>ground term</strong> reliably, but they are not a recipe for ordering the excited terms. In <a href="#tbl-dn-terms" class="quarto-xref">Table&nbsp;<span>13.3</span></a>, everything after the first entry is listed by multiplicity and <em>L</em> for convenience only; the real order of the excited terms of d<sup><em>n</em></sup> ions has to be measured, and it is described with the Racah parameters in Chapter 14.</p>
+</section>
+<section id="sec-hund-shortcut" class="level3 page-columns page-full" data-number="13.4.2">
+<h3 data-number="13.4.2" class="anchored" data-anchor-id="sec-hund-shortcut"><span class="header-section-number">13.4.2</span> A faster way to the ground term</h3>
+<p>Charting every microstate is not needed to find the ground term alone. Draw one box for each <em>m</em><sub><em>l</em></sub> value, largest on the left, and fill them by the rules for building an atom:</p>
+<ol type="1">
+<li>Put one electron in each box, from the left, all spins parallel, before pairing any. This makes <em>S</em> as large as possible (rule 1).</li>
+<li>Filling from the left puts the electrons in the largest <em>m</em><sub><em>l</em></sub> values, which makes <em>L</em> as large as possible (rule 2). Add up the <em>m</em><sub><em>l</em></sub> values of the electrons to get <em>L</em>.</li>
+<li>Use rule 3 to choose <em>J</em>.</li>
+</ol>
+<p><strong>Cr<sup>3+</sup> (3d<sup>3</sup>).</strong> Three electrons go in <em>m</em><sub><em>l</em></sub> = +2, +1, and 0, all spin up. <em>L</em> = 2 + 1 + 0 = 3 (F), <em>S</em> = 3/2 (quartet), and the subshell is less than half full, so <em>J</em> = <em>L</em> − <em>S</em> = 3/2. The ground term is <sup>4</sup>F<sub>3/2</sub>.</p>
+<p><strong>Cu<sup>2+</sup> (3d<sup>9</sup>).</strong> Five spin-up electrons and four spin-down ones leave one hole, in <em>m</em><sub><em>l</em></sub> = −2. <em>L</em> = 2(2) + 2(1) + 2(0) + 2(−1) + 1(−2) = 2 (D), <em>S</em> = ½ (doublet), and the subshell is more than half full, so <em>J</em> = <em>L</em> + <em>S</em> = 5/2. The ground term is <sup>2</sup>D<sub>5/2</sub>.</p>
+<p><strong>Fe<sup>3+</sup> and Mn<sup>2+</sup> (3d<sup>5</sup>).</strong> One electron in each box, all spin up: <em>L</em> = 2 + 1 + 0 − 1 − 2 = 0 (S) and <em>S</em> = 5/2 (sextet). The ground term is <sup>6</sup>S<sub>5/2</sub>. This is the only d<sup><em>n</em></sup> ground term with <em>L</em> = 0, which matters in Chapter 14: a <sup>6</sup>S ion has no other sextet to go to, so its d–d bands are spin forbidden and very weak.</p>
+<div id="tbl-dn-ground" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-dn-ground-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;13.4: Ground terms of the free d<sup><em>n</em></sup> ions. Notice the pattern: d<sup><em>n</em></sup> and d<sup>10−<em>n</em></sup> have the same term, but the opposite <em>J</em>.
+</figcaption>
+<div aria-describedby="tbl-dn-ground-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">d<sup><em>n</em></sup></th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Ground term</td>
+<td style="text-align: center;"><sup>2</sup>D<sub>3/2</sub></td>
+<td style="text-align: center;"><sup>3</sup>F<sub>2</sub></td>
+<td style="text-align: center;"><sup>4</sup>F<sub>3/2</sub></td>
+<td style="text-align: center;"><sup>5</sup>D<sub>0</sub></td>
+<td style="text-align: center;"><sup>6</sup>S<sub>5/2</sub></td>
+<td style="text-align: center;"><sup>5</sup>D<sub>4</sub></td>
+<td style="text-align: center;"><sup>4</sup>F<sub>9/2</sub></td>
+<td style="text-align: center;"><sup>3</sup>F<sub>4</sub></td>
+<td style="text-align: center;"><sup>2</sup>D<sub>5/2</sub></td>
+<td style="text-align: center;"><sup>1</sup>S<sub>0</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Example</td>
+<td style="text-align: center;">Ti<sup>3+</sup></td>
+<td style="text-align: center;">V<sup>3+</sup></td>
+<td style="text-align: center;">Cr<sup>3+</sup></td>
+<td style="text-align: center;">Mn<sup>3+</sup></td>
+<td style="text-align: center;">Fe<sup>3+</sup></td>
+<td style="text-align: center;">Fe<sup>2+</sup></td>
+<td style="text-align: center;">Co<sup>2+</sup></td>
+<td style="text-align: center;">Ni<sup>2+</sup></td>
+<td style="text-align: center;">Cu<sup>2+</sup></td>
+<td style="text-align: center;">Zn<sup>2+</sup></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The pattern in <a href="#tbl-dn-ground" class="quarto-xref">Table&nbsp;<span>13.4</span></a> is the <strong>hole formalism</strong> at work: d<sup>8</sup> behaves like d<sup>2</sup> with two positive holes in place of two electrons, so it has the same terms, but rule 3 reverses their levels.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 13.3: Find the ground term</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-6" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-7" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>The boxes are filled by Hund’s rules for the free atom or ion, with Russell–Saunders coupling. The level diagram is schematic: its spacings follow the Landé interval rule, which holds only approximately (in carbon, the <sup>3</sup>P levels lie 16 and 43 cm<sup>−1</sup> above <sup>3</sup>P<sub>0</sub> rather than in the ratio 1 : 3 <span class="citation" data-cites="NISTHandbook">(<a href="../references.html#ref-NISTHandbook" role="doc-biblioref">Sansonetti and Martin 2005</a>)</span>). In the lanthanides the 4f electrons are shielded from the ligands, so these free-ion ground terms also describe their complexes well.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Find the ground terms of Ti<sup>3+</sup> and Cu<sup>2+</sup>. Why are they the same term with different <em>J</em>?</li>
+<li>Find the ground term of Gd<sup>3+</sup>. Why does it have the largest spin multiplicity of any ion in the list?</li>
+<li>Compare Ce<sup>3+</sup> and Yb<sup>3+</sup> (f<sup>1</sup> and f<sup>13</sup>).</li>
+</ul>
+</section>
+</section>
+<section id="check-your-understanding" class="level2" data-number="13.5">
+<h2 data-number="13.5" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">13.5</span> Check your understanding</h2>
+<div class="quiz">
+<p>How many microstates does a d<sup>3</sup> configuration have?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">30</label></li>
+<li><label><input type="checkbox">45</label></li>
+<li><label><input type="checkbox" checked="">120</label></li>
+<li><label><input type="checkbox">252</label></li>
+</ul>
+<div class="explanation">
+<p>10!/(3! 7!) = 120 (<a href="#eq-microstate-count" class="quarto-xref">Eq.&nbsp;<span>13.4</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>How many microstates belong to a <sup>3</sup>F term?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">7</label></li>
+<li><label><input type="checkbox">9</label></li>
+<li><label><input type="checkbox" checked="">21</label></li>
+<li><label><input type="checkbox">3</label></li>
+</ul>
+<div class="explanation">
+<p><em>L</em> = 3 and <em>S</em> = 1, so (2<em>L</em> + 1)(2<em>S</em> + 1) = 7 × 3 = 21 (<a href="#eq-term-degeneracy" class="quarto-xref">Eq.&nbsp;<span>13.2</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Which levels make up a <sup>4</sup>F term?</p>
+<ul class="task-list">
+<li><label><input type="checkbox"><sup>4</sup>F<sub>3</sub> only.</label></li>
+<li><label><input type="checkbox" checked=""><sup>4</sup>F<sub>9/2</sub>, <sup>4</sup>F<sub>7/2</sub>, <sup>4</sup>F<sub>5/2</sub>, and <sup>4</sup>F<sub>3/2</sub>.</label></li>
+<li><label><input type="checkbox"><sup>4</sup>F<sub>4</sub>, <sup>4</sup>F<sub>3</sub>, and <sup>4</sup>F<sub>2</sub>.</label></li>
+<li><label><input type="checkbox"><sup>4</sup>F<sub>3/2</sub> only.</label></li>
+</ul>
+<div class="explanation">
+<p><em>L</em> = 3 and <em>S</em> = 3/2, so <em>J</em> runs from <em>L</em> + <em>S</em> = 9/2 down to <em>L</em> − <em>S</em> = 3/2 in steps of 1 (<a href="#sec-l-s-j" class="quarto-xref"><span>Section 13.1.3</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>What is the ground term of Ni<sup>2+</sup> (3d<sup>8</sup>)?</p>
+<ul class="task-list">
+<li><label><input type="checkbox"><sup>3</sup>F<sub>2</sub></label></li>
+<li><label><input type="checkbox" checked=""><sup>3</sup>F<sub>4</sub></label></li>
+<li><label><input type="checkbox"><sup>1</sup>G<sub>4</sub></label></li>
+<li><label><input type="checkbox"><sup>3</sup>P<sub>2</sub></label></li>
+</ul>
+<div class="explanation">
+<p>Two unpaired electrons give <em>S</em> = 1, the holes in <em>m</em><sub><em>l</em></sub> = −1 and −2 give <em>L</em> = 3, and the subshell is more than half full, so <em>J</em> = <em>L</em> + <em>S</em> = 4 (<a href="#tbl-dn-ground" class="quarto-xref">Table&nbsp;<span>13.4</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>When does Russell–Saunders coupling fail?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">When the subshell is more than half full.</label></li>
+<li><label><input type="checkbox">For any ion with a <sup>1</sup>S ground term.</label></li>
+<li><label><input type="checkbox" checked="">For heavy atoms, where spin–orbit coupling becomes as strong as the repulsion between electrons.</label></li>
+<li><label><input type="checkbox">For first-row transition-metal ions.</label></li>
+</ul>
+<div class="explanation">
+<p>The scheme assumes that repulsion splits the terms and spin–orbit coupling only splits the levels of each term. In heavy atoms, <em>jj</em> coupling is needed instead (<a href="#sec-russell-saunders" class="quarto-xref"><span>Section 13.2</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>d<sup>2</sup> has the terms <sup>3</sup>F, <sup>3</sup>P, <sup>1</sup>G, <sup>1</sup>D, and <sup>1</sup>S. What can Hund’s rules tell you about their order?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The full order, from <sup>3</sup>F up to <sup>1</sup>S.</label></li>
+<li><label><input type="checkbox" checked="">Only that <sup>3</sup>F is lowest.</label></li>
+<li><label><input type="checkbox">Only that <sup>1</sup>S is highest.</label></li>
+<li><label><input type="checkbox">Nothing, because d<sup>2</sup> is less than half full.</label></li>
+</ul>
+<div class="explanation">
+<p>Hund’s rules place the ground term reliably, but not the excited terms (<a href="#sec-hund-rules" class="quarto-xref"><span>Section 13.4.1</span></a>).</p>
+</div>
+</div>
+</section>
+<section id="further-reading" class="level2" data-number="13.6">
+<h2 data-number="13.6" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">13.6</span> Further reading</h2>
+<ul>
+<li><span class="citation" data-cites="Miessler2014">Miessler, Fischer, and Tarr (<a href="../references.html#ref-Miessler2014" role="doc-biblioref">2014</a>)</span>: microstates, term symbols, and Hund’s rules for transition-metal ions, with worked charts.</li>
+<li><span class="citation" data-cites="Cotton1990">Cotton (<a href="../references.html#ref-Cotton1990" role="doc-biblioref">1990</a>)</span>: the link between term symbols and the symmetry of atoms and complexes.</li>
+<li><span class="citation" data-cites="NISTHandbook">Sansonetti and Martin (<a href="../references.html#ref-NISTHandbook" role="doc-biblioref">2005</a>)</span>: measured energy levels of the elements, for checking any term symbol against an atomic spectrum.</li>
+</ul>
+<div class="cell hidden">
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-8" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Cotton1990" class="csl-entry" role="listitem">
+Cotton, F. Albert. 1990. <em>Chemical Applications of Group Theory</em>. 3rd ed. New York: Wiley.
+</div>
+<div id="ref-Hund1925" class="csl-entry" role="listitem">
+Hund, F. 1925. <span>“Zur Deutung Verwickelter Spektren, Insbesondere Der Elemente Scandium Bis Nickel.”</span> <em>Zeitschrift f<span>ü</span>r Physik</em> 33: 345–71. <a href="https://doi.org/10.1007/BF01328319">https://doi.org/10.1007/BF01328319</a>.
+</div>
+<div id="ref-Miessler2014" class="csl-entry" role="listitem">
+Miessler, Gary L., Paul J. Fischer, and Donald A. Tarr. 2014. <em>Inorganic Chemistry</em>. 5th ed. Boston: Pearson.
+</div>
+<div id="ref-RussellSaunders1925" class="csl-entry" role="listitem">
+Russell, H. N., and F. A. Saunders. 1925. <span>“New Regularities in the Spectra of the Alkaline Earths.”</span> <em>The Astrophysical Journal</em> 61: 38.
+</div>
+<div id="ref-NISTHandbook" class="csl-entry" role="listitem">
+Sansonetti, J. E., and W. C. Martin. 2005. <span>“Handbook of Basic Atomic Spectroscopic Data.”</span> National Institute of Standards and Technology, online database. <a href="https://physics.nist.gov/PhysRefData/Handbook/">https://physics.nist.gov/PhysRefData/Handbook/</a>.
+</div>
+</div>
+</section>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBtc0NmZyA9IElucHV0cy5zZWxlY3QodHNMaWIuY29uZmlncywge3ZhbHVlOiBcInAyXCIsIGxhYmVsOiBcIkNvbmZpZ3VyYXRpb25cIiwgZm9ybWF0OiBkID0+IHRzTGliLmNmZ0xhYmVsKGQpfSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InRzTGliLmJ1aWxkZXIobXNDZmcpXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTMiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZXhDZmcgPSBJbnB1dHMuc2VsZWN0KHRzTGliLmNvbmZpZ3MsIHt2YWx1ZTogXCJkMlwiLCBsYWJlbDogXCJDb25maWd1cmF0aW9uXCIsIGZvcm1hdDogZCA9PiB0c0xpYi5jZmdMYWJlbChkKX0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTQiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZXhTdGVwID0gSW5wdXRzLnJhbmdlKFswLCB0c0xpYi5uVGVybXMoZXhDZmcpXSwge3N0ZXA6IDEsIHZhbHVlOiAwLCBsYWJlbDogXCJUZXJtcyByZW1vdmVkXCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC01IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidHNMaWIuZXh0cmFjdG9yKGV4Q2ZnLCBleFN0ZXApXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTYiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZ3NJb24gPSBJbnB1dHMuc2VsZWN0KHRzTGliLmlvbnMubWFwKGQgPT4gZC5uYW1lKSwge3ZhbHVlOiBcIkNywrPigbogKDNkwrMpXCIsIGxhYmVsOiBcIkF0b20gb3IgaW9uXCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC03IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidHNMaWIuZ3JvdW5kKGdzSW9uKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC04IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidHNMaWIgPSB7XG4gIGNvbnN0IFJFRCA9IFwiI0U5MUMyNFwiLCBHUkVZID0gXCIjOEM4QzhDXCIsIERBUksgPSBcIiM0RDRENERcIiwgSU5LID0gXCIjMUExQTFBXCIsIExJR0hUID0gXCIjRjRGNEY0XCIsIFBBTEUgPSBcIiNGREUzRTRcIjtcbiAgY29uc3QgTEVUID0gXCJTUERGR0hJS0xNTk9RUlRVXCI7XG4gIGNvbnN0IGZyYWMgPSB4ID0+IE51bWJlci5pc0ludGVnZXIoeCkgPyBgJHt4fWAgOiBgJHtNYXRoLnJvdW5kKDIgKiB4KX0vMmA7XG4gIGNvbnN0IGZyYWNIID0geCA9PiBOdW1iZXIuaXNJbnRlZ2VyKHgpID8gYCR7eH1gIDogYDxzdXA+JHtNYXRoLnJvdW5kKDIgKiB4KX08L3N1cD7igYQ8c3ViPjI8L3N1Yj5gO1xuICBjb25zdCBzZ24gPSB4ID0+ICh4ID4gMCA/IFwiK1wiIDogeCA8IDAgPyBcIuKIklwiIDogXCJcIikgKyBmcmFjKE1hdGguYWJzKHgpKTtcbiAgY29uc3QgbE9mID0gYiA9PiAoe3A6IDEsIGQ6IDIsIGY6IDN9W2JdKTtcbiAgY29uc3QgY29uZmlncyA9IFsuLi5bMSwgMiwgMywgNCwgNSwgNl0ubWFwKG4gPT4gYHAke259YCksIC4uLlsxLCAyLCAzLCA0LCA1LCA2LCA3LCA4LCA5LCAxMF0ubWFwKG4gPT4gYGQke259YCldO1xuICBjb25zdCBzdXBOID0gbiA9PiBTdHJpbmcobikuc3BsaXQoXCJcIikubWFwKGMgPT4gXCLigbDCucKywrPigbTigbXigbbigbfigbjigblcIlsrY10pLmpvaW4oXCJcIik7XG4gIGNvbnN0IGNmZ0xhYmVsID0gYyA9PiBgJHtjWzBdfSR7c3VwTigrYy5zbGljZSgxKSl9YDtcbiAgY29uc3QgYmlub20gPSAoYSwgYikgPT4geyBsZXQgciA9IDE7IGZvciAobGV0IGkgPSAxOyBpIDw9IGI7IGkrKykgciA9IHIgKiAoYSAtIGIgKyBpKSAvIGk7IHJldHVybiBNYXRoLnJvdW5kKHIpOyB9O1xuICAvLyBzcGluLW9yYml0YWxzOiBpbmRleCBrIC0+IChtbCwgbXMpXG4gIGNvbnN0IHNwaW5PcmJpdGFscyA9IGwgPT4geyBjb25zdCBzID0gW107IGZvciAobGV0IG1sID0gbDsgbWwgPj0gLWw7IG1sLS0pIHsgcy5wdXNoKFttbCwgMC41XSk7IHMucHVzaChbbWwsIC0wLjVdKTsgfSByZXR1cm4gczsgfTtcbiAgZnVuY3Rpb24gY29tYm9zKE4sIG4pIHtcbiAgICBjb25zdCBvdXQgPSBbXSwgYyA9IFtdO1xuICAgIGNvbnN0IHJlYyA9IHN0YXJ0ID0+IHsgaWYgKGMubGVuZ3RoID09PSBuKSB7IG91dC5wdXNoKGMuc2xpY2UoKSk7IHJldHVybjsgfSBmb3IgKGxldCBpID0gc3RhcnQ7IGkgPCBOOyBpKyspIHsgYy5wdXNoKGkpOyByZWMoaSArIDEpOyBjLnBvcCgpOyB9IH07XG4gICAgcmVjKDApOyByZXR1cm4gb3V0O1xuICB9XG4gIGNvbnN0IGNhY2hlID0ge307XG4gIGZ1bmN0aW9uIG1pY3JvKGNmZykge1xuICAgIGlmIChjYWNoZVtjZmddKSByZXR1cm4gY2FjaGVbY2ZnXTtcbiAgICBjb25zdCBsID0gbE9mKGNmZ1swXSksIG4gPSArY2ZnLnNsaWNlKDEpLCBzbyA9IHNwaW5PcmJpdGFscyhsKTtcbiAgICBjb25zdCBsaXN0ID0gY29tYm9zKHNvLmxlbmd0aCwgbikubWFwKGMgPT4gKHtjLCBNTDogYy5yZWR1Y2UoKHMsIGspID0+IHMgKyBzb1trXVswXSwgMCksIE1TOiBjLnJlZHVjZSgocywgaykgPT4gcyArIHNvW2tdWzFdLCAwKX0pKTtcbiAgICBjb25zdCBMbWF4ID0gTWF0aC5tYXgoLi4ubGlzdC5tYXAoZCA9PiBkLk1MKSksIFNtYXggPSBNYXRoLm1heCguLi5saXN0Lm1hcChkID0+IGQuTVMpKTtcbiAgICBjb25zdCBNTHMgPSBbXTsgZm9yIChsZXQgeCA9IExtYXg7IHggPj0gLUxtYXg7IHgtLSkgTUxzLnB1c2goeCk7XG4gICAgY29uc3QgTVNzID0gW107IGZvciAobGV0IHggPSBTbWF4OyB4ID49IC1TbWF4IC0gMWUtOTsgeCAtPSAxKSBNU3MucHVzaChNYXRoLnJvdW5kKHggKiAyKSAvIDIpO1xuICAgIGNvbnN0IGtleSA9IChhLCBiKSA9PiBgJHthfXwke2J9YDtcbiAgICBjb25zdCBjb3VudCA9IHt9O1xuICAgIGZvciAoY29uc3QgZCBvZiBsaXN0KSBjb3VudFtrZXkoZC5NTCwgZC5NUyldID0gKGNvdW50W2tleShkLk1MLCBkLk1TKV0gfHwgMCkgKyAxO1xuICAgIC8vIGV4dHJhY3QgdGVybXNcbiAgICBjb25zdCByZW0gPSB7Li4uY291bnR9LCB0ZXJtcyA9IFtdO1xuICAgIGZvciAoOzspIHtcbiAgICAgIGNvbnN0IGxpdmUgPSBPYmplY3QuZW50cmllcyhyZW0pLmZpbHRlcigoWywgdl0pID0+IHYgPiAwKS5tYXAoKFtrXSkgPT4gay5zcGxpdChcInxcIikubWFwKE51bWJlcikpO1xuICAgICAgaWYgKCFsaXZlLmxlbmd0aCkgYnJlYWs7XG4gICAgICBjb25zdCBMID0gTWF0aC5tYXgoLi4ubGl2ZS5tYXAoZCA9PiBkWzBdKSksIFMgPSBNYXRoLm1heCguLi5saXZlLmZpbHRlcihkID0+IGRbMF0gPT09IEwpLm1hcChkID0+IGRbMV0pKTtcbiAgICAgIGNvbnN0IGNlbGxzID0gW107XG4gICAgICBmb3IgKGxldCBhID0gLUw7IGEgPD0gTDsgYSsrKSBmb3IgKGxldCBiID0gLVM7IGIgPD0gUyArIDFlLTk7IGIgKz0gMSkgeyBjb25zdCBrID0ga2V5KGEsIE1hdGgucm91bmQoYiAqIDIpIC8gMik7IHJlbVtrXS0tOyBjZWxscy5wdXNoKGspOyB9XG4gICAgICB0ZXJtcy5wdXNoKHtMLCBTLCBjZWxsc30pO1xuICAgIH1cbiAgICByZXR1cm4gKGNhY2hlW2NmZ10gPSB7bCwgbiwgc28sIGxpc3QsIE1McywgTVNzLCBjb3VudCwgdGVybXMsIGtleX0pO1xuICB9XG4gIGNvbnN0IHRlcm1IdG1sID0gKFMsIEwsIEopID0+IGA8c3VwPiR7TWF0aC5yb3VuZCgyICogUyArIDEpfTwvc3VwPiR7TEVUW0xdfSR7SiA9PT0gdW5kZWZpbmVkID8gXCJcIiA6IGA8c3ViPiR7ZnJhYyhKKX08L3N1Yj5gfWA7XG4gIGNvbnN0IEpzID0gKEwsIFMpID0+IHsgY29uc3Qgb3V0ID0gW107IGZvciAobGV0IEogPSBMICsgUzsgSiA+PSBNYXRoLmFicyhMIC0gUykgLSAxZS05OyBKIC09IDEpIG91dC5wdXNoKE1hdGgucm91bmQoSiAqIDIpIC8gMik7IHJldHVybiBvdXQ7IH07XG4gIGNvbnN0IG1zTGFiZWwgPSAoc28sIGMpID0+IFwiKFwiICsgYy5tYXAoayA9PiBgJHtzZ24oc29ba11bMF0pLnJlcGxhY2UoL14kLywgXCIwXCIpfSR7c29ba11bMV0gPiAwID8gXCLigbpcIiA6IFwi4oG7XCJ9YCkuam9pbihcIiwgXCIpICsgXCIpXCI7XG5cbiAgZnVuY3Rpb24gY2hhcnQobSwgb3B0ID0ge30pIHtcbiAgICAvLyBvcHQ6IGhpIChjZWxsIGtleSkgLCByZW1vdmVkIChTZXQgb2Yga2V5cyAtPiBjb3VudHMgcmVtb3ZlZCksIHNoYWRlIChTZXQgb2Yga2V5cyksIGNsaWNrYWJsZSBjYWxsYmFja1xuICAgIGNvbnN0IHJvd3MgPSBtLk1Mcy5tYXAoYSA9PiBgPHRyPjx0aCBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+JHtzZ24oYSkucmVwbGFjZSgvXiQvLCBcIjBcIil9PC90aD4ke20uTVNzLm1hcChiID0+IHtcbiAgICAgIGNvbnN0IGsgPSBtLmtleShhLCBiKSwgdiA9IChvcHQuY291bnRzIHx8IG0uY291bnQpW2tdIHx8IDA7XG4gICAgICBjb25zdCBiZyA9IG9wdC5oaSA9PT0gayA/IFBBTEUgOiAob3B0LnNoYWRlICYmIG9wdC5zaGFkZS5oYXMoaykgPyBcIiNGQkQyRDRcIiA6IFwiXCIpO1xuICAgICAgcmV0dXJuIGA8dGQgZGF0YS1rPVwiJHtrfVwiIHN0eWxlPVwidGV4dC1hbGlnbjpjZW50ZXI7Y3Vyc29yOiR7b3B0LmNsaWNrID8gXCJwb2ludGVyXCIgOiBcImRlZmF1bHRcIn07JHtiZyA/IGBiYWNrZ3JvdW5kOiR7Ymd9O2AgOiBcIlwifSR7diA9PT0gMCA/IGBjb2xvcjoke0dSRVl9YCA6IFwiXCJ9XCI+JHt2fTwvdGQ+YDtcbiAgICB9KS5qb2luKFwiXCIpfTwvdHI+YCkuam9pbihcIlwiKTtcbiAgICBjb25zdCBoZWFkID0gYDx0cj48dGggc3R5bGU9XCJ0ZXh0LWFsaWduOmNlbnRlclwiPjxpPk08L2k+PHN1Yj5MPC9zdWI+IFxcXFwgPGk+TTwvaT48c3ViPlM8L3N1Yj48L3RoPiR7bS5NU3MubWFwKGIgPT4gYDx0aCBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+JHtzZ24oYikucmVwbGFjZSgvXiQvLCBcIjBcIil9PC90aD5gKS5qb2luKFwiXCIpfTwvdHI+YDtcbiAgICByZXR1cm4gYDx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtIHRzLWNoYXJ0XCIgc3R5bGU9XCJ3aWR0aDphdXRvO2ZvbnQtc2l6ZTowLjlyZW07bWFyZ2luLWJvdHRvbTowLjRyZW1cIj48dGhlYWQ+JHtoZWFkfTwvdGhlYWQ+PHRib2R5PiR7cm93c308L3Rib2R5PjwvdGFibGU+YDtcbiAgfVxuXG4gIC8vIC0tLS0tLS0tLS0gU2ltdWxhdGlvbiAxMy4xOiBidWlsZCBhIG1pY3Jvc3RhdGUsIGFuZCB0aGUgY2hhcnQgLS0tLS0tLS0tLVxuICBmdW5jdGlvbiBidWlsZGVyKGNmZykge1xuICAgIGNvbnN0IG0gPSBtaWNybyhjZmcpO1xuICAgIGNvbnN0IE4gPSBtLnNvLmxlbmd0aDtcbiAgICAvLyBzdGFydCB3aXRoIGEgdmFsaWQgbWljcm9zdGF0ZTogdGhlIGZpcnN0IGNvbWJpbmF0aW9uIChIdW5kLWxpa2UpXG4gICAgbGV0IG9jYyA9IG5ldyBTZXQobS5saXN0WzBdLmMpO1xuICAgIGxldCBzZWxDZWxsID0gbnVsbDtcbiAgICBjb25zdCB3cmFwID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgICBjb25zdCBkcmF3ID0gKCkgPT4ge1xuICAgICAgY29uc3QgTUwgPSBbLi4ub2NjXS5yZWR1Y2UoKHMsIGspID0+IHMgKyBtLnNvW2tdWzBdLCAwKSwgTVMgPSBbLi4ub2NjXS5yZWR1Y2UoKHMsIGspID0+IHMgKyBtLnNvW2tdWzFdLCAwKTtcbiAgICAgIGNvbnN0IG9rID0gb2NjLnNpemUgPT09IG0ubjtcbiAgICAgIGNvbnN0IGsgPSBtLmtleShNTCwgTVMpO1xuICAgICAgY29uc3QgYm94ZXMgPSBbXTtcbiAgICAgIGZvciAobGV0IG1sID0gbS5sOyBtbCA+PSAtbS5sOyBtbC0tKSB7XG4gICAgICAgIGNvbnN0IHVwID0gbS5zby5maW5kSW5kZXgocyA9PiBzWzBdID09PSBtbCAmJiBzWzFdID4gMCksIGRuID0gdXAgKyAxO1xuICAgICAgICBib3hlcy5wdXNoKGA8ZGl2IHN0eWxlPVwidGV4dC1hbGlnbjpjZW50ZXJcIj48ZGl2IHN0eWxlPVwiZGlzcGxheTpmbGV4O2JvcmRlcjoycHggc29saWQgJHtJTkt9O2JvcmRlci1yYWRpdXM6M3B4O292ZXJmbG93OmhpZGRlblwiPlxuICAgICAgICAgIDxidXR0b24gZGF0YS1zbz1cIiR7dXB9XCIgdGl0bGU9XCJzcGluIHVwXCIgc3R5bGU9XCJ3aWR0aDozMHB4O2hlaWdodDozOHB4O2JvcmRlcjpub25lO2JvcmRlci1yaWdodDoxcHggc29saWQgJHtHUkVZfTtiYWNrZ3JvdW5kOiR7b2NjLmhhcyh1cCkgPyBQQUxFIDogXCJ3aGl0ZVwifTtmb250LXNpemU6MjBweDtjdXJzb3I6cG9pbnRlclwiPiR7b2NjLmhhcyh1cCkgPyBcIuKGkVwiIDogXCJcIn08L2J1dHRvbj5cbiAgICAgICAgICA8YnV0dG9uIGRhdGEtc289XCIke2RufVwiIHRpdGxlPVwic3BpbiBkb3duXCIgc3R5bGU9XCJ3aWR0aDozMHB4O2hlaWdodDozOHB4O2JvcmRlcjpub25lO2JhY2tncm91bmQ6JHtvY2MuaGFzKGRuKSA/IFBBTEUgOiBcIndoaXRlXCJ9O2ZvbnQtc2l6ZToyMHB4O2N1cnNvcjpwb2ludGVyXCI+JHtvY2MuaGFzKGRuKSA/IFwi4oaTXCIgOiBcIlwifTwvYnV0dG9uPjwvZGl2PlxuICAgICAgICAgIDxkaXYgc3R5bGU9XCJmb250LXNpemU6MC44NXJlbTtjb2xvcjoke0RBUkt9XCI+PGk+bTwvaT48c3ViPmw8L3N1Yj4gPSAke3NnbihtbCkucmVwbGFjZSgvXiQvLCBcIjBcIil9PC9kaXY+PC9kaXY+YCk7XG4gICAgICB9XG4gICAgICBjb25zdCB0b3RhbCA9IGJpbm9tKE4sIG0ubik7XG4gICAgICBjb25zdCBjZWxsTGlzdCA9IHNlbENlbGwgPyBtLmxpc3QuZmlsdGVyKGQgPT4gbS5rZXkoZC5NTCwgZC5NUykgPT09IHNlbENlbGwpIDogbnVsbDtcbiAgICAgIHdyYXAuaW5uZXJIVE1MID0gYDxkaXYgc3R5bGU9XCJkaXNwbGF5OmZsZXg7Z2FwOjZweDtmbGV4LXdyYXA6d3JhcDttYXJnaW4tYm90dG9tOjAuNHJlbVwiPiR7Ym94ZXMuam9pbihcIlwiKX08L2Rpdj5cbiAgICAgICAgPHAgc3R5bGU9XCJtYXJnaW46MC4ycmVtIDAgMC42cmVtXCI+JHtvayA/IGBUaGlzIG1pY3Jvc3RhdGU6ICR7bXNMYWJlbChtLnNvLCBbLi4ub2NjXS5zb3J0KChhLCBiKSA9PiBhIC0gYikpfSwgd2l0aCA8aT5NPC9pPjxzdWI+TDwvc3ViPiA9ICR7c2duKE1MKS5yZXBsYWNlKC9eJC8sIFwiMFwiKX0gYW5kIDxpPk08L2k+PHN1Yj5TPC9zdWI+ID0gJHtzZ24oTVMpLnJlcGxhY2UoL14kLywgXCIwXCIpfS5gIDogYDxzcGFuIHN0eWxlPVwiY29sb3I6JHtSRUR9XCI+UGxhY2UgZXhhY3RseSAke20ubn0gZWxlY3Ryb24ke20ubiA9PT0gMSA/IFwiXCIgOiBcInNcIn0gKG5vdyAke29jYy5zaXplfSkuPC9zcGFuPmB9IENsaWNrIGEgaGFsZi1ib3ggdG8gYWRkIG9yIHJlbW92ZSBhbiBlbGVjdHJvbjsgZWFjaCBoYWxmLWJveCBob2xkcyBvbmUsIHNvIHRoZSBQYXVsaSBwcmluY2lwbGUgaXMgYnVpbHQgaW4uPC9wPlxuICAgICAgICA8ZGl2IHN0eWxlPVwiZGlzcGxheTpmbGV4O2dhcDoxLjVyZW07ZmxleC13cmFwOndyYXA7YWxpZ24taXRlbXM6ZmxleC1zdGFydFwiPjxkaXY+PGRpdiBzdHlsZT1cImZvbnQtd2VpZ2h0OjYwMDttYXJnaW4tYm90dG9tOjAuMnJlbVwiPkFsbCAke3RvdGFsfSBtaWNyb3N0YXRlcyBvZiAke2NmZ0xhYmVsKGNmZyl9LCBjb3VudGVkIGJ5IDxpPk08L2k+PHN1Yj5MPC9zdWI+IGFuZCA8aT5NPC9pPjxzdWI+Uzwvc3ViPjwvZGl2PiR7Y2hhcnQobSwge2hpOiBvayA/IGsgOiBudWxsLCBjbGljazogdHJ1ZX0pfVxuICAgICAgICA8ZGl2IHN0eWxlPVwiZm9udC1zaXplOjAuODVyZW07Y29sb3I6JHtEQVJLfVwiPiR7Tn0hLygke20ubn0hICR7TiAtIG0ubn0hKSA9ICR7dG90YWx9LiBDbGljayBhIG51bWJlciB0byBsaXN0IGl0cyBtaWNyb3N0YXRlcy48L2Rpdj48L2Rpdj5cbiAgICAgICAgPGRpdiBzdHlsZT1cIm1heC13aWR0aDozNDBweDtmb250LXNpemU6MC44OHJlbVwiPiR7Y2VsbExpc3QgPyBgPGI+PGk+TTwvaT48c3ViPkw8L3N1Yj4gPSAke3Nnbigrc2VsQ2VsbC5zcGxpdChcInxcIilbMF0pLnJlcGxhY2UoL14kLywgXCIwXCIpfSwgPGk+TTwvaT48c3ViPlM8L3N1Yj4gPSAke3Nnbigrc2VsQ2VsbC5zcGxpdChcInxcIilbMV0pLnJlcGxhY2UoL14kLywgXCIwXCIpfTo8L2I+ICR7Y2VsbExpc3QubGVuZ3RofSBtaWNyb3N0YXRlJHtjZWxsTGlzdC5sZW5ndGggPT09IDEgPyBcIlwiIDogXCJzXCJ9PGJyPiR7Y2VsbExpc3Quc2xpY2UoMCwgNjApLm1hcChkID0+IG1zTGFiZWwobS5zbywgZC5jKSkuam9pbihcIjxicj5cIil9JHtjZWxsTGlzdC5sZW5ndGggPiA2MCA/IFwiPGJyPuKAplwiIDogXCJcIn1gIDogXCJcIn08L2Rpdj48L2Rpdj5gO1xuICAgICAgd3JhcC5xdWVyeVNlbGVjdG9yQWxsKFwiYnV0dG9uW2RhdGEtc29dXCIpLmZvckVhY2goYiA9PiBiLm9uY2xpY2sgPSAoKSA9PiB7IGNvbnN0IHMgPSArYi5kYXRhc2V0LnNvOyBpZiAob2NjLmhhcyhzKSkgb2NjLmRlbGV0ZShzKTsgZWxzZSBpZiAob2NjLnNpemUgPCBtLm4pIG9jYy5hZGQocyk7IGRyYXcoKTsgfSk7XG4gICAgICB3cmFwLnF1ZXJ5U2VsZWN0b3JBbGwoXCJ0ZFtkYXRhLWtdXCIpLmZvckVhY2godGQgPT4gdGQub25jbGljayA9ICgpID0+IHsgc2VsQ2VsbCA9IHRkLmRhdGFzZXQuazsgZHJhdygpOyB9KTtcbiAgICB9O1xuICAgIGRyYXcoKTtcbiAgICByZXR1cm4gd3JhcDtcbiAgfVxuXG4gIC8vIC0tLS0tLS0tLS0gU2ltdWxhdGlvbiAxMy4yOiBwdWxsIHRoZSB0ZXJtcyBvdXQgb2YgdGhlIGNoYXJ0IC0tLS0tLS0tLS1cbiAgZnVuY3Rpb24gZXh0cmFjdG9yKGNmZywgc3RlcCkge1xuICAgIGNvbnN0IG0gPSBtaWNybyhjZmcpO1xuICAgIGNvbnN0IGsgPSBNYXRoLm1pbihzdGVwLCBtLnRlcm1zLmxlbmd0aCk7XG4gICAgY29uc3QgY291bnRzID0gey4uLm0uY291bnR9O1xuICAgIGZvciAobGV0IGkgPSAwOyBpIDwgazsgaSsrKSBmb3IgKGNvbnN0IGMgb2YgbS50ZXJtc1tpXS5jZWxscykgY291bnRzW2NdLS07XG4gICAgY29uc3QgbmV4dCA9IGsgPCBtLnRlcm1zLmxlbmd0aCA/IG0udGVybXNba10gOiBudWxsO1xuICAgIGNvbnN0IHNoYWRlID0gbmV4dCA/IG5ldyBTZXQobmV4dC5jZWxscykgOiBuZXcgU2V0KCk7XG4gICAgY29uc3QgZG9uZSA9IG0udGVybXMuc2xpY2UoMCwgayk7XG4gICAgY29uc3Qgcm93cyA9IGRvbmUubWFwKCh0LCBpKSA9PiBgPHRyPjx0ZD4ke2kgKyAxfTwvdGQ+PHRkPiR7dGVybUh0bWwodC5TLCB0LkwpfTwvdGQ+PHRkPjxpPkw8L2k+ID0gJHt0Lkx9LCA8aT5TPC9pPiA9ICR7ZnJhYyh0LlMpfTwvdGQ+PHRkIHN0eWxlPVwidGV4dC1hbGlnbjpjZW50ZXJcIj4oJHsyICogdC5MICsgMX0pKCR7TWF0aC5yb3VuZCgyICogdC5TICsgMSl9KSA9ICR7KDIgKiB0LkwgKyAxKSAqIE1hdGgucm91bmQoMiAqIHQuUyArIDEpfTwvdGQ+PHRkPiR7SnModC5MLCB0LlMpLm1hcChKID0+IHRlcm1IdG1sKHQuUywgdC5MLCBKKSkuam9pbihcIiwgXCIpfTwvdGQ+PC90cj5gKS5qb2luKFwiXCIpO1xuICAgIGNvbnN0IHVzZWQgPSBkb25lLnJlZHVjZSgocywgdCkgPT4gcyArICgyICogdC5MICsgMSkgKiBNYXRoLnJvdW5kKDIgKiB0LlMgKyAxKSwgMCk7XG4gICAgY29uc3QgZGl2ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgICBkaXYuaW5uZXJIVE1MID0gYDxkaXYgc3R5bGU9XCJkaXNwbGF5OmZsZXg7Z2FwOjEuNXJlbTtmbGV4LXdyYXA6d3JhcDthbGlnbi1pdGVtczpmbGV4LXN0YXJ0XCI+XG4gICAgICA8ZGl2PjxkaXYgc3R5bGU9XCJmb250LXdlaWdodDo2MDA7bWFyZ2luLWJvdHRvbTowLjJyZW1cIj5NaWNyb3N0YXRlcyBsZWZ0OiAke20ubGlzdC5sZW5ndGggLSB1c2VkfSBvZiAke20ubGlzdC5sZW5ndGh9PC9kaXY+JHtjaGFydChtLCB7Y291bnRzLCBzaGFkZX0pfVxuICAgICAgPGRpdiBzdHlsZT1cImZvbnQtc2l6ZTowLjg1cmVtO2NvbG9yOiR7REFSS307bWF4LXdpZHRoOjM2MHB4XCI+JHtuZXh0ID8gYE5leHQ6IHRoZSBsYXJnZXN0IDxpPk08L2k+PHN1Yj5MPC9zdWI+IGxlZnQgaXMgJHtuZXh0Lkx9LCBhbmQgaXRzIGxhcmdlc3QgPGk+TTwvaT48c3ViPlM8L3N1Yj4gaXMgJHtmcmFjKG5leHQuUyl9LiBUaGF0IGlzIGEgJHt0ZXJtSHRtbChuZXh0LlMsIG5leHQuTCl9IHRlcm07IHRoZSBzaGFkZWQgYmxvY2sgb2YgKDI8aT5MPC9pPiArIDEpKDI8aT5TPC9pPiArIDEpID0gJHsoMiAqIG5leHQuTCArIDEpICogTWF0aC5yb3VuZCgyICogbmV4dC5TICsgMSl9IG1pY3Jvc3RhdGVzIGJlbG9uZ3MgdG8gaXQuYCA6IFwiRXZlcnkgbWljcm9zdGF0ZSBoYXMgYmVlbiBhc3NpZ25lZCB0byBhIHRlcm0uXCJ9PC9kaXY+PC9kaXY+XG4gICAgICA8ZGl2IHN0eWxlPVwiZmxleDoxO21pbi13aWR0aDozMDBweFwiPjx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtXCIgc3R5bGU9XCJmb250LXNpemU6MC45cmVtXCI+PHRoZWFkPjx0cj48dGg+IzwvdGg+PHRoPlRlcm08L3RoPjx0aD48L3RoPjx0aCBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+TWljcm9zdGF0ZXM8L3RoPjx0aD5MZXZlbHMgKDxpPko8L2k+KTwvdGg+PC90cj48L3RoZWFkPjx0Ym9keT4ke3Jvd3MgfHwgYDx0cj48dGQgY29sc3Bhbj1cIjVcIiBzdHlsZT1cImNvbG9yOiR7R1JFWX1cIj5Nb3ZlIHRoZSBzbGlkZXIgdG8gcmVtb3ZlIHRoZSBmaXJzdCB0ZXJtLjwvdGQ+PC90cj5gfTwvdGJvZHk+PC90YWJsZT5cbiAgICAgICR7ayA9PT0gbS50ZXJtcy5sZW5ndGggPyBgPHAgc3R5bGU9XCJmb250LXNpemU6MC45cmVtXCI+Q2hlY2s6ICR7bS50ZXJtcy5tYXAodCA9PiAoMiAqIHQuTCArIDEpICogTWF0aC5yb3VuZCgyICogdC5TICsgMSkpLmpvaW4oXCIgKyBcIil9ID0gJHttLmxpc3QubGVuZ3RofS48L3A+YCA6IFwiXCJ9PC9kaXY+PC9kaXY+YDtcbiAgICByZXR1cm4gZGl2O1xuICB9XG4gIGNvbnN0IG5UZXJtcyA9IGNmZyA9PiBtaWNybyhjZmcpLnRlcm1zLmxlbmd0aDtcblxuICAvLyAtLS0tLS0tLS0tIFNpbXVsYXRpb24gMTMuMzogZ3JvdW5kIHRlcm0gYnkgSHVuZCdzIHJ1bGVzIC0tLS0tLS0tLS1cbiAgY29uc3QgaW9ucyA9IFtcbiAgICB7bmFtZTogXCJDICgycMKyKVwiLCBiOiBcInBcIiwgbjogMn0sIHtuYW1lOiBcIk4gKDJwwrMpXCIsIGI6IFwicFwiLCBuOiAzfSwge25hbWU6IFwiTyAoMnDigbQpXCIsIGI6IFwicFwiLCBuOiA0fSwge25hbWU6IFwiRiAoMnDigbUpXCIsIGI6IFwicFwiLCBuOiA1fSxcbiAgICB7bmFtZTogXCJUacKz4oG6ICgzZMK5KVwiLCBiOiBcImRcIiwgbjogMX0sIHtuYW1lOiBcIlbCs+KBuiAoM2TCsilcIiwgYjogXCJkXCIsIG46IDJ9LCB7bmFtZTogXCJDcsKz4oG6ICgzZMKzKVwiLCBiOiBcImRcIiwgbjogM30sIHtuYW1lOiBcIk1uwrPigbogKDNk4oG0KVwiLCBiOiBcImRcIiwgbjogNH0sXG4gICAge25hbWU6IFwiRmXCs+KBuiAoM2TigbUpXCIsIGI6IFwiZFwiLCBuOiA1fSwge25hbWU6IFwiRmXCsuKBuiAoM2TigbYpXCIsIGI6IFwiZFwiLCBuOiA2fSwge25hbWU6IFwiQ2/CsuKBuiAoM2TigbcpXCIsIGI6IFwiZFwiLCBuOiA3fSwge25hbWU6IFwiTmnCsuKBuiAoM2TigbgpXCIsIGI6IFwiZFwiLCBuOiA4fSxcbiAgICB7bmFtZTogXCJDdcKy4oG6ICgzZOKBuSlcIiwgYjogXCJkXCIsIG46IDl9LCB7bmFtZTogXCJabsKy4oG6ICgzZMK54oGwKVwiLCBiOiBcImRcIiwgbjogMTB9LFxuICAgIHtuYW1lOiBcIkNlwrPigbogKDRmwrkpXCIsIGI6IFwiZlwiLCBuOiAxfSwge25hbWU6IFwiUHLCs+KBuiAoNGbCsilcIiwgYjogXCJmXCIsIG46IDJ9LCB7bmFtZTogXCJOZMKz4oG6ICg0ZsKzKVwiLCBiOiBcImZcIiwgbjogM30sIHtuYW1lOiBcIlNtwrPigbogKDRm4oG1KVwiLCBiOiBcImZcIiwgbjogNX0sXG4gICAge25hbWU6IFwiRXXCs+KBuiAoNGbigbYpXCIsIGI6IFwiZlwiLCBuOiA2fSwge25hbWU6IFwiR2TCs+KBuiAoNGbigbcpXCIsIGI6IFwiZlwiLCBuOiA3fSwge25hbWU6IFwiVGLCs+KBuiAoNGbigbgpXCIsIGI6IFwiZlwiLCBuOiA4fSwge25hbWU6IFwiRHnCs+KBuiAoNGbigbkpXCIsIGI6IFwiZlwiLCBuOiA5fSxcbiAgICB7bmFtZTogXCJIb8Kz4oG6ICg0ZsK54oGwKVwiLCBiOiBcImZcIiwgbjogMTB9LCB7bmFtZTogXCJFcsKz4oG6ICg0ZsK5wrkpXCIsIGI6IFwiZlwiLCBuOiAxMX0sIHtuYW1lOiBcIlliwrPigbogKDRmwrnCsylcIiwgYjogXCJmXCIsIG46IDEzfVxuICBdO1xuICBmdW5jdGlvbiBncm91bmQobmFtZSkge1xuICAgIGNvbnN0IGlvbiA9IGlvbnMuZmluZChkID0+IGQubmFtZSA9PT0gbmFtZSksIGwgPSBsT2YoaW9uLmIpLCBuID0gaW9uLm4sIG5PcmIgPSAyICogbCArIDE7XG4gICAgY29uc3Qgb2NjID0gW107ICAgLy8gcGVyIG1sOiBbdXAsIGRvd25dXG4gICAgZm9yIChsZXQgbWwgPSBsOyBtbCA+PSAtbDsgbWwtLSkgb2NjLnB1c2goWzAsIDBdKTtcbiAgICBsZXQgbGVmdCA9IG47XG4gICAgZm9yIChsZXQgaSA9IDA7IGkgPCBuT3JiICYmIGxlZnQgPiAwOyBpKyspIHsgb2NjW2ldWzBdID0gMTsgbGVmdC0tOyB9XG4gICAgZm9yIChsZXQgaSA9IDA7IGkgPCBuT3JiICYmIGxlZnQgPiAwOyBpKyspIHsgb2NjW2ldWzFdID0gMTsgbGVmdC0tOyB9XG4gICAgY29uc3QgTCA9IE1hdGguYWJzKG9jYy5yZWR1Y2UoKHMsIG8sIGkpID0+IHMgKyAobCAtIGkpICogKG9bMF0gKyBvWzFdKSwgMCkpO1xuICAgIGNvbnN0IFMgPSBvY2MucmVkdWNlKChzLCBvKSA9PiBzICsgMC41ICogKG9bMF0gLSBvWzFdKSwgMCk7XG4gICAgY29uc3QgaGFsZiA9IG4gPCBuT3JiID8gXCJsZXNzXCIgOiBuID09PSBuT3JiID8gXCJleGFjdGx5XCIgOiBuID09PSAyICogbk9yYiA/IFwiZnVsbFwiIDogXCJtb3JlXCI7XG4gICAgY29uc3QgSiA9IGhhbGYgPT09IFwibGVzc1wiID8gTWF0aC5hYnMoTCAtIFMpIDogTCArIFM7XG4gICAgY29uc3QgYm94ZXMgPSBvY2MubWFwKChvLCBpKSA9PiBgPGRpdiBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+PGRpdiBzdHlsZT1cIndpZHRoOjQ0cHg7aGVpZ2h0OjM4cHg7Ym9yZGVyOjJweCBzb2xpZCAke0lOS307Ym9yZGVyLXJhZGl1czozcHg7Zm9udC1zaXplOjIwcHg7bGluZS1oZWlnaHQ6MzRweFwiPiR7b1swXSA/IFwi4oaRXCIgOiBcIlwifSR7b1sxXSA/IFwi4oaTXCIgOiBcIlwifTwvZGl2PjxkaXYgc3R5bGU9XCJmb250LXNpemU6MC44cmVtO2NvbG9yOiR7REFSS31cIj4ke3NnbihsIC0gaSkucmVwbGFjZSgvXiQvLCBcIjBcIil9PC9kaXY+PC9kaXY+YCkuam9pbihcIlwiKTtcbiAgICBjb25zdCBtbFN1bSA9IG9jYy5tYXAoKG8sIGkpID0+IChvWzBdICsgb1sxXSkgPyBgJHtvWzBdICsgb1sxXSA9PT0gMiA/IFwiMlwiIDogXCJcIn0oJHtzZ24obCAtIGkpLnJlcGxhY2UoL14kLywgXCIwXCIpfSlgIDogXCJcIikuZmlsdGVyKEJvb2xlYW4pLmpvaW4oXCIgKyBcIikgfHwgXCIwXCI7XG4gICAgY29uc3QgbGV2ZWxzID0gSnMoTCwgUyk7XG4gICAgY29uc3Qgb3JkZXJlZCA9IGhhbGYgPT09IFwibGVzc1wiID8gbGV2ZWxzLnNsaWNlKCkucmV2ZXJzZSgpIDogbGV2ZWxzOyAgIC8vIGxvd2VzdCBmaXJzdFxuICAgIC8vIHNjaGVtYXRpYyBzcGlu4oCTb3JiaXQgbGV2ZWxzOiBFKEopIOKInSDCsUooSisxKVxuICAgIGNvbnN0IHNnbkwgPSBoYWxmID09PSBcImxlc3NcIiA/IDEgOiAtMTtcbiAgICBjb25zdCBFID0gbGV2ZWxzLm1hcChqID0+IHNnbkwgKiBqICogKGogKyAxKSk7XG4gICAgY29uc3QgRW1pbiA9IE1hdGgubWluKC4uLkUpLCBFbWF4ID0gTWF0aC5tYXgoLi4uRSk7XG4gICAgY29uc3QgVyA9IDMwMCwgSCA9IDE3MDtcbiAgICBjb25zdCB5ID0gZSA9PiBFbWF4ID09PSBFbWluID8gSCAvIDIgOiAyMCArIChFbWF4IC0gZSkgLyAoRW1heCAtIEVtaW4pICogKEggLSA0MCk7XG4gICAgbGV0IHN2ZyA9IGA8c3ZnIHZpZXdCb3g9XCIwIDAgJHtXfSAke0h9XCIgd2lkdGg9XCIxMDAlXCIgc3R5bGU9XCJtYXgtd2lkdGg6JHtXfXB4O2ZvbnQtZmFtaWx5OidTb3VyY2UgU2FucyAzJyxzeXN0ZW0tdWksc2Fucy1zZXJpZlwiPmA7XG4gICAgbGV2ZWxzLmZvckVhY2goKGosIGkpID0+IHtcbiAgICAgIGNvbnN0IHl5ID0geShFW2ldKSwgZyA9IGogPT09IEo7XG4gICAgICBzdmcgKz0gYDxsaW5lIHgxPVwiOTBcIiB5MT1cIiR7eXl9XCIgeDI9XCIxNzBcIiB5Mj1cIiR7eXl9XCIgc3Ryb2tlPVwiJHtnID8gUkVEIDogSU5LfVwiIHN0cm9rZS13aWR0aD1cIjIuNlwiLz48dGV4dCB4PVwiMTgwXCIgeT1cIiR7eXkgKyA0fVwiIGZvbnQtc2l6ZT1cIjEzXCIgZmlsbD1cIiR7ZyA/IFJFRCA6IElOS31cIj5KID0gJHtmcmFjKGopfSR7ZyA/IFwiIChncm91bmQpXCIgOiBcIlwifTwvdGV4dD5gO1xuICAgIH0pO1xuICAgIHN2ZyArPSBgPHRleHQgeD1cIjEwXCIgeT1cIiR7SCAvIDJ9XCIgZm9udC1zaXplPVwiMTNcIj4ke01hdGgucm91bmQoMiAqIFMgKyAxKX0ke0xFVFtMXX08L3RleHQ+PGxpbmUgeDE9XCI0MFwiIHkxPVwiJHtIIC8gMn1cIiB4Mj1cIjg4XCIgeTI9XCIke0ggLyAyfVwiIHN0cm9rZT1cIiR7R1JFWX1cIiBzdHJva2UtZGFzaGFycmF5PVwiMyAzXCIvPjwvc3ZnPmA7XG4gICAgY29uc3Qgd2h5ID0gaGFsZiA9PT0gXCJmdWxsXCIgPyBcIlRoZSBzaGVsbCBpcyBmdWxsLCBzbyBMID0gUyA9IEogPSAwLlwiIDpcbiAgICAgIGhhbGYgPT09IFwibGVzc1wiID8gYFRoZSBzaGVsbCBpcyBsZXNzIHRoYW4gaGFsZiBmdWxsLCBzbyB0aGUgbGV2ZWwgd2l0aCB0aGUgbG93ZXN0IDxpPko8L2k+ID0gfDxpPkw8L2k+IOKIkiA8aT5TPC9pPnwgbGllcyBsb3dlc3QuYCA6XG4gICAgICBoYWxmID09PSBcImV4YWN0bHlcIiA/IGBUaGUgc2hlbGwgaXMgZXhhY3RseSBoYWxmIGZ1bGwsIHNvIDxpPkw8L2k+ID0gMCBhbmQgdGhlcmUgaXMgb25seSBvbmUgbGV2ZWwsIDxpPko8L2k+ID0gPGk+UzwvaT4uYCA6XG4gICAgICBgVGhlIHNoZWxsIGlzIG1vcmUgdGhhbiBoYWxmIGZ1bGwsIHNvIHRoZSBsZXZlbCB3aXRoIHRoZSBoaWdoZXN0IDxpPko8L2k+ID0gPGk+TDwvaT4gKyA8aT5TPC9pPiBsaWVzIGxvd2VzdCAodGhlIGxldmVscyBhcmUgaW52ZXJ0ZWQpLmA7XG4gICAgY29uc3QgZGl2ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgICBkaXYuaW5uZXJIVE1MID0gYDxkaXYgc3R5bGU9XCJkaXNwbGF5OmZsZXg7Z2FwOjEuNXJlbTtmbGV4LXdyYXA6d3JhcDthbGlnbi1pdGVtczpmbGV4LXN0YXJ0XCI+PGRpdj5cbiAgICAgIDxkaXYgc3R5bGU9XCJkaXNwbGF5OmZsZXg7Z2FwOjZweDttYXJnaW4tYm90dG9tOjAuNXJlbVwiPiR7Ym94ZXN9PC9kaXY+XG4gICAgICA8cCBzdHlsZT1cIm1hcmdpbjowLjJyZW0gMFwiPlJ1bGUgMTogZmlsbCB0aGUgYm94ZXMgb25lIGVsZWN0cm9uIGF0IGEgdGltZSwgZnJvbSB0aGUgbGVmdCwgYWxsIHNwaW5zIHVwIGZpcnN0OiA8aT5TPC9pPiA9ICR7ZnJhYyhTKX0sIHNvIDI8aT5TPC9pPiArIDEgPSAke01hdGgucm91bmQoMiAqIFMgKyAxKX0uPC9wPlxuICAgICAgPHAgc3R5bGU9XCJtYXJnaW46MC4ycmVtIDBcIj5SdWxlIDI6IHN0YXJ0aW5nIGZyb20gdGhlIGxlZnQgcHV0cyBlbGVjdHJvbnMgaW4gdGhlIGxhcmdlc3QgPGk+bTwvaT48c3ViPjxpPmw8L2k+PC9zdWI+IGZpcnN0OiA8aT5MPC9pPiA9IHwke21sU3VtfXwgPSAke0x9LCBhICR7TEVUW0xdfSB0ZXJtLjwvcD5cbiAgICAgIDxwIHN0eWxlPVwibWFyZ2luOjAuMnJlbSAwXCI+UnVsZSAzOiAke3doeX0gPGk+SjwvaT4gPSAke2ZyYWMoSil9LjwvcD5cbiAgICAgIDxwIHN0eWxlPVwibWFyZ2luOjAuNHJlbSAwO2ZvbnQtc2l6ZToxLjI1cmVtXCI+R3JvdW5kIHRlcm06IDxiPiR7dGVybUh0bWwoUywgTCwgSil9PC9iPjwvcD48L2Rpdj5cbiAgICAgIDxkaXY+PGRpdiBzdHlsZT1cImZvbnQtd2VpZ2h0OjYwMDtmb250LXNpemU6MC45cmVtXCI+TGV2ZWxzIG9mIHRoZSAke3Rlcm1IdG1sKFMsIEwpfSB0ZXJtIChzY2hlbWF0aWMpPC9kaXY+JHtzdmd9PGRpdiBzdHlsZT1cImZvbnQtc2l6ZTowLjgycmVtO2NvbG9yOiR7REFSS307bWF4LXdpZHRoOjMwMHB4XCI+U3BhY2luZ3MgZm9sbG93IHRoZSBMYW5kw6kgaW50ZXJ2YWwgcnVsZSwgRSg8aT5KPC9pPikg4oiSIEUoPGk+SjwvaT4g4oiSIDEpIOKInSA8aT5KPC9pPjsgcmVhbCBzcGFjaW5ncyBhcmUgb25seSByb3VnaGx5IGluIHRoaXMgcmF0aW8uPC9kaXY+PC9kaXY+PC9kaXY+YDtcbiAgICByZXR1cm4gZGl2O1xuICB9XG5cbiAgcmV0dXJuIHtjb25maWdzLCBjZmdMYWJlbCwgYnVpbGRlciwgZXh0cmFjdG9yLCBuVGVybXMsIGlvbnMsIGdyb3VuZCwgbWljcm99O1xufVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdtc0NmZycpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdleENmZycpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdleFN0ZXAnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnZ3NJb24nKSJ9XX0=
+</script>
+
+<nav class="pager" aria-label="Previous and next page"><a href="../chapters/15-molecular-motion.html"><small>Previous</small>12 Symmetry and Molecular Motion</a><a href="../chapters/17-ligand-field-spectroscopy.html"><small>Next</small>14 Ligand Field Spectroscopy</a></nav>
+</main>
+<footer class="bl-foot"><p>© 2026 Seán Barry | <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
+</div>
+<script>window.Quarto={typesetMath:el=>window.MathJax&&window.MathJax.typeset([el])}</script>
+<script src="../vendor/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<script src="../runtime/quiz.js"></script>
+<script src="../runtime/popups.js"></script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<script type="module">
+Object.assign(window._ojs.paths,{runtimeToDoc:"../../chapters",runtimeToRoot:"../..",docToRoot:".."});
+window._ojs.selfContained=false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+
+</body>
+</html>

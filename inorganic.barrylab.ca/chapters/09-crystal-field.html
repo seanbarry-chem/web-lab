@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>9. Crystal Field Theory – Structure and Bonding</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Structure and Bonding, a free, interactive inorganic chemistry textbook by Seán Barry, Carleton University.">
+<link rel="canonical" href="https://inorganic.barrylab.ca/chapters/09-crystal-field.html">
+<link rel="icon" href="../brand/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../brand/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="../barrylab.css">
+<link rel="stylesheet" href="../site_libs/quarto-html/tippy.css">
+<link rel="stylesheet" href="../site_libs/quarto-ojs/quarto-ojs.css">
+<link rel="stylesheet" href="../book.css">
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · inorganic.barrylab.ca @ regular-font-and-pages (932090a) · built 2027-01-02 14:21 UTC · not live</div>
+<header class="bl-logo"><a href="https://barrylab.ca"><img src="../brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<div class="bl-page">
+<nav class="bl-menu" aria-label="Contents">
+<details class="contents" open><summary>Contents</summary>
+<ul><li class="top"><a class="name" href="../index.html"><span>Welcome</span></a></li><li class="top"><span class="name">Chapters</span><ul class="sub"><li class="top"><a class="name" href="../chapters/01-elements-and-ions.html"><span class="n">1</span><span>Elements, Ions, and Oxidation States</span></a></li><li class="top"><a class="name" href="../chapters/02-naming-complexes.html"><span class="n">2</span><span>Naming Coordination Compounds</span></a></li><li class="top"><a class="name" href="../chapters/03-electron-counting.html"><span class="n">3</span><span>Electron Counting</span></a></li><li class="top"><a class="name" href="../chapters/04-coordination-geometry.html"><span class="n">4</span><span>Coordination Number and Geometry</span></a></li><li class="top"><a class="name" href="../chapters/05-isomerism.html"><span class="n">5</span><span>Isomerism</span></a></li><li class="top"><a class="name" href="../chapters/06-thermodynamics.html"><span class="n">6</span><span>Thermodynamics of Complexes</span></a></li><li class="top"><a class="name" href="../chapters/07-symmetry.html"><span class="n">7</span><span>Symmetry and Point Groups</span></a></li><li class="top"><a class="name" href="../chapters/08-group-theory.html"><span class="n">8</span><span>Group Theory and Character Tables</span></a></li><li class="top"><a class="name" href="../chapters/09-crystal-field.html" aria-current=page><span class="n">9</span><span>Crystal Field Theory</span></a><ul class="in"><li><a href="#sec-cf-octahedral">9.1 Octahedral splitting, Δ<sub>o</sub></a></li><li><a href="#sec-spin-states">9.2 High spin and low spin</a></li><li><a href="#sec-cfse">9.3 Crystal field stabilization energy</a></li><li><a href="#sec-cf-evidence">9.4 Evidence for the crystal field</a></li><li><a href="#sec-spectrochemical">9.5 The spectrochemical series and trends in Δ<sub>o</sub></a></li><li><a href="#sec-cf-geometries">9.6 Other geometries</a></li><li><a href="#sec-jahn-teller">9.7 The Jahn–Teller effect</a></li><li><a href="#sec-cf-limits">9.8 What crystal field theory cannot explain</a></li><li><a href="#sec-cf-quiz">9.9 Check your understanding</a></li><li><a href="#sec-cf-reading">9.10 Further reading</a></li></ul></li><li class="top"><a class="name" href="../chapters/13-mo-diagrams.html"><span class="n">10</span><span>Building Molecular Orbital Diagrams</span></a></li><li class="top"><a class="name" href="../chapters/14-mo-complexes.html"><span class="n">11</span><span>Molecular Orbitals of Metal Complexes</span></a></li><li class="top"><a class="name" href="../chapters/15-molecular-motion.html"><span class="n">12</span><span>Symmetry and Molecular Motion</span></a></li><li class="top"><a class="name" href="../chapters/16-term-symbols.html"><span class="n">13</span><span>Microstates and Term Symbols</span></a></li><li class="top"><a class="name" href="../chapters/17-ligand-field-spectroscopy.html"><span class="n">14</span><span>Ligand Field Spectroscopy</span></a></li></ul></li><li class="top"><a class="name" href="../references.html"><span>References</span></a></li><li class="top"><a class="name" href="../search.html">Search</a></li></ul>
+</details>
+</nav>
+<script>if(matchMedia("(max-width:760px)").matches)document.querySelector(".contents").open=false</script>
+<main class="bl-text content" id="quarto-document-content">
+<h1><span class="n">9</span> Crystal Field Theory</h1>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>After this chapter you should be able to:</p>
+<ol type="1">
+<li>Explain why an octahedral array of ligands splits the d orbitals into t<sub>2g</sub> and e<sub>g</sub> sets, and use the barycentre rule.</li>
+<li>Decide whether an octahedral complex is high spin or low spin by comparing Δ<sub>o</sub> with the pairing energy, and count its unpaired electrons.</li>
+<li>Calculate the crystal field stabilization energy (CFSE) of any d<sup><em>n</em></sup> configuration.</li>
+<li>Use CFSE to explain the trends in ionic radii and hydration enthalpies across the first transition series.</li>
+<li>Use the spectrochemical series and the trends in Δ<sub>o</sub> to predict spin states.</li>
+<li>Sketch the d-orbital splitting for tetrahedral, square-planar, and other geometries.</li>
+<li>Predict which configurations undergo a Jahn–Teller distortion, and how strongly.</li>
+<li>State what crystal field theory cannot explain.</li>
+</ol>
+</div>
+</div>
+<p>Transition-metal complexes are coloured, many are magnetic, and their stabilities, sizes, and shapes change from one metal to the next in an irregular way. The 18-electron rule (<a href="03-electron-counting.html#sec-18e" class="quarto-xref"><span>Section 3.2</span></a>) cannot account for any of this. <strong>Crystal field theory</strong> can, with one simple idea: the ligands are treated as negative point charges, and the d electrons of the metal are repelled by them. Because the five d orbitals point in different directions, they are not repelled equally, and their energies split.</p>
+<p>Crystal field theory ignores covalent bonding altogether, so it is a model, not a description. It is still the quickest way to reason about d electrons, and ligand field theory and the MO picture of <a href="14-mo-complexes.html#sec-mo-ml6" class="quarto-xref"><span>Section 11.1</span></a> keep its language: t<sub>2g</sub>, e<sub>g</sub>, Δ<sub>o</sub>, high spin, and low spin.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What you need first
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This chapter uses d-electron counts (<a href="03-electron-counting.html#sec-ionic" class="quarto-xref"><span>Section 3.1.1</span></a>), coordination geometries (<a href="04-coordination-geometry.html#sec-cn6" class="quarto-xref"><span>Section 4.6</span></a> and <a href="04-coordination-geometry.html#sec-cn4" class="quarto-xref"><span>Section 4.3</span></a>), and the Mulliken labels of <a href="08-group-theory.html#sec-mulliken" class="quarto-xref"><span>Section 8.4.2</span></a>. The O<sub>h</sub> table in Exercise 8.2 shows where the labels t<sub>2g</sub> and e<sub>g</sub> come from.</p>
+</div>
+</div>
+<section id="sec-cf-octahedral" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="sec-cf-octahedral"><span class="header-section-number">9.1</span> Octahedral splitting, Δ<sub>o</sub></h2>
+<section id="sec-cf-oct-field" class="level3" data-number="9.1.1">
+<h3 data-number="9.1.1" class="anchored" data-anchor-id="sec-cf-oct-field"><span class="header-section-number">9.1.1</span> The d orbitals in an octahedral field</h3>
+<p>Imagine the metal ion first in a sphere of negative charge. Every d orbital is pushed up in energy by the same amount, so they stay degenerate. Now gather the charge into six points on the ±<em>x</em>, ±<em>y</em>, and ±<em>z</em> axes, the positions of the ligands in an octahedral complex. Two of the d orbitals, d<sub><em>z</em><sup>2</sup></sub> and d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub>, have their lobes along the axes and point straight at the ligands; their electrons are repelled more than in the sphere. The other three, d<sub><em>xy</em></sub>, d<sub><em>xz</em></sub>, and d<sub><em>yz</em></sub>, have their lobes between the axes and are repelled less.</p>
+<p>The two sets have the symmetry labels of <a href="08-group-theory.html#sec-mulliken" class="quarto-xref"><span>Section 8.4.2</span></a>: in the O<sub>h</sub> character table, <em>x</em><sup>2</sup> − <em>y</em><sup>2</sup> and <em>z</em><sup>2</sup> belong together to E<sub>g</sub>, and <em>xy</em>, <em>xz</em>, and <em>yz</em> to T<sub>2g</sub>. So the d orbitals split into a pair of <strong>e<sub>g</sub></strong> orbitals and a set of three <strong>t<sub>2g</sub></strong> orbitals. The gap between them is the <strong>octahedral crystal field splitting</strong>, <strong>Δ<sub>o</sub></strong>, sometimes written 10<em>Dq</em>.</p>
+</section>
+<section id="sec-barycentre" class="level3" data-number="9.1.2">
+<h3 data-number="9.1.2" class="anchored" data-anchor-id="sec-barycentre"><span class="header-section-number">9.1.2</span> The barycentre rule</h3>
+<p>Rearranging the charge does not change the total repulsion, only how it is shared out. The average energy of the five orbitals, their <strong>barycentre</strong>, therefore stays at the energy they had in the sphere. Two orbitals go up and three go down, so the e<sub>g</sub> set rises by 0.6Δ<sub>o</sub> and the t<sub>2g</sub> set falls by 0.4Δ<sub>o</sub>:</p>
+<p><span id="eq-barycentre"><span class="math display">\[
+2(+0.6\,\Delta_o) + 3(-0.4\,\Delta_o) = 0.
+\qquad(9.1)\]</span></span></p>
+<p>Every electron in t<sub>2g</sub> is therefore stabilized by 0.4Δ<sub>o</sub> compared with the spherical field, and every electron in e<sub>g</sub> is destabilized by 0.6Δ<sub>o</sub>.</p>
+</section>
+<section id="sec-measure-do" class="level3" data-number="9.1.3">
+<h3 data-number="9.1.3" class="anchored" data-anchor-id="sec-measure-do"><span class="header-section-number">9.1.3</span> Measuring Δ<sub>o</sub></h3>
+<p>Δ<sub>o</sub> can be measured directly from a complex with a single d electron. [Ti(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> is d<sup>1</sup>: the electron sits in t<sub>2g</sub>, and absorbing light promotes it to e<sub>g</sub>. The absorption maximum is near 500 nm, in the green, so the solution looks purple, and the energy of that light is Δ<sub>o</sub>, about 242 kJ/mol <span class="citation" data-cites="PurdueCFT">(<a href="../references.html#ref-PurdueCFT" role="doc-biblioref">Purdue University Department of Chemistry, n.d.</a>)</span>. For most complexes Δ<sub>o</sub> lies between about 100 and 400 kJ/mol, an energy similar to that of visible light, which is why so many complexes are coloured. Complexes with more than one d electron have more complicated spectra, because the electrons also repel each other; they are left for a later chapter on ligand field spectroscopy.</p>
+</section>
+</section>
+<section id="sec-spin-states" class="level2 page-columns page-full" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="sec-spin-states"><span class="header-section-number">9.2</span> High spin and low spin</h2>
+<section id="sec-pairing" class="level3" data-number="9.2.1">
+<h3 data-number="9.2.1" class="anchored" data-anchor-id="sec-pairing"><span class="header-section-number">9.2.1</span> The pairing energy</h3>
+<p>Putting a second electron into an orbital that already holds one costs energy, because the two electrons repel each other and lose the exchange stabilization that parallel spins enjoy. This cost is the <strong>pairing energy</strong>, <em>P</em>. For each new electron there are two choices:</p>
+<ul>
+<li>put it in t<sub>2g</sub>, pairing it with an electron already there, at a cost of <em>P</em>;</li>
+<li>put it in e<sub>g</sub>, unpaired, at a cost of Δ<sub>o</sub> (relative to t<sub>2g</sub>).</li>
+</ul>
+<p>Whichever is cheaper wins. If Δ<sub>o</sub> &lt; <em>P</em>, the electrons spread out over all five orbitals before any pair up: a <strong>high-spin</strong> (or <strong>weak-field</strong>) complex. If Δ<sub>o</sub> &gt; <em>P</em>, they fill t<sub>2g</sub> before any go into e<sub>g</sub>: a <strong>low-spin</strong> (or <strong>strong-field</strong>) complex.</p>
+</section>
+<section id="sec-spin-matters" class="level3 page-columns page-full" data-number="9.2.2">
+<h3 data-number="9.2.2" class="anchored" data-anchor-id="sec-spin-matters"><span class="header-section-number">9.2.2</span> When the choice matters</h3>
+<p>For d<sup>1</sup>, d<sup>2</sup>, and d<sup>3</sup>, each electron can take an empty t<sub>2g</sub> orbital, so there is no choice to make. For d<sup>8</sup>, d<sup>9</sup>, and d<sup>10</sup>, t<sub>2g</sub> is already full whichever way the earlier electrons went. Only <strong>d<sup>4</sup> to d<sup>7</sup></strong> can be high spin or low spin:</p>
+<div id="tbl-hs-ls" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-hs-ls-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;9.1: High-spin and low-spin configurations of octahedral d<sup>4</sup>–d<sup>7</sup> complexes.
+</figcaption>
+<div aria-describedby="tbl-hs-ls-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">d<sup><em>n</em></sup></th>
+<th style="text-align: center;">High spin</th>
+<th style="text-align: center;">Unpaired</th>
+<th style="text-align: center;">Low spin</th>
+<th style="text-align: center;">Unpaired</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">d<sup>4</sup></td>
+<td style="text-align: center;">t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>1</sup></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">t<sub>2g</sub><sup>4</sup></td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">d<sup>5</sup></td>
+<td style="text-align: center;">t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>2</sup></td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">t<sub>2g</sub><sup>5</sup></td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">d<sup>6</sup></td>
+<td style="text-align: center;">t<sub>2g</sub><sup>4</sup>e<sub>g</sub><sup>2</sup></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">t<sub>2g</sub><sup>6</sup></td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">d<sup>7</sup></td>
+<td style="text-align: center;">t<sub>2g</sub><sup>5</sup>e<sub>g</sub><sup>2</sup></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>1</sup></td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The number of unpaired electrons is what a magnetic measurement detects, so it tells the two cases apart. [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> is d<sup>6</sup> with four unpaired electrons, high spin, and [Fe(CN)<sub>6</sub>]<sup>4−</sup> is d<sup>6</sup> with none, low spin: cyanide splits the d orbitals far more than water does. Exercise 9.1 lets you fill the orbitals for any d<sup><em>n</em></sup> and any ratio of Δ<sub>o</sub> to <em>P</em>.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Exercise 9.1: Fill the d orbitals</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-1" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>The energies are crystal field energies only: each t<sub>2g</sub> electron counts −0.4Δ<sub>o</sub>, each e<sub>g</sub> electron +0.6Δ<sub>o</sub>, and each pair of electrons in one orbital +<em>P</em>. All pairs are counted, including those that a free ion would also have. The ratios of Δ<sub>o</sub> to <em>P</em> for the named complexes are illustrative, chosen to give each complex its observed spin state.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-cfse" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="sec-cfse"><span class="header-section-number">9.3</span> Crystal field stabilization energy</h2>
+<section id="sec-cfse-formula" class="level3" data-number="9.3.1">
+<h3 data-number="9.3.1" class="anchored" data-anchor-id="sec-cfse-formula"><span class="header-section-number">9.3.1</span> Adding up the electrons</h3>
+<p>The <strong>crystal field stabilization energy</strong> (CFSE) is the energy of the d electrons in the octahedral field compared with the same electrons in the spherical field. With <em>n</em><sub>t</sub> electrons in t<sub>2g</sub> and <em>n</em><sub>e</sub> in e<sub>g</sub>,</p>
+<p><span id="eq-cfse"><span class="math display">\[
+\text{CFSE} = (-0.4\,n_\mathrm{t} + 0.6\,n_\mathrm{e})\,\Delta_o.
+\qquad(9.2)\]</span></span></p>
+<p>A negative value is a stabilization. For low-spin [Ru(bpy)<sub>3</sub>]<sup>2+</sup>, d<sup>6</sup> t<sub>2g</sub><sup>6</sup>, CFSE = 6(−0.4Δ<sub>o</sub>) = −2.4Δ<sub>o</sub>. When the two spin states of one ion are compared, the extra pairs of the low-spin state must be paid for as well: low-spin d<sup>6</sup> has two more pairs than high-spin d<sup>6</sup> (three pairs instead of one). Counting only the pairs that differ, low spin costs −2.4Δ<sub>o</sub> + 2<em>P</em> and high spin costs −0.4Δ<sub>o</sub>, so low spin wins when 2.0Δ<sub>o</sub> &gt; 2<em>P</em>, that is, when Δ<sub>o</sub> &gt; <em>P</em> (<a href="#sec-pairing" class="quarto-xref"><span>Section 9.2.1</span></a>).</p>
+<div id="tbl-cfse" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cfse-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;9.2: CFSE of octahedral d<sup><em>n</em></sup> ions, in units of Δ<sub>o</sub>, without pairing energies.
+</figcaption>
+<div aria-describedby="tbl-cfse-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">d<sup><em>n</em></sup></th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">High spin</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−0.4</td>
+<td style="text-align: center;">−0.8</td>
+<td style="text-align: center;">−1.2</td>
+<td style="text-align: center;">−0.6</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−0.4</td>
+<td style="text-align: center;">−0.8</td>
+<td style="text-align: center;">−1.2</td>
+<td style="text-align: center;">−0.6</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Low spin</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">−1.6</td>
+<td style="text-align: center;">−2.0</td>
+<td style="text-align: center;">−2.4</td>
+<td style="text-align: center;">−1.8</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Three features of <a href="#tbl-cfse" class="quarto-xref">Table&nbsp;<span>9.2</span></a> turn up again and again. CFSE is zero for d<sup>0</sup>, high-spin d<sup>5</sup>, and d<sup>10</sup>, because those configurations fill every orbital equally. In high spin, it reaches its largest values at d<sup>3</sup> and d<sup>8</sup>. And in low spin, it is largest at d<sup>6</sup>, which is one reason low-spin d<sup>6</sup> complexes such as [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup> are so stable and so slow to react.</p>
+</section>
+</section>
+<section id="sec-cf-evidence" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="sec-cf-evidence"><span class="header-section-number">9.4</span> Evidence for the crystal field</h2>
+<section id="sec-cf-radii" class="level3" data-number="9.4.1">
+<h3 data-number="9.4.1" class="anchored" data-anchor-id="sec-cf-radii"><span class="header-section-number">9.4.1</span> Ionic radii</h3>
+<p>If the d electrons were spread evenly, the radii of the M<sup>2+</sup> ions would shrink smoothly from Ca<sup>2+</sup> to Zn<sup>2+</sup>, as the nuclear charge grows. <a href="#fig-cf-radii" class="quarto-xref">Figure&nbsp;<span>9.1</span></a> shows that they do not. In high spin, the radius falls from d<sup>0</sup> to d<sup>3</sup>, as electrons enter t<sub>2g</sub>, which points between the ligands and does not shield them from the nucleus. At d<sup>4</sup> and d<sup>5</sup>, electrons go into e<sub>g</sub>, which points at the ligands, and the radius rises. The same thing happens again from d<sup>6</sup> to d<sup>8</sup> (t<sub>2g</sub> filling) and d<sup>9</sup> to d<sup>10</sup> (e<sub>g</sub> filling). In low spin, t<sub>2g</sub> fills all the way to d<sup>6</sup> before any electron enters e<sub>g</sub>, so the radius keeps falling until d<sup>6</sup>. Low-spin ions are always smaller than high-spin ions of the same element.</p>
+<div class="cell">
+<div id="fig-cf-radii" class="cell-output cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-cf-radii-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div id="ojs-cell-2" data-nodetype="expression">
+
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cf-radii-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;9.1: Radii of six-coordinate M<sup>2+</sup> and M<sup>3+</sup> ions of the first transition series <span class="citation" data-cites="Shannon1976">(<a href="../references.html#ref-Shannon1976" role="doc-biblioref">Shannon 1976</a>)</span>. Black: high spin, or the only spin state; red: low spin. Open symbols are values Shannon marked as estimated.
+</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="sec-cf-hydration" class="level3" data-number="9.4.2">
+<h3 data-number="9.4.2" class="anchored" data-anchor-id="sec-cf-hydration"><span class="header-section-number">9.4.2</span> Hydration enthalpies</h3>
+<p>The enthalpy of hydration of an M<sup>2+</sup> ion, the heat given out when the gaseous ion is dissolved in water as [M(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>, shows the same pattern <span class="citation" data-cites="Smith1977">(<a href="../references.html#ref-Smith1977" role="doc-biblioref">Smith 1977</a>)</span>. It becomes more negative from Ca<sup>2+</sup> to Zn<sup>2+</sup>, because smaller ions attract water more strongly, but not smoothly: plotted against <em>n</em>, the values form a <strong>double hump</strong>. Ca<sup>2+</sup> (d<sup>0</sup>), Mn<sup>2+</sup> (high-spin d<sup>5</sup>), and Zn<sup>2+</sup> (d<sup>10</sup>), the three ions with zero CFSE, lie on a nearly straight line, and every other ion lies below it. Subtracting each ion’s CFSE, calculated from the Δ<sub>o</sub> of its spectrum, moves the points back close to the line <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>. The same double hump appears in lattice enthalpies of the metal halides and oxides, and it lies behind the Irving–Williams series of <a href="06-thermodynamics.html#sec-irving-williams" class="quarto-xref"><span>Section 6.6</span></a>.</p>
+</section>
+</section>
+<section id="sec-spectrochemical" class="level2" data-number="9.5">
+<h2 data-number="9.5" class="anchored" data-anchor-id="sec-spectrochemical"><span class="header-section-number">9.5</span> The spectrochemical series and trends in Δ<sub>o</sub></h2>
+<section id="sec-spectro-ligands" class="level3" data-number="9.5.1">
+<h3 data-number="9.5.1" class="anchored" data-anchor-id="sec-spectro-ligands"><span class="header-section-number">9.5.1</span> Ligands</h3>
+<p>Comparing the spectra of many complexes of one metal shows that ligands can be ranked by the size of the splitting they produce. Tsuchida set out the first such ranking in 1938 <span class="citation" data-cites="Tsuchida1938">(<a href="../references.html#ref-Tsuchida1938" role="doc-biblioref">Tsuchida 1938</a>)</span>, and it is called the <strong>spectrochemical series</strong> <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>:</p>
+<blockquote class="blockquote">
+<p>I<sup>−</sup> &lt; Br<sup>−</sup> &lt; S<sup>2−</sup> &lt; SCN<sup>−</sup> (S-bound) &lt; Cl<sup>−</sup> &lt; NO<sub>3</sub><sup>−</sup> &lt; F<sup>−</sup> &lt; OH<sup>−</sup> &lt; C<sub>2</sub>O<sub>4</sub><sup>2−</sup> &lt; H<sub>2</sub>O &lt; NCS<sup>−</sup> (N-bound) &lt; CH<sub>3</sub>CN &lt; py &lt; NH<sub>3</sub> &lt; en &lt; bpy &lt; phen &lt; NO<sub>2</sub><sup>−</sup> &lt; PPh<sub>3</sub> &lt; CN<sup>−</sup> &lt; CO</p>
+</blockquote>
+<p>Ligands at the left are <strong>weak field</strong>, and those at the right are <strong>strong field</strong>. The order is almost the same for every metal, so a ligand’s position can be used to predict spin states: water gives high-spin complexes with most first-row M<sup>2+</sup> ions, and cyanide and CO give low-spin complexes.</p>
+</section>
+<section id="sec-spectro-metals" class="level3" data-number="9.5.2">
+<h3 data-number="9.5.2" class="anchored" data-anchor-id="sec-spectro-metals"><span class="header-section-number">9.5.2</span> Metals</h3>
+<p>For a fixed set of ligands, Δ<sub>o</sub> also depends on the metal, in three predictable ways:</p>
+<ul>
+<li><strong>Charge.</strong> Δ<sub>o</sub> grows with the oxidation state, often by half or more from M<sup>2+</sup> to M<sup>3+</sup>, because the ligands are pulled closer to the more highly charged ion.</li>
+<li><strong>Period.</strong> Δ<sub>o</sub> grows down a group, by roughly 30–50% from 3d to 4d and again from 4d to 5d. The 4d and 5d orbitals reach further out toward the ligands, and their pairing energies are smaller because the orbitals are larger. As a result, almost all 4d and 5d complexes are low spin.</li>
+<li><strong>Metal identity.</strong> Within a row, the order is roughly Mn<sup>2+</sup> &lt; Ni<sup>2+</sup> &lt; Co<sup>2+</sup> &lt; Fe<sup>2+</sup> &lt; V<sup>2+</sup> &lt; Fe<sup>3+</sup> &lt; Cr<sup>3+</sup> &lt; V<sup>3+</sup> &lt; Co<sup>3+</sup> &lt; Ru<sup>3+</sup> &lt; Mo<sup>3+</sup> &lt; Rh<sup>3+</sup> &lt; Pd<sup>4+</sup> &lt; Ir<sup>3+</sup> &lt; Pt<sup>4+</sup>.</li>
+</ul>
+</section>
+</section>
+<section id="sec-cf-geometries" class="level2 page-columns page-full" data-number="9.6">
+<h2 data-number="9.6" class="anchored" data-anchor-id="sec-cf-geometries"><span class="header-section-number">9.6</span> Other geometries</h2>
+<section id="sec-cf-tetrahedral" class="level3" data-number="9.6.1">
+<h3 data-number="9.6.1" class="anchored" data-anchor-id="sec-cf-tetrahedral"><span class="header-section-number">9.6.1</span> Tetrahedral</h3>
+<p>In a tetrahedral complex, the four ligands sit at alternate corners of a cube with the metal at its centre, and the <em>x</em>, <em>y</em>, and <em>z</em> axes pass through the centres of the cube’s faces. No ligand lies on an axis. The d<sub><em>xy</em></sub>, d<sub><em>xz</em></sub>, and d<sub><em>yz</em></sub> orbitals point toward the edges of the cube, closer to the ligands, and d<sub><em>z</em><sup>2</sup></sub> and d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub> point at the face centres, farther from them. The splitting is therefore <strong>inverted</strong>: a set of three, <strong>t<sub>2</sub></strong>, lies above a set of two, <strong>e</strong>. There is no g subscript, because T<sub>d</sub> has no inversion centre (<a href="08-group-theory.html#sec-mulliken" class="quarto-xref"><span>Section 8.4.2</span></a>).</p>
+<p>The tetrahedral splitting, Δ<sub>t</sub>, is much smaller than Δ<sub>o</sub>: there are only four ligands instead of six, and none of them points straight at an orbital. In the point-charge model, with the same ligands at the same distance,</p>
+<p><span id="eq-delta-t"><span class="math display">\[
+\Delta_t = \tfrac{4}{9}\,\Delta_o,
+\qquad(9.3)\]</span></span></p>
+<p>and the barycentre rule now puts e at −0.6Δ<sub>t</sub> and t<sub>2</sub> at +0.4Δ<sub>t</sub>. Because Δ<sub>t</sub> is almost always smaller than the pairing energy, tetrahedral complexes are almost always <strong>high spin</strong>.</p>
+</section>
+<section id="sec-cf-square-planar" class="level3" data-number="9.6.2">
+<h3 data-number="9.6.2" class="anchored" data-anchor-id="sec-cf-square-planar"><span class="header-section-number">9.6.2</span> Square planar</h3>
+<p>A square-planar complex is an octahedron with its two <em>z</em> ligands removed. Orbitals with a <em>z</em> component, d<sub><em>z</em><sup>2</sup></sub>, d<sub><em>xz</em></sub>, and d<sub><em>yz</em></sub>, drop in energy, and d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub>, which points at the four remaining ligands, ends up far above all the others. With a large splitting, eight d electrons fill the four lower orbitals and leave d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub> empty. That is why square-planar complexes are almost always low-spin d<sup>8</sup>, such as [PtCl<sub>4</sub>]<sup>2−</sup> and [Ni(CN)<sub>4</sub>]<sup>2−</sup>, and it is the d-orbital half of the comparison in <a href="04-coordination-geometry.html#sec-sq-d8" class="quarto-xref"><span>Section 4.4.2</span></a>.</p>
+</section>
+<section id="sec-cf-other" class="level3 page-columns page-full" data-number="9.6.3">
+<h3 data-number="9.6.3" class="anchored" data-anchor-id="sec-cf-other"><span class="header-section-number">9.6.3</span> Other shapes</h3>
+<p>The same point-charge calculation works for any arrangement of ligands. <a href="#tbl-cf-geometries" class="quarto-xref">Table&nbsp;<span>9.3</span></a> collects the results of <span class="citation" data-cites="KrishnamurthySchaap1969">Krishnamurthy and Schaap (<a href="../references.html#ref-KrishnamurthySchaap1969" role="doc-biblioref">1969</a>)</span>, in units of <em>Dq</em> (where Δ<sub>o</sub> = 10<em>Dq</em>), and Exercise 9.2 draws them.</p>
+<div id="tbl-cf-geometries" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cf-geometries-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;9.3: Energies of the d orbitals in the point-charge crystal field, in units of <em>Dq</em>, for ligands at the same distance <span class="citation" data-cites="KrishnamurthySchaap1969">(<a href="../references.html#ref-KrishnamurthySchaap1969" role="doc-biblioref">Krishnamurthy and Schaap 1969</a>)</span>. The principal axis is <em>z</em>; for linear and trigonal bipyramidal complexes, the axial ligands lie on <em>z</em>.
+</figcaption>
+<div aria-describedby="tbl-cf-geometries-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Geometry</th>
+<th style="text-align: center;">d<sub><em>z</em><sup>2</sup></sub></th>
+<th style="text-align: center;">d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub></th>
+<th style="text-align: center;">d<sub><em>xy</em></sub></th>
+<th style="text-align: center;">d<sub><em>xz</em></sub>, d<sub><em>yz</em></sub></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Linear</td>
+<td style="text-align: center;">10.28</td>
+<td style="text-align: center;">−6.28</td>
+<td style="text-align: center;">−6.28</td>
+<td style="text-align: center;">1.14</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Trigonal planar</td>
+<td style="text-align: center;">−3.21</td>
+<td style="text-align: center;">5.46</td>
+<td style="text-align: center;">5.46</td>
+<td style="text-align: center;">−3.86</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tetrahedral</td>
+<td style="text-align: center;">−2.67</td>
+<td style="text-align: center;">−2.67</td>
+<td style="text-align: center;">1.78</td>
+<td style="text-align: center;">1.78</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Square planar</td>
+<td style="text-align: center;">−4.28</td>
+<td style="text-align: center;">12.28</td>
+<td style="text-align: center;">2.28</td>
+<td style="text-align: center;">−5.14</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Trigonal bipyramidal</td>
+<td style="text-align: center;">7.07</td>
+<td style="text-align: center;">−0.82</td>
+<td style="text-align: center;">−0.82</td>
+<td style="text-align: center;">−2.72</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Square pyramidal</td>
+<td style="text-align: center;">0.86</td>
+<td style="text-align: center;">9.14</td>
+<td style="text-align: center;">−0.86</td>
+<td style="text-align: center;">−4.57</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Octahedral</td>
+<td style="text-align: center;">6.00</td>
+<td style="text-align: center;">6.00</td>
+<td style="text-align: center;">−4.00</td>
+<td style="text-align: center;">−4.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The table also shows which geometry a d<sup><em>n</em></sup> ion prefers. For strong-field d<sup>8</sup>, the octahedron gives −12<em>Dq</em> (t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>2</sup>), and the square plane gives 2(−5.14 − 5.14 − 4.28 + 2.28)<em>Dq</em> = −24.56<em>Dq</em>, with the empty d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub> orbital left out. Losing two ligands costs bonding energy, but for 4d and 5d metals, with their large splittings, the extra stabilization wins, and Pd(II), Pt(II), and Au(III) are almost always square planar.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Exercise 9.2: Splitting in other geometries</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Orbital energies are the point-charge values of <a href="#tbl-cf-geometries" class="quarto-xref">Table&nbsp;<span>9.3</span></a>, with every ligand at the same distance. The electrons are filled either in strong field (each orbital filled with a pair, lowest first) or in weak field (one electron in each orbital before any pairing). Pairing energies are not included in the CFSE shown.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-jahn-teller" class="level2 page-columns page-full" data-number="9.7">
+<h2 data-number="9.7" class="anchored" data-anchor-id="sec-jahn-teller"><span class="header-section-number">9.7</span> The Jahn–Teller effect</h2>
+<section id="sec-jt-theorem" class="level3" data-number="9.7.1">
+<h3 data-number="9.7.1" class="anchored" data-anchor-id="sec-jt-theorem"><span class="header-section-number">9.7.1</span> The theorem</h3>
+<p>Jahn and Teller showed in 1937 that a non-linear molecule with a <strong>degenerate electronic ground state</strong> is unstable: it will distort in a way that removes the degeneracy and lowers its energy <span class="citation" data-cites="JahnTeller1937">(<a href="../references.html#ref-JahnTeller1937" role="doc-biblioref">Jahn and Teller 1937</a>)</span>. In an octahedral complex, the ground state is degenerate when a degenerate set of orbitals is unevenly occupied, as in d<sup>9</sup> Cu<sup>2+</sup>, t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>3</sup>: the third e<sub>g</sub> electron could equally well be in d<sub><em>z</em><sup>2</sup></sub> or in d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub>.</p>
+</section>
+<section id="sec-jt-elongation" class="level3" data-number="9.7.2">
+<h3 data-number="9.7.2" class="anchored" data-anchor-id="sec-jt-elongation"><span class="header-section-number">9.7.2</span> Elongation and compression</h3>
+<p>Suppose the two <em>z</em> ligands move out and the four in the <em>xy</em> plane move in, a <strong>tetragonal elongation</strong> (O<sub>h</sub> → D<sub>4h</sub>). Every orbital with a <em>z</em> component is repelled less, and every orbital without one is repelled more, so both sets split, each keeping its own barycentre:</p>
+<ul>
+<li>e<sub>g</sub> splits into d<sub><em>z</em><sup>2</sup></sub> (down by δ<sub>1</sub>/2) and d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub> (up by δ<sub>1</sub>/2);</li>
+<li>t<sub>2g</sub> splits into d<sub><em>xz</em></sub> and d<sub><em>yz</em></sub> (down by δ<sub>2</sub>/3 each) and d<sub><em>xy</em></sub> (up by 2δ<sub>2</sub>/3).</li>
+</ul>
+<p>For d<sup>9</sup>, two electrons go into the lowered d<sub><em>z</em><sup>2</sup></sub> and only one into the raised d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub>, so the electrons gain δ<sub>1</sub>/2 overall. t<sub>2g</sub> is full, so its splitting gives nothing. The complex keeps elongating until that gain is balanced by the cost of stretching and compressing the bonds. A <strong>compression</strong> along <em>z</em> reverses every shift and, for d<sup>9</sup>, gives the same gain with the hole in d<sub><em>z</em><sup>2</sup></sub> instead.</p>
+</section>
+<section id="sec-jt-which" class="level3 page-columns page-full" data-number="9.7.3">
+<h3 data-number="9.7.3" class="anchored" data-anchor-id="sec-jt-which"><span class="header-section-number">9.7.3</span> Which configurations distort</h3>
+<p>Because the e<sub>g</sub> orbitals point at the ligands, an unevenly filled e<sub>g</sub> set gives a <strong>strong</strong> Jahn–Teller effect: high-spin d<sup>4</sup> (Cr<sup>2+</sup>, Mn<sup>3+</sup>), low-spin d<sup>7</sup> (Ni<sup>3+</sup>, low-spin Co<sup>2+</sup>), and d<sup>9</sup> (Cu<sup>2+</sup>). An unevenly filled t<sub>2g</sub> set gives only a <strong>weak</strong> effect, because those orbitals point between the ligands: d<sup>1</sup>, d<sup>2</sup>, low-spin d<sup>4</sup> and d<sup>5</sup>, and high-spin d<sup>6</sup> and d<sup>7</sup>. Even filling, as in d<sup>3</sup>, low-spin d<sup>6</sup>, d<sup>8</sup>, and high-spin d<sup>5</sup>, gives none.</p>
+<p>The strong case is unmistakable in crystal structures. Six-coordinate Cu(II) complexes are nearly always distorted, with four short bonds and two long ones <span class="citation" data-cites="Halcrow2013">(<a href="../references.html#ref-Halcrow2013" role="doc-biblioref">Halcrow 2013</a>)</span>. The simple model above predicts that elongation and compression are equally good, but elongation is observed far more often; the reasons, which include mixing of the metal 4s orbital with d<sub><em>z</em><sup>2</sup></sub>, go beyond crystal field theory <span class="citation" data-cites="Halcrow2013">(<a href="../references.html#ref-Halcrow2013" role="doc-biblioref">Halcrow 2013</a>)</span>. The distortion also explains the stability constants of <a href="06-thermodynamics.html#sec-k-decrease" class="quarto-xref"><span>Section 6.1.2</span></a>: the fifth and sixth ammonia molecules bind only weakly to Cu<sup>2+</sup>, because they occupy the long axial positions.</p>
+<p>Taken to its limit, an elongation removes the two axial ligands completely, which is the square-planar geometry of <a href="#sec-cf-square-planar" class="quarto-xref"><span>Section 9.6.2</span></a>.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Exercise 9.3: The Jahn–Teller effect</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-4" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>A one-parameter model. The distortion <em>s</em> stretches the axial bonds (<em>s</em> &gt; 0) or compresses them (<em>s</em> &lt; 0). The d-orbital splittings grow in proportion to <em>s</em>, with δ<sub>1</sub> = 0.5<em>s</em>Δ<sub>o</sub> for e<sub>g</sub> and δ<sub>2</sub> = 0.2<em>s</em>Δ<sub>o</sub> for t<sub>2g</sub>, and the cost of distorting the bonds is ½<em>s</em><sup>2</sup>Δ<sub>o</sub>. Electrons are filled as high spin or low spin in the octahedral sense, with Hund’s rule inside each set. The numbers are chosen to show the effect clearly, not to match a particular complex.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-cf-limits" class="level2" data-number="9.8">
+<h2 data-number="9.8" class="anchored" data-anchor-id="sec-cf-limits"><span class="header-section-number">9.8</span> What crystal field theory cannot explain</h2>
+<p>Crystal field theory explains a great deal with one parameter, but its starting point, ligands as point charges, is plainly not true, and it fails in ways that point to the better model:</p>
+<ul>
+<li><strong>The order of the spectrochemical series.</strong> If ligands were point charges, anions should split the d orbitals most. Instead, neutral CO is the strongest-field ligand of all, and the halide anions are among the weakest. OH<sup>−</sup> is weaker than neutral H<sub>2</sub>O, although it carries a full negative charge.</li>
+<li><strong>Covalency.</strong> Electronic spectra show that d-electron repulsion is smaller in a complex than in the free ion, the <strong>nephelauxetic effect</strong>, and magnetic resonance spectra show that unpaired d electrons spend part of their time on the ligands. Neither is possible if the metal and ligands share no electrons.</li>
+<li><strong>π bonding.</strong> Ligands such as CO and CN<sup>−</sup> accept electron density from the t<sub>2g</sub> orbitals into their own empty π orbitals, which lowers t<sub>2g</sub> and increases Δ<sub>o</sub>. Halides donate electron density into t<sub>2g</sub> from their filled p orbitals, which raises t<sub>2g</sub> and decreases Δ<sub>o</sub>. Crystal field theory has no way to describe either.</li>
+</ul>
+<p>All three are explained when the metal–ligand bond is treated as covalent, by ligand field theory and the molecular orbital picture (<a href="14-mo-complexes.html#sec-mo-ml6" class="quarto-xref"><span>Section 11.1</span></a>), which keep the language of t<sub>2g</sub>, e<sub>g</sub>, and Δ<sub>o</sub> but give it a new origin: e<sub>g</sub> is raised because it is σ antibonding, not because it is repelled.</p>
+</section>
+<section id="sec-cf-quiz" class="level2" data-number="9.9">
+<h2 data-number="9.9" class="anchored" data-anchor-id="sec-cf-quiz"><span class="header-section-number">9.9</span> Check your understanding</h2>
+<div class="quiz">
+<p>Why are the e<sub>g</sub> orbitals of an octahedral complex higher in energy than t<sub>2g</sub> in crystal field theory?</p>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="">Their lobes point straight at the ligands, so their electrons are repelled more.</label></li>
+<li><label><input type="checkbox">They are further from the nucleus.</label></li>
+<li><label><input type="checkbox">They are the bonding orbitals of the complex.</label></li>
+<li><label><input type="checkbox">They are filled first.</label></li>
+</ul>
+<div class="explanation">
+<p>d<sub><em>z</em><sup>2</sup></sub> and d<sub><em>x</em><sup>2</sup>−<em>y</em><sup>2</sup></sub> point along the axes, where the ligands are; the t<sub>2g</sub> orbitals point between them (<a href="#sec-cf-oct-field" class="quarto-xref"><span>Section 9.1.1</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>An octahedral d<sup>6</sup> complex has Δ<sub>o</sub> &gt; <em>P</em>. What is its configuration, and how many unpaired electrons does it have?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">t<sub>2g</sub><sup>4</sup>e<sub>g</sub><sup>2</sup>, four unpaired</label></li>
+<li><label><input type="checkbox" checked="">t<sub>2g</sub><sup>6</sup>, no unpaired electrons</label></li>
+<li><label><input type="checkbox">t<sub>2g</sub><sup>5</sup>e<sub>g</sub><sup>1</sup>, two unpaired</label></li>
+<li><label><input type="checkbox">t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>3</sup>, four unpaired</label></li>
+</ul>
+<div class="explanation">
+<p>When Δ<sub>o</sub> is larger than the pairing energy, every electron goes into t<sub>2g</sub> before any goes into e<sub>g</sub> (<a href="#tbl-hs-ls" class="quarto-xref">Table&nbsp;<span>9.1</span></a>). [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup> and [Fe(CN)<sub>6</sub>]<sup>4−</sup> are examples.</p>
+</div>
+</div>
+<div class="quiz">
+<p>What is the CFSE of high-spin octahedral d<sup>7</sup>, without pairing energy?</p>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="">−0.8Δ<sub>o</sub></label></li>
+<li><label><input type="checkbox">−1.8Δ<sub>o</sub></label></li>
+<li><label><input type="checkbox">−0.4Δ<sub>o</sub></label></li>
+<li><label><input type="checkbox">0</label></li>
+</ul>
+<div class="explanation">
+<p>High-spin d<sup>7</sup> is t<sub>2g</sub><sup>5</sup>e<sub>g</sub><sup>2</sup>: 5(−0.4) + 2(+0.6) = −0.8Δ<sub>o</sub> (<a href="#eq-cfse" class="quarto-xref">Eq.&nbsp;<span>9.2</span></a>). −1.8Δ<sub>o</sub> is the low-spin value.</p>
+</div>
+</div>
+<div class="quiz">
+<p>Why are tetrahedral complexes almost always high spin?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Tetrahedral complexes have no pairing energy.</label></li>
+<li><label><input type="checkbox" checked="">Δ<sub>t</sub> is only about 4/9 of Δ<sub>o</sub>, so it is almost always smaller than the pairing energy.</label></li>
+<li><label><input type="checkbox">Their d orbitals are not split.</label></li>
+<li><label><input type="checkbox">They always contain weak-field ligands.</label></li>
+</ul>
+<div class="explanation">
+<p>Four ligands that point at no d orbital give a much smaller splitting than six that point straight at two of them (<a href="#eq-delta-t" class="quarto-xref">Eq.&nbsp;<span>9.3</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Which of these octahedral ions should show a strong Jahn–Teller distortion?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Cr<sup>3+</sup> (d<sup>3</sup>)</label></li>
+<li><label><input type="checkbox">Ni<sup>2+</sup> (d<sup>8</sup>)</label></li>
+<li><label><input type="checkbox" checked="">high-spin Mn<sup>3+</sup> (d<sup>4</sup>)</label></li>
+<li><label><input type="checkbox">low-spin Co<sup>3+</sup> (d<sup>6</sup>)</label></li>
+</ul>
+<div class="explanation">
+<p>High-spin d<sup>4</sup> is t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>1</sup>: one electron in the degenerate e<sub>g</sub> pair, which points at the ligands (<a href="#sec-jt-which" class="quarto-xref"><span>Section 9.7.3</span></a>). The other three fill their sets evenly.</p>
+</div>
+</div>
+<div class="quiz">
+<p>Which observation shows most clearly that ligands are not just point charges?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">[Ti(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> is coloured.</label></li>
+<li><label><input type="checkbox">Low-spin ions are smaller than high-spin ions.</label></li>
+<li><label><input type="checkbox" checked="">Neutral CO splits the d orbitals more than any anion does.</label></li>
+<li><label><input type="checkbox">Δ<sub>o</sub> increases with the charge on the metal.</label></li>
+</ul>
+<div class="explanation">
+<p>In a point-charge model, a neutral ligand should give a small splitting. CO gives the largest, because it is a π acceptor, which only a covalent model can describe (<a href="#sec-cf-limits" class="quarto-xref"><span>Section 9.8</span></a>). The other three observations fit crystal field theory well.</p>
+</div>
+</div>
+</section>
+<section id="sec-cf-reading" class="level2" data-number="9.10">
+<h2 data-number="9.10" class="anchored" data-anchor-id="sec-cf-reading"><span class="header-section-number">9.10</span> Further reading</h2>
+<ul>
+<li><span class="citation" data-cites="Miessler2014">Miessler, Fischer, and Tarr (<a href="../references.html#ref-Miessler2014" role="doc-biblioref">2014</a>)</span>: the coordination chemistry chapters cover crystal field and ligand field theory, the spectrochemical series, and CFSE, with many worked examples.</li>
+<li><span class="citation" data-cites="KrishnamurthySchaap1969">Krishnamurthy and Schaap (<a href="../references.html#ref-KrishnamurthySchaap1969" role="doc-biblioref">1969</a>)</span>: how the d-orbital energies of <a href="#tbl-cf-geometries" class="quarto-xref">Table&nbsp;<span>9.3</span></a> are calculated for any arrangement of point charges.</li>
+<li><span class="citation" data-cites="Halcrow2013">Halcrow (<a href="../references.html#ref-Halcrow2013" role="doc-biblioref">2013</a>)</span>: a review of Jahn–Teller distortions, mostly in copper(II) compounds, and why they matter in materials.</li>
+<li><span class="citation" data-cites="Smith1977">Smith (<a href="../references.html#ref-Smith1977" role="doc-biblioref">1977</a>)</span>: a tabulation of hydration enthalpies of ions, including the first-row M<sup>2+</sup> ions.</li>
+</ul>
+<div class="cell hidden">
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-5" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Halcrow2013" class="csl-entry" role="listitem">
+Halcrow, Malcolm A. 2013. <span>“<span>Jahn–Teller</span> Distortions in Transition Metal Compounds, and Their Importance in Functional Molecular and Inorganic Materials.”</span> <em>Chemical Society Reviews</em> 42 (4): 1784–95. <a href="https://doi.org/10.1039/C2CS35253B">https://doi.org/10.1039/C2CS35253B</a>.
+</div>
+<div id="ref-JahnTeller1937" class="csl-entry" role="listitem">
+Jahn, H. A., and E. Teller. 1937. <span>“Stability of Polyatomic Molecules in Degenerate Electronic States. <span>I</span>. Orbital Degeneracy.”</span> <em>Proceedings of the Royal Society of London. Series A</em> 161 (905): 220–35. <a href="https://doi.org/10.1098/rspa.1937.0142">https://doi.org/10.1098/rspa.1937.0142</a>.
+</div>
+<div id="ref-KrishnamurthySchaap1969" class="csl-entry" role="listitem">
+Krishnamurthy, R., and Ward B. Schaap. 1969. <span>“Computing Ligand Field Potentials and Relative Energies of d Orbitals: A Simple General Approach.”</span> <em>Journal of Chemical Education</em> 46 (12): 799. <a href="https://doi.org/10.1021/ed046p799">https://doi.org/10.1021/ed046p799</a>.
+</div>
+<div id="ref-Miessler2014" class="csl-entry" role="listitem">
+Miessler, Gary L., Paul J. Fischer, and Donald A. Tarr. 2014. <em>Inorganic Chemistry</em>. 5th ed. Boston: Pearson.
+</div>
+<div id="ref-PurdueCFT" class="csl-entry" role="listitem">
+Purdue University Department of Chemistry. n.d. <span>“Crystal Field Theory.”</span> General Chemistry Topic Review. <a href="https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch12/crystal.php">https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch12/crystal.php</a>.
+</div>
+<div id="ref-Shannon1976" class="csl-entry" role="listitem">
+Shannon, R. D. 1976. <span>“Revised Effective Ionic Radii and Systematic Studies of Interatomic Distances in Halides and Chalcogenides.”</span> <em>Acta Crystallographica Section A</em> 32 (5): 751–67. <a href="https://doi.org/10.1107/S0567739476001551">https://doi.org/10.1107/S0567739476001551</a>.
+</div>
+<div id="ref-Smith1977" class="csl-entry" role="listitem">
+Smith, Derek W. 1977. <span>“Ionic Hydration Enthalpies.”</span> <em>Journal of Chemical Education</em> 54 (9): 540. <a href="https://doi.org/10.1021/ed054p540">https://doi.org/10.1021/ed054p540</a>.
+</div>
+<div id="ref-Tsuchida1938" class="csl-entry" role="listitem">
+Tsuchida, Ryutaro. 1938. <span>“Absorption Spectra of Co-Ordination Compounds. <span>I</span>.”</span> <em>Bulletin of the Chemical Society of Japan</em> 13 (5): 388–400. <a href="https://doi.org/10.1246/bcsj.13.388">https://doi.org/10.1246/bcsj.13.388</a>.
+</div>
+</div>
+</section>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImNmTGliLmZpbGxFeCgpXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTIiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJjZkxpYi5yYWRpaVBsb3QoKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0zIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiY2ZMaWIuZ2VvbUV4KClcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNCIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImNmTGliLmp0RXgoKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC01IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiY2ZMaWIgPSB7XG4gIGNvbnN0IFJFRCA9IFwiI0U5MUMyNFwiLCBHUkVZID0gXCIjOEM4QzhDXCIsIERBUksgPSBcIiM0RDRENERcIiwgSU5LID0gXCIjMUExQTFBXCIsIFBBTEUgPSBcInJnYmEoMjMzLDI4LDM2LDAuMTApXCI7XG4gIGNvbnN0IE5TID0gXCJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Z1wiO1xuICBjb25zdCBlbCA9ICh0YWcsIGNscywgaHRtbCkgPT4geyBjb25zdCBlID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCh0YWcpOyBpZiAoY2xzKSBlLmNsYXNzTmFtZSA9IGNsczsgaWYgKGh0bWwgIT09IHVuZGVmaW5lZCkgZS5pbm5lckhUTUwgPSBodG1sOyByZXR1cm4gZTsgfTtcbiAgY29uc3QgYnRuID0gKHQsIHByaW1hcnkpID0+IHsgY29uc3QgYiA9IGVsKFwiYnV0dG9uXCIsIFwiZWMtYnRuXCIgKyAocHJpbWFyeSA/IFwiIGVjLXByaW1hcnlcIiA6IFwiXCIpLCB0KTsgYi50eXBlID0gXCJidXR0b25cIjsgcmV0dXJuIGI7IH07XG4gIGNvbnN0IFMgPSAodGFnLCBhdCwgdHh0KSA9PiB7IGNvbnN0IG4gPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50TlMoTlMsIHRhZyk7IGZvciAoY29uc3QgayBpbiBhdCkgbi5zZXRBdHRyaWJ1dGUoaywgYXRba10pOyBpZiAodHh0ICE9PSB1bmRlZmluZWQpIG4udGV4dENvbnRlbnQgPSB0eHQ7IHJldHVybiBuOyB9O1xuICBjb25zdCBtaW51cyA9IHYgPT4gU3RyaW5nKHYpLnJlcGxhY2UoXCItXCIsIFwi4oiSXCIpO1xuICBjb25zdCBmMSA9IHYgPT4gbWludXMoKE1hdGgucm91bmQodiAqIDEwMCkgLyAxMDApLnRvRml4ZWQoTWF0aC5hYnModiAqIDEwIC0gTWF0aC5yb3VuZCh2ICogMTApKSA8IDFlLTkgPyAxIDogMikpO1xuICBjb25zdCBPUkIgPSB7ejI6IFwiZDx0c3BhbiBiYXNlbGluZS1zaGlmdD0nc3ViJyBmb250LXNpemU9JzcwJSc+esKyPC90c3Bhbj5cIiwgeDJ5MjogXCJkPHRzcGFuIGJhc2VsaW5lLXNoaWZ0PSdzdWInIGZvbnQtc2l6ZT0nNzAlJz54wrLiiJJ5wrI8L3RzcGFuPlwiLCB4eTogXCJkPHRzcGFuIGJhc2VsaW5lLXNoaWZ0PSdzdWInIGZvbnQtc2l6ZT0nNzAlJz54eTwvdHNwYW4+XCIsIHh6OiBcImQ8dHNwYW4gYmFzZWxpbmUtc2hpZnQ9J3N1YicgZm9udC1zaXplPSc3MCUnPnh6PC90c3Bhbj5cIiwgeXo6IFwiZDx0c3BhbiBiYXNlbGluZS1zaGlmdD0nc3ViJyBmb250LXNpemU9JzcwJSc+eXo8L3RzcGFuPlwifTtcbiAgY29uc3QgT1JCSCA9IHt6MjogXCJkPHN1Yj48aT56PC9pPjxzdXA+Mjwvc3VwPjwvc3ViPlwiLCB4MnkyOiBcImQ8c3ViPjxpPng8L2k+PHN1cD4yPC9zdXA+4oiSPGk+eTwvaT48c3VwPjI8L3N1cD48L3N1Yj5cIiwgeHk6IFwiZDxzdWI+PGk+eHk8L2k+PC9zdWI+XCIsIHh6OiBcImQ8c3ViPjxpPnh6PC9pPjwvc3ViPlwiLCB5ejogXCJkPHN1Yj48aT55ejwvaT48L3N1Yj5cIn07XG4gIGZ1bmN0aW9uIGFycm93cyhnLCB4LCB5LCBvY2MsIHcpIHsgIC8vIGRyYXcgdXAvZG93biBhcnJvd3MgaW4gYSBib3ggY2VudHJlZCBhdCB4XG4gICAgY29uc3QgYSA9IChkeCwgdXApID0+IHsgY29uc3QgWCA9IHggKyBkeCwgeTEgPSB5IC0gMTEsIHkyID0geSArIDExOyBnLmFwcGVuZChTKFwibGluZVwiLCB7eDE6IFgsIHkxOiB1cCA/IHkyIDogeTEsIHgyOiBYLCB5MjogdXAgPyB5MSA6IHkyLCBzdHJva2U6IElOSywgXCJzdHJva2Utd2lkdGhcIjogMn0pKTtcbiAgICAgIGcuYXBwZW5kKFMoXCJwYXRoXCIsIHtkOiB1cCA/IGBNJHtYIC0gNH0sJHt5MSArIDZ9IEwke1h9LCR7eTF9IEwke1ggKyA0fSwke3kxICsgNn1gIDogYE0ke1ggLSA0fSwke3kyIC0gNn0gTCR7WH0sJHt5Mn0gTCR7WCArIDR9LCR7eTIgLSA2fWAsIGZpbGw6IFwibm9uZVwiLCBzdHJva2U6IElOSywgXCJzdHJva2Utd2lkdGhcIjogMn0pKTsgfTtcbiAgICBpZiAob2NjID49IDEpIGEob2NjID09PSAyID8gLTYgOiAwLCB0cnVlKTsgaWYgKG9jYyA9PT0gMikgYSg2LCBmYWxzZSk7XG4gIH1cbiAgLy8gPT09PT09PT09PT09PT09PT09PT09IEV4ZXJjaXNlIDkuMTogZmlsbCB0aGUgZCBvcmJpdGFsc1xuICBjb25zdCBQUkVTRVRTID0gW1tcIkFueSBk4oG/IGFuZCDOlOKCki9QIChzZXQgYmVsb3cpXCIsIG51bGwsIG51bGxdLFxuICAgIFtcIltUaShI4oKCTynigoZdwrPigbosIGTCuVwiLCAxLCAwLjhdLCBbXCJbQ3IoSOKCgk8p4oKGXcKz4oG6LCBkwrNcIiwgMywgMC44XSwgW1wiW0NyKEjigoJPKeKChl3CsuKBuiwgZOKBtFwiLCA0LCAwLjZdLCBbXCJbTW4oSOKCgk8p4oKGXcKy4oG6LCBk4oG1XCIsIDUsIDAuNF0sIFtcIltGZShDTinigoZdwrPigbssIGTigbVcIiwgNSwgMS42XSxcbiAgICBbXCJbRmUoSOKCgk8p4oKGXcKy4oG6LCBk4oG2XCIsIDYsIDAuNl0sIFtcIltGZShDTinigoZd4oG04oG7LCBk4oG2XCIsIDYsIDEuOF0sIFtcIltDb0bigoZdwrPigbssIGTigbZcIiwgNiwgMC43XSwgW1wiW0NvKE5I4oKDKeKChl3Cs+KBuiwgZOKBtlwiLCA2LCAxLjNdLCBbXCJbQ28oSOKCgk8p4oKGXcKy4oG6LCBk4oG3XCIsIDcsIDAuNV0sIFtcIltOaShI4oKCTynigoZdwrLigbosIGTigbhcIiwgOCwgMC42XSwgW1wiW0N1KEjigoJPKeKChl3CsuKBuiwgZOKBuVwiLCA5LCAwLjddXTtcbiAgY29uc3QgZW5lcmd5VEUgPSAobnQsIG5lLCByKSA9PiAoLTAuNCAqIG50ICsgMC42ICogbmUpICogciArIE1hdGgubWF4KDAsIG50IC0gMykgKyBNYXRoLm1heCgwLCBuZSAtIDIpO1xuICBmdW5jdGlvbiBncm91bmQobiwgcikgeyBjb25zdCBvcHRzID0gW107IGZvciAobGV0IG50ID0gMDsgbnQgPD0gNjsgbnQrKykgeyBjb25zdCBuZSA9IG4gLSBudDsgaWYgKG5lIDwgMCB8fCBuZSA+IDQpIGNvbnRpbnVlOyBvcHRzLnB1c2goe250LCBuZSwgRTogZW5lcmd5VEUobnQsIG5lLCByKX0pOyB9XG4gICAgb3B0cy5zb3J0KChhLCBiKSA9PiBhLkUgLSBiLkUpOyByZXR1cm4gb3B0czsgfVxuICBmdW5jdGlvbiBmaWxsRXgoKSB7XG4gICAgY29uc3Qgcm9vdCA9IGVsKFwiZGl2XCIpO1xuICAgIGNvbnN0IHRvcCA9IGVsKFwiZGl2XCIsIFwiZWMtcGlja2VyXCIpOyB0b3Auc3R5bGUuY3NzVGV4dCA9IFwiZGlzcGxheTpmbGV4O2ZsZXgtd3JhcDp3cmFwO2dhcDowLjZyZW0gMS4ycmVtO2FsaWduLWl0ZW1zOmNlbnRlclwiO1xuICAgIGNvbnN0IGwwID0gZWwoXCJsYWJlbFwiLCBcIlwiLCBcIkNvbXBsZXggXCIpLCBwcyA9IGVsKFwic2VsZWN0XCIpOyBQUkVTRVRTLmZvckVhY2goKFt0XSwgaykgPT4geyBjb25zdCBvID0gZWwoXCJvcHRpb25cIik7IG8udmFsdWUgPSBrOyBvLmlubmVySFRNTCA9IHQ7IHBzLmFwcGVuZChvKTsgfSk7IGwwLmFwcGVuZChwcyk7XG4gICAgY29uc3QgbDEgPSBlbChcImxhYmVsXCIsIFwiXCIsIFwiZDxzdXA+PGk+bjwvaT48L3N1cD4gXCIpLCBucyA9IGVsKFwic2VsZWN0XCIpOyBmb3IgKGxldCBrID0gMDsgayA8PSAxMDsgaysrKSB7IGNvbnN0IG8gPSBlbChcIm9wdGlvblwiKTsgby52YWx1ZSA9IGs7IG8udGV4dENvbnRlbnQgPSBcImRcIiArIFwi4oGwwrnCssKz4oG04oG14oG24oG34oG44oG5XCJbayAlIDEwXSArIChrID09PSAxMCA/IFwiXCIgOiBcIlwiKTsgaWYgKGsgPT09IDEwKSBvLnRleHRDb250ZW50ID0gXCJkwrnigbBcIjsgbnMuYXBwZW5kKG8pOyB9IG5zLnZhbHVlID0gNjsgbDEuYXBwZW5kKG5zKTtcbiAgICBjb25zdCBsMiA9IGVsKFwibGFiZWxcIiwgXCJcIiwgXCLOlDxzdWI+bzwvc3ViPi88aT5QPC9pPiBcIiksIHNsID0gZWwoXCJpbnB1dFwiKTsgc2wudHlwZSA9IFwicmFuZ2VcIjsgc2wubWluID0gMC4yOyBzbC5tYXggPSAyLjU7IHNsLnN0ZXAgPSAwLjA1OyBzbC52YWx1ZSA9IDAuNjsgc2wuc3R5bGUud2lkdGggPSBcIjlyZW1cIjsgY29uc3Qgc3YgPSBlbChcInNwYW5cIik7IGwyLmFwcGVuZChzbCwgc3YpO1xuICAgIHRvcC5hcHBlbmQobDAsIGwxLCBsMik7XG4gICAgY29uc3QgVyA9IDM2MCwgSCA9IDI3MDsgY29uc3Qgc3ZnID0gUyhcInN2Z1wiLCB7dmlld0JveDogYDAgMCAke1d9ICR7SH1gLCB3aWR0aDogVywgaGVpZ2h0OiBILCBzdHlsZTogXCJtYXgtd2lkdGg6MTAwJTtiYWNrZ3JvdW5kOiNGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4XCIsIHJvbGU6IFwiaW1nXCIsIFwiYXJpYS1sYWJlbFwiOiBcIk9jdGFoZWRyYWwgZC1vcmJpdGFsIHNwbGl0dGluZyBkaWFncmFtOyBjbGljayBhIGJveCB0byBhZGQgZWxlY3Ryb25zXCJ9KTtcbiAgICBjb25zdCBzaWRlID0gZWwoXCJkaXZcIik7IHNpZGUuc3R5bGUuY3NzVGV4dCA9IFwiZmxleDoxIDEgMThyZW07bWluLXdpZHRoOjE1cmVtXCI7XG4gICAgY29uc3QgaW5mbyA9IGVsKFwicFwiKSwgcm93ID0gZWwoXCJkaXZcIiksIGNoZWNrID0gYnRuKFwiQ2hlY2tcIiwgdHJ1ZSksIHNob3cgPSBidG4oXCJTaG93IHRoZSBhbnN3ZXJcIiksIGNsZWFyID0gYnRuKFwiQ2xlYXJcIik7IHJvdy5hcHBlbmQoY2hlY2ssIHNob3csIGNsZWFyKTtcbiAgICBjb25zdCBmYiA9IGVsKFwiZGl2XCIpO1xuICAgIHNpZGUuYXBwZW5kKGVsKFwicFwiLCBcIlwiLCBcIkNsaWNrIGEgYm94IHRvIGFkZCBhbiBlbGVjdHJvbjsgY2xpY2sgYWdhaW4gdG8gYWRkIGEgc2Vjb25kLCBhbmQgYSB0aGlyZCB0aW1lIHRvIGVtcHR5IGl0LiBUaGVuIGNoZWNrIHdoZXRoZXIgeW91ciBmaWxsaW5nIGlzIHRoZSBsb3dlc3QtZW5lcmd5IG9uZS5cIiksIGluZm8sIHJvdywgZmIpO1xuICAgIGNvbnN0IHdyYXAgPSBlbChcImRpdlwiKTsgd3JhcC5zdHlsZS5jc3NUZXh0ID0gXCJkaXNwbGF5OmZsZXg7ZmxleC13cmFwOndyYXA7Z2FwOjEuMnJlbTthbGlnbi1pdGVtczpmbGV4LXN0YXJ0O21hcmdpbi10b3A6MC41cmVtXCI7IHdyYXAuYXBwZW5kKHN2Zywgc2lkZSk7XG4gICAgcm9vdC5hcHBlbmQodG9wLCB3cmFwKTtcbiAgICBsZXQgb2NjID0gWzAsIDAsIDAsIDAsIDBdOyAgLy8gdDJnIHgzLCBlZyB4MlxuICAgIGNvbnN0IHIgPSAoKSA9PiArc2wudmFsdWUsIG4gPSAoKSA9PiArbnMudmFsdWU7XG4gICAgZnVuY3Rpb24gZHJhdygpIHtcbiAgICAgIHN2Zy5yZXBsYWNlQ2hpbGRyZW4oKTsgc3YudGV4dENvbnRlbnQgPSBcIiBcIiArICgrc2wudmFsdWUpLnRvRml4ZWQoMik7XG4gICAgICBjb25zdCB5YiA9IDE1MCwgZ2FwID0gNDAgKyA1NSAqIE1hdGgubWluKHIoKSwgMi41KSwgeWUgPSB5YiAtIDAuNiAqIGdhcCwgeXQgPSB5YiArIDAuNCAqIGdhcDtcbiAgICAgIHN2Zy5hcHBlbmQoUyhcImxpbmVcIiwge3gxOiAzMCwgeTE6IHliLCB4MjogVyAtIDIwLCB5MjogeWIsIHN0cm9rZTogR1JFWSwgXCJzdHJva2UtZGFzaGFycmF5XCI6IFwiNCA0XCJ9KSk7XG4gICAgICBzdmcuYXBwZW5kKFMoXCJ0ZXh0XCIsIHt4OiBXIC0gMjAsIHk6IHliIC0gNSwgXCJ0ZXh0LWFuY2hvclwiOiBcImVuZFwiLCBcImZvbnQtc2l6ZVwiOiAxMSwgZmlsbDogR1JFWX0sIFwiYmFyeWNlbnRyZVwiKSk7XG4gICAgICBjb25zdCBib3ggPSAoeCwgeSwgaykgPT4geyBjb25zdCBnID0gUyhcImdcIiwge3N0eWxlOiBcImN1cnNvcjpwb2ludGVyXCIsIHRhYmluZGV4OiAwLCByb2xlOiBcImJ1dHRvblwiLCBcImFyaWEtbGFiZWxcIjogYCR7ayA8IDMgPyBcInQyZ1wiIDogXCJlZ1wifSBvcmJpdGFsICR7ayArIDF9LCAke29jY1trXX0gZWxlY3Ryb25zYH0pO1xuICAgICAgICBnLmFwcGVuZChTKFwicmVjdFwiLCB7eDogeCAtIDE4LCB5OiB5IC0gMTYsIHdpZHRoOiAzNiwgaGVpZ2h0OiAzMiwgZmlsbDogXCIjRkZGXCIsIHN0cm9rZTogSU5LLCBcInN0cm9rZS13aWR0aFwiOiAxLjV9KSk7IGFycm93cyhnLCB4LCB5LCBvY2Nba10pO1xuICAgICAgICBjb25zdCBoaXQgPSAoKSA9PiB7IG9jY1trXSA9IChvY2Nba10gKyAxKSAlIDM7IGZiLmlubmVySFRNTCA9IFwiXCI7IGRyYXcoKTsgfTsgZy5hZGRFdmVudExpc3RlbmVyKFwiY2xpY2tcIiwgaGl0KTsgZy5hZGRFdmVudExpc3RlbmVyKFwia2V5ZG93blwiLCBlID0+IHsgaWYgKGUua2V5ID09PSBcIkVudGVyXCIgfHwgZS5rZXkgPT09IFwiIFwiKSB7IGUucHJldmVudERlZmF1bHQoKTsgaGl0KCk7IH0gfSk7IHN2Zy5hcHBlbmQoZyk7IH07XG4gICAgICBbMCwgMSwgMl0uZm9yRWFjaChrID0+IGJveCgxMTAgKyA0MiAqIGssIHl0LCBrKSk7IFszLCA0XS5mb3JFYWNoKGsgPT4gYm94KDEzMSArIDQyICogKGsgLSAzKSwgeWUsIGspKTtcbiAgICAgIGNvbnN0IFQgPSAoYXQsIGh0bWwpID0+IHsgY29uc3QgdCA9IFMoXCJ0ZXh0XCIsIGF0KTsgdC5pbm5lckhUTUwgPSBodG1sOyBzdmcuYXBwZW5kKHQpOyB9O1xuICAgICAgY29uc3Qgc3ViID0geCA9PiBgPHRzcGFuIGJhc2VsaW5lLXNoaWZ0PSdzdWInIGZvbnQtc2l6ZT0nNzAlJz4ke3h9PC90c3Bhbj5gO1xuICAgICAgVCh7eDogMjUwLCB5OiB5dCArIDUsIFwiZm9udC1zaXplXCI6IDE0fSwgXCJ0XCIgKyBzdWIoXCIyZ1wiKSk7IFQoe3g6IDI1MCwgeTogeWUgKyA1LCBcImZvbnQtc2l6ZVwiOiAxNH0sIFwiZVwiICsgc3ViKFwiZ1wiKSk7XG4gICAgICBUKHt4OiAyOTAsIHk6ICh5ZSArIHliKSAvIDIgKyA0LCBcImZvbnQtc2l6ZVwiOiAxMSwgZmlsbDogREFSS30sIFwiKzAuNs6UXCIgKyBzdWIoXCJvXCIpKTsgVCh7eDogMjkwLCB5OiAoeXQgKyB5YikgLyAyICsgNCwgXCJmb250LXNpemVcIjogMTEsIGZpbGw6IERBUkt9LCBcIuKIkjAuNM6UXCIgKyBzdWIoXCJvXCIpKTtcbiAgICAgIGNvbnN0IGF4ID0gNzA7IHN2Zy5hcHBlbmQoUyhcImxpbmVcIiwge3gxOiBheCwgeTE6IHllLCB4MjogYXgsIHkyOiB5dCwgc3Ryb2tlOiBSRUQsIFwic3Ryb2tlLXdpZHRoXCI6IDEuNX0pKTsgVCh7eDogYXggLSA2LCB5OiAoeWUgKyB5dCkgLyAyICsgNCwgXCJ0ZXh0LWFuY2hvclwiOiBcImVuZFwiLCBcImZvbnQtc2l6ZVwiOiAxMywgZmlsbDogUkVEfSwgXCLOlFwiICsgc3ViKFwib1wiKSk7XG4gICAgICBjb25zdCBwbGFjZWQgPSBvY2MucmVkdWNlKChhLCBiKSA9PiBhICsgYiwgMCk7IGluZm8uaW5uZXJIVE1MID0gYCR7cGxhY2VkfSBvZiAke24oKX0gZWxlY3Ryb25zIHBsYWNlZC5gO1xuICAgIH1cbiAgICBmdW5jdGlvbiBkZXNjcmliZShudCwgbmUsIHNob3cpIHtcbiAgICAgIGNvbnN0IEUgPSAoLTAuNCAqIG50ICsgMC42ICogbmUpLCBwYWlycyA9IE1hdGgubWF4KDAsIG50IC0gMykgKyBNYXRoLm1heCgwLCBuZSAtIDIpLCB1bnAgPSBuKCkgLSAyICogcGFpcnM7XG4gICAgICBjb25zdCBvcHRzID0gZ3JvdW5kKG4oKSwgcigpKSwgY2hvaWNlID0gbigpID49IDQgJiYgbigpIDw9IDc7XG4gICAgICBjb25zdCBocyA9IG9wdHMucmVkdWNlKChhLCBvKSA9PiAoby5uZSA+IGEubmUgPyBvIDogYSkpLCBscyA9IG9wdHMucmVkdWNlKChhLCBvKSA9PiAoby5udCA+IGEubnQgPyBvIDogYSkpO1xuICAgICAgbGV0IHNwaW4gPSAhY2hvaWNlID8gXCJXaXRoIHRoaXMgbWFueSBkIGVsZWN0cm9ucyB0aGVyZSBpcyBvbmx5IG9uZSBwb3NzaWJsZSBncm91bmQgc3RhdGUsIHNvIHRoZSBjb21wbGV4IGlzIG5laXRoZXIgaGlnaCBub3IgbG93IHNwaW4uXCIgOiAobnQgPT09IGxzLm50ID8gXCJUaGlzIGlzIHRoZSA8Yj5sb3ctc3BpbjwvYj4gY29uZmlndXJhdGlvblwiIDogXCJUaGlzIGlzIHRoZSA8Yj5oaWdoLXNwaW48L2I+IGNvbmZpZ3VyYXRpb25cIikgKyAoY2hvaWNlID8gYDogcHV0dGluZyBhbiBlbGVjdHJvbiBpbiBlPHN1Yj5nPC9zdWI+IGNvc3RzIM6UPHN1Yj5vPC9zdWI+LCBhbmQgcGFpcmluZyBpdCBpbiB0PHN1Yj4yZzwvc3ViPiBjb3N0cyA8aT5QPC9pPi4gSGVyZSDOlDxzdWI+bzwvc3ViPi88aT5QPC9pPiA9ICR7cigpLnRvRml4ZWQoMil9LCBzbyAke3IoKSA+IDEgPyBcInBhaXJpbmcgaXMgY2hlYXBlclwiIDogcigpIDwgMSA/IFwicHJvbW90aW9uIGlzIGNoZWFwZXJcIiA6IFwidGhlIHR3byBjb3N0IHRoZSBzYW1lXCJ9LmAgOiBcIlwiKTtcbiAgICAgIHJldHVybiBgPHA+JHtzaG93ID8gXCJcIiA6IFwiPGI+UmlnaHQuPC9iPiBcIn10PHN1Yj4yZzwvc3ViPjxzdXA+JHtudH08L3N1cD5lPHN1Yj5nPC9zdWI+PHN1cD4ke25lfTwvc3VwPiwgd2l0aCAke3VucH0gdW5wYWlyZWQgZWxlY3Ryb24ke3VucCA9PT0gMSA/IFwiXCIgOiBcInNcIn0uICR7c3Bpbn08L3A+PHA+Q0ZTRSA9ICR7bnR9KOKIkjAuNM6UPHN1Yj5vPC9zdWI+KSArICR7bmV9KCswLjbOlDxzdWI+bzwvc3ViPikgPSA8Yj4ke2YxKEUpfc6UPHN1Yj5vPC9zdWI+PC9iPiR7cGFpcnMgPyBgLCBwbHVzICR7cGFpcnN9IHBhaXJpbmcgZW5lcmcke3BhaXJzID09PSAxID8gXCJ5XCIgOiBcImllc1wifSAoJHtwYWlyc308aT5QPC9pPilgIDogXCJcIn0uPC9wPmA7XG4gICAgfVxuICAgIGNoZWNrLm9uY2xpY2sgPSAoKSA9PiB7XG4gICAgICBjb25zdCBwbGFjZWQgPSBvY2MucmVkdWNlKChhLCBiKSA9PiBhICsgYiwgMCk7XG4gICAgICBpZiAocGxhY2VkICE9PSBuKCkpIHsgZmIuaW5uZXJIVE1MID0gYDxwPjxiIHN0eWxlPVwiY29sb3I6JHtSRUR9XCI+WW91IGhhdmUgcGxhY2VkICR7cGxhY2VkfSBlbGVjdHJvbiR7cGxhY2VkID09PSAxID8gXCJcIiA6IFwic1wifSwgYnV0IHRoaXMgaW9uIGhhcyAke24oKX0uPC9iPjwvcD5gOyByZXR1cm47IH1cbiAgICAgIGNvbnN0IHQgPSBvY2Muc2xpY2UoMCwgMyksIGUgPSBvY2Muc2xpY2UoMyksIG50ID0gdC5yZWR1Y2UoKGEsIGIpID0+IGEgKyBiLCAwKSwgbmUgPSBlLnJlZHVjZSgoYSwgYikgPT4gYSArIGIsIDApO1xuICAgICAgY29uc3QgaHVuZCA9IHMgPT4gIShzLnNvbWUodiA9PiB2ID09PSAyKSAmJiBzLnNvbWUodiA9PiB2ID09PSAwKSk7XG4gICAgICBpZiAoIWh1bmQodCkgfHwgIWh1bmQoZSkpIHsgZmIuaW5uZXJIVE1MID0gYDxwPjxiIHN0eWxlPVwiY29sb3I6JHtSRUR9XCI+Tm90IHlldDogb25lIG9yYml0YWwgaG9sZHMgYSBwYWlyIHdoaWxlIGFub3RoZXIgb3JiaXRhbCBvZiB0aGUgc2FtZSBzZXQgaXMgZW1wdHkuPC9iPiBPcmJpdGFscyBvZiB0aGUgc2FtZSBzZXQgaGF2ZSB0aGUgc2FtZSBlbmVyZ3ksIHNvIGJ5IEh1bmQncyBydWxlIGVhY2ggdGFrZXMgb25lIGVsZWN0cm9uIGJlZm9yZSBhbnkgcGFpciB1cC48L3A+YDsgcmV0dXJuOyB9XG4gICAgICBjb25zdCBvcHRzID0gZ3JvdW5kKG4oKSwgcigpKSwgYmVzdCA9IG9wdHNbMF0sIG1pbmUgPSBlbmVyZ3lURShudCwgbmUsIHIoKSk7XG4gICAgICBpZiAobWluZSAtIGJlc3QuRSA8IDFlLTkpIHsgY29uc3QgdGllID0gb3B0cy5sZW5ndGggPiAxICYmIE1hdGguYWJzKG9wdHNbMV0uRSAtIGJlc3QuRSkgPCAxZS05OyBmYi5pbm5lckhUTUwgPSBkZXNjcmliZShudCwgbmUsIGZhbHNlKSArICh0aWUgPyBcIjxwPkF0IGV4YWN0bHkgdGhpcyByYXRpbywgdGhlIGhpZ2gtc3BpbiBhbmQgbG93LXNwaW4gY29uZmlndXJhdGlvbnMgaGF2ZSB0aGUgc2FtZSBlbmVyZ3kuPC9wPlwiIDogXCJcIik7IHJldHVybjsgfVxuICAgICAgZmIuaW5uZXJIVE1MID0gYDxwPjxiIHN0eWxlPVwiY29sb3I6JHtSRUR9XCI+VGhpcyBpcyBub3QgdGhlIGxvd2VzdC1lbmVyZ3kgY29uZmlndXJhdGlvbi48L2I+IFlvdXJzIGNvc3RzICR7ZjEobWluZSl9IGluIHVuaXRzIG9mIDxpPlA8L2k+IChjb3VudGluZyBib3RoIM6UPHN1Yj5vPC9zdWI+IGFuZCBwYWlyaW5nKTsgdDxzdWI+Mmc8L3N1Yj48c3VwPiR7YmVzdC5udH08L3N1cD5lPHN1Yj5nPC9zdWI+PHN1cD4ke2Jlc3QubmV9PC9zdXA+IGNvc3RzICR7ZjEoYmVzdC5FKX0uIENvbXBhcmUgdGhlIGNvc3Qgb2YgcHV0dGluZyBhbiBlbGVjdHJvbiBpbiBlPHN1Yj5nPC9zdWI+ICjOlDxzdWI+bzwvc3ViPikgd2l0aCB0aGUgY29zdCBvZiBwYWlyaW5nIGl0IGluIHQ8c3ViPjJnPC9zdWI+ICg8aT5QPC9pPikuPC9wPmA7XG4gICAgfTtcbiAgICBmdW5jdGlvbiBzZXRCZXN0KCkgeyBjb25zdCBiID0gZ3JvdW5kKG4oKSwgcigpKVswXSwgcHV0ID0gKGNudCwgazAsIG0pID0+IHsgY29uc3QgYSA9IEFycmF5KG0pLmZpbGwoMCk7IGZvciAobGV0IGkgPSAwOyBpIDwgY250OyBpKyspIGFbaSAlIG1dICs9IDE7IHJldHVybiBhOyB9O1xuICAgICAgb2NjID0gWy4uLnB1dChiLm50LCAwLCAzKSwgLi4ucHV0KGIubmUsIDAsIDIpXTsgZHJhdygpOyBmYi5pbm5lckhUTUwgPSBkZXNjcmliZShiLm50LCBiLm5lLCB0cnVlKTsgfVxuICAgIHNob3cub25jbGljayA9IHNldEJlc3Q7XG4gICAgY2xlYXIub25jbGljayA9ICgpID0+IHsgb2NjID0gWzAsIDAsIDAsIDAsIDBdOyBmYi5pbm5lckhUTUwgPSBcIlwiOyBkcmF3KCk7IH07XG4gICAgcHMub25jaGFuZ2UgPSAoKSA9PiB7IGNvbnN0IHAgPSBQUkVTRVRTWytwcy52YWx1ZV07IGlmIChwWzFdICE9PSBudWxsKSB7IG5zLnZhbHVlID0gcFsxXTsgc2wudmFsdWUgPSBwWzJdOyB9IG9jYyA9IFswLCAwLCAwLCAwLCAwXTsgZmIuaW5uZXJIVE1MID0gXCJcIjsgZHJhdygpOyB9O1xuICAgIG5zLm9uY2hhbmdlID0gKCkgPT4geyBwcy52YWx1ZSA9IDA7IG9jYyA9IFswLCAwLCAwLCAwLCAwXTsgZmIuaW5uZXJIVE1MID0gXCJcIjsgZHJhdygpOyB9O1xuICAgIHNsLm9uaW5wdXQgPSAoKSA9PiB7IHBzLnZhbHVlID0gMDsgZmIuaW5uZXJIVE1MID0gXCJcIjsgZHJhdygpOyB9O1xuICAgIGRyYXcoKTsgcmV0dXJuIHJvb3Q7XG4gIH1cblxuICAvLyA9PT09PT09PT09PT09PT09PT09PT0gRXhlcmNpc2UgOS4yOiBvdGhlciBnZW9tZXRyaWVzXG4gIGNvbnN0IEdFT01TID0gW1xuICAgIHtrOiBcImxpblwiLCBuOiBcIkxpbmVhciAoTUzigoIpXCIsIEU6IHt6MjogMTAuMjgsIHgyeTI6IC02LjI4LCB4eTogLTYuMjgsIHh6OiAxLjE0LCB5ejogMS4xNH0sIEw6IFtbMCwgMCwgMV0sIFswLCAwLCAtMV1dLCB3aHk6IFwiVGhlIHR3byBsaWdhbmRzIGxpZSBvbiA8aT56PC9pPiwgYW5kIG9ubHkgZDxzdWI+PGk+ejwvaT48c3VwPjI8L3N1cD48L3N1Yj4gcG9pbnRzIHN0cmFpZ2h0IGF0IHRoZW0uXCJ9LFxuICAgIHtrOiBcInRyaWdcIiwgbjogXCJUcmlnb25hbCBwbGFuYXIgKE1M4oKDKVwiLCBFOiB7ejI6IC0zLjIxLCB4MnkyOiA1LjQ2LCB4eTogNS40NiwgeHo6IC0zLjg2LCB5ejogLTMuODZ9LCBMOiBbMCwgMTIwLCAyNDBdLm1hcChhID0+IFtNYXRoLmNvcyhhICogTWF0aC5QSSAvIDE4MCksIE1hdGguc2luKGEgKiBNYXRoLlBJIC8gMTgwKSwgMF0pLCB3aHk6IFwiVGhlIGxpZ2FuZHMgbGllIGluIHRoZSA8aT54eTwvaT4gcGxhbmUsIHNvIHRoZSB0d28gb3JiaXRhbHMgaW4gdGhhdCBwbGFuZSwgZDxzdWI+PGk+eDwvaT48c3VwPjI8L3N1cD7iiJI8aT55PC9pPjxzdXA+Mjwvc3VwPjwvc3ViPiBhbmQgZDxzdWI+PGk+eHk8L2k+PC9zdWI+LCBhcmUgcmVwZWxsZWQgbW9zdC4gVGhleSBhcmUgZGVnZW5lcmF0ZS5cIn0sXG4gICAge2s6IFwidGV0XCIsIG46IFwiVGV0cmFoZWRyYWwgKE1M4oKEKVwiLCBFOiB7ejI6IC0yLjY3LCB4MnkyOiAtMi42NywgeHk6IDEuNzgsIHh6OiAxLjc4LCB5ejogMS43OH0sIEw6IFtbMSwgMSwgMV0sIFsxLCAtMSwgLTFdLCBbLTEsIDEsIC0xXSwgWy0xLCAtMSwgMV1dLm1hcCh2ID0+IHYubWFwKHggPT4geCAvIE1hdGguc3FydCgzKSkpLCB3aHk6IFwiTm8gbGlnYW5kIGxpZXMgb24gYW4gYXhpcy4gZDxzdWI+PGk+eHk8L2k+PC9zdWI+LCBkPHN1Yj48aT54ejwvaT48L3N1Yj4sIGFuZCBkPHN1Yj48aT55ejwvaT48L3N1Yj4gcG9pbnQgdG93YXJkIHRoZSBlZGdlcyBvZiB0aGUgY3ViZSwgY2xvc2VyIHRvIHRoZSBsaWdhbmRzLCBzbyB0aGUgdDxzdWI+Mjwvc3ViPiBzZXQgaXMgaGlnaGVzdC5cIn0sXG4gICAge2s6IFwic3FcIiwgbjogXCJTcXVhcmUgcGxhbmFyIChNTOKChClcIiwgRToge3oyOiAtNC4yOCwgeDJ5MjogMTIuMjgsIHh5OiAyLjI4LCB4ejogLTUuMTQsIHl6OiAtNS4xNH0sIEw6IFtbMSwgMCwgMF0sIFswLCAxLCAwXSwgWy0xLCAwLCAwXSwgWzAsIC0xLCAwXV0sIHdoeTogXCJBbGwgZm91ciBsaWdhbmRzIGxpZSBvbiB0aGUgPGk+eDwvaT4gYW5kIDxpPnk8L2k+IGF4ZXMsIHdoZXJlIHRoZSBsb2JlcyBvZiBkPHN1Yj48aT54PC9pPjxzdXA+Mjwvc3VwPuKIkjxpPnk8L2k+PHN1cD4yPC9zdXA+PC9zdWI+IHBvaW50LlwifSxcbiAgICB7azogXCJ0YnBcIiwgbjogXCJUcmlnb25hbCBiaXB5cmFtaWRhbCAoTUzigoUpXCIsIEU6IHt6MjogNy4wNywgeDJ5MjogLTAuODIsIHh5OiAtMC44MiwgeHo6IC0yLjcyLCB5ejogLTIuNzJ9LCBMOiBbWzAsIDAsIDFdLCBbMCwgMCwgLTFdLCAuLi5bMCwgMTIwLCAyNDBdLm1hcChhID0+IFtNYXRoLmNvcyhhICogTWF0aC5QSSAvIDE4MCksIE1hdGguc2luKGEgKiBNYXRoLlBJIC8gMTgwKSwgMF0pXSwgd2h5OiBcImQ8c3ViPjxpPno8L2k+PHN1cD4yPC9zdXA+PC9zdWI+IHBvaW50cyBhdCBib3RoIGF4aWFsIGxpZ2FuZHMsIGFuZCBpdHMgcmluZyBvZiBkZW5zaXR5IGFsc28gbWVldHMgdGhlIHRocmVlIGVxdWF0b3JpYWwgb25lcy5cIn0sXG4gICAge2s6IFwic3BcIiwgbjogXCJTcXVhcmUgcHlyYW1pZGFsIChNTOKChSlcIiwgRToge3oyOiAwLjg2LCB4MnkyOiA5LjE0LCB4eTogLTAuODYsIHh6OiAtNC41NywgeXo6IC00LjU3fSwgTDogW1swLCAwLCAxXSwgWzEsIDAsIDBdLCBbMCwgMSwgMF0sIFstMSwgMCwgMF0sIFswLCAtMSwgMF1dLCB3aHk6IFwiVGhlIGZvdXIgYmFzYWwgbGlnYW5kcyBsaWUgb24gPGk+eDwvaT4gYW5kIDxpPnk8L2k+LCBhcyBpbiB0aGUgc3F1YXJlIHBsYW5lOyBvbmUgYXBpY2FsIGxpZ2FuZCBvbiA8aT56PC9pPiByYWlzZXMgZDxzdWI+PGk+ejwvaT48c3VwPjI8L3N1cD48L3N1Yj4gYSBsaXR0bGUuXCJ9LFxuICAgIHtrOiBcIm9jdFwiLCBuOiBcIk9jdGFoZWRyYWwgKE1M4oKGKVwiLCBFOiB7ejI6IDYsIHgyeTI6IDYsIHh5OiAtNCwgeHo6IC00LCB5ejogLTR9LCBMOiBbWzEsIDAsIDBdLCBbLTEsIDAsIDBdLCBbMCwgMSwgMF0sIFswLCAtMSwgMF0sIFswLCAwLCAxXSwgWzAsIDAsIC0xXV0sIHdoeTogXCJCb3RoIGU8c3ViPmc8L3N1Yj4gb3JiaXRhbHMsIGQ8c3ViPjxpPno8L2k+PHN1cD4yPC9zdXA+PC9zdWI+IGFuZCBkPHN1Yj48aT54PC9pPjxzdXA+Mjwvc3VwPuKIkjxpPnk8L2k+PHN1cD4yPC9zdXA+PC9zdWI+LCBwb2ludCBhdCBsaWdhbmRzLCBhbmQgdGhleSBhcmUgZGVnZW5lcmF0ZS5cIn1dO1xuICBjb25zdCBLRVlTID0gW1wiejJcIiwgXCJ4MnkyXCIsIFwieHlcIiwgXCJ4elwiLCBcInl6XCJdO1xuICBmdW5jdGlvbiBncm91cHMoRSkgeyBjb25zdCBrcyA9IFsuLi5LRVlTXS5zb3J0KChhLCBiKSA9PiBFW2FdIC0gRVtiXSk7IGNvbnN0IGdzID0gW107IGtzLmZvckVhY2goayA9PiB7IGNvbnN0IGcgPSBncy5maW5kKGcgPT4gTWF0aC5hYnMoRVtnWzBdXSAtIEVba10pIDwgMC4wMDUpOyBpZiAoZykgZy5wdXNoKGspOyBlbHNlIGdzLnB1c2goW2tdKTsgfSk7IHJldHVybiBnczsgfVxuICBmdW5jdGlvbiBmaWxsKEUsIG4sIHN0cm9uZykgeyAgLy8gcmV0dXJucyB7azogb2NjfVxuICAgIGNvbnN0IGdzID0gZ3JvdXBzKEUpLCBvY2MgPSBPYmplY3QuZnJvbUVudHJpZXMoS0VZUy5tYXAoayA9PiBbaywgMF0pKTsgbGV0IGxlZnQgPSBuO1xuICAgIGlmIChzdHJvbmcpIHsgZm9yIChjb25zdCBnIG9mIGdzKSB7IGZvciAoY29uc3QgayBvZiBnKSBpZiAobGVmdCA+IDApIHsgb2NjW2tdID0gMTsgbGVmdC0tOyB9IGZvciAoY29uc3QgayBvZiBnKSBpZiAobGVmdCA+IDApIHsgb2NjW2tdID0gMjsgbGVmdC0tOyB9IH0gfVxuICAgIGVsc2UgeyBmb3IgKGNvbnN0IGcgb2YgZ3MpIGZvciAoY29uc3QgayBvZiBnKSBpZiAobGVmdCA+IDApIHsgb2NjW2tdID0gMTsgbGVmdC0tOyB9IGZvciAoY29uc3QgZyBvZiBncykgZm9yIChjb25zdCBrIG9mIGcpIGlmIChsZWZ0ID4gMCkgeyBvY2Nba10gPSAyOyBsZWZ0LS07IH0gfVxuICAgIHJldHVybiBvY2M7XG4gIH1cbiAgZnVuY3Rpb24gbGV2ZWxEaWFncmFtKEUsIG9jYywgb3B0cyA9IHt9KSB7XG4gICAgY29uc3QgVyA9IG9wdHMuVyB8fCAzNjAsIEggPSAzMzAsIGdzID0gZ3JvdXBzKEUpLCBsbyA9IE1hdGgubWluKC4uLktFWVMubWFwKGsgPT4gRVtrXSkpLCBoaSA9IE1hdGgubWF4KC4uLktFWVMubWFwKGsgPT4gRVtrXSkpLCBzcGFuID0gTWF0aC5tYXgoaGkgLSBsbywgMTApO1xuICAgIGNvbnN0IHN2ZyA9IFMoXCJzdmdcIiwge3ZpZXdCb3g6IGAwIDAgJHtXfSAke0h9YCwgd2lkdGg6IFcsIGhlaWdodDogSCwgc3R5bGU6IFwibWF4LXdpZHRoOjEwMCU7YmFja2dyb3VuZDojRkZGO2JvcmRlcjoxcHggc29saWQgI2QwZDBkMDtib3JkZXItcmFkaXVzOjRweFwiLCByb2xlOiBcImltZ1wiLCBcImFyaWEtbGFiZWxcIjogXCJkLW9yYml0YWwgZW5lcmd5IGxldmVsIGRpYWdyYW1cIn0pO1xuICAgIGNvbnN0IHkgPSBlID0+IDMwICsgKEggLSA2MCkgKiAoMSAtIChlIC0gKGxvIC0gMC4wNSAqIHNwYW4pKSAvICgxLjEgKiBzcGFuKSk7XG4gICAgc3ZnLmFwcGVuZChTKFwibGluZVwiLCB7eDE6IDIwLCB5MTogeSgwKSwgeDI6IFcgLSAxMCwgeTI6IHkoMCksIHN0cm9rZTogR1JFWSwgXCJzdHJva2UtZGFzaGFycmF5XCI6IFwiNCA0XCJ9KSk7IHN2Zy5hcHBlbmQoUyhcInRleHRcIiwge3g6IFcgLSAxMCwgeTogeSgwKSAtIDUsIFwidGV4dC1hbmNob3JcIjogXCJlbmRcIiwgXCJmb250LXNpemVcIjogMTEsIGZpbGw6IEdSRVl9LCBcIjAgRHFcIikpO1xuICAgIGxldCBsYXN0WSA9IDFlOTtcbiAgICBncy5mb3JFYWNoKGcgPT4geyBsZXQgWSA9IHkoRVtnWzBdXSk7IGlmIChNYXRoLmFicyhZIC0gbGFzdFkpIDwgMzQpIFkgPSBsYXN0WSAtIDM0OyBsYXN0WSA9IFk7XG4gICAgICBjb25zdCB3ID0gNDQsIHgwID0gMTIwIC0gKGcubGVuZ3RoIC0gMSkgKiAodyArIDYpIC8gMjtcbiAgICAgIGcuZm9yRWFjaCgoaywgaSkgPT4geyBjb25zdCBYID0geDAgKyBpICogKHcgKyA2KTsgc3ZnLmFwcGVuZChTKFwibGluZVwiLCB7eDE6IFggLSB3IC8gMiwgeTE6IFksIHgyOiBYICsgdyAvIDIsIHkyOiBZLCBzdHJva2U6IElOSywgXCJzdHJva2Utd2lkdGhcIjogMi41fSkpOyBpZiAob2NjKSBhcnJvd3Moc3ZnLCBYLCBZIC0gMTQsIG9jY1trXSk7IH0pO1xuICAgICAgY29uc3QgdCA9IFMoXCJ0ZXh0XCIsIHt4OiAyMDUsIHk6IFkgKyA0LCBcImZvbnQtc2l6ZVwiOiAxM30pOyB0LmlubmVySFRNTCA9IGcubWFwKGsgPT4gT1JCW2tdKS5qb2luKFwiLCBcIik7IHN2Zy5hcHBlbmQodCk7XG4gICAgICBzdmcuYXBwZW5kKFMoXCJ0ZXh0XCIsIHt4OiBXIC0gMTIsIHk6IFkgKyA0LCBcImZvbnQtc2l6ZVwiOiAxMSwgXCJ0ZXh0LWFuY2hvclwiOiBcImVuZFwiLCBmaWxsOiBEQVJLfSwgbWludXMoRVtnWzBdXS50b0ZpeGVkKDIpKSkpO1xuICAgICAgaWYgKG9wdHMuaGlnaGxpZ2h0ICYmIGcuc29tZShrID0+IG9wdHMuaGlnaGxpZ2h0LmluY2x1ZGVzKGspKSkgc3ZnLmFwcGVuZChTKFwicmVjdFwiLCB7eDogMjAsIHk6IFkgLSAzMCwgd2lkdGg6IFcgLSAzMCwgaGVpZ2h0OiAzOCwgZmlsbDogUEFMRSwgc3Ryb2tlOiBcIm5vbmVcIn0pKTtcbiAgICB9KTtcbiAgICByZXR1cm4gc3ZnO1xuICB9XG4gIGZ1bmN0aW9uIGxpZ2FuZFNrZXRjaChMKSB7XG4gICAgY29uc3QgVyA9IDE1MCwgSCA9IDE1MCwgU2MgPSA1MCwgYSA9IC0wLjUsIGIgPSAwLjM1O1xuICAgIGNvbnN0IFIgPSBwID0+IHsgY29uc3QgeCA9IHBbMF0gKiBNYXRoLmNvcyhhKSAtIHBbMV0gKiBNYXRoLnNpbihhKSwgeSA9IHBbMF0gKiBNYXRoLnNpbihhKSArIHBbMV0gKiBNYXRoLmNvcyhhKTsgcmV0dXJuIHtYOiBXIC8gMiArIFNjICogeCwgWTogSCAvIDIgLSBTYyAqIChwWzJdICogTWF0aC5jb3MoYikgLSB5ICogTWF0aC5zaW4oYikpLCBkOiB5fTsgfTtcbiAgICBjb25zdCBzdmcgPSBTKFwic3ZnXCIsIHt2aWV3Qm94OiBgMCAwICR7V30gJHtIfWAsIHdpZHRoOiBXLCBoZWlnaHQ6IEgsIHJvbGU6IFwiaW1nXCIsIFwiYXJpYS1sYWJlbFwiOiBcIkxpZ2FuZCBwb3NpdGlvbnNcIn0pO1xuICAgIFtbXCJ4XCIsIFsxLjI1LCAwLCAwXV0sIFtcInlcIiwgWzAsIDEuMjUsIDBdXSwgW1wielwiLCBbMCwgMCwgMS4yNV1dXS5mb3JFYWNoKChbbiwgdl0pID0+IHsgY29uc3QgQSA9IFIodi5tYXAoeCA9PiAteCkpLCBCID0gUih2KTsgc3ZnLmFwcGVuZChTKFwibGluZVwiLCB7eDE6IEEuWCwgeTE6IEEuWSwgeDI6IEIuWCwgeTI6IEIuWSwgc3Ryb2tlOiBcIiNjOGM4YzhcIn0pKTsgc3ZnLmFwcGVuZChTKFwidGV4dFwiLCB7eDogQi5YICsgNCwgeTogQi5ZICsgNCwgXCJmb250LXNpemVcIjogMTEsIFwiZm9udC1zdHlsZVwiOiBcIml0YWxpY1wiLCBmaWxsOiBHUkVZfSwgbikpOyB9KTtcbiAgICBjb25zdCBPID0gUihbMCwgMCwgMF0pOyBMLm1hcChwID0+ICh7cCwgZDogUihwKS5kfSkpLnNvcnQoKGEsIGIpID0+IGIuZCAtIGEuZCkuZm9yRWFjaCgoe3B9KSA9PiB7IGNvbnN0IFAgPSBSKHApOyBzdmcuYXBwZW5kKFMoXCJsaW5lXCIsIHt4MTogTy5YLCB5MTogTy5ZLCB4MjogUC5YLCB5MjogUC5ZLCBzdHJva2U6IEdSRVksIFwic3Ryb2tlLXdpZHRoXCI6IDN9KSk7IHN2Zy5hcHBlbmQoUyhcImNpcmNsZVwiLCB7Y3g6IFAuWCwgY3k6IFAuWSwgcjogNywgZmlsbDogUkVEfSkpOyB9KTtcbiAgICBzdmcuYXBwZW5kKFMoXCJjaXJjbGVcIiwge2N4OiBPLlgsIGN5OiBPLlksIHI6IDksIGZpbGw6IERBUkt9KSk7IHJldHVybiBzdmc7XG4gIH1cbiAgZnVuY3Rpb24gZ2VvbUV4KCkge1xuICAgIGNvbnN0IHJvb3QgPSBlbChcImRpdlwiKTtcbiAgICBjb25zdCB0b3AgPSBlbChcImRpdlwiLCBcImVjLXBpY2tlclwiKTsgdG9wLnN0eWxlLmNzc1RleHQgPSBcImRpc3BsYXk6ZmxleDtmbGV4LXdyYXA6d3JhcDtnYXA6MC42cmVtIDEuMnJlbTthbGlnbi1pdGVtczpjZW50ZXJcIjtcbiAgICBjb25zdCBsMCA9IGVsKFwibGFiZWxcIiwgXCJcIiwgXCJHZW9tZXRyeSBcIiksIGdzID0gZWwoXCJzZWxlY3RcIik7IEdFT01TLmZvckVhY2goKGcsIGspID0+IHsgY29uc3QgbyA9IGVsKFwib3B0aW9uXCIpOyBvLnZhbHVlID0gazsgby50ZXh0Q29udGVudCA9IGcubjsgZ3MuYXBwZW5kKG8pOyB9KTsgZ3MudmFsdWUgPSAzOyBsMC5hcHBlbmQoZ3MpOyB0b3AuYXBwZW5kKGwwKTtcbiAgICBjb25zdCBhc2sgPSBlbChcImRpdlwiKSwgZGlhID0gZWwoXCJkaXZcIiksIGN0bCA9IGVsKFwiZGl2XCIpLCBmYiA9IGVsKFwiZGl2XCIpO1xuICAgIGNvbnN0IHdyYXAgPSBlbChcImRpdlwiKTsgd3JhcC5zdHlsZS5jc3NUZXh0ID0gXCJkaXNwbGF5OmZsZXg7ZmxleC13cmFwOndyYXA7Z2FwOjFyZW07YWxpZ24taXRlbXM6ZmxleC1zdGFydDttYXJnaW4tdG9wOjAuNXJlbVwiO1xuICAgIGNvbnN0IGxlZnQgPSBlbChcImRpdlwiKSwgcmlnaHQgPSBlbChcImRpdlwiKTsgcmlnaHQuc3R5bGUuY3NzVGV4dCA9IFwiZmxleDoxIDEgMTZyZW07bWluLXdpZHRoOjE0cmVtXCI7IGxlZnQuYXBwZW5kKGRpYSk7IHJpZ2h0LmFwcGVuZChhc2ssIGN0bCwgZmIpOyB3cmFwLmFwcGVuZChsZWZ0LCByaWdodCk7XG4gICAgcm9vdC5hcHBlbmQodG9wLCB3cmFwKTtcbiAgICBsZXQgZywgcmV2ZWFsZWQgPSBmYWxzZSwgbiA9IDgsIHN0cm9uZyA9IHRydWU7XG4gICAgZnVuY3Rpb24gcmVuZGVyKCkge1xuICAgICAgZGlhLnJlcGxhY2VDaGlsZHJlbigpOyBjb25zdCBzayA9IGxpZ2FuZFNrZXRjaChnLkwpOyBjb25zdCBob2xkZXIgPSBlbChcImRpdlwiKTsgaG9sZGVyLnN0eWxlLmNzc1RleHQgPSBcImRpc3BsYXk6ZmxleDtnYXA6MC41cmVtO2FsaWduLWl0ZW1zOmZsZXgtc3RhcnQ7ZmxleC13cmFwOndyYXBcIjsgaG9sZGVyLmFwcGVuZChzayk7XG4gICAgICBpZiAocmV2ZWFsZWQpIHsgY29uc3Qgb2NjID0gZmlsbChnLkUsIG4sIHN0cm9uZyk7IGhvbGRlci5hcHBlbmQobGV2ZWxEaWFncmFtKGcuRSwgb2NjLCB7VzogMzQwfSkpO1xuICAgICAgICBjb25zdCBjZiA9IEtFWVMucmVkdWNlKChhLCBrKSA9PiBhICsgb2NjW2tdICogZy5FW2tdLCAwKSwgb2N0ID0gR0VPTVNbNl0sIG9jY08gPSBmaWxsKG9jdC5FLCBuLCBzdHJvbmcpLCBjZk8gPSBLRVlTLnJlZHVjZSgoYSwgaykgPT4gYSArIG9jY09ba10gKiBvY3QuRVtrXSwgMCk7XG4gICAgICAgIGNvbnN0IHVucCA9IEtFWVMuZmlsdGVyKGsgPT4gb2NjW2tdID09PSAxKS5sZW5ndGg7XG4gICAgICAgIGZiLmlubmVySFRNTCA9IGA8cD5kPHN1cD4ke259PC9zdXA+LCAke3N0cm9uZyA/IFwic3Ryb25nIGZpZWxkXCIgOiBcIndlYWsgZmllbGRcIn06ICR7dW5wfSB1bnBhaXJlZCBlbGVjdHJvbiR7dW5wID09PSAxID8gXCJcIiA6IFwic1wifS4gQ0ZTRSA9IDxiPiR7bWludXMoY2YudG9GaXhlZCgyKSl9IDxpPkRxPC9pPjwvYj4sIHdpdGhvdXQgcGFpcmluZyBlbmVyZ3kuICR7Zy5rICE9PSBcIm9jdFwiID8gYFRoZSBvY3RhaGVkcmFsIHZhbHVlIGZvciB0aGUgc2FtZSBkPHN1cD4ke259PC9zdXA+IGFuZCBmaWVsZCBpcyAke21pbnVzKGNmTy50b0ZpeGVkKDIpKX0gPGk+RHE8L2k+LmAgOiBcIlwifTwvcD5gOyB9XG4gICAgICBlbHNlIHsgY29uc3QgcGggPSBlbChcImRpdlwiLCBcImFzc3VtcHRpb25zXCIsIFwiVGhlIGVuZXJneSBsZXZlbCBkaWFncmFtIGFwcGVhcnMgYWZ0ZXIgeW91IGFuc3dlci5cIik7IHBoLnN0eWxlLmNzc1RleHQgPSBcIndpZHRoOjE2cmVtO3BhZGRpbmc6MXJlbVwiOyBob2xkZXIuYXBwZW5kKHBoKTsgZmIuaW5uZXJIVE1MID0gXCJcIjsgfVxuICAgICAgZGlhLmFwcGVuZChob2xkZXIpO1xuICAgIH1cbiAgICBmdW5jdGlvbiBzdGFydCgpIHtcbiAgICAgIGcgPSBHRU9NU1srZ3MudmFsdWVdOyByZXZlYWxlZCA9IGZhbHNlOyBhc2suaW5uZXJIVE1MID0gXCI8cD48Yj5XaGljaCBkIG9yYml0YWwgaXMgaGlnaGVzdCBpbiBlbmVyZ3k/PC9iPiBMb29rIGF0IHdoZXJlIHRoZSBsaWdhbmRzIGFyZSAocmVkKSwgdGhlbiBjaG9vc2UuPC9wPlwiO1xuICAgICAgY29uc3QgciA9IGVsKFwiZGl2XCIpOyByLnN0eWxlLmNzc1RleHQgPSBcImRpc3BsYXk6ZmxleDtmbGV4LXdyYXA6d3JhcDtnYXA6MC4zNXJlbVwiO1xuICAgICAgY29uc3QgdG9wID0gZ3JvdXBzKGcuRSkuc2xpY2UoLTEpWzBdO1xuICAgICAgS0VZUy5mb3JFYWNoKGsgPT4geyBjb25zdCBiID0gYnRuKE9SQkhba10pOyBiLm9uY2xpY2sgPSAoKSA9PiB7IGNvbnN0IG9rID0gdG9wLmluY2x1ZGVzKGspOyByZXZlYWxlZCA9IHRydWU7XG4gICAgICAgIGFzay5pbm5lckhUTUwgPSBgPHA+PGIgc3R5bGU9XCJjb2xvcjoke29rID8gSU5LIDogUkVEfVwiPiR7b2sgPyBcIlJpZ2h0LlwiIDogYE5vdCB0aGlzIG9uZTogdGhlIGhpZ2hlc3QgaXMgJHt0b3AubWFwKHggPT4gT1JCSFt4XSkuam9pbihcIiBhbmQgXCIpfS5gfTwvYj4gJHtnLndoeX08L3A+YDsgcmVuZGVyKCk7IGN0bC5zdHlsZS5kaXNwbGF5ID0gXCJcIjsgfTsgci5hcHBlbmQoYik7IH0pO1xuICAgICAgYXNrLmFwcGVuZChyKTsgY3RsLnN0eWxlLmRpc3BsYXkgPSBcIm5vbmVcIjsgcmVuZGVyKCk7XG4gICAgfVxuICAgIC8vIGNvbnRyb2xzIGZvciBmaWxsaW5nXG4gICAgY29uc3QgbDEgPSBlbChcImxhYmVsXCIsIFwiXCIsIFwiZDxzdXA+PGk+bjwvaT48L3N1cD4gXCIpLCBucyA9IGVsKFwic2VsZWN0XCIpOyBmb3IgKGxldCBrID0gMDsgayA8PSAxMDsgaysrKSB7IGNvbnN0IG8gPSBlbChcIm9wdGlvblwiKTsgby52YWx1ZSA9IGs7IG8udGV4dENvbnRlbnQgPSBrOyBucy5hcHBlbmQobyk7IH0gbnMudmFsdWUgPSBuOyBsMS5hcHBlbmQobnMpO1xuICAgIGNvbnN0IHNiID0gYnRuKFwiU3Ryb25nIGZpZWxkXCIsIHRydWUpLCB3YiA9IGJ0bihcIldlYWsgZmllbGRcIik7XG4gICAgY29uc3Qgc2V0RiA9IHMgPT4geyBzdHJvbmcgPSBzOyBzYi5jbGFzc05hbWUgPSBcImVjLWJ0blwiICsgKHMgPyBcIiBlYy1wcmltYXJ5XCIgOiBcIlwiKTsgd2IuY2xhc3NOYW1lID0gXCJlYy1idG5cIiArICghcyA/IFwiIGVjLXByaW1hcnlcIiA6IFwiXCIpOyByZW5kZXIoKTsgfTtcbiAgICBzYi5vbmNsaWNrID0gKCkgPT4gc2V0Rih0cnVlKTsgd2Iub25jbGljayA9ICgpID0+IHNldEYoZmFsc2UpOyBucy5vbmNoYW5nZSA9ICgpID0+IHsgbiA9ICtucy52YWx1ZTsgcmVuZGVyKCk7IH07XG4gICAgY3RsLnN0eWxlLmNzc1RleHQgPSBcImRpc3BsYXk6ZmxleDtmbGV4LXdyYXA6d3JhcDtnYXA6MC41cmVtO2FsaWduLWl0ZW1zOmNlbnRlcjttYXJnaW46MC40cmVtIDBcIjsgY3RsLmFwcGVuZChsMSwgc2IsIHdiKTtcbiAgICBncy5vbmNoYW5nZSA9IHN0YXJ0OyBzdGFydCgpOyByZXR1cm4gcm9vdDtcbiAgfVxuXG4gIC8vID09PT09PT09PT09PT09PT09PT09PSBFeGVyY2lzZSA5LjM6IEphaG7igJNUZWxsZXJcbiAgY29uc3QgQTEgPSAwLjUsIEEyID0gMC4yLCBLU1RSID0gMS4wO1xuICBmdW5jdGlvbiBsZXZlbHMocykgeyBjb25zdCBkMSA9IEExICogcywgZDIgPSBBMiAqIHM7IHJldHVybiB7ejI6IDAuNiAtIGQxIC8gMiwgeDJ5MjogMC42ICsgZDEgLyAyLCB4ejogLTAuNCAtIGQyIC8gMywgeXo6IC0wLjQgLSBkMiAvIDMsIHh5OiAtMC40ICsgMiAqIGQyIC8gM307IH1cbiAgZnVuY3Rpb24gc3BsaXQobiwgaHMpIHsgbGV0IG50OyBpZiAoaHMpIG50ID0gbiA8PSAzID8gbiA6IG4gPD0gNSA/IDMgOiBuIDw9IDggPyBuIC0gMiA6IDY7IGVsc2UgbnQgPSBNYXRoLm1pbihuLCA2KTsgcmV0dXJuIFtudCwgbiAtIG50XTsgfVxuICBmdW5jdGlvbiBvY2NBdChuLCBocywgcykgeyBjb25zdCBFID0gbGV2ZWxzKHMpLCBbbnQsIG5lXSA9IHNwbGl0KG4sIGhzKSwgb2NjID0ge307XG4gICAgY29uc3QgZmlsbFNldCA9IChrcywgbSkgPT4geyBjb25zdCBvcmRlciA9IFsuLi5rc10uc29ydCgoYSwgYikgPT4gRVthXSAtIEVbYl0pOyBvcmRlci5mb3JFYWNoKGsgPT4gb2NjW2tdID0gMCk7IGxldCBsZWZ0ID0gbTsgZm9yIChjb25zdCBrIG9mIG9yZGVyKSBpZiAobGVmdCA+IDApIHsgb2NjW2tdID0gMTsgbGVmdC0tOyB9IGZvciAoY29uc3QgayBvZiBvcmRlcikgaWYgKGxlZnQgPiAwKSB7IG9jY1trXSA9IDI7IGxlZnQtLTsgfSB9O1xuICAgIGZpbGxTZXQoW1wieHpcIiwgXCJ5elwiLCBcInh5XCJdLCBudCk7IGZpbGxTZXQoW1wiejJcIiwgXCJ4MnkyXCJdLCBuZSk7IHJldHVybiB7b2NjLCBFfTsgfVxuICBjb25zdCBFZWwgPSAobiwgaHMsIHMpID0+IHsgY29uc3Qge29jYywgRX0gPSBvY2NBdChuLCBocywgcyk7IHJldHVybiBLRVlTLnJlZHVjZSgoYSwgaykgPT4gYSArIG9jY1trXSAqIEVba10sIDApOyB9O1xuICBjb25zdCBFdG90ID0gKG4sIGhzLCBzKSA9PiBFZWwobiwgaHMsIHMpIC0gRWVsKG4sIGhzLCAwKSArIDAuNSAqIEtTVFIgKiBzICogcztcbiAgZnVuY3Rpb24ganRDbGFzcyhuLCBocykgeyBjb25zdCBbbnQsIG5lXSA9IHNwbGl0KG4sIGhzKTsgaWYgKG5lID09PSAxIHx8IG5lID09PSAzKSByZXR1cm4gXCJzdHJvbmdcIjsgaWYgKFsxLCAyLCA0LCA1XS5pbmNsdWRlcyhudCkpIHJldHVybiBcIndlYWtcIjsgcmV0dXJuIFwibm9uZVwiOyB9XG4gIGZ1bmN0aW9uIGp0RXgoKSB7XG4gICAgY29uc3Qgcm9vdCA9IGVsKFwiZGl2XCIpO1xuICAgIGNvbnN0IHRvcCA9IGVsKFwiZGl2XCIsIFwiZWMtcGlja2VyXCIpOyB0b3Auc3R5bGUuY3NzVGV4dCA9IFwiZGlzcGxheTpmbGV4O2ZsZXgtd3JhcDp3cmFwO2dhcDowLjZyZW0gMS4ycmVtO2FsaWduLWl0ZW1zOmNlbnRlclwiO1xuICAgIGNvbnN0IGwxID0gZWwoXCJsYWJlbFwiLCBcIlwiLCBcImQ8c3VwPjxpPm48L2k+PC9zdXA+IFwiKSwgbnMgPSBlbChcInNlbGVjdFwiKTsgZm9yIChsZXQgayA9IDE7IGsgPD0gMTA7IGsrKykgeyBjb25zdCBvID0gZWwoXCJvcHRpb25cIik7IG8udmFsdWUgPSBrOyBvLnRleHRDb250ZW50ID0gazsgbnMuYXBwZW5kKG8pOyB9IG5zLnZhbHVlID0gOTsgbDEuYXBwZW5kKG5zKTtcbiAgICBjb25zdCBoYiA9IGJ0bihcIkhpZ2ggc3BpblwiLCB0cnVlKSwgbGIgPSBidG4oXCJMb3cgc3BpblwiKTsgY29uc3Qgc3BpbkJveCA9IGVsKFwic3BhblwiKTsgc3BpbkJveC5hcHBlbmQoaGIsIGxiKTtcbiAgICB0b3AuYXBwZW5kKGwxLCBzcGluQm94KTtcbiAgICBjb25zdCBwcmVkID0gZWwoXCJkaXZcIik7IHByZWQuc3R5bGUubWFyZ2luID0gXCIwLjVyZW0gMFwiO1xuICAgIGNvbnN0IHdyYXAgPSBlbChcImRpdlwiKTsgd3JhcC5zdHlsZS5jc3NUZXh0ID0gXCJkaXNwbGF5OmZsZXg7ZmxleC13cmFwOndyYXA7Z2FwOjFyZW07YWxpZ24taXRlbXM6ZmxleC1zdGFydFwiO1xuICAgIGNvbnN0IG9jdEJveCA9IGVsKFwiZGl2XCIpLCBsZXYgPSBlbChcImRpdlwiKSwgcGxvdEJveCA9IGVsKFwiZGl2XCIpOyBwbG90Qm94LnN0eWxlLmNzc1RleHQgPSBcImZsZXg6MSAxIDIwcmVtO21pbi13aWR0aDoxNnJlbVwiO1xuICAgIGNvbnN0IHNsID0gZWwoXCJpbnB1dFwiKTsgc2wudHlwZSA9IFwicmFuZ2VcIjsgc2wubWluID0gLTAuNjsgc2wubWF4ID0gMC42OyBzbC5zdGVwID0gMC4wMTsgc2wudmFsdWUgPSAwOyBzbC5zdHlsZS53aWR0aCA9IFwiMTAwJVwiO1xuICAgIGNvbnN0IHNMYWIgPSBlbChcImRpdlwiLCBcImVjLXNtYWxsXCIpOyBjb25zdCBmaW5kQiA9IGJ0bihcIkZpbmQgdGhlIGxvd2VzdCBlbmVyZ3lcIik7IGNvbnN0IG91dCA9IGVsKFwiZGl2XCIpO1xuICAgIHBsb3RCb3guYXBwZW5kKGVsKFwicFwiLCBcImVjLXNtYWxsXCIsIFwiRGlzdG9ydGlvbiA8aT5zPC9pPjogY29tcHJlc3NlZCDihpAgMCDihpIgZWxvbmdhdGVkXCIpLCBzbCwgc0xhYiwgZWwoXCJkaXZcIiksIG91dCwgZmluZEIpO1xuICAgIHdyYXAuYXBwZW5kKG9jdEJveCwgbGV2LCBwbG90Qm94KTsgcm9vdC5hcHBlbmQodG9wLCBwcmVkLCB3cmFwKTtcbiAgICBsZXQgbiA9IDksIGhzID0gdHJ1ZSwgcyA9IDAsIGFuaW0gPSBudWxsLCBhbnN3ZXJlZCA9IGZhbHNlO1xuICAgIC8vIG9jdGFoZWRyb24gdmlld1xuICAgIGZ1bmN0aW9uIG9jdFNWRygpIHsgY29uc3QgVyA9IDE5MCwgSCA9IDIyMCwgYyA9IFtXIC8gMiwgSCAvIDJdLCBTYyA9IDU4LCBhID0gLTAuNTUsIGIgPSAwLjM7XG4gICAgICBjb25zdCBSID0gcCA9PiB7IGNvbnN0IHggPSBwWzBdICogTWF0aC5jb3MoYSkgLSBwWzFdICogTWF0aC5zaW4oYSksIHkgPSBwWzBdICogTWF0aC5zaW4oYSkgKyBwWzFdICogTWF0aC5jb3MoYSk7IHJldHVybiB7WDogY1swXSArIFNjICogeCwgWTogY1sxXSAtIFNjICogKHBbMl0gKiBNYXRoLmNvcyhiKSAtIHkgKiBNYXRoLnNpbihiKSksIGQ6IHl9OyB9O1xuICAgICAgY29uc3QgYXggPSAxICsgMC41ICogcywgZXEgPSAxIC0gMC4yNSAqIHM7XG4gICAgICBjb25zdCBMID0gW1tlcSwgMCwgMF0sIFstZXEsIDAsIDBdLCBbMCwgZXEsIDBdLCBbMCwgLWVxLCAwXSwgWzAsIDAsIGF4XSwgWzAsIDAsIC1heF1dO1xuICAgICAgY29uc3Qgc3ZnID0gUyhcInN2Z1wiLCB7dmlld0JveDogYDAgMCAke1d9ICR7SH1gLCB3aWR0aDogVywgaGVpZ2h0OiBILCBzdHlsZTogXCJiYWNrZ3JvdW5kOiNGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4XCIsIHJvbGU6IFwiaW1nXCIsIFwiYXJpYS1sYWJlbFwiOiBcIk9jdGFoZWRyYWwgY29tcGxleCB3aXRoIGFkanVzdGFibGUgYXhpYWwgZGlzdG9ydGlvblwifSk7XG4gICAgICBjb25zdCBPID0gUihbMCwgMCwgMF0pO1xuICAgICAgTC5tYXAoKHAsIGkpID0+ICh7cCwgaSwgZDogUihwKS5kfSkpLnNvcnQoKEEsIEIpID0+IEIuZCAtIEEuZCkuZm9yRWFjaCgoe3AsIGl9KSA9PiB7IGNvbnN0IFAgPSBSKHApOyBzdmcuYXBwZW5kKFMoXCJsaW5lXCIsIHt4MTogTy5YLCB5MTogTy5ZLCB4MjogUC5YLCB5MjogUC5ZLCBzdHJva2U6IGkgPj0gNCA/IFJFRCA6IEdSRVksIFwic3Ryb2tlLXdpZHRoXCI6IDMuNX0pKTsgc3ZnLmFwcGVuZChTKFwiY2lyY2xlXCIsIHtjeDogUC5YLCBjeTogUC5ZLCByOiA5LCBmaWxsOiBpID49IDQgPyBSRUQgOiBEQVJLfSkpOyB9KTtcbiAgICAgIHN2Zy5hcHBlbmQoUyhcImNpcmNsZVwiLCB7Y3g6IE8uWCwgY3k6IE8uWSwgcjogMTEsIGZpbGw6IElOS30pKTtcbiAgICAgIHN2Zy5hcHBlbmQoUyhcInRleHRcIiwge3g6IDgsIHk6IEggLSAyNiwgXCJmb250LXNpemVcIjogMTEsIGZpbGw6IERBUkt9LCBgYXhpYWwgYm9uZHMgw5cgJHtheC50b0ZpeGVkKDIpfWApKTsgc3ZnLmFwcGVuZChTKFwidGV4dFwiLCB7eDogOCwgeTogSCAtIDEwLCBcImZvbnQtc2l6ZVwiOiAxMSwgZmlsbDogREFSS30sIGBlcXVhdG9yaWFsIGJvbmRzIMOXICR7ZXEudG9GaXhlZCgyKX1gKSk7XG4gICAgICByZXR1cm4gc3ZnOyB9XG4gICAgZnVuY3Rpb24gbGV2U1ZHKCkgeyBjb25zdCB7b2NjLCBFfSA9IG9jY0F0KG4sIGhzLCBzKTsgY29uc3QgVyA9IDIzMCwgSCA9IDIyMDsgY29uc3Qgc3ZnID0gUyhcInN2Z1wiLCB7dmlld0JveDogYDAgMCAke1d9ICR7SH1gLCB3aWR0aDogVywgaGVpZ2h0OiBILCBzdHlsZTogXCJiYWNrZ3JvdW5kOiNGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4XCIsIHJvbGU6IFwiaW1nXCIsIFwiYXJpYS1sYWJlbFwiOiBcImQtb3JiaXRhbCBsZXZlbHMgYXQgdGhlIGN1cnJlbnQgZGlzdG9ydGlvblwifSk7XG4gICAgICBjb25zdCB5ID0gZSA9PiAxMTAgLSAxMjUgKiBlO1xuICAgICAgY29uc3QgcGxhY2UgPSBbW1wiejJcIiwgNTVdLCBbXCJ4MnkyXCIsIDEyNV0sIFtcInh6XCIsIDMwXSwgW1wieXpcIiwgODVdLCBbXCJ4eVwiLCAxNDBdXTtcbiAgICAgIHBsYWNlLmZvckVhY2goKFtrLCB4XSkgPT4geyBjb25zdCBZID0geShFW2tdKTsgc3ZnLmFwcGVuZChTKFwibGluZVwiLCB7eDE6IHggLSAyMiwgeTE6IFksIHgyOiB4ICsgMjIsIHkyOiBZLCBzdHJva2U6IElOSywgXCJzdHJva2Utd2lkdGhcIjogMi41fSkpOyBhcnJvd3Moc3ZnLCB4LCBZIC0gMTQsIG9jY1trXSk7IGNvbnN0IHQgPSBTKFwidGV4dFwiLCB7eDogeCwgeTogWSArIDE2LCBcInRleHQtYW5jaG9yXCI6IFwibWlkZGxlXCIsIFwiZm9udC1zaXplXCI6IDEyLCBmaWxsOiBEQVJLfSk7IHQuaW5uZXJIVE1MID0gT1JCW2tdOyBzdmcuYXBwZW5kKHQpOyB9KTtcbiAgICAgIFtbMC42LCBcImU8dHNwYW4gYmFzZWxpbmUtc2hpZnQ9J3N1YicgZm9udC1zaXplPSc3MCUnPmc8L3RzcGFuPlwiXSwgWy0wLjQsIFwidDx0c3BhbiBiYXNlbGluZS1zaGlmdD0nc3ViJyBmb250LXNpemU9JzcwJSc+Mmc8L3RzcGFuPlwiXV0uZm9yRWFjaCgoW3YsIGhdKSA9PiB7IGNvbnN0IHQgPSBTKFwidGV4dFwiLCB7eDogVyAtIDYsIHk6IHkodikgLSAyNiwgXCJ0ZXh0LWFuY2hvclwiOiBcImVuZFwiLCBcImZvbnQtc2l6ZVwiOiAxMSwgZmlsbDogR1JFWX0pOyB0LmlubmVySFRNTCA9IGg7IHN2Zy5hcHBlbmQodCk7IH0pO1xuICAgICAgcmV0dXJuIHN2ZzsgfVxuICAgIGZ1bmN0aW9uIHBsb3RTVkcoKSB7IGNvbnN0IFcgPSAzNDAsIEggPSAyMDAsIG0gPSB7bDogNDgsIHI6IDEwLCB0OiAxMiwgYjogMzB9OyBjb25zdCB4cyA9IFtdLCBOID0gMTIxOyBmb3IgKGxldCBpID0gMDsgaSA8IE47IGkrKykgeHMucHVzaCgtMC42ICsgMS4yICogaSAvIChOIC0gMSkpO1xuICAgICAgY29uc3QgeXMgPSB4cy5tYXAoeCA9PiBFdG90KG4sIGhzLCB4KSk7IGxldCBsbyA9IE1hdGgubWluKC4uLnlzKSwgaGkgPSBNYXRoLm1heCguLi55cyk7IGxvID0gTWF0aC5taW4obG8sIC0wLjAyKTsgaGkgPSBNYXRoLm1heChoaSwgMC4wMik7XG4gICAgICBjb25zdCBYID0geCA9PiBtLmwgKyAoVyAtIG0ubCAtIG0ucikgKiAoeCArIDAuNikgLyAxLjIsIFkgPSB2ID0+IG0udCArIChIIC0gbS50IC0gbS5iKSAqICgxIC0gKHYgLSBsbykgLyAoaGkgLSBsbykpO1xuICAgICAgY29uc3Qgc3ZnID0gUyhcInN2Z1wiLCB7dmlld0JveDogYDAgMCAke1d9ICR7SH1gLCB3aWR0aDogVywgaGVpZ2h0OiBILCBzdHlsZTogXCJtYXgtd2lkdGg6MTAwJTtiYWNrZ3JvdW5kOiNGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4XCIsIHJvbGU6IFwiaW1nXCIsIFwiYXJpYS1sYWJlbFwiOiBcIlRvdGFsIGVuZXJneSBhZ2FpbnN0IGRpc3RvcnRpb25cIn0pO1xuICAgICAgc3ZnLmFwcGVuZChTKFwibGluZVwiLCB7eDE6IG0ubCwgeTE6IFkoMCksIHgyOiBXIC0gbS5yLCB5MjogWSgwKSwgc3Ryb2tlOiBcIiNkMGQwZDBcIn0pKTsgc3ZnLmFwcGVuZChTKFwibGluZVwiLCB7eDE6IFgoMCksIHkxOiBtLnQsIHgyOiBYKDApLCB5MjogSCAtIG0uYiwgc3Ryb2tlOiBcIiNkMGQwZDBcIn0pKTtcbiAgICAgIHN2Zy5hcHBlbmQoUyhcInBhdGhcIiwge2Q6IHhzLm1hcCgoeCwgaSkgPT4gYCR7aSA/IFwiTFwiIDogXCJNXCJ9JHtYKHgpLnRvRml4ZWQoMSl9LCR7WSh5c1tpXSkudG9GaXhlZCgxKX1gKS5qb2luKFwiXCIpLCBmaWxsOiBcIm5vbmVcIiwgc3Ryb2tlOiBJTkssIFwic3Ryb2tlLXdpZHRoXCI6IDJ9KSk7XG4gICAgICBzdmcuYXBwZW5kKFMoXCJjaXJjbGVcIiwge2N4OiBYKHMpLCBjeTogWShFdG90KG4sIGhzLCBzKSksIHI6IDYsIGZpbGw6IFJFRH0pKTtcbiAgICAgIHN2Zy5hcHBlbmQoUyhcInRleHRcIiwge3g6IG0ubCwgeTogSCAtIDgsIFwiZm9udC1zaXplXCI6IDExLCBmaWxsOiBEQVJLfSwgXCJjb21wcmVzc2VkXCIpKTsgc3ZnLmFwcGVuZChTKFwidGV4dFwiLCB7eDogVyAtIG0uciwgeTogSCAtIDgsIFwiZm9udC1zaXplXCI6IDExLCBmaWxsOiBEQVJLLCBcInRleHQtYW5jaG9yXCI6IFwiZW5kXCJ9LCBcImVsb25nYXRlZFwiKSk7XG4gICAgICBjb25zdCB5bCA9IFMoXCJ0ZXh0XCIsIHt4OiAxMiwgeTogSCAvIDIsIFwiZm9udC1zaXplXCI6IDExLCBmaWxsOiBEQVJLLCB0cmFuc2Zvcm06IGByb3RhdGUoLTkwIDEyICR7SCAvIDJ9KWAsIFwidGV4dC1hbmNob3JcIjogXCJtaWRkbGVcIn0pOyB5bC5pbm5lckhUTUwgPSBcImVuZXJneSAozpQ8dHNwYW4gYmFzZWxpbmUtc2hpZnQ9J3N1YicgZm9udC1zaXplPSc3MCUnPm88L3RzcGFuPilcIjsgc3ZnLmFwcGVuZCh5bCk7XG4gICAgICBbbG8sIDAsIGhpXS5mb3JFYWNoKHYgPT4gc3ZnLmFwcGVuZChTKFwidGV4dFwiLCB7eDogbS5sIC0gNCwgeTogWSh2KSArIDQsIFwiZm9udC1zaXplXCI6IDEwLCBcInRleHQtYW5jaG9yXCI6IFwiZW5kXCIsIGZpbGw6IEdSRVl9LCBtaW51cyh2LnRvRml4ZWQoMykpKSkpO1xuICAgICAgcmV0dXJuIHN2ZzsgfVxuICAgIGZ1bmN0aW9uIGRyYXcoKSB7XG4gICAgICBvY3RCb3gucmVwbGFjZUNoaWxkcmVuKG9jdFNWRygpKTsgbGV2LnJlcGxhY2VDaGlsZHJlbihsZXZTVkcoKSk7IHBsb3RCb3gucXVlcnlTZWxlY3RvcihcInN2Z1wiKT8ucmVtb3ZlKCk7IHBsb3RCb3guaW5zZXJ0QmVmb3JlKHBsb3RTVkcoKSwgb3V0KTtcbiAgICAgIHNMYWIudGV4dENvbnRlbnQgPSBgcyA9ICR7bWludXMocy50b0ZpeGVkKDIpKX1gO1xuICAgICAgY29uc3QgZSA9IEV0b3QobiwgaHMsIHMpLCBbbnQsIG5lXSA9IHNwbGl0KG4sIGhzKTtcbiAgICAgIG91dC5pbm5lckhUTUwgPSBgPHAgY2xhc3M9XCJlYy1zbWFsbFwiPnQ8c3ViPjJnPC9zdWI+PHN1cD4ke250fTwvc3VwPmU8c3ViPmc8L3N1Yj48c3VwPiR7bmV9PC9zdXA+IGluIHRoZSBvY3RhaGVkcm9uLiBFbmVyZ3kgcmVsYXRpdmUgdG8gdGhlIHJlZ3VsYXIgb2N0YWhlZHJvbjogJHttaW51cyhlLnRvRml4ZWQoMykpfSDOlDxzdWI+bzwvc3ViPiAoZWxlY3Ryb25zICR7bWludXMoKEVlbChuLCBocywgcykgLSBFZWwobiwgaHMsIDApKS50b0ZpeGVkKDMpKX0sIGJvbmRzICskeygwLjUgKiBLU1RSICogcyAqIHMpLnRvRml4ZWQoMyl9KS48L3A+YDtcbiAgICB9XG4gICAgZnVuY3Rpb24gbWluaW11bSgpIHsgbGV0IGJlc3QgPSAwLCBidiA9IDA7IGZvciAobGV0IGkgPSAwOyBpIDw9IDEyMDA7IGkrKykgeyBjb25zdCB4ID0gLTAuNiArIDEuMiAqIGkgLyAxMjAwLCB2ID0gRXRvdChuLCBocywgeCk7IGlmICh2IDwgYnYgLSAxZS05IHx8IChNYXRoLmFicyh2IC0gYnYpIDwgMWUtOSAmJiB4ID4gMCAmJiBiZXN0IDw9IDAgJiYgdiA8IC0xZS05KSkgeyBidiA9IHY7IGJlc3QgPSB4OyB9IH0gcmV0dXJuIFtiZXN0LCBidl07IH1cbiAgICBmaW5kQi5vbmNsaWNrID0gKCkgPT4geyBjYW5jZWxBbmltYXRpb25GcmFtZShhbmltKTsgY29uc3QgW3RhcmdldF0gPSBtaW5pbXVtKCksIHMwID0gcywgdDAgPSBwZXJmb3JtYW5jZS5ub3coKTsgY29uc3Qgc3RlcCA9IG5vdyA9PiB7IGNvbnN0IHQgPSBNYXRoLm1pbigxLCAobm93IC0gdDApIC8gOTAwKTsgcyA9IHMwICsgKHRhcmdldCAtIHMwKSAqICgxIC0gTWF0aC5wb3coMSAtIHQsIDMpKTsgc2wudmFsdWUgPSBzOyBkcmF3KCk7IGlmICh0IDwgMSkgYW5pbSA9IHJlcXVlc3RBbmltYXRpb25GcmFtZShzdGVwKTsgZWxzZSByZXBvcnQoKTsgfTsgYW5pbSA9IHJlcXVlc3RBbmltYXRpb25GcmFtZShzdGVwKTsgfTtcbiAgICBmdW5jdGlvbiByZXBvcnQoKSB7IGNvbnN0IFtiLCB2XSA9IG1pbmltdW0oKSwgYyA9IGp0Q2xhc3MobiwgaHMpO1xuICAgICAgb3V0Lmluc2VydEFkamFjZW50SFRNTChcImJlZm9yZWVuZFwiLCBNYXRoLmFicyhiKSA8IDAuMDA1ID8gYDxwPjxiPk5vIGRpc3RvcnRpb246PC9iPiB0aGUgbG93ZXN0IGVuZXJneSBpcyBhdCB0aGUgcmVndWxhciBvY3RhaGVkcm9uLCBiZWNhdXNlIGV2ZXJ5IGRlZ2VuZXJhdGUgc2V0IGlzIGZpbGxlZCBldmVubHkuPC9wPmAgOlxuICAgICAgICBgPHA+PGI+JHtjID09PSBcInN0cm9uZ1wiID8gXCJBIHN0cm9uZ1wiIDogXCJBIHdlYWtcIn0gSmFobuKAk1RlbGxlciBkaXN0b3J0aW9uOjwvYj4gdGhlIGxvd2VzdCBlbmVyZ3kgaXMgYXQgcyA9ICR7bWludXMoYi50b0ZpeGVkKDIpKX0gKCR7YiA+IDAgPyBcImVsb25nYXRlZFwiIDogXCJjb21wcmVzc2VkXCJ9KSwgJHtNYXRoLmFicyh2KS50b0ZpeGVkKDMpfSDOlDxzdWI+bzwvc3ViPiBiZWxvdyB0aGUgcmVndWxhciBvY3RhaGVkcm9uLiR7YyA9PT0gXCJzdHJvbmdcIiA/IGAgSW4gdGhpcyBtb2RlbCwgJHtiID4gMCA/IFwiY29tcHJlc3Npb25cIiA6IFwiZWxvbmdhdGlvblwifSBieSB0aGUgc2FtZSBhbW91bnQgaXMganVzdCBhcyBnb29kOyByZWFsIEN1KElJKSBjb21wbGV4ZXMgYXJlIGFsbW9zdCBhbHdheXMgZWxvbmdhdGVkLmAgOiBgIFRoZSBnYWluIGlzIHNtYWxsIGJlY2F1c2UgdGhlIHQ8c3ViPjJnPC9zdWI+IG9yYml0YWxzIHBvaW50IGJldHdlZW4gdGhlIGxpZ2FuZHMuYH08L3A+YCk7IH1cbiAgICBmdW5jdGlvbiBhc2tQcmVkaWN0KCkgeyBhbnN3ZXJlZCA9IGZhbHNlOyBwcmVkLmlubmVySFRNTCA9IGA8cD48Yj5CZWZvcmUgeW91IG1vdmUgdGhlIHNsaWRlcjogd2lsbCB0aGlzIGNvbmZpZ3VyYXRpb24gZGlzdG9ydD88L2I+PC9wPmA7IGNvbnN0IHIgPSBlbChcImRpdlwiKTsgci5zdHlsZS5jc3NUZXh0ID0gXCJkaXNwbGF5OmZsZXg7Z2FwOjAuNHJlbTtmbGV4LXdyYXA6d3JhcFwiO1xuICAgICAgW1tcInN0cm9uZ1wiLCBcIlN0cm9uZyBKYWhu4oCTVGVsbGVyIGVmZmVjdFwiXSwgW1wid2Vha1wiLCBcIldlYWsgSmFobuKAk1RlbGxlciBlZmZlY3RcIl0sIFtcIm5vbmVcIiwgXCJObyBKYWhu4oCTVGVsbGVyIGVmZmVjdFwiXV0uZm9yRWFjaCgoW2ssIHRdKSA9PiB7IGNvbnN0IGIgPSBidG4odCk7IGIub25jbGljayA9ICgpID0+IHsgY29uc3QgYyA9IGp0Q2xhc3MobiwgaHMpLCBbbnQsIG5lXSA9IHNwbGl0KG4sIGhzKTtcbiAgICAgICAgY29uc3Qgd2h5ID0gYyA9PT0gXCJzdHJvbmdcIiA/IGBlPHN1Yj5nPC9zdWI+PHN1cD4ke25lfTwvc3VwPiBsZWF2ZXMgdGhlIGU8c3ViPmc8L3N1Yj4gcGFpciB1bmV2ZW5seSBmaWxsZWQsIGFuZCB0aGUgZTxzdWI+Zzwvc3ViPiBvcmJpdGFscyBwb2ludCBhdCB0aGUgbGlnYW5kcy5gIDogYyA9PT0gXCJ3ZWFrXCIgPyBgZTxzdWI+Zzwvc3ViPiBpcyBmaWxsZWQgZXZlbmx5LCBidXQgdDxzdWI+Mmc8L3N1Yj48c3VwPiR7bnR9PC9zdXA+IGlzIG5vdCwgYW5kIHRoZSB0PHN1Yj4yZzwvc3ViPiBvcmJpdGFscyBwb2ludCBiZXR3ZWVuIHRoZSBsaWdhbmRzLmAgOiBgdDxzdWI+Mmc8L3N1Yj48c3VwPiR7bnR9PC9zdXA+ZTxzdWI+Zzwvc3ViPjxzdXA+JHtuZX08L3N1cD4gZmlsbHMgZWFjaCBzZXQgZXZlbmx5LCBzbyB0aGVyZSBpcyBubyBkZWdlbmVyYWN5IHRvIHJlbW92ZS5gO1xuICAgICAgICBwcmVkLmlubmVySFRNTCA9IGA8cD48YiBzdHlsZT1cImNvbG9yOiR7ayA9PT0gYyA/IElOSyA6IFJFRH1cIj4ke2sgPT09IGMgPyBcIlJpZ2h0LlwiIDogYE5vdCBxdWl0ZTogJHtjID09PSBcIm5vbmVcIiA/IFwibm9cIiA6IFwiYSBcIiArIGN9IEphaG7igJNUZWxsZXIgZWZmZWN0LmB9PC9iPiAke3doeX0gTm93IG1vdmUgdGhlIHNsaWRlciwgb3IgcHJlc3Mg4oCcRmluZCB0aGUgbG93ZXN0IGVuZXJneeKAnS48L3A+YDsgYW5zd2VyZWQgPSB0cnVlOyB9OyByLmFwcGVuZChiKTsgfSk7XG4gICAgICBwcmVkLmFwcGVuZChyKTsgfVxuICAgIGNvbnN0IHNldFNwaW4gPSBoID0+IHsgaHMgPSBoOyBoYi5jbGFzc05hbWUgPSBcImVjLWJ0blwiICsgKGggPyBcIiBlYy1wcmltYXJ5XCIgOiBcIlwiKTsgbGIuY2xhc3NOYW1lID0gXCJlYy1idG5cIiArICghaCA/IFwiIGVjLXByaW1hcnlcIiA6IFwiXCIpOyBzID0gMDsgc2wudmFsdWUgPSAwOyBhc2tQcmVkaWN0KCk7IGRyYXcoKTsgfTtcbiAgICBjb25zdCBzcGluVmlzID0gKCkgPT4geyBzcGluQm94LnN0eWxlLnZpc2liaWxpdHkgPSBuID49IDQgJiYgbiA8PSA3ID8gXCJ2aXNpYmxlXCIgOiBcImhpZGRlblwiOyB9O1xuICAgIGhiLm9uY2xpY2sgPSAoKSA9PiBzZXRTcGluKHRydWUpOyBsYi5vbmNsaWNrID0gKCkgPT4gc2V0U3BpbihmYWxzZSk7XG4gICAgbnMub25jaGFuZ2UgPSAoKSA9PiB7IG4gPSArbnMudmFsdWU7IHNwaW5WaXMoKTsgcyA9IDA7IHNsLnZhbHVlID0gMDsgYXNrUHJlZGljdCgpOyBkcmF3KCk7IH07XG4gICAgc2wub25pbnB1dCA9ICgpID0+IHsgY2FuY2VsQW5pbWF0aW9uRnJhbWUoYW5pbSk7IHMgPSArc2wudmFsdWU7IGRyYXcoKTsgfTtcbiAgICBzcGluVmlzKCk7IGFza1ByZWRpY3QoKTsgZHJhdygpOyByZXR1cm4gcm9vdDtcbiAgfVxuXG4gIC8vID09PT09PT09PT09PT09PT09PT09PSBGaWd1cmUgOS4xOiByYWRpaVxuICBjb25zdCBSQUQgPSB7XG4gICAgXCIyK1wiOiB7aW9uczogW1wiQ2FcIiwgXCJTY1wiLCBcIlRpXCIsIFwiVlwiLCBcIkNyXCIsIFwiTW5cIiwgXCJGZVwiLCBcIkNvXCIsIFwiTmlcIiwgXCJDdVwiLCBcIlpuXCJdLCBoczogW1swLCAxMDBdLCBbMiwgODYsIDFdLCBbMywgNzldLCBbNCwgODBdLCBbNSwgODNdLCBbNiwgNzhdLCBbNywgNzQuNV0sIFs4LCA2OV0sIFs5LCA3M10sIFsxMCwgNzRdXSwgbHM6IFtbMywgNzldLCBbNCwgNzMsIDFdLCBbNSwgNjcsIDFdLCBbNiwgNjEsIDFdLCBbNywgNjVdLCBbOCwgNjldXSwgbG86IDU1LCBoaTogMTA1fSxcbiAgICBcIjMrXCI6IHtpb25zOiBbXCJTY1wiLCBcIlRpXCIsIFwiVlwiLCBcIkNyXCIsIFwiTW5cIiwgXCJGZVwiLCBcIkNvXCIsIFwiTmlcIiwgXCJDdVwiLCBcIlpuXCIsIFwiR2FcIl0sIGhzOiBbWzAsIDc0LjVdLCBbMSwgNjddLCBbMiwgNjRdLCBbMywgNjEuNV0sIFs0LCA2NC41XSwgWzUsIDY0LjVdLCBbNiwgNjFdLCBbNywgNjAsIDFdLCBbMTAsIDYyXV0sIGxzOiBbWzMsIDYxLjVdLCBbNCwgNThdLCBbNSwgNTVdLCBbNiwgNTQuNV0sIFs3LCA1Nl0sIFs4LCA1NF1dLCBsbzogNTAsIGhpOiA3OH19O1xuICBmdW5jdGlvbiByYWRpaVBsb3QoKSB7XG4gICAgY29uc3QgYm94ID0gZWwoXCJkaXZcIik7IGJveC5zdHlsZS5jc3NUZXh0ID0gXCJkaXNwbGF5OmZsZXg7ZmxleC13cmFwOndyYXA7Z2FwOjAuNzVyZW1cIjtcbiAgICBPYmplY3QuZW50cmllcyhSQUQpLmZvckVhY2goKFtjaCwgRF0pID0+IHtcbiAgICAgIGNvbnN0IFcgPSAzMzAsIEggPSAyMzAsIG0gPSB7bDogNDQsIHI6IDEwLCB0OiAyMiwgYjogNDR9O1xuICAgICAgY29uc3QgWCA9IG4gPT4gbS5sICsgKFcgLSBtLmwgLSBtLnIpICogbiAvIDEwLCBZID0gdiA9PiBtLnQgKyAoSCAtIG0udCAtIG0uYikgKiAoMSAtICh2IC0gRC5sbykgLyAoRC5oaSAtIEQubG8pKTtcbiAgICAgIGNvbnN0IHN2ZyA9IFMoXCJzdmdcIiwge3ZpZXdCb3g6IGAwIDAgJHtXfSAke0h9YCwgd2lkdGg6IFcsIGhlaWdodDogSCwgc3R5bGU6IFwibWF4LXdpZHRoOjEwMCU7YmFja2dyb3VuZDojRkZGXCIsIHJvbGU6IFwiaW1nXCIsIFwiYXJpYS1sYWJlbFwiOiBgSW9uaWMgcmFkaWkgb2YgTSR7Y2h9IGlvbnMgYWdhaW5zdCBudW1iZXIgb2YgZCBlbGVjdHJvbnNgfSk7XG4gICAgICB7IGNvbnN0IHQgPSBTKFwidGV4dFwiLCB7eDogbS5sICsgMTQsIHk6IG0udCArIDQsIFwiZm9udC1zaXplXCI6IDEzLCBcImZvbnQtd2VpZ2h0XCI6IDcwMH0pOyB0LmlubmVySFRNTCA9IGBNPHRzcGFuIGJhc2VsaW5lLXNoaWZ0PVwic3VwZXJcIiBmb250LXNpemU9XCI3NSVcIj4ke2NofTwvdHNwYW4+YDsgc3ZnLmFwcGVuZCh0KTsgfVxuICAgICAgZm9yIChsZXQgdiA9IE1hdGguY2VpbChELmxvIC8gMTApICogMTA7IHYgPD0gRC5oaTsgdiArPSAxMCkgeyBzdmcuYXBwZW5kKFMoXCJsaW5lXCIsIHt4MTogbS5sLCB5MTogWSh2KSwgeDI6IFcgLSBtLnIsIHkyOiBZKHYpLCBzdHJva2U6IFwiI2VlZVwifSkpOyBzdmcuYXBwZW5kKFMoXCJ0ZXh0XCIsIHt4OiBtLmwgLSA1LCB5OiBZKHYpICsgNCwgXCJmb250LXNpemVcIjogMTAsIFwidGV4dC1hbmNob3JcIjogXCJlbmRcIiwgZmlsbDogR1JFWX0sIHYpKTsgfVxuICAgICAgRC5pb25zLmZvckVhY2goKHMsIG4pID0+IHsgc3ZnLmFwcGVuZChTKFwidGV4dFwiLCB7eDogWChuKSwgeTogSCAtIG0uYiArIDE0LCBcImZvbnQtc2l6ZVwiOiAxMCwgXCJ0ZXh0LWFuY2hvclwiOiBcIm1pZGRsZVwiLCBmaWxsOiBEQVJLfSwgbikpOyBzdmcuYXBwZW5kKFMoXCJ0ZXh0XCIsIHt4OiBYKG4pLCB5OiBIIC0gbS5iICsgMjcsIFwiZm9udC1zaXplXCI6IDEwLCBcInRleHQtYW5jaG9yXCI6IFwibWlkZGxlXCIsIGZpbGw6IEdSRVl9LCBzKSk7IH0pO1xuICAgICAgc3ZnLmFwcGVuZChTKFwidGV4dFwiLCB7eDogKG0ubCArIFcgLSBtLnIpIC8gMiwgeTogSCAtIDQsIFwiZm9udC1zaXplXCI6IDExLCBcInRleHQtYW5jaG9yXCI6IFwibWlkZGxlXCIsIGZpbGw6IERBUkt9LCBcIm51bWJlciBvZiBkIGVsZWN0cm9uc1wiKSk7XG4gICAgICBzdmcuYXBwZW5kKFMoXCJ0ZXh0XCIsIHt4OiAxMSwgeTogKG0udCArIEggLSBtLmIpIC8gMiwgXCJmb250LXNpemVcIjogMTEsIFwidGV4dC1hbmNob3JcIjogXCJtaWRkbGVcIiwgZmlsbDogREFSSywgdHJhbnNmb3JtOiBgcm90YXRlKC05MCAxMSAkeyhtLnQgKyBIIC0gbS5iKSAvIDJ9KWB9LCBcInJhZGl1cyAocG0pXCIpKTtcbiAgICAgIGNvbnN0IHNlcmllcyA9IChwdHMsIGNvbCkgPT4geyBsZXQgZCA9IFwiXCI7IHB0cy5mb3JFYWNoKChwLCBpKSA9PiB7IGQgKz0gKGkgJiYgcFswXSAtIHB0c1tpIC0gMV1bMF0gPT09IDEgPyBcIkxcIiA6IFwiTVwiKSArIFgocFswXSkudG9GaXhlZCgxKSArIFwiLFwiICsgWShwWzFdKS50b0ZpeGVkKDEpOyB9KTsgc3ZnLmFwcGVuZChTKFwicGF0aFwiLCB7ZCwgZmlsbDogXCJub25lXCIsIHN0cm9rZTogY29sLCBcInN0cm9rZS13aWR0aFwiOiAxLjh9KSk7XG4gICAgICAgIHB0cy5mb3JFYWNoKHAgPT4gc3ZnLmFwcGVuZChTKFwiY2lyY2xlXCIsIHtjeDogWChwWzBdKSwgY3k6IFkocFsxXSksIHI6IDQsIGZpbGw6IHBbMl0gPyBcIiNGRkZcIiA6IGNvbCwgc3Ryb2tlOiBjb2wsIFwic3Ryb2tlLXdpZHRoXCI6IDEuNn0pKSk7IH07XG4gICAgICBzZXJpZXMoRC5scywgUkVEKTsgc2VyaWVzKEQuaHMsIElOSyk7XG4gICAgICBib3guYXBwZW5kKHN2Zyk7XG4gICAgfSk7XG4gICAgcmV0dXJuIGJveDtcbiAgfVxuICByZXR1cm4ge2ZpbGxFeCwgZ2VvbUV4LCBqdEV4LCByYWRpaVBsb3QsIGdyb3VuZCwgRXRvdCwganRDbGFzcywgR0VPTVMsIGZpbGwsIHNwbGl0fTtcbn1cbiJ9XX0=
+</script>
+
+<nav class="pager" aria-label="Previous and next page"><a href="../chapters/08-group-theory.html"><small>Previous</small>8 Group Theory and Character Tables</a><a href="../chapters/13-mo-diagrams.html"><small>Next</small>10 Building Molecular Orbital Diagrams</a></nav>
+</main>
+<footer class="bl-foot"><p>© 2026 Seán Barry | <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
+</div>
+<script>window.Quarto={typesetMath:el=>window.MathJax&&window.MathJax.typeset([el])}</script>
+<script src="../vendor/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<script src="../runtime/quiz.js"></script>
+<script src="../runtime/popups.js"></script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<script type="module">
+Object.assign(window._ojs.paths,{runtimeToDoc:"../../chapters",runtimeToRoot:"../..",docToRoot:".."});
+window._ojs.selfContained=false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+
+</body>
+</html>

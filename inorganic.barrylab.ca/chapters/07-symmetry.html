@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>7. Symmetry and Point Groups – Structure and Bonding</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Structure and Bonding, a free, interactive inorganic chemistry textbook by Seán Barry, Carleton University.">
+<link rel="canonical" href="https://inorganic.barrylab.ca/chapters/07-symmetry.html">
+<link rel="icon" href="../brand/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../brand/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="../barrylab.css">
+<link rel="stylesheet" href="../site_libs/quarto-html/tippy.css">
+<link rel="stylesheet" href="../site_libs/quarto-ojs/quarto-ojs.css">
+<link rel="stylesheet" href="../book.css">
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · inorganic.barrylab.ca @ regular-font-and-pages (932090a) · built 2027-01-02 14:21 UTC · not live</div>
+<header class="bl-logo"><a href="https://barrylab.ca"><img src="../brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<div class="bl-page">
+<nav class="bl-menu" aria-label="Contents">
+<details class="contents" open><summary>Contents</summary>
+<ul><li class="top"><a class="name" href="../index.html"><span>Welcome</span></a></li><li class="top"><span class="name">Chapters</span><ul class="sub"><li class="top"><a class="name" href="../chapters/01-elements-and-ions.html"><span class="n">1</span><span>Elements, Ions, and Oxidation States</span></a></li><li class="top"><a class="name" href="../chapters/02-naming-complexes.html"><span class="n">2</span><span>Naming Coordination Compounds</span></a></li><li class="top"><a class="name" href="../chapters/03-electron-counting.html"><span class="n">3</span><span>Electron Counting</span></a></li><li class="top"><a class="name" href="../chapters/04-coordination-geometry.html"><span class="n">4</span><span>Coordination Number and Geometry</span></a></li><li class="top"><a class="name" href="../chapters/05-isomerism.html"><span class="n">5</span><span>Isomerism</span></a></li><li class="top"><a class="name" href="../chapters/06-thermodynamics.html"><span class="n">6</span><span>Thermodynamics of Complexes</span></a></li><li class="top"><a class="name" href="../chapters/07-symmetry.html" aria-current=page><span class="n">7</span><span>Symmetry and Point Groups</span></a><ul class="in"><li><a href="#sec-symmetry-elements">7.1 Symmetry elements and operations</a></li><li><a href="#sec-point-group">7.2 Finding the point group</a></li><li><a href="#sec-pg-examples">7.3 Worked examples</a></li><li><a href="#sec-sym-matrices">7.4 Symmetry operations as matrices</a></li><li><a href="#sec-polarity-chirality">7.5 What symmetry predicts directly: polarity and chirality</a></li><li><a href="#sec-sym-quiz">7.6 Check your understanding</a></li><li><a href="#sec-sym-reading">7.7 Further reading</a></li></ul></li><li class="top"><a class="name" href="../chapters/08-group-theory.html"><span class="n">8</span><span>Group Theory and Character Tables</span></a></li><li class="top"><a class="name" href="../chapters/09-crystal-field.html"><span class="n">9</span><span>Crystal Field Theory</span></a></li><li class="top"><a class="name" href="../chapters/13-mo-diagrams.html"><span class="n">10</span><span>Building Molecular Orbital Diagrams</span></a></li><li class="top"><a class="name" href="../chapters/14-mo-complexes.html"><span class="n">11</span><span>Molecular Orbitals of Metal Complexes</span></a></li><li class="top"><a class="name" href="../chapters/15-molecular-motion.html"><span class="n">12</span><span>Symmetry and Molecular Motion</span></a></li><li class="top"><a class="name" href="../chapters/16-term-symbols.html"><span class="n">13</span><span>Microstates and Term Symbols</span></a></li><li class="top"><a class="name" href="../chapters/17-ligand-field-spectroscopy.html"><span class="n">14</span><span>Ligand Field Spectroscopy</span></a></li></ul></li><li class="top"><a class="name" href="../references.html"><span>References</span></a></li><li class="top"><a class="name" href="../search.html">Search</a></li></ul>
+</details>
+</nav>
+<script>if(matchMedia("(max-width:760px)").matches)document.querySelector(".contents").open=false</script>
+<main class="bl-text content" id="quarto-document-content">
+<h1><span class="n">7</span> Symmetry and Point Groups</h1>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>After this chapter you should be able to:</p>
+<ol type="1">
+<li>Identify the symmetry elements of a molecule (E, C<sub><em>n</em></sub>, σ, <em>i</em>, and S<sub><em>n</em></sub>) and the operations that go with them.</li>
+<li>Assign the point group of a molecule with a dichotomous key.</li>
+<li>Assign the point groups of common coordination compounds, including pairs of isomers.</li>
+<li>Write the 3 × 3 matrix for any symmetry operation, and multiply matrices to combine operations.</li>
+<li>Show that the operations of a point group form a group, and find the character of each operation.</li>
+<li>Use the point group to predict whether a molecule can be polar and whether it is chiral.</li>
+</ol>
+</div>
+</div>
+<p>Symmetry runs through the rest of this resource. The isomers of <a href="05-isomerism.html#sec-geometric-isomers" class="quarto-xref"><span>Section 5.2</span></a> differ in symmetry, every molecular orbital diagram starts from a point group, and the selection rules of spectroscopy are statements about symmetry. This chapter sets out the language: the operations that leave a molecule looking unchanged, the point groups that collect them, and the matrices that turn them into algebra.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What you need first
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This chapter uses three-dimensional shapes from <a href="04-coordination-geometry.html#sec-cn-factors" class="quarto-xref"><span>Section 4.1</span></a> and the isomers of <a href="05-isomerism.html#sec-geometric-isomers" class="quarto-xref"><span>Section 5.2</span></a> and <a href="05-isomerism.html#sec-optical-isomers" class="quarto-xref"><span>Section 5.3</span></a>. The matrix section uses only multiplication and addition. It explains matrix multiplication from the start.</p>
+</div>
+</div>
+<section id="sec-symmetry-elements" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="sec-symmetry-elements"><span class="header-section-number">7.1</span> Symmetry elements and operations</h2>
+<section id="sec-sym-definitions" class="level3" data-number="7.1.1">
+<h3 data-number="7.1.1" class="anchored" data-anchor-id="sec-sym-definitions"><span class="header-section-number">7.1.1</span> Elements, operations, and groups</h3>
+<p>A <strong>symmetry operation</strong> moves an object so that it looks the same afterwards: every atom ends up where an identical atom was before. A <strong>symmetry element</strong> is the point, line, or plane that the operation acts on. Rotating water by 180° is an operation, and the axis it turns about is the element.</p>
+<p>A molecule’s symmetry operations form a mathematical <strong>group</strong>, which is why the collection is called a <strong>point group</strong>: every operation leaves at least one point, the centre of the molecule, where it was. The point group is written as a short symbol, such as C<sub>2v</sub> for water. The number of operations in a group is its <strong>order</strong>, <em>h</em>.</p>
+</section>
+<section id="sec-five-operations" class="level3" data-number="7.1.2">
+<h3 data-number="7.1.2" class="anchored" data-anchor-id="sec-five-operations"><span class="header-section-number">7.1.2</span> The five kinds of operation</h3>
+<p>There are four kinds of symmetry element, and five kinds of operation, because doing nothing counts as one:</p>
+<ul>
+<li><strong>The identity, E.</strong> Leave the molecule alone. Every molecule has E, and it is needed to make the mathematics work.</li>
+<li><strong>Proper rotation, C<sub><em>n</em></sub>.</strong> Rotate by 360°/<em>n</em> about an axis. Water has a C<sub>2</sub> axis, ammonia a C<sub>3</sub>, and benzene a C<sub>6</sub>. Repeating C<sub><em>n</em></sub> <em>n</em> times gives a full turn, so C<sub><em>n</em></sub><sup><em>n</em></sup> = E. A C<sub>6</sub> axis also contains the operations C<sub>6</sub><sup>2</sup> = C<sub>3</sub>, C<sub>6</sub><sup>3</sup> = C<sub>2</sub>, and C<sub>6</sub><sup>4</sup> = C<sub>3</sub><sup>2</sup>. The axis with the highest <em>n</em> is the <strong>principal axis</strong>, and by convention it is the <em>z</em> axis.</li>
+<li><strong>Reflection, σ.</strong> Reflect every atom through a plane. A <strong>horizontal</strong> plane, σ<sub>h</sub>, is perpendicular to the principal axis. A <strong>vertical</strong> plane, σ<sub>v</sub>, contains the principal axis. A <strong>dihedral</strong> plane, σ<sub>d</sub>, also contains the principal axis but bisects the angle between two C<sub>2</sub> axes that are perpendicular to it. Reflecting twice gives σ<sup>2</sup> = E.</li>
+<li><strong>Inversion, <em>i</em>.</strong> Send every atom through the centre to the same distance on the other side, so that the point (<em>x</em>, <em>y</em>, <em>z</em>) moves to (−<em>x</em>, −<em>y</em>, −<em>z</em>). Every rotation axis and mirror plane of a molecule with <em>i</em> passes through the inversion centre.</li>
+<li><strong>Improper rotation, S<sub><em>n</em></sub>.</strong> Rotate by 360°/<em>n</em> and then reflect through the plane perpendicular to the axis: S<sub><em>n</em></sub> = σ<sub>h</sub>C<sub><em>n</em></sub>. Neither step alone needs to be a symmetry operation. The methane molecule has no C<sub>4</sub> axis, but it does have three S<sub>4</sub> axes, each passing through the midpoints of two opposite edges of the tetrahedron.</li>
+</ul>
+<p>Some improper rotations are other operations in disguise. S<sub>1</sub> is a rotation by 360° followed by a reflection, which is just σ. S<sub>2</sub> is a rotation by 180° followed by a reflection, which is <em>i</em>. Repeating S<sub><em>n</em></sub> <em>n</em> times gives E when <em>n</em> is even and σ<sub>h</sub> when <em>n</em> is odd. These identities matter in <a href="#sec-polarity-chirality" class="quarto-xref"><span>Section 7.5</span></a>, where a molecule with any S<sub><em>n</em></sub> at all turns out to be achiral.</p>
+</section>
+</section>
+<section id="sec-point-group" class="level2 page-columns page-full" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="sec-point-group"><span class="header-section-number">7.2</span> Finding the point group</h2>
+<p>The operations a molecule has decide its point group. The quickest way to find the group is a dichotomous key (<a href="#fig-point-group-key" class="quarto-xref">Figure&nbsp;<span>7.1</span></a>): a series of yes-or-no questions about symmetry elements, each of which narrows the choices until one group is left. Start at “Molecule” and answer each question for the molecule as a whole.</p>
+<p>The key works in three stages:</p>
+<ul>
+<li><strong>Special cases first.</strong> Linear molecules belong to C<sub>∞v</sub> or D<sub>∞h</sub>, depending only on whether they have an inversion centre, <em>i</em>. Molecules with more than one C<sub><em>n</em></sub> axis of order higher than 2 belong to the high-symmetry groups T<sub>d</sub>, O<sub>h</sub>, or I<sub>h</sub>.</li>
+<li><strong>Then the principal axis.</strong> For everything else, find the C<sub><em>n</em></sub> axis with the highest <em>n</em>. This is the principal axis, and by convention it is <em>z</em>. A molecule with no C<sub><em>n</em></sub> at all can only have a mirror plane (C<sub>s</sub>), an inversion centre (C<sub>i</sub>), or neither (C<sub>1</sub>).</li>
+<li><strong>Then the D or C family.</strong> If <em>n</em> C<sub>2</sub> axes lie perpendicular to the principal axis, the group is a D group; if not, it is a C or S group. Mirror planes decide the subscript: σ<sub>h</sub> is perpendicular to the principal axis, σ<sub>v</sub> contains it, and σ<sub>d</sub> contains it and bisects the angle between two of the perpendicular C<sub>2</sub> axes.</li>
+</ul>
+<p>The key leaves out the rare groups T, T<sub>h</sub>, O, and I. A molecule in one of these would be sent down the T<sub>d</sub>, O<sub>h</sub>, or I<sub>h</sub> branch, so check any high-symmetry assignment against the character table.</p>
+<div id="fig-point-group-key" class="quarto-float quarto-figure quarto-figure-center anchored page-columns page-full" alt="A flowchart. Linear molecules go to D-infinity-h if they have an inversion centre and C-infinity-v if not. Non-linear molecules with more than one C-n axis with n greater than 2 go to I-h (inversion centre and C5), O-h (inversion centre, no C5), or T-d (no inversion centre). Molecules with no C-n go to C-s if they have a mirror plane, else C-i with an inversion centre, else C-1. Otherwise take the highest C-n: with n perpendicular C2 axes the group is D-nh with a horizontal mirror plane, else D-nd with n dihedral mirror planes, else D-n. Without perpendicular C2 axes the group is C-nh with a horizontal mirror plane, else C-nv with n vertical mirror planes, else S-2n with an S-2n axis, else C-n.">
+<figure class="quarto-float quarto-float-fig figure page-columns page-full">
+<div aria-describedby="fig-point-group-key-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca" class="page-columns page-full">
+<img src="../assets/point-group-key.svg" class="img-fluid figure-img column-page" alt="A flowchart. Linear molecules go to D-infinity-h if they have an inversion centre and C-infinity-v if not. Non-linear molecules with more than one C-n axis with n greater than 2 go to I-h (inversion centre and C5), O-h (inversion centre, no C5), or T-d (no inversion centre). Molecules with no C-n go to C-s if they have a mirror plane, else C-i with an inversion centre, else C-1. Otherwise take the highest C-n: with n perpendicular C2 axes the group is D-nh with a horizontal mirror plane, else D-nd with n dihedral mirror planes, else D-n. Without perpendicular C2 axes the group is C-nh with a horizontal mirror plane, else C-nv with n vertical mirror planes, else S-2n with an S-2n axis, else C-n.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-point-group-key-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.1: A dichotomous key for assigning a molecule’s point group. Y, yes; N, no. Adapted from the author’s lecture notes.
+</figcaption>
+</figure>
+</div>
+<p>Simulation 7.1 lets you practise with the key. Choose a molecule and drag it to rotate it. Answer each question, and your path is drawn on the key. If you take a wrong turn, the simulation explains why before you carry on.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 7.1: Find the path through the key</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Geometries are idealized and built for this activity, with typical bond lengths. Hydrogen atoms are omitted from [Co(en)<sub>3</sub>]<sup>3+</sup> and from the NH<sub>3</sub> ligands, which are treated as points (<a href="#sec-pg-octahedral" class="quarto-xref"><span>Section 7.3.2</span></a>), and the S<sub>4</sub> molecule is a model rather than a real compound. Every answer was checked by applying the symmetry operations to the coordinates.</p>
+</div>
+</div>
+</section>
+<section id="sec-pg-examples" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="sec-pg-examples"><span class="header-section-number">7.3</span> Worked examples</h2>
+<section id="sec-pg-molecules" class="level3" data-number="7.3.1">
+<h3 data-number="7.3.1" class="anchored" data-anchor-id="sec-pg-molecules"><span class="header-section-number">7.3.1</span> Molecules from the key</h3>
+<p><a href="#tbl-pg-examples" class="quarto-xref">Table&nbsp;<span>7.1</span></a> follows the key for some common molecules and complexes. The decisions are the ones Simulation 7.1 asks for, in the same order, and every molecule in the table is in the simulation.</p>
+<div id="tbl-pg-examples" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pg-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;7.1: Point groups from the key. For linear molecules and the high-symmetry groups, the key stops before these questions.
+</figcaption>
+<div aria-describedby="tbl-pg-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 14%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Molecule</th>
+<th style="text-align: center;">Principal axis</th>
+<th style="text-align: center;"><em>n</em> C<sub>2</sub> ⊥ to it?</th>
+<th style="text-align: center;">σ<sub>h</sub>?</th>
+<th style="text-align: left;">Other planes</th>
+<th style="text-align: center;">Point group</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">H<sub>2</sub>O</td>
+<td style="text-align: center;">C<sub>2</sub></td>
+<td style="text-align: center;">no</td>
+<td style="text-align: center;">no</td>
+<td style="text-align: left;">2 σ<sub>v</sub></td>
+<td style="text-align: center;">C<sub>2v</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">NH<sub>3</sub></td>
+<td style="text-align: center;">C<sub>3</sub></td>
+<td style="text-align: center;">no</td>
+<td style="text-align: center;">no</td>
+<td style="text-align: left;">3 σ<sub>v</sub></td>
+<td style="text-align: center;">C<sub>3v</sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IF<sub>5</sub></td>
+<td style="text-align: center;">C<sub>4</sub></td>
+<td style="text-align: center;">no</td>
+<td style="text-align: center;">no</td>
+<td style="text-align: left;">4 σ<sub>v</sub></td>
+<td style="text-align: center;">C<sub>4v</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">C<sub>6</sub>H<sub>6</sub> (benzene)</td>
+<td style="text-align: center;">C<sub>6</sub></td>
+<td style="text-align: center;">yes</td>
+<td style="text-align: center;">yes</td>
+<td style="text-align: left;"></td>
+<td style="text-align: center;">D<sub>6h</sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">[PtCl<sub>4</sub>]<sup>2−</sup></td>
+<td style="text-align: center;">C<sub>4</sub></td>
+<td style="text-align: center;">yes</td>
+<td style="text-align: center;">yes</td>
+<td style="text-align: left;"></td>
+<td style="text-align: center;">D<sub>4h</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Fe(C<sub>5</sub>H<sub>5</sub>)<sub>2</sub>, eclipsed</td>
+<td style="text-align: center;">C<sub>5</sub></td>
+<td style="text-align: center;">yes</td>
+<td style="text-align: center;">yes</td>
+<td style="text-align: left;"></td>
+<td style="text-align: center;">D<sub>5h</sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Fe(C<sub>5</sub>H<sub>5</sub>)<sub>2</sub>, staggered</td>
+<td style="text-align: center;">C<sub>5</sub></td>
+<td style="text-align: center;">yes</td>
+<td style="text-align: center;">no</td>
+<td style="text-align: left;">5 σ<sub>d</sub></td>
+<td style="text-align: center;">D<sub>5d</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">[Co(en)<sub>3</sub>]<sup>3+</sup></td>
+<td style="text-align: center;">C<sub>3</sub></td>
+<td style="text-align: center;">yes</td>
+<td style="text-align: center;">no</td>
+<td style="text-align: left;">none</td>
+<td style="text-align: center;">D<sub>3</sub></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Ferrocene shows how a small change can alter the point group. In the eclipsed conformation, each carbon atom of the top ring sits directly above one in the bottom ring, and the plane between the rings is a mirror plane, σ<sub>h</sub>. Turning one ring by 36° gives the staggered conformation. The σ<sub>h</sub> is lost, but five dihedral planes appear, each passing through a carbon atom of one ring and between two carbon atoms of the other, and the molecule gains an inversion centre. The rings turn easily, so ferrocene passes through both conformations in solution.</p>
+</section>
+<section id="sec-pg-octahedral" class="level3" data-number="7.3.2">
+<h3 data-number="7.3.2" class="anchored" data-anchor-id="sec-pg-octahedral"><span class="header-section-number">7.3.2</span> Octahedral complexes and their isomers</h3>
+<p>In coordination compounds, each ligand is usually treated as a point: the hydrogen atoms of NH<sub>3</sub> are ignored, because the ligand spins easily about its M–N bond, so its hydrogens have no fixed positions. With that simplification, the geometric isomers of <a href="05-isomerism.html#sec-geo-oct" class="quarto-xref"><span>Section 5.2.2</span></a> have different point groups:</p>
+<div id="tbl-pg-isomers" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pg-isomers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;7.2: Point groups of common pairs of isomers, with each ligand treated as a point.
+</figcaption>
+<div aria-describedby="tbl-pg-isomers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 38%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Complex</th>
+<th style="text-align: left;">Isomer</th>
+<th style="text-align: center;">Point group</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[MA<sub>4</sub>B<sub>2</sub>], such as [CrF<sub>2</sub>(NH<sub>3</sub>)<sub>4</sub>]<sup>+</sup></td>
+<td style="text-align: left;"><em>cis</em></td>
+<td style="text-align: center;">C<sub>2v</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><em>trans</em></td>
+<td style="text-align: center;">D<sub>4h</sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">[MA<sub>3</sub>B<sub>3</sub>], such as [CoCl<sub>3</sub>(NH<sub>3</sub>)<sub>3</sub>]</td>
+<td style="text-align: left;"><em>fac</em></td>
+<td style="text-align: center;">C<sub>3v</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><em>mer</em></td>
+<td style="text-align: center;">C<sub>2v</sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">square-planar [MA<sub>2</sub>B<sub>2</sub>], such as [PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>]</td>
+<td style="text-align: left;"><em>cis</em></td>
+<td style="text-align: center;">C<sub>2v</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><em>trans</em></td>
+<td style="text-align: center;">D<sub>2h</sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">[M(AA)<sub>3</sub>], such as [Co(en)<sub>3</sub>]<sup>3+</sup> or [Ru(bpy)<sub>3</sub>]<sup>2+</sup></td>
+<td style="text-align: left;">Δ or Λ</td>
+<td style="text-align: center;">D<sub>3</sub></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Two patterns are worth noticing. A <em>trans</em> isomer is always more symmetric than its <em>cis</em> partner, because it keeps the inversion centre of the octahedron or the square. And the two enantiomers Δ and Λ have the <strong>same</strong> point group. Mirror images always do: reflecting a molecule changes which way it twists, but not how many axes or planes it has.</p>
+</section>
+</section>
+<section id="sec-sym-matrices" class="level2 page-columns page-full" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="sec-sym-matrices"><span class="header-section-number">7.4</span> Symmetry operations as matrices</h2>
+<p>A symmetry operation can be drawn, but it can also be written as arithmetic. Each operation moves a point (<em>x</em>, <em>y</em>, <em>z</em>) to a new point (<em>x</em>′, <em>y</em>′, <em>z</em>′), and the rule that connects them is a 3 × 3 matrix. Writing operations this way is what lets group theory count orbitals, build SALCs, and predict spectra.</p>
+<section id="sec-matrix-review" class="level3" data-number="7.4.1">
+<h3 data-number="7.4.1" class="anchored" data-anchor-id="sec-matrix-review"><span class="header-section-number">7.4.1</span> Multiplying a matrix by a vector</h3>
+<p>Write the point as a column of three numbers, a <strong>vector</strong>. A matrix multiplies it row by row: each entry of the answer is the first row of the matrix times the vector, then the second row, then the third. In each row, multiply the matching entries and add them up:</p>
+<p><span id="eq-matrix-vector"><span class="math display">\[
+\begin{pmatrix} 3 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; -2 \end{pmatrix}
+\begin{pmatrix} 4 \\ -1 \\ 6 \end{pmatrix}
+=
+\begin{pmatrix} (3)(4) + (0)(-1) + (0)(6) \\ (0)(4) + (1)(-1) + (0)(6) \\ (0)(4) + (0)(-1) + (-2)(6) \end{pmatrix}
+=
+\begin{pmatrix} 12 \\ -1 \\ -12 \end{pmatrix}.
+\qquad(7.1)\]</span></span></p>
+<p>Multiplying two matrices works the same way, one column of the second matrix at a time: entry <em>C</em><sub><em>ij</em></sub> of the product <strong>C</strong> = <strong>AB</strong> is row <em>i</em> of <strong>A</strong> times column <em>j</em> of <strong>B</strong>,</p>
+<p><span id="eq-matrix-product"><span class="math display">\[
+C_{ij} = \sum_k A_{ik} B_{kj}.
+\qquad(7.2)\]</span></span></p>
+<p>The order matters: <strong>AB</strong> and <strong>BA</strong> are usually different.</p>
+</section>
+<section id="sec-op-matrices" class="level3" data-number="7.4.2">
+<h3 data-number="7.4.2" class="anchored" data-anchor-id="sec-op-matrices"><span class="header-section-number">7.4.2</span> The matrix of each operation</h3>
+<p>A symmetry operation is written as</p>
+<p><span id="eq-transform"><span class="math display">\[
+\begin{pmatrix} x' \\ y' \\ z' \end{pmatrix} = \mathbf{M} \begin{pmatrix} x \\ y \\ z \end{pmatrix},
+\qquad(7.3)\]</span></span></p>
+<p>where <strong>M</strong> is its <strong>transformation matrix</strong>. The quickest way to write <strong>M</strong> is to ask where each axis goes. The first column of <strong>M</strong> is where a point on the <em>x</em> axis, (1, 0, 0), ends up; the second column is where (0, 1, 0) ends up; and the third column is where (0, 0, 1) ends up.</p>
+<p>The identity changes nothing, inversion changes every sign, and a reflection changes the sign of the one coordinate perpendicular to its plane:</p>
+<p><span id="eq-simple-matrices"><span class="math display">\[
+\begin{gathered}
+E = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}, \quad
+i = \begin{pmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; -1 \end{pmatrix}, \\[6pt]
+\sigma(xy) = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; -1 \end{pmatrix}, \quad
+\sigma(xz) = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}, \quad
+\sigma(yz) = \begin{pmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}.
+\end{gathered}
+\qquad(7.4)\]</span></span></p>
+<p>A rotation about <em>z</em> leaves <em>z</em> alone and turns <em>x</em> and <em>y</em> into combinations of each other. This resource follows the convention of the author’s course notes and of <span class="citation" data-cites="NoceraSym">Nocera (<a href="../references.html#ref-NoceraSym" role="doc-biblioref">n.d.</a>)</span>: C<sub><em>n</em></sub> turns the molecule <strong>clockwise</strong> by θ = 2π/<em>n</em> when you look down the axis from its positive end. Then</p>
+<p><span id="eq-rotation-matrices"><span class="math display">\[
+C_n(z) = \begin{pmatrix} \cos\theta &amp; \sin\theta &amp; 0 \\ -\sin\theta &amp; \cos\theta &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}, \qquad
+S_n(z) = \sigma_h C_n = \begin{pmatrix} \cos\theta &amp; \sin\theta &amp; 0 \\ -\sin\theta &amp; \cos\theta &amp; 0 \\ 0 &amp; 0 &amp; -1 \end{pmatrix}.
+\qquad(7.5)\]</span></span></p>
+<p>For C<sub>2</sub>, θ = 180°, so cos θ = −1 and sin θ = 0, and C<sub>2</sub>(<em>z</em>) simply changes the signs of <em>x</em> and <em>y</em>. For C<sub>4</sub>, θ = 90°, and the matrix sends <em>x</em> to −<em>y</em> and <em>y</em> to <em>x</em>. Some books rotate counterclockwise instead, which changes the signs of the two sin θ entries. Both conventions describe the same group and give the same characters (<a href="#sec-characters" class="quarto-xref"><span>Section 7.4.4</span></a>).</p>
+</section>
+<section id="sec-group-properties" class="level3" data-number="7.4.3">
+<h3 data-number="7.4.3" class="anchored" data-anchor-id="sec-group-properties"><span class="header-section-number">7.4.3</span> Point groups are groups</h3>
+<p>When one operation is followed by another, the result is a single operation, and its matrix is the product of the two matrices. The product <strong>AB</strong> means “do B first, then A”, because <strong>B</strong> is the matrix that meets the vector first. For water, with the molecule in the <em>xz</em> plane:</p>
+<p><span id="eq-c2v-product"><span class="math display">\[
+C_2\,\sigma_v(xz) =
+\begin{pmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}
+\begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}
+=
+\begin{pmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}
+= \sigma_v'(yz).
+\qquad(7.6)\]</span></span></p>
+<p>Reflecting through the plane of the molecule and then rotating by 180° does the same as reflecting through the other plane. Products like this show that the operations of a point group satisfy the four rules that define a mathematical group <span class="citation" data-cites="Cotton1990 VallanceMatrix">(<a href="../references.html#ref-Cotton1990" role="doc-biblioref">Cotton 1990</a>; <a href="../references.html#ref-VallanceMatrix" role="doc-biblioref">Vallance, n.d.</a>)</span>:</p>
+<ol type="1">
+<li><strong>Identity.</strong> The group contains E, and EA = AE = A for every operation A.</li>
+<li><strong>Closure.</strong> The product of any two operations in the group is also in the group, as in <a href="#eq-c2v-product" class="quarto-xref">Eq.&nbsp;<span>7.6</span></a>.</li>
+<li><strong>Inverse.</strong> Every operation has an inverse that undoes it, so that AA<sup>−1</sup> = E. Every reflection is its own inverse, and so is C<sub>2</sub>; the inverse of C<sub>3</sub> is C<sub>3</sub><sup>2</sup>.</li>
+<li><strong>Associativity.</strong> A(BC) = (AB)C. The grouping of a chain of operations does not matter, although the order usually does.</li>
+</ol>
+<p>A <strong>multiplication table</strong> lists every product. For C<sub>2v</sub>, the table is symmetric about its diagonal, because in this small group the order of two operations happens not to matter:</p>
+<div id="tbl-c2v-mult" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-c2v-mult-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;7.3: Multiplication table for C<sub>2v</sub>. Each entry is (row operation) × (column operation), so the column operation is done first.
+</figcaption>
+<div aria-describedby="tbl-c2v-mult-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">C<sub>2v</sub></th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">C<sub>2</sub></th>
+<th style="text-align: center;">σ<sub>v</sub>(<em>xz</em>)</th>
+<th style="text-align: center;">σ<sub>v</sub>′(<em>yz</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><strong>E</strong></td>
+<td style="text-align: center;">E</td>
+<td style="text-align: center;">C<sub>2</sub></td>
+<td style="text-align: center;">σ<sub>v</sub>(<em>xz</em>)</td>
+<td style="text-align: center;">σ<sub>v</sub>′(<em>yz</em>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>C<sub>2</sub></strong></td>
+<td style="text-align: center;">C<sub>2</sub></td>
+<td style="text-align: center;">E</td>
+<td style="text-align: center;">σ<sub>v</sub>′(<em>yz</em>)</td>
+<td style="text-align: center;">σ<sub>v</sub>(<em>xz</em>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><strong>σ<sub>v</sub>(<em>xz</em>)</strong></td>
+<td style="text-align: center;">σ<sub>v</sub>(<em>xz</em>)</td>
+<td style="text-align: center;">σ<sub>v</sub>′(<em>yz</em>)</td>
+<td style="text-align: center;">E</td>
+<td style="text-align: center;">C<sub>2</sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>σ<sub>v</sub>′(<em>yz</em>)</strong></td>
+<td style="text-align: center;">σ<sub>v</sub>′(<em>yz</em>)</td>
+<td style="text-align: center;">σ<sub>v</sub>(<em>xz</em>)</td>
+<td style="text-align: center;">C<sub>2</sub></td>
+<td style="text-align: center;">E</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Each operation appears exactly once in every row and every column, as it must in any group. In C<sub>3v</sub> the table is not symmetric: C<sub>3</sub>σ<sub>v</sub> and σ<sub>v</sub>C<sub>3</sub> are two different reflections. Part B of Exercise 7.2 builds both tables from the matrices.</p>
+</section>
+<section id="sec-characters" class="level3 page-columns page-full" data-number="7.4.4">
+<h3 data-number="7.4.4" class="anchored" data-anchor-id="sec-characters"><span class="header-section-number">7.4.4</span> Characters and the reducible representation</h3>
+<p>The set of matrices for all the operations of a group is a <strong>matrix representation</strong> of the group. For water, with <em>x</em>, <em>y</em>, and <em>z</em> as the basis, it is</p>
+<p><span id="eq-c2v-rep"><span class="math display">\[
+\begin{gathered}
+E \to \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}, \quad
+C_2 \to \begin{pmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}, \\[6pt]
+\sigma_v(xz) \to \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}, \quad
+\sigma_v'(yz) \to \begin{pmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}.
+\end{gathered}
+\qquad(7.7)\]</span></span></p>
+<p>Most of the information in these matrices can be carried by one number each, the <strong>character</strong>, χ. It is the <strong>trace</strong> of the matrix, the sum of the entries on its diagonal from top left to bottom right:</p>
+<div id="tbl-gamma-xyz" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-gamma-xyz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;7.4: Characters of the C<sub>2v</sub> matrices for <em>x</em>, <em>y</em>, and <em>z</em>.
+</figcaption>
+<div aria-describedby="tbl-gamma-xyz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">C<sub>2</sub></th>
+<th style="text-align: center;">σ<sub>v</sub>(<em>xz</em>)</th>
+<th style="text-align: center;">σ<sub>v</sub>′(<em>yz</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Γ<sub><em>xyz</em></sub></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>A list of characters like this is called a <strong>representation</strong>, written Γ. This one is <strong>reducible</strong>: every matrix in <a href="#eq-c2v-rep" class="quarto-xref">Eq.&nbsp;<span>7.7</span></a> is diagonal, so <em>x</em>, <em>y</em>, and <em>z</em> never mix, and each coordinate carries its own row of characters. The row for <em>x</em> is (1, −1, 1, −1), for <em>y</em> (1, −1, −1, 1), and for <em>z</em> (1, 1, 1, 1). These smaller rows cannot be broken down further, and they are the <strong>irreducible representations</strong> of C<sub>2v</sub>, called B<sub>1</sub>, B<sub>2</sub>, and A<sub>1</sub>. So Γ<sub><em>xyz</em></sub> = A<sub>1</sub> + B<sub>1</sub> + B<sub>2</sub>.</p>
+<p>In C<sub>3v</sub> this does not happen. The matrix of C<sub>3</sub> has sin 120° entries that mix <em>x</em> and <em>y</em>, so the two travel together as a 2 × 2 block, and they form a two-dimensional irreducible representation, E. Character tables, which list the irreducible representations, and the reduction formula, which breaks a representation into them, are the subject of the next chapter (<a href="08-group-theory.html#sec-char-table" class="quarto-xref"><span>Section 8.4</span></a> and <a href="08-group-theory.html#sec-reduction" class="quarto-xref"><span>Section 8.5.2</span></a>).</p>
+<p>Two shortcuts help when finding characters:</p>
+<ul>
+<li><strong>Operations of the same kind have the same character.</strong> C<sub>3</sub> and C<sub>3</sub><sup>2</sup> in C<sub>3v</sub> both have χ = 0, and all three σ<sub>v</sub> have χ = 1. Operations that share a character in every representation form a <strong>class</strong>, and character tables list one column per class.</li>
+<li><strong>The character of a rotation depends only on its angle.</strong> For a rotation by θ, χ = 1 + 2 cos θ, and for an improper rotation by θ, χ = −1 + 2 cos θ. So χ(E) = 3, χ(C<sub>2</sub>) = −1, χ(C<sub>3</sub>) = 0, χ(C<sub>4</sub>) = 1, χ(<em>i</em>) = −3, χ(σ) = 1, and χ(S<sub>4</sub>) = −1. The direction of rotation does not change the cosine, which is why the clockwise and counterclockwise conventions give the same characters.</li>
+</ul>
+<p>Exercise 7.2 practises all three steps: building a matrix from a picture of the operation, multiplying matrices to fill in a group table, and reading off characters.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Exercise 7.2: Symmetry operations as matrices</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Rotations are clockwise when viewed from the positive end of the axis, as in <a href="#eq-rotation-matrices" class="quarto-xref">Eq.&nbsp;<span>7.5</span></a>. In C<sub>3v</sub>, σ<sub>v</sub> is the <em>xz</em> plane, σ<sub>v</sub>′ is the plane that contains <em>z</em> and the direction (cos 60°, sin 60°, 0), and σ<sub>v</sub>″ the plane that contains <em>z</em> and (cos 120°, sin 120°, 0). A product AB means B first, then A.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-polarity-chirality" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="sec-polarity-chirality"><span class="header-section-number">7.5</span> What symmetry predicts directly: polarity and chirality</h2>
+<p>Two properties can be read straight from the point group, without any calculation.</p>
+<section id="sec-polarity" class="level3" data-number="7.5.1">
+<h3 data-number="7.5.1" class="anchored" data-anchor-id="sec-polarity"><span class="header-section-number">7.5.1</span> Polarity</h3>
+<p>A dipole moment is a vector, and every symmetry operation must leave it unchanged, because the operation leaves the molecule unchanged. A vector along a C<sub><em>n</em></sub> axis survives rotation about that axis and reflection through any plane that contains it. Anything else moves it: a C<sub>2</sub> perpendicular to it, a σ<sub>h</sub>, or an inversion centre would turn it around, and a second C<sub><em>n</em></sub> axis in another direction would rotate it away. So a molecule can have a dipole moment only if its point group is</p>
+<p><span id="eq-polar-groups"><span class="math display">\[
+\mathrm{C}_1, \quad \mathrm{C}_s, \quad \mathrm{C}_n, \quad \text{or} \quad \mathrm{C}_{n\mathrm{v}} \text{ (including } \mathrm{C}_{\infty \mathrm{v}}).
+\qquad(7.8)\]</span></span></p>
+<p>Water (C<sub>2v</sub>), ammonia (C<sub>3v</sub>), and HCN (C<sub>∞v</sub>) are polar. CO<sub>2</sub> (D<sub>∞h</sub>), BF<sub>3</sub> (D<sub>3h</sub>), CH<sub>4</sub> (T<sub>d</sub>), and SF<sub>6</sub> (O<sub>h</sub>) are not, although each has polar bonds: the bond dipoles cancel. The same test separates isomers. <em>cis</em>-[PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>] is C<sub>2v</sub> and polar, and <em>trans</em>-[PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>] is D<sub>2h</sub> and has no dipole moment. Symmetry says only whether a dipole is allowed, not how big it is.</p>
+</section>
+<section id="sec-sym-chirality" class="level3" data-number="7.5.2">
+<h3 data-number="7.5.2" class="anchored" data-anchor-id="sec-sym-chirality"><span class="header-section-number">7.5.2</span> Chirality</h3>
+<p>A molecule is chiral if it cannot be superimposed on its mirror image (<a href="05-isomerism.html#sec-chirality" class="quarto-xref"><span>Section 5.3.1</span></a>). In terms of symmetry, a molecule is achiral if it has <strong>any improper rotation axis</strong>, S<sub><em>n</em></sub>, and chiral if it has none. Because S<sub>1</sub> = σ and S<sub>2</sub> = <em>i</em>, a mirror plane or an inversion centre is enough to make a molecule achiral. The S<sub>4</sub> model in Simulation 7.1 shows why the rule mentions S<sub><em>n</em></sub> and not only σ and <em>i</em>: it has neither a mirror plane nor an inversion centre, yet it is achiral.</p>
+<p>The groups with no improper axes are C<sub>1</sub>, C<sub><em>n</em></sub>, and D<sub><em>n</em></sub> (and the rare T, O, and I). Every chiral molecule belongs to one of them:</p>
+<ul>
+<li>CHFClBr, with four different groups on one carbon, is C<sub>1</sub>.</li>
+<li>H<sub>2</sub>O<sub>2</sub>, twisted about its O–O bond, is C<sub>2</sub>.</li>
+<li>[Co(en)<sub>3</sub>]<sup>3+</sup> and [Ru(bpy)<sub>3</sub>]<sup>2+</sup> are D<sub>3</sub>. Their Δ and Λ forms (<a href="05-isomerism.html#sec-delta-lambda" class="quarto-xref"><span>Section 5.5</span></a>) are the two enantiomers.</li>
+</ul>
+<p>The test also explains which octahedral isomers are chiral. <em>cis</em>-[CoCl<sub>2</sub>(en)<sub>2</sub>]<sup>+</sup> has only a C<sub>2</sub> axis and is chiral, while the <em>trans</em> isomer, with its chelate rings drawn flat, has mirror planes and an inversion centre and is not.</p>
+</section>
+</section>
+<section id="sec-sym-quiz" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="sec-sym-quiz"><span class="header-section-number">7.6</span> Check your understanding</h2>
+<div class="quiz">
+<p>Which operation is the same as S<sub>2</sub>?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">σ<sub>h</sub></label></li>
+<li><label><input type="checkbox" checked=""><em>i</em></label></li>
+<li><label><input type="checkbox">C<sub>2</sub></label></li>
+<li><label><input type="checkbox">E</label></li>
+</ul>
+<div class="explanation">
+<p>S<sub>2</sub> rotates by 180° and then reflects through the plane perpendicular to the axis. Together, these send (<em>x</em>, <em>y</em>, <em>z</em>) to (−<em>x</em>, −<em>y</em>, −<em>z</em>), which is inversion (<a href="#sec-five-operations" class="quarto-xref"><span>Section 7.1.2</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Staggered ferrocene has a C<sub>5</sub> axis, five C<sub>2</sub> axes perpendicular to it, no σ<sub>h</sub>, and five planes that contain the C<sub>5</sub> axis and lie between the C<sub>2</sub> axes. What is its point group?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">D<sub>5h</sub></label></li>
+<li><label><input type="checkbox" checked="">D<sub>5d</sub></label></li>
+<li><label><input type="checkbox">C<sub>5v</sub></label></li>
+<li><label><input type="checkbox">D<sub>5</sub></label></li>
+</ul>
+<div class="explanation">
+<p>Perpendicular C<sub>2</sub> axes make it a D group, no σ<sub>h</sub> rules out D<sub>5h</sub>, and the dihedral planes make it D<sub>5d</sub> (<a href="#tbl-pg-examples" class="quarto-xref">Table&nbsp;<span>7.1</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>What is the matrix of C<sub>4</sub>(<em>z</em>), with the clockwise convention of <a href="#eq-rotation-matrices" class="quarto-xref">Eq.&nbsp;<span>7.5</span></a>?</p>
+<ul class="task-list">
+<li><label><input type="checkbox" checked=""><span class="math inline">\(\begin{pmatrix} 0 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\)</span></label></li>
+<li><label><input type="checkbox"><span class="math inline">\(\begin{pmatrix} 0 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; -1 \end{pmatrix}\)</span></label></li>
+<li><label><input type="checkbox"><span class="math inline">\(\begin{pmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\)</span></label></li>
+<li><label><input type="checkbox"><span class="math inline">\(\begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; -1 &amp; 0 \end{pmatrix}\)</span></label></li>
+</ul>
+<div class="explanation">
+<p>With θ = 90°, cos θ = 0 and sin θ = 1. The <em>z</em> coordinate is unchanged, so the bottom-right entry is +1. The second choice is S<sub>4</sub>, the third is C<sub>2</sub>, and the fourth is a rotation about <em>x</em>.</p>
+</div>
+</div>
+<div class="quiz">
+<p>What is the character of C<sub>3</sub> in the representation based on <em>x</em>, <em>y</em>, and <em>z</em>?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">3</label></li>
+<li><label><input type="checkbox">1</label></li>
+<li><label><input type="checkbox" checked="">0</label></li>
+<li><label><input type="checkbox">−1</label></li>
+</ul>
+<div class="explanation">
+<p>χ = 1 + 2 cos 120° = 1 + 2(−½) = 0. The diagonal of the matrix is cos 120°, cos 120°, and 1 (<a href="#sec-characters" class="quarto-xref"><span>Section 7.4.4</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Which of these molecules can have a dipole moment?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">BF<sub>3</sub> (D<sub>3h</sub>)</label></li>
+<li><label><input type="checkbox"><em>trans</em>-[PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>] (D<sub>2h</sub>)</label></li>
+<li><label><input type="checkbox" checked="">NH<sub>3</sub> (C<sub>3v</sub>)</label></li>
+<li><label><input type="checkbox">CH<sub>4</sub> (T<sub>d</sub>)</label></li>
+</ul>
+<div class="explanation">
+<p>Only C<sub>1</sub>, C<sub>s</sub>, C<sub><em>n</em></sub>, and C<sub><em>n</em>v</sub> molecules can be polar (<a href="#eq-polar-groups" class="quarto-xref">Eq.&nbsp;<span>7.8</span></a>). In the other three, the bond dipoles cancel.</p>
+</div>
+</div>
+<div class="quiz">
+<p>[Ru(bpy)<sub>3</sub>]<sup>2+</sup> belongs to D<sub>3</sub>. What does that tell you?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">It is achiral, because it has three C<sub>2</sub> axes.</label></li>
+<li><label><input type="checkbox" checked="">It is chiral, because D<sub>3</sub> has no improper rotation axis.</label></li>
+<li><label><input type="checkbox">Its Δ and Λ forms have different point groups.</label></li>
+<li><label><input type="checkbox">It must be polar.</label></li>
+</ul>
+<div class="explanation">
+<p>D<sub>3</sub> contains only E, C<sub>3</sub>, and C<sub>2</sub> operations, with no S<sub><em>n</em></sub>, σ, or <em>i</em>, so the complex is chiral. Its two enantiomers are both D<sub>3</sub>, and the perpendicular C<sub>2</sub> axes rule out a dipole moment (<a href="#sec-polarity-chirality" class="quarto-xref"><span>Section 7.5</span></a>).</p>
+</div>
+</div>
+</section>
+<section id="sec-sym-reading" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="sec-sym-reading"><span class="header-section-number">7.7</span> Further reading</h2>
+<ul>
+<li><span class="citation" data-cites="Cotton1990">Cotton (<a href="../references.html#ref-Cotton1990" role="doc-biblioref">1990</a>)</span>: the classic treatment of symmetry operations, groups, and matrix representations, developed carefully from first principles.</li>
+<li><span class="citation" data-cites="Miessler2014">Miessler, Fischer, and Tarr (<a href="../references.html#ref-Miessler2014" role="doc-biblioref">2014</a>)</span>: the symmetry chapter covers point groups, matrices, and character tables with many worked examples.</li>
+<li><span class="citation" data-cites="NoceraSym">Nocera (<a href="../references.html#ref-NoceraSym" role="doc-biblioref">n.d.</a>)</span> and <span class="citation" data-cites="VallanceMatrix">Vallance (<a href="../references.html#ref-VallanceMatrix" role="doc-biblioref">n.d.</a>)</span>: free online notes on symmetry operations, their matrices, and matrix representations of groups.</li>
+</ul>
+<div class="cell hidden">
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Cotton1990" class="csl-entry" role="listitem">
+Cotton, F. Albert. 1990. <em>Chemical Applications of Group Theory</em>. 3rd ed. New York: Wiley.
+</div>
+<div id="ref-Miessler2014" class="csl-entry" role="listitem">
+Miessler, Gary L., Paul J. Fischer, and Donald A. Tarr. 2014. <em>Inorganic Chemistry</em>. 5th ed. Boston: Pearson.
+</div>
+<div id="ref-NoceraSym" class="csl-entry" role="listitem">
+Nocera, Daniel G. n.d. <span>“Symmetry Elements and Operations.”</span> Chemistry LibreTexts, Principles of Inorganic Chemistry II (Nocera), Section 1.1. <a href="https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Principles_of_Inorganic_Chemistry_II_(Nocera)/01%3A_Chapters/1.01%3A_Untitled_Chapter_2">https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Principles_of_Inorganic_Chemistry_II_(Nocera)/01%3A_Chapters/1.01%3A_Untitled_Chapter_2</a>.
+</div>
+<div id="ref-VallanceMatrix" class="csl-entry" role="listitem">
+Vallance, Claire. n.d. <span>“Matrix Representations of Groups.”</span> Chemistry LibreTexts, Symmetry (Vallance), Section 1.10. <a href="https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Symmetry_(Vallance)/01%3A_Chapters/1.10%3A_Matrix_Representations_of_Groups">https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Symmetry_(Vallance)/01%3A_Chapters/1.10%3A_Matrix_Representations_of_Groups</a>.
+</div>
+</div>
+</section>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InBnTW9scyA9IEZpbGVBdHRhY2htZW50KFwiLi4vYXNzZXRzL3BvaW50LWdyb3VwLW1vbGVjdWxlcy5qc29uXCIpLmpzb24oKVxucGdLZXlTdmcgPSBGaWxlQXR0YWNobWVudChcIi4uL2Fzc2V0cy9wb2ludC1ncm91cC1rZXkuc3ZnXCIpLnRleHQoKVxudmlld29mIHBnTW9sID0gSW5wdXRzLnNlbGVjdChwZ01vbHMsIHtsYWJlbDogXCJNb2xlY3VsZVwiLCBmb3JtYXQ6IG0gPT4gYCR7bS5uYW1lfSAoJHttLmZvcm11bGF9KWB9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoie1xuICBjb25zdCBtID0gcGdNb2w7XG4gIGNvbnN0IHBnU3ViID0gZyA9PiBnLmxlbmd0aCA+IDEgPyBgJHtnWzBdfTxzdWI+JHtnLnNsaWNlKDEpfTwvc3ViPmAgOiBnO1xuICBjb25zdCBubiA9IG0ubjtcbiAgY29uc3QgdHJlZSA9IHtcbiAgICBsaW5lYXI6IHtxOiBcIklzIHRoZSBtb2xlY3VsZSBsaW5lYXI/XCIsIGY6IG0gPT4gbS5saW5lYXIsIFk6IFwiaWxpblwiLCBOOiBcIm11bHRpXCIsXG4gICAgICB3aHk6IGEgPT4gYSA/IFwiQWxsIG9mIGl0cyBhdG9tcyBsaWUgb24gb25lIHN0cmFpZ2h0IGxpbmUuXCIgOiBcIkl0cyBhdG9tcyBkbyBub3QgYWxsIGxpZSBvbiBvbmUgc3RyYWlnaHQgbGluZS5cIn0sXG4gICAgaWxpbjoge3E6IFwiRG9lcyBpdCBoYXZlIGEgY2VudHJlIG9mIGludmVyc2lvbiwgPGk+aTwvaT4/XCIsIGY6IG0gPT4gbS5pLCBZOiBcIkRpbmZoXCIsIE46IFwiQ2luZnZcIixcbiAgICAgIHdoeTogYSA9PiBhID8gXCJUaGUgdHdvIGVuZHMgYXJlIGlkZW50aWNhbCwgc28gZXZlcnkgYXRvbSBoYXMgYSBtYXRjaGluZyBhdG9tIGRpcmVjdGx5IG9wcG9zaXRlIHRoZSBjZW50cmUuXCIgOiBcIlRoZSB0d28gZW5kcyBhcmUgZGlmZmVyZW50LCBzbyB0aGVyZSBpcyBubyBpbnZlcnNpb24gY2VudHJlLlwifSxcbiAgICBtdWx0aToge3E6IFwiRG9lcyBpdCBoYXZlIG1vcmUgdGhhbiBvbmUgQzxzdWI+PGk+bjwvaT48L3N1Yj4gYXhpcyB3aXRoIDxpPm48L2k+ICZndDsgMj9cIiwgZjogbSA9PiBtLm11bHRpLCBZOiBcImloaWdoXCIsIE46IFwiY25cIixcbiAgICAgIHdoeTogYSA9PiBhID8gXCJJdCBoYXMgc2V2ZXJhbCBDPHN1Yj4zPC9zdWI+IG9yIGhpZ2hlciBheGVzLCBsaWtlIGEgdGV0cmFoZWRyb24sIG9jdGFoZWRyb24sIG9yIGljb3NhaGVkcm9uLlwiIDogXCJJdCBoYXMgYXQgbW9zdCBvbmUgYXhpcyBvZiBvcmRlciBoaWdoZXIgdGhhbiAyLlwifSxcbiAgICBpaGlnaDoge3E6IFwiRG9lcyBpdCBoYXZlIGEgY2VudHJlIG9mIGludmVyc2lvbiwgPGk+aTwvaT4/XCIsIGY6IG0gPT4gbS5pLCBZOiBcImM1XCIsIE46IFwiVGRcIixcbiAgICAgIHdoeTogYSA9PiBhID8gXCJFdmVyeSBhdG9tIGhhcyBhbiBpZGVudGljYWwgcGFydG5lciBkaXJlY3RseSBvcHBvc2l0ZSB0aGUgY2VudHJlLlwiIDogXCJBIHRldHJhaGVkcm9uIGhhcyBubyBpbnZlcnNpb24gY2VudHJlOiBvcHBvc2l0ZSBlYWNoIHZlcnRleCBpcyBhIGZhY2UuXCJ9LFxuICAgIGM1OiB7cTogXCJEb2VzIGl0IGhhdmUgYSBDPHN1Yj41PC9zdWI+IGF4aXM/XCIsIGY6IG0gPT4gbS5jNSwgWTogXCJJaFwiLCBOOiBcIk9oXCIsXG4gICAgICB3aHk6IGEgPT4gYSA/IFwiVGhlIGF4aXMgdGhyb3VnaCBlYWNoIHBhaXIgb2Ygb3Bwb3NpdGUgdmVydGljZXMgaXMgYSBDPHN1Yj41PC9zdWI+IGF4aXMuXCIgOiBcIkl0cyBoaWdoZXN0LW9yZGVyIGF4ZXMgYXJlIEM8c3ViPjQ8L3N1Yj4sIHRocm91Z2ggb3Bwb3NpdGUgdmVydGljZXMuXCJ9LFxuICAgIGNuOiB7cTogXCJEb2VzIGl0IGhhdmUgYW55IHByb3BlciByb3RhdGlvbiBheGlzLCBDPHN1Yj48aT5uPC9pPjwvc3ViPj9cIiwgZjogbSA9PiBtLm4gPiAxLCBZOiBcInBpY2tcIiwgTjogXCJzaWdtYVwiLFxuICAgICAgd2h5OiBhID0+IGEgPyBgSXQgaGFzIGEgQzxzdWI+JHtubn08L3N1Yj4gYXhpcy5gIDogXCJObyByb3RhdGlvbiBzaG9ydCBvZiAzNjDCsCBsZWF2ZXMgaXQgdW5jaGFuZ2VkLlwifSxcbiAgICBwaWNrOiB7c3RlcDogdHJ1ZSwgbmV4dDogXCJjMnBlcnBcIn0sXG4gICAgYzJwZXJwOiB7cTogXCJBcmUgdGhlcmUgPGk+bjwvaT4gQzxzdWI+Mjwvc3ViPiBheGVzIHBlcnBlbmRpY3VsYXIgdG8gdGhlIHByaW5jaXBhbCBheGlzP1wiLCBmOiBtID0+IG0uYzJwZXJwLCBZOiBcInNoRFwiLCBOOiBcInNoQ1wiLFxuICAgICAgd2h5OiBhID0+IGEgPyBgVGhlcmUgYXJlICR7bm59IEM8c3ViPjI8L3N1Yj4gYXhlcyBhdCByaWdodCBhbmdsZXMgdG8gdGhlIEM8c3ViPiR7bm59PC9zdWI+IGF4aXMuYCA6IGBObyBDPHN1Yj4yPC9zdWI+IGF4aXMgbGllcyBhdCByaWdodCBhbmdsZXMgdG8gdGhlIEM8c3ViPiR7bm59PC9zdWI+IGF4aXMuYH0sXG4gICAgc2hEOiB7cTogXCJJcyB0aGVyZSBhIGhvcml6b250YWwgbWlycm9yIHBsYW5lLCDPgzxzdWI+aDwvc3ViPiAocGVycGVuZGljdWxhciB0byB0aGUgcHJpbmNpcGFsIGF4aXMpP1wiLCBmOiBtID0+IG0uc2gsIFk6IFwiRG5oXCIsIE46IFwic2RcIixcbiAgICAgIHdoeTogYSA9PiBhID8gXCJUaGUgcGxhbmUgdGhyb3VnaCB0aGUgY2VudHJlLCBwZXJwZW5kaWN1bGFyIHRvIDxpPno8L2k+LCByZWZsZWN0cyB0aGUgbW9sZWN1bGUgb250byBpdHNlbGYuXCIgOiBcIlJlZmxlY3RpbmcgdGhyb3VnaCB0aGUgcGxhbmUgcGVycGVuZGljdWxhciB0byA8aT56PC9pPiBkb2VzIG5vdCBnaXZlIHRoZSBzYW1lIG1vbGVjdWxlLlwifSxcbiAgICBzZDoge3E6IFwiQXJlIHRoZXJlIDxpPm48L2k+IGRpaGVkcmFsIG1pcnJvciBwbGFuZXMsIM+DPHN1Yj5kPC9zdWI+IChjb250YWluaW5nIHRoZSBwcmluY2lwYWwgYXhpcywgYmV0d2VlbiB0aGUgQzxzdWI+Mjwvc3ViPiBheGVzKT9cIiwgZjogbSA9PiBtLnNkLCBZOiBcIkRuZFwiLCBOOiBcIkRuXCIsXG4gICAgICB3aHk6IGEgPT4gYSA/IGBUaGVyZSBhcmUgJHtubn0gbWlycm9yIHBsYW5lcyB0aGF0IGNvbnRhaW4gPGk+ejwvaT4gYW5kIGxpZSBiZXR3ZWVuIHRoZSBDPHN1Yj4yPC9zdWI+IGF4ZXMuYCA6IFwiTm8gcGxhbmUgY29udGFpbmluZyA8aT56PC9pPiBpcyBhIG1pcnJvciBwbGFuZTogdGhlIHR3aXN0IG9mIHRoZSBjaGVsYXRlIHJpbmdzIHJ1bGVzIHRoZW0gb3V0LlwifSxcbiAgICBzaEM6IHtxOiBcIklzIHRoZXJlIGEgaG9yaXpvbnRhbCBtaXJyb3IgcGxhbmUsIM+DPHN1Yj5oPC9zdWI+IChwZXJwZW5kaWN1bGFyIHRvIHRoZSBwcmluY2lwYWwgYXhpcyk/XCIsIGY6IG0gPT4gbS5zaCwgWTogXCJDbmhcIiwgTjogXCJzdlwiLFxuICAgICAgd2h5OiBhID0+IGEgPyBcIlRoZSBwbGFuZSB0aHJvdWdoIHRoZSBjZW50cmUsIHBlcnBlbmRpY3VsYXIgdG8gPGk+ejwvaT4sIHJlZmxlY3RzIHRoZSBtb2xlY3VsZSBvbnRvIGl0c2VsZi5cIiA6IFwiUmVmbGVjdGluZyB0aHJvdWdoIHRoZSBwbGFuZSBwZXJwZW5kaWN1bGFyIHRvIDxpPno8L2k+IGRvZXMgbm90IGdpdmUgdGhlIHNhbWUgbW9sZWN1bGUuXCJ9LFxuICAgIHN2OiB7cTogXCJBcmUgdGhlcmUgPGk+bjwvaT4gdmVydGljYWwgbWlycm9yIHBsYW5lcywgz4M8c3ViPnY8L3N1Yj4gKGNvbnRhaW5pbmcgdGhlIHByaW5jaXBhbCBheGlzKT9cIiwgZjogbSA9PiBtLnN2LCBZOiBcIkNudlwiLCBOOiBcInMyblwiLFxuICAgICAgd2h5OiBhID0+IGEgPyBgVGhlcmUgYXJlICR7bm59IG1pcnJvciBwbGFuZXMgdGhhdCBjb250YWluIDxpPno8L2k+LmAgOiBcIk5vIHBsYW5lIHRoYXQgY29udGFpbnMgPGk+ejwvaT4gaXMgYSBtaXJyb3IgcGxhbmUuXCJ9LFxuICAgIHMybjoge3E6IFwiSXMgdGhlcmUgYW4gUzxzdWI+MjxpPm48L2k+PC9zdWI+IGF4aXMgYWxvbmcgdGhlIHByaW5jaXBhbCBheGlzP1wiLCBmOiBtID0+IG0uczJuLCBZOiBcIlMyblwiLCBOOiBcIkNuXCIsXG4gICAgICB3aHk6IGEgPT4gYSA/IGBSb3RhdGluZyBieSAzNjDCsC8kezIgKiBubn0gYWJvdXQgPGk+ejwvaT4gYW5kIHRoZW4gcmVmbGVjdGluZyB0aHJvdWdoIHRoZSBwbGFuZSBwZXJwZW5kaWN1bGFyIHRvIDxpPno8L2k+IGdpdmVzIHRoZSBzYW1lIG1vbGVjdWxlLmAgOiBgUm90YXRpbmcgYnkgMzYwwrAvJHsyICogbm59IGFib3V0IDxpPno8L2k+IGFuZCB0aGVuIHJlZmxlY3RpbmcgdGhyb3VnaCB0aGUgcGxhbmUgcGVycGVuZGljdWxhciB0byA8aT56PC9pPiBnaXZlcyBhIGRpZmZlcmVudCBhcnJhbmdlbWVudC5gfSxcbiAgICBzaWdtYToge3E6IFwiRG9lcyBpdCBoYXZlIGEgbWlycm9yIHBsYW5lLCDPgz9cIiwgZjogbSA9PiBtLnNpZ21hLCBZOiBcIkNzXCIsIE46IFwiaWxvd1wiLFxuICAgICAgd2h5OiBhID0+IGEgPyBcIlRoZSBwbGFuZSB0aGF0IGNvbnRhaW5zIGFsbCBvZiBpdHMgYXRvbXMgaXMgYSBtaXJyb3IgcGxhbmUuXCIgOiBcIk5vIHBsYW5lIHJlZmxlY3RzIHRoZSBtb2xlY3VsZSBvbnRvIGl0c2VsZi5cIn0sXG4gICAgaWxvdzoge3E6IFwiRG9lcyBpdCBoYXZlIGEgY2VudHJlIG9mIGludmVyc2lvbiwgPGk+aTwvaT4/XCIsIGY6IG0gPT4gbS5pLCBZOiBcIkNpXCIsIE46IFwiQzFcIixcbiAgICAgIHdoeTogYSA9PiBhID8gXCJFYWNoIHN1YnN0aXR1ZW50IG9uIG9uZSBjYXJib24gaGFzIGFuIGlkZW50aWNhbCBwYXJ0bmVyIGRpcmVjdGx5IG9wcG9zaXRlLCBvbiB0aGUgb3RoZXIgY2FyYm9uLlwiIDogXCJGb3VyIGRpZmZlcmVudCBncm91cHMgb24gb25lIGNhcmJvbiBsZWF2ZSBubyBzeW1tZXRyeSBhdCBhbGwuXCJ9XG4gIH07XG5cbiAgLy8gLS0tLS0tLS0tLSAzRCB2aWV3ZXJcbiAgY29uc3QgUkFEID0ge0g6IC4yNSwgQ3I6IC41LCBGZTogLjUsIEk6IC41NSwgQjogLjM4LCBDOiAuMzgsIE46IC4zNywgTzogLjM2LCBGOiAuMzQsIFNpOiAuNDUsIFM6IC40NSwgQ2w6IC40NSwgQnI6IC41LCBDbzogLjUsIFB0OiAuNTV9O1xuICBjb25zdCBDT1YgPSB7SDogLjMxLCBDcjogMS4zOSwgRmU6IDEuMzIsIEk6IDEuMzksIEI6IC44NCwgQzogLjc2LCBOOiAuNzEsIE86IC42NiwgRjogLjU3LCBTaTogMS4xMSwgUzogMS4wNSwgQ2w6IDEuMDIsIEJyOiAxLjIsIENvOiAxLjI2LCBQdDogMS4zNn07XG4gIGNvbnN0IEZJTEwgPSB7SDogXCIjRkZGRkZGXCIsIENyOiBcIiM0RDRENERcIiwgRmU6IFwiIzRENEQ0RFwiLCBDOiBcIiMwMDAwMDBcIiwgTzogXCIjRTkxQzI0XCIsIE46IFwiIzRENEQ0RFwiLCBDbzogXCIjNEQ0RDREXCIsIFB0OiBcIiM0RDRENERcIiwgU2k6IFwiIzRENEQ0RFwifTtcbiAgY29uc3QgZmlsbE9mID0gZSA9PiBGSUxMW2VdIHx8IFwiI0JEQkRCRFwiO1xuICBjb25zdCB0ZXh0T2YgPSBlID0+IFtcIkNcIiwgXCJOXCIsIFwiQ29cIiwgXCJQdFwiLCBcIlNpXCIsIFwiT1wiLCBcIkNyXCIsIFwiRmVcIl0uaW5jbHVkZXMoZSkgPyBcIiNGRkZGRkZcIiA6IFwiIzAwMDAwMFwiO1xuICBjb25zdCBBID0gbS5hdG9tcy5tYXAoKFtlLCB4LCB5LCB6XSkgPT4gKHtlLCBwOiBbeCwgeSwgel19KSk7XG4gIGNvbnN0IGJvbmRzID0gW107XG4gIGZvciAobGV0IGkgPSAwOyBpIDwgQS5sZW5ndGg7IGkrKykgZm9yIChsZXQgaiA9IDA7IGogPCBpOyBqKyspIHtcbiAgICBjb25zdCBkID0gTWF0aC5oeXBvdCguLi5BW2ldLnAubWFwKCh2LCBrKSA9PiB2IC0gQVtqXS5wW2tdKSk7XG4gICAgaWYgKGQgPCAxLjE1ICogKChDT1ZbQVtpXS5lXSB8fCAxKSArIChDT1ZbQVtqXS5lXSB8fCAxKSkgJiYgIShBW2ldLmUgPT09IFwiSFwiICYmIEFbal0uZSA9PT0gXCJIXCIpKSBib25kcy5wdXNoKFtpLCBqXSk7XG4gIH1cbiAgY29uc3Qgcm1heCA9IE1hdGgubWF4KDEuMiwgLi4uQS5tYXAoYSA9PiBNYXRoLmh5cG90KC4uLmEucCkgKyAoUkFEW2EuZV0gfHwgLjQpKSk7XG4gIGNvbnN0IFcgPSAzMzAsIEggPSAzMDAsIFMgPSAwLjQyICogTWF0aC5taW4oVywgSCkgLyBybWF4O1xuICBjb25zdCBtdWwgPSAoUCwgUSkgPT4gUC5tYXAociA9PiBbMCwgMSwgMl0ubWFwKGogPT4gclswXSAqIFFbMF1bal0gKyByWzFdICogUVsxXVtqXSArIHJbMl0gKiBRWzJdW2pdKSk7XG4gIGNvbnN0IHJ4ID0gYSA9PiBbWzEsIDAsIDBdLCBbMCwgTWF0aC5jb3MoYSksIC1NYXRoLnNpbihhKV0sIFswLCBNYXRoLnNpbihhKSwgTWF0aC5jb3MoYSldXTtcbiAgY29uc3QgcnogPSBhID0+IFtbTWF0aC5jb3MoYSksIC1NYXRoLnNpbihhKSwgMF0sIFtNYXRoLnNpbihhKSwgTWF0aC5jb3MoYSksIDBdLCBbMCwgMCwgMV1dO1xuICBsZXQgUiA9IG11bChyeCgtMC4zNSksIHJ6KDAuNSkpO1xuICBjb25zdCBOUyA9IFwiaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmdcIjtcbiAgY29uc3QgZWwgPSAodGFnLCBhdCkgPT4geyBjb25zdCBuID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudE5TKE5TLCB0YWcpOyBmb3IgKGNvbnN0IGsgaW4gYXQpIG4uc2V0QXR0cmlidXRlKGssIGF0W2tdKTsgcmV0dXJuIG47IH07XG4gIGNvbnN0IHZpZXcgPSBlbChcInN2Z1wiLCB7dmlld0JveDogYDAgMCAke1d9ICR7SH1gLCB3aWR0aDogVywgaGVpZ2h0OiBILCBzdHlsZTogXCJiYWNrZ3JvdW5kOiNGRkZGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4O3RvdWNoLWFjdGlvbjpub25lO2N1cnNvcjpncmFiO21heC13aWR0aDoxMDAlXCJ9KTtcbiAgbGV0IHNob3dBeGlzID0gZmFsc2U7XG4gIGZ1bmN0aW9uIHByb2plY3QocCkgeyAgLy8gc2NyZWVuIHggPSBYLCBzY3JlZW4geSA9IC1aLCBkZXB0aCA9IFkgKHRvd2FyZHMgdGhlIHZpZXdlciBpcyArKVxuICAgIGNvbnN0IHEgPSBbMCwgMSwgMl0ubWFwKGkgPT4gUltpXVswXSAqIHBbMF0gKyBSW2ldWzFdICogcFsxXSArIFJbaV1bMl0gKiBwWzJdKTtcbiAgICBjb25zdCBmID0gMSArIDAuMDYgKiBxWzFdO1xuICAgIHJldHVybiB7eDogVyAvIDIgKyBTICogcVswXSAqIGYsIHk6IEggLyAyIC0gUyAqIHFbMl0gKiBmLCBkOiBxWzFdLCBmfTtcbiAgfVxuICBmdW5jdGlvbiBkcmF3KCkge1xuICAgIHZpZXcucmVwbGFjZUNoaWxkcmVuKCk7XG4gICAgY29uc3QgUCA9IEEubWFwKGEgPT4gcHJvamVjdChhLnApKTtcbiAgICBjb25zdCBpdGVtcyA9IFtdO1xuICAgIGZvciAoY29uc3QgW2ksIGpdIG9mIGJvbmRzKSBpdGVtcy5wdXNoKHtkOiAtMWU4LCBkcmF3OiAoKSA9PlxuICAgICAgdmlldy5hcHBlbmQoZWwoXCJsaW5lXCIsIHt4MTogUFtpXS54LCB5MTogUFtpXS55LCB4MjogUFtqXS54LCB5MjogUFtqXS55LCBzdHJva2U6IFwiIzRENEQ0RFwiLCBcInN0cm9rZS13aWR0aFwiOiA0LCBcInN0cm9rZS1saW5lY2FwXCI6IFwicm91bmRcIn0pKX0pO1xuICAgIEEuZm9yRWFjaCgoYSwgaSkgPT4gaXRlbXMucHVzaCh7ZDogUFtpXS5kLCBkcmF3OiAoKSA9PiB7XG4gICAgICBjb25zdCByID0gUyAqIChSQURbYS5lXSB8fCAuNCkgKiBQW2ldLmY7XG4gICAgICB2aWV3LmFwcGVuZChlbChcImNpcmNsZVwiLCB7Y3g6IFBbaV0ueCwgY3k6IFBbaV0ueSwgciwgZmlsbDogZmlsbE9mKGEuZSksIHN0cm9rZTogXCIjMDAwMDAwXCIsIFwic3Ryb2tlLXdpZHRoXCI6IDF9KSk7XG4gICAgICBpZiAociA+IDcpIHsgY29uc3QgdCA9IGVsKFwidGV4dFwiLCB7eDogUFtpXS54LCB5OiBQW2ldLnkgKyAzLjgsIFwidGV4dC1hbmNob3JcIjogXCJtaWRkbGVcIiwgXCJmb250LXNpemVcIjogTWF0aC5taW4oMTIsIHIgKiAwLjkpLCBmaWxsOiB0ZXh0T2YoYS5lKSwgXCJmb250LXdlaWdodFwiOiA2MDB9KTsgdC50ZXh0Q29udGVudCA9IGEuZTsgdmlldy5hcHBlbmQodCk7IH1cbiAgICB9fSkpO1xuICAgIGlmIChzaG93QXhpcykge1xuICAgICAgY29uc3QgTCA9IHJtYXggKyAwLjQsIGEgPSBwcm9qZWN0KFswLCAwLCAtTF0pLCBiID0gcHJvamVjdChbMCwgMCwgTF0pO1xuICAgICAgaXRlbXMucHVzaCh7ZDogLTFlOSwgZHJhdzogKCkgPT4ge1xuICAgICAgICB2aWV3LmFwcGVuZChlbChcImxpbmVcIiwge3gxOiBhLngsIHkxOiBhLnksIHgyOiBiLngsIHkyOiBiLnksIHN0cm9rZTogXCIjRTkxQzI0XCIsIFwic3Ryb2tlLXdpZHRoXCI6IDEuOCwgXCJzdHJva2UtZGFzaGFycmF5XCI6IFwiNiA0XCJ9KSk7XG4gICAgICAgIGNvbnN0IHQgPSBlbChcInRleHRcIiwge3g6IGIueCArIDYsIHk6IGIueSArIDQsIGZpbGw6IFwiI0U5MUMyNFwiLCBcImZvbnQtc2l6ZVwiOiAxNCwgXCJmb250LXN0eWxlXCI6IFwiaXRhbGljXCJ9KTsgdC50ZXh0Q29udGVudCA9IFwielwiOyB2aWV3LmFwcGVuZCh0KTtcbiAgICAgIH19KTtcbiAgICB9XG4gICAgaXRlbXMuc29ydCgodSwgdikgPT4gdS5kIC0gdi5kKS5mb3JFYWNoKGl0ID0+IGl0LmRyYXcoKSk7XG4gIH1cbiAgbGV0IGRyYWcgPSBudWxsO1xuICB2aWV3LmFkZEV2ZW50TGlzdGVuZXIoXCJwb2ludGVyZG93blwiLCBlID0+IHsgZHJhZyA9IFtlLmNsaWVudFgsIGUuY2xpZW50WV07IHZpZXcuc2V0UG9pbnRlckNhcHR1cmUoZS5wb2ludGVySWQpOyB2aWV3LnN0eWxlLmN1cnNvciA9IFwiZ3JhYmJpbmdcIjsgfSk7XG4gIHZpZXcuYWRkRXZlbnRMaXN0ZW5lcihcInBvaW50ZXJtb3ZlXCIsIGUgPT4ge1xuICAgIGlmICghZHJhZykgcmV0dXJuO1xuICAgIGNvbnN0IGR4ID0gZS5jbGllbnRYIC0gZHJhZ1swXSwgZHkgPSBlLmNsaWVudFkgLSBkcmFnWzFdOyBkcmFnID0gW2UuY2xpZW50WCwgZS5jbGllbnRZXTtcbiAgICBSID0gbXVsKG11bChyeigtZHggKiAwLjAxKSwgcngoZHkgKiAwLjAxKSksIFIpOyBkcmF3KCk7XG4gIH0pO1xuICBjb25zdCBlbmQgPSAoKSA9PiB7IGRyYWcgPSBudWxsOyB2aWV3LnN0eWxlLmN1cnNvciA9IFwiZ3JhYlwiOyB9O1xuICB2aWV3LmFkZEV2ZW50TGlzdGVuZXIoXCJwb2ludGVydXBcIiwgZW5kKTsgdmlldy5hZGRFdmVudExpc3RlbmVyKFwicG9pbnRlcmNhbmNlbFwiLCBlbmQpO1xuXG4gIC8vIC0tLS0tLS0tLS0ga2V5IHdpdGggcGF0aCBoaWdobGlnaHRpbmdcbiAgY29uc3Qga2V5Qm94ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAga2V5Qm94LnN0eWxlLmNzc1RleHQgPSBcIm92ZXJmbG93LXg6YXV0bzttYXJnaW4tdG9wOjAuNzVyZW07YmFja2dyb3VuZDojRkZGRkZGO2JvcmRlcjoxcHggc29saWQgI2QwZDBkMDtib3JkZXItcmFkaXVzOjRweDtwYWRkaW5nOjRweFwiO1xuICBrZXlCb3guaW5uZXJIVE1MID0gcGdLZXlTdmc7XG4gIGNvbnN0IGtleVN2ZyA9IGtleUJveC5xdWVyeVNlbGVjdG9yKFwic3ZnXCIpO1xuICBrZXlTdmcucmVtb3ZlQXR0cmlidXRlKFwid2lkdGhcIik7IGtleVN2Zy5yZW1vdmVBdHRyaWJ1dGUoXCJoZWlnaHRcIik7XG4gIGtleVN2Zy5zdHlsZS5jc3NUZXh0ID0gXCJ3aWR0aDoxMDAlO21pbi13aWR0aDo3NjBweDtoZWlnaHQ6YXV0bztkaXNwbGF5OmJsb2NrXCI7XG4gIGNvbnN0IGxlYWZPZiA9IHtcIkTiiJ5oXCI6IFwiRGluZmhcIiwgXCJD4oiedlwiOiBcIkNpbmZ2XCJ9O1xuICBjb25zdCBtYXJrID0gKGtleSwgaG93KSA9PiB7XG4gICAgY29uc3QgZyA9IGtleVN2Zy5xdWVyeVNlbGVjdG9yKGAjcGctJHtrZXl9YCk7IGlmICghZykgcmV0dXJuO1xuICAgIGNvbnN0IHIgPSBnLnF1ZXJ5U2VsZWN0b3IoXCJyZWN0XCIpLCB0ID0gZy5xdWVyeVNlbGVjdG9yKFwidGV4dFwiKTtcbiAgICBpZiAoaG93ID09PSBcImN1cnJlbnRcIikgeyByLnNldEF0dHJpYnV0ZShcInN0cm9rZVwiLCBcIiNFOTFDMjRcIik7IHIuc2V0QXR0cmlidXRlKFwic3Ryb2tlLXdpZHRoXCIsIDMpOyB9XG4gICAgaWYgKGhvdyA9PT0gXCJ2aXNpdGVkXCIpIHsgci5zZXRBdHRyaWJ1dGUoXCJzdHJva2VcIiwgXCIjRTkxQzI0XCIpOyByLnNldEF0dHJpYnV0ZShcInN0cm9rZS13aWR0aFwiLCAyKTsgfVxuICAgIGlmIChob3cgPT09IFwiZW5kXCIpIHsgci5zZXRBdHRyaWJ1dGUoXCJmaWxsXCIsIFwiI0U5MUMyNFwiKTsgci5zZXRBdHRyaWJ1dGUoXCJzdHJva2VcIiwgXCIjRTkxQzI0XCIpOyB0LnNldEF0dHJpYnV0ZShcImZpbGxcIiwgXCIjRkZGRkZGXCIpOyB9XG4gIH07XG4gIGNvbnN0IG1hcmtFZGdlID0ga2V5ID0+IHsgY29uc3QgZSA9IGtleVN2Zy5xdWVyeVNlbGVjdG9yKGAjcGctZS0ke2tleX1gKTsgaWYgKGUpIHsgZS5zdHlsZS5zdHJva2UgPSBcIiNFOTFDMjRcIjsgZS5zdHlsZS5zdHJva2VXaWR0aCA9IFwiMi42XCI7IH0gfTtcblxuICAvLyAtLS0tLS0tLS0tIHF1ZXN0aW9uIHBhbmVsXG4gIGNvbnN0IHBhbmVsID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgcGFuZWwuc3R5bGUuY3NzVGV4dCA9IFwiZmxleDoxIDEgMzAwcHg7bWluLXdpZHRoOjI2MHB4XCI7XG4gIGNvbnN0IGF4aXNMYWJlbCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJsYWJlbFwiKTtcbiAgYXhpc0xhYmVsLnN0eWxlLmNzc1RleHQgPSBcImRpc3BsYXk6YmxvY2s7bWFyZ2luOjAuMjVyZW0gMCAwLjZyZW07Zm9udC1zaXplOjAuOTVyZW1cIjtcbiAgY29uc3QgYXhpc0JveCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJpbnB1dFwiKTsgYXhpc0JveC50eXBlID0gXCJjaGVja2JveFwiOyBheGlzQm94LnN0eWxlLmFjY2VudENvbG9yID0gXCIjRTkxQzI0XCI7IGF4aXNCb3guc3R5bGUubWFyZ2luUmlnaHQgPSBcIjAuNHJlbVwiO1xuICBheGlzQm94LmFkZEV2ZW50TGlzdGVuZXIoXCJjaGFuZ2VcIiwgKCkgPT4geyBzaG93QXhpcyA9IGF4aXNCb3guY2hlY2tlZDsgZHJhdygpOyB9KTtcbiAgYXhpc0xhYmVsLmFwcGVuZChheGlzQm94LCBcIlNob3cgdGhlIHogYXhpcyAodGhlIHByaW5jaXBhbCBheGlzLCB3aGVyZSB0aGVyZSBpcyBvbmUpXCIpO1xuICBjb25zdCBxVGV4dCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJwXCIpOyBxVGV4dC5zdHlsZS5jc3NUZXh0ID0gXCJmb250LXdlaWdodDo2MDA7bWFyZ2luLWJvdHRvbTowLjVyZW1cIjtcbiAgY29uc3QgYnRucyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7IGJ0bnMuY2xhc3NOYW1lID0gXCJjeWNsZS1jb250cm9sc1wiO1xuICBjb25zdCBmYiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJwXCIpOyBmYi5zdHlsZS5jc3NUZXh0ID0gXCJtaW4taGVpZ2h0OjIuOGVtO21hcmdpbi10b3A6MC41cmVtXCI7XG4gIGNvbnN0IHRyYWlsID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcInBcIik7IHRyYWlsLmNsYXNzTmFtZSA9IFwiYXNzdW1wdGlvbnNcIjsgdHJhaWwuc3R5bGUubWFyZ2luQm90dG9tID0gXCIwLjI1cmVtXCI7XG4gIHBhbmVsLmFwcGVuZChheGlzTGFiZWwsIHFUZXh0LCBidG5zLCBmYiwgdHJhaWwpO1xuICBjb25zdCBtayA9IChsYWJlbCwgcHJpbWFyeSkgPT4geyBjb25zdCBiID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImJ1dHRvblwiKTsgYi50ZXh0Q29udGVudCA9IGxhYmVsO1xuICAgIGIuc3R5bGUuY3NzVGV4dCA9IGBmb250OmluaGVyaXQ7Zm9udC1zaXplOjAuOTVyZW07cGFkZGluZzowLjNyZW0gMXJlbTttYXJnaW4tcmlnaHQ6MC41cmVtO2JvcmRlci1yYWRpdXM6NHB4O2N1cnNvcjpwb2ludGVyO2JvcmRlcjoxcHggc29saWQgIzAwMDtiYWNrZ3JvdW5kOiR7cHJpbWFyeSA/IFwiI0U5MUMyNFwiIDogXCIjRkZGXCJ9O2NvbG9yOiR7cHJpbWFyeSA/IFwiI0ZGRlwiIDogXCIjMDAwXCJ9JHtwcmltYXJ5ID8gXCI7Ym9yZGVyLWNvbG9yOiNFOTFDMjRcIiA6IFwiXCJ9YDtcbiAgICByZXR1cm4gYjsgfTtcblxuICBsZXQgbm9kZSA9IFwibGluZWFyXCIsIGFza2VkID0gMCwgd3JvbmcgPSAwLCBtaXNzZWQgPSBmYWxzZTtcbiAgY29uc3Qgc3RlcHMgPSBbXTtcbiAgbWFyayhcInN0YXJ0XCIsIFwidmlzaXRlZFwiKTsgbWFya0VkZ2UoXCJsaW5lYXJcIik7XG4gIGZ1bmN0aW9uIHNob3coKSB7XG4gICAgYnRucy5yZXBsYWNlQ2hpbGRyZW4oKTtcbiAgICB0cmFpbC5pbm5lckhUTUwgPSBzdGVwcy5sZW5ndGggPyBcIllvdXIgcGF0aDogXCIgKyBzdGVwcy5qb2luKFwiIOKGkiBcIikgOiBcIlwiO1xuICAgIGlmICghdHJlZVtub2RlXSkgeyAgLy8gYSBsZWFmXG4gICAgICBtYXJrKG5vZGUsIFwiZW5kXCIpO1xuICAgICAgcVRleHQuaW5uZXJIVE1MID0gYFBvaW50IGdyb3VwOiAke3BnU3ViKG0uZ3JvdXApfWA7XG4gICAgICBmYi5pbm5lckhUTUwgPSBgJHt3cm9uZyA9PT0gMCA/IFwiTm8gd3JvbmcgdHVybnMuXCIgOiBgJHthc2tlZCAtIHdyb25nfSBvZiAke2Fza2VkfSBxdWVzdGlvbnMgcmlnaHQgZmlyc3QgdGltZS5gfSR7bS5ub3RlID8gXCIgXCIgKyBtLm5vdGUgKyBcIi5cIiA6IFwiXCJ9YDtcbiAgICAgIGNvbnN0IGFnYWluID0gbWsoXCJUcnkgYW5vdGhlciBtb2xlY3VsZVwiLCB0cnVlKTtcbiAgICAgIGFnYWluLm9uY2xpY2sgPSAoKSA9PiB7XG4gICAgICAgIGNvbnN0IHYgPSB2aWV3b2YgcGdNb2wsIGkgPSBwZ01vbHMuaW5kZXhPZihtKTtcbiAgICAgICAgdi52YWx1ZSA9IHBnTW9sc1soaSArIDEpICUgcGdNb2xzLmxlbmd0aF07IHYuZGlzcGF0Y2hFdmVudChuZXcgRXZlbnQoXCJpbnB1dFwiLCB7YnViYmxlczogdHJ1ZX0pKTtcbiAgICAgIH07XG4gICAgICBidG5zLmFwcGVuZChhZ2Fpbik7XG4gICAgICByZXR1cm47XG4gICAgfVxuICAgIG1hcmsobm9kZSwgXCJjdXJyZW50XCIpO1xuICAgIGNvbnN0IHQgPSB0cmVlW25vZGVdO1xuICAgIGlmICh0LnN0ZXApIHtcbiAgICAgIHFUZXh0LmlubmVySFRNTCA9IGBUYWtlIHRoZSBheGlzIHdpdGggdGhlIGhpZ2hlc3QgPGk+bjwvaT4gYXMgdGhlIHByaW5jaXBhbCBheGlzLCA8aT56PC9pPi4gSGVyZSBpdCBpcyBDPHN1Yj4ke25ufTwvc3ViPiwgc28gPGk+bjwvaT4gPSAke25ufS5gO1xuICAgICAgZmIuaW5uZXJIVE1MID0gXCJcIjtcbiAgICAgIGNvbnN0IGdvID0gbWsoXCJDb250aW51ZVwiLCB0cnVlKTtcbiAgICAgIGdvLm9uY2xpY2sgPSAoKSA9PiB7IG1hcmsobm9kZSwgXCJ2aXNpdGVkXCIpOyBzdGVwcy5wdXNoKGBDPHN1Yj4ke25ufTwvc3ViPmApOyBtYXJrRWRnZSh0Lm5leHQpOyBub2RlID0gdC5uZXh0OyBheGlzQm94LmNoZWNrZWQgPSB0cnVlOyBzaG93QXhpcyA9IHRydWU7IGRyYXcoKTsgc2hvdygpOyB9O1xuICAgICAgYnRucy5hcHBlbmQoZ28pO1xuICAgICAgcmV0dXJuO1xuICAgIH1cbiAgICBxVGV4dC5pbm5lckhUTUwgPSB0LnE7XG4gICAgY29uc3QgdHJ1dGggPSB0LmYobSk7XG4gICAgZm9yIChjb25zdCBbbGFiZWwsIGFuc10gb2YgW1tcIlllc1wiLCB0cnVlXSwgW1wiTm9cIiwgZmFsc2VdXSkge1xuICAgICAgY29uc3QgYiA9IG1rKGxhYmVsLCBmYWxzZSk7XG4gICAgICBiLm9uY2xpY2sgPSAoKSA9PiB7XG4gICAgICAgIGlmIChhbnMgIT09IHRydXRoKSB7XG4gICAgICAgICAgaWYgKCFtaXNzZWQpIHsgd3JvbmcrKzsgbWlzc2VkID0gdHJ1ZTsgfVxuICAgICAgICAgIGZiLmlubmVySFRNTCA9IGA8c3BhbiBzdHlsZT1cImNvbG9yOiNFOTFDMjQ7Zm9udC13ZWlnaHQ6NjAwXCI+Tm90IHF1aXRlLjwvc3Bhbj4gJHt0LndoeSh0cnV0aCl9IENob29zZSDigJwke3RydXRoID8gXCJZZXNcIiA6IFwiTm9cIn3igJ0gdG8gY2Fycnkgb24uYDtcbiAgICAgICAgICBiLmRpc2FibGVkID0gdHJ1ZTsgYi5zdHlsZS5vcGFjaXR5ID0gMC40NTsgcmV0dXJuO1xuICAgICAgICB9XG4gICAgICAgIGFza2VkKys7IGZiLmlubmVySFRNTCA9IG1pc3NlZCA/IFwiXCIgOiBgPHNwYW4gc3R5bGU9XCJmb250LXdlaWdodDo2MDBcIj5Db3JyZWN0Ljwvc3Bhbj4gJHt0LndoeSh0cnV0aCl9YDsgbWlzc2VkID0gZmFsc2U7XG4gICAgICAgIG1hcmsobm9kZSwgXCJ2aXNpdGVkXCIpOyBzdGVwcy5wdXNoKHRydXRoID8gXCJZXCIgOiBcIk5cIik7XG4gICAgICAgIGNvbnN0IG5leHQgPSB0cnV0aCA/IHQuWSA6IHQuTjsgbWFya0VkZ2UobmV4dCk7IG5vZGUgPSBuZXh0OyBzaG93KCk7XG4gICAgICB9O1xuICAgICAgYnRucy5hcHBlbmQoYik7XG4gICAgfVxuICB9XG4gIGRyYXcoKTsgc2hvdygpO1xuICBjb25zdCB0b3AgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpO1xuICB0b3Auc3R5bGUuY3NzVGV4dCA9IFwiZGlzcGxheTpmbGV4O2ZsZXgtd3JhcDp3cmFwO2dhcDoxLjI1cmVtO2FsaWduLWl0ZW1zOmZsZXgtc3RhcnRcIjtcbiAgY29uc3QgbGVmdCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7XG4gIGNvbnN0IGNhcCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7IGNhcC5jbGFzc05hbWUgPSBcImFzc3VtcHRpb25zXCI7IGNhcC50ZXh0Q29udGVudCA9IFwiRHJhZyB0byByb3RhdGUuXCI7XG4gIGxlZnQuYXBwZW5kKHZpZXcsIGNhcCk7XG4gIHRvcC5hcHBlbmQobGVmdCwgcGFuZWwpO1xuICBjb25zdCB3cmFwID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTsgd3JhcC5hcHBlbmQodG9wLCBrZXlCb3gpO1xuICByZXR1cm4gd3JhcDtcbn1cbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMyIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InN5bUxpYi5tYXRyaXhFeCgpXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTQiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJzeW1MaWIgPSB7XG4gIGNvbnN0IFJFRCA9IFwiI0U5MUMyNFwiLCBHUkVZID0gXCIjOEM4QzhDXCIsIERBUksgPSBcIiM0RDRENERcIiwgSU5LID0gXCIjMUExQTFBXCI7XG4gIGNvbnN0IGVsID0gKHRhZywgY2xzLCBodG1sKSA9PiB7IGNvbnN0IGUgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KHRhZyk7IGlmIChjbHMpIGUuY2xhc3NOYW1lID0gY2xzOyBpZiAoaHRtbCAhPT0gdW5kZWZpbmVkKSBlLmlubmVySFRNTCA9IGh0bWw7IHJldHVybiBlOyB9O1xuICBjb25zdCBidG4gPSAodCwgcHJpbWFyeSkgPT4geyBjb25zdCBiID0gZWwoXCJidXR0b25cIiwgXCJlYy1idG5cIiArIChwcmltYXJ5ID8gXCIgZWMtcHJpbWFyeVwiIDogXCJcIiksIHQpOyBiLnR5cGUgPSBcImJ1dHRvblwiOyByZXR1cm4gYjsgfTtcbiAgLy8gLS0tLS0tLS0tLSBsaW5lYXIgYWxnZWJyYVxuICBjb25zdCBJMyA9IFtbMSwgMCwgMF0sIFswLCAxLCAwXSwgWzAsIDAsIDFdXTtcbiAgY29uc3QgbXVsID0gKEEsIEIpID0+IEEubWFwKChyLCBpKSA9PiBbMCwgMSwgMl0ubWFwKGogPT4gclswXSAqIEJbMF1bal0gKyByWzFdICogQlsxXVtqXSArIHJbMl0gKiBCWzJdW2pdKSk7XG4gIGNvbnN0IGFwcCA9IChNLCB2KSA9PiBNLm1hcChyID0+IHJbMF0gKiB2WzBdICsgclsxXSAqIHZbMV0gKyByWzJdICogdlsyXSk7XG4gIGNvbnN0IGNsZWFuID0gTSA9PiBNLm1hcChyID0+IHIubWFwKHYgPT4gTWF0aC5hYnModikgPCAxZS05ID8gMCA6IHYpKTtcbiAgY29uc3Qgc2FtZSA9IChBLCBCKSA9PiBBLmV2ZXJ5KChyLCBpKSA9PiByLmV2ZXJ5KCh2LCBqKSA9PiBNYXRoLmFicyh2IC0gQltpXVtqXSkgPCAxZS02KSk7XG4gIGNvbnN0IHVuaXQgPSB2ID0+IHsgY29uc3QgbiA9IE1hdGguaHlwb3QoLi4udik7IHJldHVybiB2Lm1hcCh4ID0+IHggLyBuKTsgfTtcbiAgZnVuY3Rpb24gcm90KGEsIGFuZykgeyAgLy8gcmlnaHQtaGFuZGVkIHJvdGF0aW9uIGJ5IGFuZyBhYm91dCB1bml0IGF4aXMgYSAoUm9kcmlndWVzKVxuICAgIGNvbnN0IFt4LCB5LCB6XSA9IHVuaXQoYSksIGMgPSBNYXRoLmNvcyhhbmcpLCBzID0gTWF0aC5zaW4oYW5nKSwgdCA9IDEgLSBjO1xuICAgIHJldHVybiBjbGVhbihbW3QgKiB4ICogeCArIGMsIHQgKiB4ICogeSAtIHMgKiB6LCB0ICogeCAqIHogKyBzICogeV0sIFt0ICogeCAqIHkgKyBzICogeiwgdCAqIHkgKiB5ICsgYywgdCAqIHkgKiB6IC0gcyAqIHhdLCBbdCAqIHggKiB6IC0gcyAqIHksIHQgKiB5ICogeiArIHMgKiB4LCB0ICogeiAqIHogKyBjXV0pO1xuICB9XG4gIGNvbnN0IHJlZmwgPSBuID0+IHsgY29uc3QgdSA9IHVuaXQobik7IHJldHVybiBjbGVhbihJMy5tYXAoKHIsIGkpID0+IHIubWFwKCh2LCBqKSA9PiB2IC0gMiAqIHVbaV0gKiB1W2pdKSkpOyB9O1xuICBjb25zdCBJTlYgPSBbWy0xLCAwLCAwXSwgWzAsIC0xLCAwXSwgWzAsIDAsIC0xXV07XG4gIC8vIENsb2Nrd2lzZSBDX24gdmlld2VkIGZyb20gdGhlICsgZW5kID0gcmlnaHQtaGFuZGVkIHJvdGF0aW9uIGJ5IC0ycGkvbi5cbiAgY29uc3QgQ24gPSAobiwgYSA9IFswLCAwLCAxXSkgPT4gcm90KGEsIC0yICogTWF0aC5QSSAvIG4pO1xuICBjb25zdCBTbiA9IChuLCBhID0gWzAsIDAsIDFdKSA9PiBtdWwocmVmbChhKSwgQ24obiwgYSkpO1xuICBjb25zdCBwbGFuZUF0ID0gZGVnID0+IHsgY29uc3QgcCA9IGRlZyAqIE1hdGguUEkgLyAxODA7IHJldHVybiBbLU1hdGguc2luKHApLCBNYXRoLmNvcyhwKSwgMF07IH07ICAvLyBub3JtYWwgb2YgYSBwbGFuZSBjb250YWluaW5nIHogYXQgYW5nbGUgZGVnIGZyb20gK3hcbiAgY29uc3QgcjMgPSBNYXRoLnNxcnQoMykgLyAyO1xuICBjb25zdCBWQUxTID0gW1stMSwgXCLiiJIxXCJdLCBbLXIzLCBcIuKIkuKImjMvMlwiXSwgWy0wLjUsIFwi4oiSwr1cIl0sIFswLCBcIjBcIl0sIFswLjUsIFwiwr1cIl0sIFtyMywgXCLiiJozLzJcIl0sIFsxLCBcIjFcIl1dO1xuICBjb25zdCBmbXQgPSB2ID0+IHsgZm9yIChjb25zdCBbeCwgc10gb2YgVkFMUykgaWYgKE1hdGguYWJzKHYgLSB4KSA8IDFlLTYpIHJldHVybiBzOyByZXR1cm4gdi50b0ZpeGVkKDIpOyB9O1xuICBjb25zdCB0ciA9IE0gPT4gTVswXVswXSArIE1bMV1bMV0gKyBNWzJdWzJdO1xuICBjb25zdCBmbXROID0gdiA9PiBNYXRoLmFicyh2IC0gTWF0aC5yb3VuZCh2KSkgPCAxZS02ID8gU3RyaW5nKE1hdGgucm91bmQodikpLnJlcGxhY2UoXCItXCIsIFwi4oiSXCIpIDogZm10KHYpO1xuICBmdW5jdGlvbiBtYXRIVE1MKE0sIHNtYWxsKSB7XG4gICAgY29uc3QgY2VsbHMgPSBNLm1hcChyID0+IGA8dHI+JHtyLm1hcCh2ID0+IGA8dGQgc3R5bGU9XCJwYWRkaW5nOiR7c21hbGwgPyBcIjAgNHB4XCIgOiBcIjFweCA3cHhcIn07dGV4dC1hbGlnbjpjZW50ZXI7Ym9yZGVyOm5vbmVcIj4ke2ZtdCh2KX08L3RkPmApLmpvaW4oXCJcIil9PC90cj5gKS5qb2luKFwiXCIpO1xuICAgIHJldHVybiBgPHRhYmxlIHN0eWxlPVwiZGlzcGxheTppbmxpbmUtdGFibGU7Ym9yZGVyLWNvbGxhcHNlOnNlcGFyYXRlO2JvcmRlci1sZWZ0OjJweCBzb2xpZCAke0lOS307Ym9yZGVyLXJpZ2h0OjJweCBzb2xpZCAke0lOS307Ym9yZGVyLXJhZGl1czo2cHg7cGFkZGluZzowIDNweDttYXJnaW46MCAzcHg7dmVydGljYWwtYWxpZ246bWlkZGxlO2ZvbnQtc2l6ZToke3NtYWxsID8gXCIwLjhyZW1cIiA6IFwiMC45NXJlbVwifTtiYWNrZ3JvdW5kOm5vbmU7d2lkdGg6YXV0b1wiPiR7Y2VsbHN9PC90YWJsZT5gO1xuICB9XG4gIC8vIC0tLS0tLS0tLS0gb3BlcmF0aW9ucyBmb3IgUGFydCBBXG4gIGNvbnN0IE9QUyA9IFtcbiAgICB7azogXCJFXCIsIG46IFwiRVwiLCBNOiBJMywga2luZDogXCJpZFwiLCBkOiBcIlRoZSBpZGVudGl0eTogbm90aGluZyBtb3Zlcy5cIn0sXG4gICAge2s6IFwiQzJ6XCIsIG46IFwiQzxzdWI+Mjwvc3ViPig8aT56PC9pPilcIiwgTTogQ24oMiksIGtpbmQ6IFwicm90XCIsIGF4aXM6IFswLCAwLCAxXSwgYW5nOiBNYXRoLlBJLCBkOiBcIlJvdGF0ZSBieSAxODDCsCBhYm91dCA8aT56PC9pPi5cIn0sXG4gICAge2s6IFwiQzN6XCIsIG46IFwiQzxzdWI+Mzwvc3ViPig8aT56PC9pPilcIiwgTTogQ24oMyksIGtpbmQ6IFwicm90XCIsIGF4aXM6IFswLCAwLCAxXSwgYW5nOiAyICogTWF0aC5QSSAvIDMsIGQ6IFwiUm90YXRlIGNsb2Nrd2lzZSBieSAxMjDCsCBhYm91dCA8aT56PC9pPiwgbG9va2luZyBkb3duIGZyb20gKzxpPno8L2k+LlwifSxcbiAgICB7azogXCJDNHpcIiwgbjogXCJDPHN1Yj40PC9zdWI+KDxpPno8L2k+KVwiLCBNOiBDbig0KSwga2luZDogXCJyb3RcIiwgYXhpczogWzAsIDAsIDFdLCBhbmc6IE1hdGguUEkgLyAyLCBkOiBcIlJvdGF0ZSBjbG9ja3dpc2UgYnkgOTDCsCBhYm91dCA8aT56PC9pPiwgbG9va2luZyBkb3duIGZyb20gKzxpPno8L2k+LlwifSxcbiAgICB7azogXCJDNnpcIiwgbjogXCJDPHN1Yj42PC9zdWI+KDxpPno8L2k+KVwiLCBNOiBDbig2KSwga2luZDogXCJyb3RcIiwgYXhpczogWzAsIDAsIDFdLCBhbmc6IE1hdGguUEkgLyAzLCBkOiBcIlJvdGF0ZSBjbG9ja3dpc2UgYnkgNjDCsCBhYm91dCA8aT56PC9pPiwgbG9va2luZyBkb3duIGZyb20gKzxpPno8L2k+LlwifSxcbiAgICB7azogXCJDMnhcIiwgbjogXCJDPHN1Yj4yPC9zdWI+KDxpPng8L2k+KVwiLCBNOiBDbigyLCBbMSwgMCwgMF0pLCBraW5kOiBcInJvdFwiLCBheGlzOiBbMSwgMCwgMF0sIGFuZzogTWF0aC5QSSwgZDogXCJSb3RhdGUgYnkgMTgwwrAgYWJvdXQgPGk+eDwvaT4sIGFzIGZvciBhIEM8c3ViPjI8L3N1Yj4gYXhpcyBwZXJwZW5kaWN1bGFyIHRvIHRoZSBwcmluY2lwYWwgYXhpcy5cIn0sXG4gICAge2s6IFwic3h5XCIsIG46IFwiz4MoPGk+eHk8L2k+KSA9IM+DPHN1Yj5oPC9zdWI+XCIsIE06IHJlZmwoWzAsIDAsIDFdKSwga2luZDogXCJyZWZsXCIsIG5ybTogWzAsIDAsIDFdLCBkOiBcIlJlZmxlY3QgdGhyb3VnaCB0aGUgPGk+eHk8L2k+IHBsYW5lLCBwZXJwZW5kaWN1bGFyIHRvIDxpPno8L2k+LlwifSxcbiAgICB7azogXCJzeHpcIiwgbjogXCLPgyg8aT54ejwvaT4pXCIsIE06IHJlZmwoWzAsIDEsIDBdKSwga2luZDogXCJyZWZsXCIsIG5ybTogWzAsIDEsIDBdLCBkOiBcIlJlZmxlY3QgdGhyb3VnaCB0aGUgPGk+eHo8L2k+IHBsYW5lLCB3aGljaCBjb250YWlucyA8aT56PC9pPi5cIn0sXG4gICAge2s6IFwic3l6XCIsIG46IFwiz4MoPGk+eXo8L2k+KVwiLCBNOiByZWZsKFsxLCAwLCAwXSksIGtpbmQ6IFwicmVmbFwiLCBucm06IFsxLCAwLCAwXSwgZDogXCJSZWZsZWN0IHRocm91Z2ggdGhlIDxpPnl6PC9pPiBwbGFuZSwgd2hpY2ggY29udGFpbnMgPGk+ejwvaT4uXCJ9LFxuICAgIHtrOiBcImlcIiwgbjogXCI8aT5pPC9pPlwiLCBNOiBJTlYsIGtpbmQ6IFwiaW52XCIsIGQ6IFwiSW52ZXJ0IHRocm91Z2ggdGhlIG9yaWdpbi5cIn0sXG4gICAge2s6IFwiUzR6XCIsIG46IFwiUzxzdWI+NDwvc3ViPig8aT56PC9pPilcIiwgTTogU24oNCksIGtpbmQ6IFwiaW1wXCIsIGF4aXM6IFswLCAwLCAxXSwgYW5nOiBNYXRoLlBJIC8gMiwgZDogXCJSb3RhdGUgY2xvY2t3aXNlIGJ5IDkwwrAgYWJvdXQgPGk+ejwvaT4sIHRoZW4gcmVmbGVjdCB0aHJvdWdoIHRoZSA8aT54eTwvaT4gcGxhbmUuXCJ9XTtcbiAgLy8gLS0tLS0tLS0tLSBncm91cHMgZm9yIFBhcnRzIEIgYW5kIENcbiAgY29uc3QgR1JPVVBTID0ge1xuICAgIEMydjoge246IFwiQzxzdWI+MnY8L3N1Yj5cIiwgb3BzOiBbW1wiRVwiLCBJM10sIFtcIkM8c3ViPjI8L3N1Yj5cIiwgQ24oMildLCBbXCLPgzxzdWI+djwvc3ViPig8aT54ejwvaT4pXCIsIHJlZmwoWzAsIDEsIDBdKV0sIFtcIs+DPHN1Yj52PC9zdWI+4oCyKDxpPnl6PC9pPilcIiwgcmVmbChbMSwgMCwgMF0pXV0sXG4gICAgICBjbGFzc2VzOiBbWzAsIFwiRVwiXSwgWzEsIFwiQzxzdWI+Mjwvc3ViPlwiXSwgWzIsIFwiz4M8c3ViPnY8L3N1Yj4oPGk+eHo8L2k+KVwiXSwgWzMsIFwiz4M8c3ViPnY8L3N1Yj7igLIoPGk+eXo8L2k+KVwiXV0sXG4gICAgICByZWQ6IFwiSW4gQzxzdWI+MnY8L3N1Yj4gZXZlcnkgbWF0cml4IGlzIGRpYWdvbmFsLCBzbyA8aT54PC9pPiwgPGk+eTwvaT4sIGFuZCA8aT56PC9pPiBuZXZlciBtaXguIEVhY2ggY2FycmllcyBpdHMgb3duIHJvdyBvZiBjaGFyYWN0ZXJzOiA8aT54PC9pPiAoMSwg4oiSMSwgMSwg4oiSMSkgaXMgQjxzdWI+MTwvc3ViPiwgPGk+eTwvaT4gKDEsIOKIkjEsIOKIkjEsIDEpIGlzIEI8c3ViPjI8L3N1Yj4sIGFuZCA8aT56PC9pPiAoMSwgMSwgMSwgMSkgaXMgQTxzdWI+MTwvc3ViPi4gU28gzpMgPSBBPHN1Yj4xPC9zdWI+ICsgQjxzdWI+MTwvc3ViPiArIEI8c3ViPjI8L3N1Yj4uXCJ9LFxuICAgIEMzdjoge246IFwiQzxzdWI+M3Y8L3N1Yj5cIiwgb3BzOiBbW1wiRVwiLCBJM10sIFtcIkM8c3ViPjM8L3N1Yj5cIiwgQ24oMyldLCBbXCJDPHN1Yj4zPC9zdWI+PHN1cD4yPC9zdXA+XCIsIG11bChDbigzKSwgQ24oMykpXSwgW1wiz4M8c3ViPnY8L3N1Yj5cIiwgcmVmbChwbGFuZUF0KDApKV0sIFtcIs+DPHN1Yj52PC9zdWI+4oCyXCIsIHJlZmwocGxhbmVBdCg2MCkpXSwgW1wiz4M8c3ViPnY8L3N1Yj7igLNcIiwgcmVmbChwbGFuZUF0KDEyMCkpXV0sXG4gICAgICBjbGFzc2VzOiBbWzAsIFwiRVwiXSwgWzEsIFwiMkM8c3ViPjM8L3N1Yj5cIl0sIFszLCBcIjPPgzxzdWI+djwvc3ViPlwiXV0sXG4gICAgICByZWQ6IFwiQzxzdWI+Mzwvc3ViPiBhbmQgQzxzdWI+Mzwvc3ViPjxzdXA+Mjwvc3VwPiBzaGFyZSBhIGNoYXJhY3RlciwgYW5kIHNvIGRvIHRoZSB0aHJlZSByZWZsZWN0aW9uczogZWFjaCBzZXQgaXMgYSBjbGFzcy4gPGk+ejwvaT4gbmV2ZXIgbWl4ZXMgd2l0aCB0aGUgb3RoZXJzIGFuZCBpcyBBPHN1Yj4xPC9zdWI+ICgxLCAxLCAxKS4gQnV0IHRoZSByb3RhdGlvbnMgbWl4IDxpPng8L2k+IGFuZCA8aT55PC9pPiwgc28gdGhleSBmb3JtIGEgMiDDlyAyIGJsb2NrIHdpdGggY2hhcmFjdGVycyAoMiwg4oiSMSwgMCksIHRoZSB0d28tZGltZW5zaW9uYWwgcmVwcmVzZW50YXRpb24gRS4gU28gzpMgPSBBPHN1Yj4xPC9zdWI+ICsgRS5cIn0sXG4gICAgQzJoOiB7bjogXCJDPHN1Yj4yaDwvc3ViPlwiLCBvcHM6IFtbXCJFXCIsIEkzXSwgW1wiQzxzdWI+Mjwvc3ViPlwiLCBDbigyKV0sIFtcIjxpPmk8L2k+XCIsIElOVl0sIFtcIs+DPHN1Yj5oPC9zdWI+XCIsIHJlZmwoWzAsIDAsIDFdKV1dLFxuICAgICAgY2xhc3NlczogW1swLCBcIkVcIl0sIFsxLCBcIkM8c3ViPjI8L3N1Yj5cIl0sIFsyLCBcIjxpPmk8L2k+XCJdLCBbMywgXCLPgzxzdWI+aDwvc3ViPlwiXV0sXG4gICAgICByZWQ6IFwiQWdhaW4gZXZlcnkgbWF0cml4IGlzIGRpYWdvbmFsLiA8aT56PC9pPiAoMSwgMSwg4oiSMSwg4oiSMSkgaXMgQTxzdWI+dTwvc3ViPiwgYW5kIDxpPng8L2k+IGFuZCA8aT55PC9pPiBlYWNoIGdpdmUgKDEsIOKIkjEsIOKIkjEsIDEpLCB3aGljaCBpcyBCPHN1Yj51PC9zdWI+LiBTbyDOkyA9IEE8c3ViPnU8L3N1Yj4gKyAyQjxzdWI+dTwvc3ViPi4gQWxsIHRocmVlIGFyZSB1LCBiZWNhdXNlIGludmVyc2lvbiByZXZlcnNlcyBldmVyeSBjb29yZGluYXRlLlwifX07XG4gIGNvbnN0IGZpbmRPcCA9IChnLCBNKSA9PiBnLm9wcy5maW5kSW5kZXgobyA9PiBzYW1lKG9bMV0sIE0pKTtcblxuICAvLyAtLS0tLS0tLS0tIDNEIHZpZXcgZm9yIFBhcnQgQVxuICBmdW5jdGlvbiB2aWV3ZXIoc3RhdGUpIHtcbiAgICBjb25zdCBXID0gMzMwLCBIID0gMzAwLCBTID0gOTUsIE5TID0gXCJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Z1wiO1xuICAgIGNvbnN0IHN2Z0VsID0gKHRhZywgYXQpID0+IHsgY29uc3QgbiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnROUyhOUywgdGFnKTsgZm9yIChjb25zdCBrIGluIGF0KSBuLnNldEF0dHJpYnV0ZShrLCBhdFtrXSk7IHJldHVybiBuOyB9O1xuICAgIGNvbnN0IHJ4ID0gYSA9PiBbWzEsIDAsIDBdLCBbMCwgTWF0aC5jb3MoYSksIC1NYXRoLnNpbihhKV0sIFswLCBNYXRoLnNpbihhKSwgTWF0aC5jb3MoYSldXTtcbiAgICBjb25zdCByeiA9IGEgPT4gW1tNYXRoLmNvcyhhKSwgLU1hdGguc2luKGEpLCAwXSwgW01hdGguc2luKGEpLCBNYXRoLmNvcyhhKSwgMF0sIFswLCAwLCAxXV07XG4gICAgbGV0IFIgPSBtdWwocngoLTAuNCksIHJ6KC0xLjkyKSk7ICAvLyB4IHRvIHRoZSBsZWZ0LCB5IHRvIHRoZSByaWdodDsga2VlcHMgUCBhbmQgUOKAsiBhcGFydCBmb3IgZXZlcnkgb3BlcmF0aW9uXG4gICAgY29uc3Qgc3ZnID0gc3ZnRWwoXCJzdmdcIiwge3ZpZXdCb3g6IGAwIDAgJHtXfSAke0h9YCwgd2lkdGg6IFcsIGhlaWdodDogSCwgc3R5bGU6IFwiYmFja2dyb3VuZDojRkZGO2JvcmRlcjoxcHggc29saWQgI2QwZDBkMDtib3JkZXItcmFkaXVzOjRweDt0b3VjaC1hY3Rpb246bm9uZTtjdXJzb3I6Z3JhYjttYXgtd2lkdGg6MTAwJVwiLCByb2xlOiBcImltZ1wiLCBcImFyaWEtbGFiZWxcIjogXCJUaHJlZS1kaW1lbnNpb25hbCBheGVzIHdpdGggYSBwb2ludCBQIGFuZCBpdHMgaW1hZ2UgYWZ0ZXIgdGhlIGNob3NlbiBvcGVyYXRpb25cIn0pO1xuICAgIGNvbnN0IHByID0gcCA9PiB7IGNvbnN0IHEgPSBhcHAoUiwgcCk7IHJldHVybiB7eDogVyAvIDIgKyBTICogcVswXSwgeTogSCAvIDIgLSBTICogcVsyXSwgZDogcVsxXX07IH07XG4gICAgZnVuY3Rpb24gbGluZShhLCBiLCBhdCkgeyBjb25zdCBBID0gcHIoYSksIEIgPSBwcihiKTsgc3ZnLmFwcGVuZChzdmdFbChcImxpbmVcIiwge3gxOiBBLngsIHkxOiBBLnksIHgyOiBCLngsIHkyOiBCLnksIC4uLmF0fSkpOyB9XG4gICAgZnVuY3Rpb24gdGV4dChwLCBzLCBhdCkgeyBjb25zdCBBID0gcHIocCk7IGNvbnN0IHQgPSBzdmdFbChcInRleHRcIiwge3g6IEEueCwgeTogQS55LCBcImZvbnQtc2l6ZVwiOiAxMywgXCJ0ZXh0LWFuY2hvclwiOiBcIm1pZGRsZVwiLCBcImRvbWluYW50LWJhc2VsaW5lXCI6IFwibWlkZGxlXCIsIC4uLmF0fSk7IHQuaW5uZXJIVE1MID0gczsgc3ZnLmFwcGVuZCh0KTsgfVxuICAgIGZ1bmN0aW9uIGFycm93KHYsIGNvbCwgZGFzaCwgbGFiKSB7XG4gICAgICBsaW5lKFswLCAwLCAwXSwgdiwge3N0cm9rZTogY29sLCBcInN0cm9rZS13aWR0aFwiOiAyLCBcInN0cm9rZS1kYXNoYXJyYXlcIjogZGFzaCB8fCBcIlwifSk7XG4gICAgICBjb25zdCBBID0gcHIodiksIE8gPSBwcih2Lm1hcCh4ID0+IHggKiAwLjg2KSksIGR4ID0gQS54IC0gTy54LCBkeSA9IEEueSAtIE8ueSwgTCA9IE1hdGguaHlwb3QoZHgsIGR5KSB8fCAxLCB1eCA9IGR4IC8gTCwgdXkgPSBkeSAvIEw7XG4gICAgICBzdmcuYXBwZW5kKHN2Z0VsKFwicG9seWdvblwiLCB7cG9pbnRzOiBgJHtBLnh9LCR7QS55fSAke0EueCAtIDkgKiB1eCAtIDQgKiB1eX0sJHtBLnkgLSA5ICogdXkgKyA0ICogdXh9ICR7QS54IC0gOSAqIHV4ICsgNCAqIHV5fSwke0EueSAtIDkgKiB1eSAtIDQgKiB1eH1gLCBmaWxsOiBjb2x9KSk7XG4gICAgICB0ZXh0KHYubWFwKHggPT4geCAqIDEuMTMpLCBsYWIsIHtmaWxsOiBjb2wsIFwiZm9udC1zdHlsZVwiOiBcIml0YWxpY1wiLCBcImZvbnQtd2VpZ2h0XCI6IDYwMH0pO1xuICAgIH1cbiAgICBmdW5jdGlvbiBkcmF3KCkge1xuICAgICAgc3ZnLnJlcGxhY2VDaGlsZHJlbigpO1xuICAgICAgY29uc3Qgb3AgPSBzdGF0ZS5vcCwgdCA9IHN0YXRlLnQ7XG4gICAgICAvLyBzeW1tZXRyeSBlbGVtZW50XG4gICAgICBpZiAob3Aua2luZCA9PT0gXCJyb3RcIiB8fCBvcC5raW5kID09PSBcImltcFwiKSB7IGNvbnN0IGEgPSB1bml0KG9wLmF4aXMpOyBsaW5lKGEubWFwKHggPT4gLTEuNDUgKiB4KSwgYS5tYXAoeCA9PiAxLjQ1ICogeCksIHtzdHJva2U6IFJFRCwgXCJzdHJva2Utd2lkdGhcIjogMi41LCBcInN0cm9rZS1kYXNoYXJyYXlcIjogXCI3IDRcIn0pOyB9XG4gICAgICBjb25zdCBwbGFuZSA9IG4gPT4geyBjb25zdCB1ID0gdW5pdChuKSwgZTEgPSBNYXRoLmFicyh1WzJdKSA+IDAuOSA/IFsxLCAwLCAwXSA6IFswLCAwLCAxXSwgdjEgPSB1bml0KFtlMVsxXSAqIHVbMl0gLSBlMVsyXSAqIHVbMV0sIGUxWzJdICogdVswXSAtIGUxWzBdICogdVsyXSwgZTFbMF0gKiB1WzFdIC0gZTFbMV0gKiB1WzBdXSksIHYyID0gW3VbMV0gKiB2MVsyXSAtIHVbMl0gKiB2MVsxXSwgdVsyXSAqIHYxWzBdIC0gdVswXSAqIHYxWzJdLCB1WzBdICogdjFbMV0gLSB1WzFdICogdjFbMF1dLCBzID0gMS4yNTtcbiAgICAgICAgY29uc3QgcHRzID0gW1sxLCAxXSwgWzEsIC0xXSwgWy0xLCAtMV0sIFstMSwgMV1dLm1hcCgoW2EsIGJdKSA9PiBwcih2MS5tYXAoKHgsIGkpID0+IHMgKiAoYSAqIHggKyBiICogdjJbaV0pKSkpOyBzdmcuYXBwZW5kKHN2Z0VsKFwicG9seWdvblwiLCB7cG9pbnRzOiBwdHMubWFwKHAgPT4gYCR7cC54fSwke3AueX1gKS5qb2luKFwiIFwiKSwgZmlsbDogXCJyZ2JhKDIzMywyOCwzNiwwLjA5KVwiLCBzdHJva2U6IFJFRCwgXCJzdHJva2Utd2lkdGhcIjogMS4yfSkpOyB9O1xuICAgICAgaWYgKG9wLmtpbmQgPT09IFwicmVmbFwiKSBwbGFuZShvcC5ucm0pO1xuICAgICAgaWYgKG9wLmtpbmQgPT09IFwiaW1wXCIpIHBsYW5lKG9wLmF4aXMpO1xuICAgICAgLy8gYXhlc1xuICAgICAgYXJyb3coWzEuMTUsIDAsIDBdLCBJTkssIFwiXCIsIFwieFwiKTsgYXJyb3coWzAsIDEuMTUsIDBdLCBJTkssIFwiXCIsIFwieVwiKTsgYXJyb3coWzAsIDAsIDEuMTVdLCBJTkssIFwiXCIsIFwielwiKTtcbiAgICAgIGlmIChzdGF0ZS5zaG93QXhlcykgeyBjb25zdCBNID0gb3AuTTsgW1tcInjigLJcIiwgMF0sIFtcInnigLJcIiwgMV0sIFtcInrigLJcIiwgMl1dLmZvckVhY2goKFtsYWIsIGpdKSA9PiB7IGNvbnN0IHYgPSBbTVswXVtqXSwgTVsxXVtqXSwgTVsyXVtqXV0ubWFwKHggPT4gMC45NSAqIHgpOyBhcnJvdyh2LCBSRUQsIFwiNSAzXCIsIGxhYik7IH0pOyB9XG4gICAgICBpZiAob3Aua2luZCA9PT0gXCJpbnZcIikgeyBjb25zdCBPID0gcHIoWzAsIDAsIDBdKTsgc3ZnLmFwcGVuZChzdmdFbChcImNpcmNsZVwiLCB7Y3g6IE8ueCwgY3k6IE8ueSwgcjogNSwgZmlsbDogUkVEfSkpOyB9XG4gICAgICAvLyBwb2ludCBhbmQgaXRzIGltYWdlXG4gICAgICBjb25zdCBQID0gWzAuODUsIDAuNDUsIDAuN107XG4gICAgICBsZXQgUTtcbiAgICAgIGlmIChzdGF0ZS5zaG93SW1hZ2UgfHwgdCA+PSAxKSBRID0gYXBwKG9wLk0sIFApOyBlbHNlIGlmICh0IDw9IDApIFEgPSBQO1xuICAgICAgZWxzZSBpZiAob3Aua2luZCA9PT0gXCJyb3RcIikgUSA9IGFwcChyb3Qob3AuYXhpcywgLW9wLmFuZyAqIHQpLCBQKTtcbiAgICAgIGVsc2UgaWYgKG9wLmtpbmQgPT09IFwiaW1wXCIpIFEgPSB0IDwgMC41ID8gYXBwKHJvdChvcC5heGlzLCAtb3AuYW5nICogMiAqIHQpLCBQKSA6ICgoKSA9PiB7IGNvbnN0IEEgPSBhcHAocm90KG9wLmF4aXMsIC1vcC5hbmcpLCBQKSwgQiA9IGFwcChvcC5NLCBQKSwgdSA9IDIgKiB0IC0gMTsgcmV0dXJuIEEubWFwKCh4LCBpKSA9PiB4ICsgdSAqIChCW2ldIC0geCkpOyB9KSgpO1xuICAgICAgZWxzZSB7IGNvbnN0IEIgPSBhcHAob3AuTSwgUCk7IFEgPSBQLm1hcCgoeCwgaSkgPT4geCArIHQgKiAoQltpXSAtIHgpKTsgfVxuICAgICAgY29uc3QgZHJvcCA9IChwLCBjb2wpID0+IHsgbGluZShwLCBbcFswXSwgcFsxXSwgMF0sIHtzdHJva2U6IGNvbCwgXCJzdHJva2Utd2lkdGhcIjogMSwgXCJzdHJva2UtZGFzaGFycmF5XCI6IFwiMiAzXCJ9KTsgbGluZShbMCwgMCwgMF0sIFtwWzBdLCBwWzFdLCAwXSwge3N0cm9rZTogY29sLCBcInN0cm9rZS13aWR0aFwiOiAxLCBcInN0cm9rZS1kYXNoYXJyYXlcIjogXCIyIDNcIn0pOyB9O1xuICAgICAgZHJvcChQLCBHUkVZKTtcbiAgICAgIGNvbnN0IEEgPSBwcihQKTsgc3ZnLmFwcGVuZChzdmdFbChcImNpcmNsZVwiLCB7Y3g6IEEueCwgY3k6IEEueSwgcjogNywgZmlsbDogUkVEfSkpOyB0ZXh0KFAubWFwKCh4LCBpKSA9PiB4ICsgWzAuMTIsIDAuMTIsIDAuMTRdW2ldKSwgXCJQXCIsIHtmaWxsOiBSRUQsIFwiZm9udC13ZWlnaHRcIjogNzAwfSk7XG4gICAgICBpZiAoc3RhdGUuc2hvd0ltYWdlIHx8ICh0ID4gMCAmJiB0IDwgMSkpIHtcbiAgICAgICAgZHJvcChRLCBEQVJLKTtcbiAgICAgICAgY29uc3QgQiA9IHByKFEpOyBzdmcuYXBwZW5kKHN2Z0VsKFwiY2lyY2xlXCIsIHtjeDogQi54LCBjeTogQi55LCByOiA3LCBmaWxsOiBcIiNGRkZcIiwgc3Ryb2tlOiBJTkssIFwic3Ryb2tlLXdpZHRoXCI6IDJ9KSk7XG4gICAgICAgIGlmICh0ID49IDEgfHwgc3RhdGUuc2hvd0ltYWdlKSB0ZXh0KFEubWFwKCh4LCBpKSA9PiB4ICsgWzAuMTIsIDAuMTIsIDAuMTRdW2ldKSwgXCJQ4oCyXCIsIHtmaWxsOiBJTkssIFwiZm9udC13ZWlnaHRcIjogNzAwfSk7XG4gICAgICB9XG4gICAgfVxuICAgIGxldCBkcmFnID0gbnVsbDtcbiAgICBzdmcuYWRkRXZlbnRMaXN0ZW5lcihcInBvaW50ZXJkb3duXCIsIGUgPT4geyBkcmFnID0gW2UuY2xpZW50WCwgZS5jbGllbnRZXTsgc3ZnLnNldFBvaW50ZXJDYXB0dXJlKGUucG9pbnRlcklkKTsgc3ZnLnN0eWxlLmN1cnNvciA9IFwiZ3JhYmJpbmdcIjsgfSk7XG4gICAgc3ZnLmFkZEV2ZW50TGlzdGVuZXIoXCJwb2ludGVybW92ZVwiLCBlID0+IHsgaWYgKCFkcmFnKSByZXR1cm47IGNvbnN0IGR4ID0gZS5jbGllbnRYIC0gZHJhZ1swXSwgZHkgPSBlLmNsaWVudFkgLSBkcmFnWzFdOyBkcmFnID0gW2UuY2xpZW50WCwgZS5jbGllbnRZXTsgUiA9IG11bChyeChkeSAqIDAuMDEpLCBtdWwoUiwgcnooZHggKiAwLjAxKSkpOyBkcmF3KCk7IH0pO1xuICAgIHN2Zy5hZGRFdmVudExpc3RlbmVyKFwicG9pbnRlcnVwXCIsICgpID0+IHsgZHJhZyA9IG51bGw7IHN2Zy5zdHlsZS5jdXJzb3IgPSBcImdyYWJcIjsgfSk7XG4gICAgcmV0dXJuIHtzdmcsIGRyYXd9O1xuICB9XG5cbiAgZnVuY3Rpb24gcGFydEEoYm9keSkge1xuICAgIGNvbnN0IHN0YXRlID0ge29wOiBPUFNbMV0sIHQ6IDAsIHNob3dJbWFnZTogZmFsc2UsIHNob3dBeGVzOiBmYWxzZX07XG4gICAgY29uc3QgcGljayA9IGVsKFwiZGl2XCIsIFwiZWMtcGlja2VyXCIpOyBjb25zdCBsYWIgPSBlbChcImxhYmVsXCIpOyBsYWIuaW5uZXJIVE1MID0gXCJPcGVyYXRpb24gXCI7XG4gICAgY29uc3Qgc2VsID0gZWwoXCJzZWxlY3RcIik7IE9QUy5mb3JFYWNoKChvLCBpKSA9PiB7IGNvbnN0IG9wdCA9IGVsKFwib3B0aW9uXCIpOyBvcHQudmFsdWUgPSBpOyBvcHQuaW5uZXJIVE1MID0gby5uLnJlcGxhY2UoLzxbXj5dKz4vZywgXCJcIik7IHNlbC5hcHBlbmQob3B0KTsgfSk7IHNlbC52YWx1ZSA9IDE7IGxhYi5hcHBlbmQoc2VsKTsgcGljay5hcHBlbmQobGFiKTtcbiAgICBjb25zdCB2ID0gdmlld2VyKHN0YXRlKTtcbiAgICBjb25zdCBjdGwgPSBlbChcImRpdlwiKTsgY3RsLnN0eWxlLm1hcmdpblRvcCA9IFwiMC40cmVtXCI7XG4gICAgY29uc3QgcGxheSA9IGJ0bihcIlNob3cgdGhlIG9wZXJhdGlvblwiKSwgYXhlcyA9IGVsKFwibGFiZWxcIiwgXCJlYy1zbWFsbFwiKTsgYXhlcy5zdHlsZS5jc3NUZXh0ID0gXCJkaXNwbGF5OmZsZXg7Z2FwOjAuMzVyZW07YWxpZ24taXRlbXM6Y2VudGVyO21hcmdpbi10b3A6MC4ycmVtXCI7XG4gICAgY29uc3QgYXhCb3ggPSBlbChcImlucHV0XCIpOyBheEJveC50eXBlID0gXCJjaGVja2JveFwiOyBheGVzLmFwcGVuZChheEJveCwgZG9jdW1lbnQuY3JlYXRlVGV4dE5vZGUoXCJTaG93IHdoZXJlIHRoZSB4LCB5LCBhbmQgeiBheGVzIGdvIChhIGhpbnQpXCIpKTtcbiAgICBjdGwuYXBwZW5kKHBsYXksIGF4ZXMpO1xuICAgIGNvbnN0IGxlZnQgPSBlbChcImRpdlwiKTsgbGVmdC5hcHBlbmQodi5zdmcsIGVsKFwiZGl2XCIsIFwiYXNzdW1wdGlvbnNcIiwgXCJEcmFnIHRvIHJvdGF0ZSB0aGUgdmlldy5cIiksIGN0bCk7XG4gICAgY29uc3QgcmlnaHQgPSBlbChcImRpdlwiKTsgcmlnaHQuc3R5bGUuY3NzVGV4dCA9IFwiZmxleDoxIDEgMjByZW07bWluLXdpZHRoOjE3cmVtXCI7XG4gICAgY29uc3QgZGVzYyA9IGVsKFwicFwiKSwgY29vcmRzID0gZWwoXCJwXCIsIFwiZWMtc21hbGxcIik7XG4gICAgY29uc3QgZ3JpZCA9IGVsKFwidGFibGVcIik7IGdyaWQuc3R5bGUuY3NzVGV4dCA9IGBkaXNwbGF5OmlubGluZS10YWJsZTtib3JkZXItY29sbGFwc2U6c2VwYXJhdGU7Ym9yZGVyLWxlZnQ6MnB4IHNvbGlkICR7SU5LfTtib3JkZXItcmlnaHQ6MnB4IHNvbGlkICR7SU5LfTtib3JkZXItcmFkaXVzOjhweDtwYWRkaW5nOjJweCA0cHg7d2lkdGg6YXV0bztiYWNrZ3JvdW5kOm5vbmVgO1xuICAgIGNvbnN0IHNlbHMgPSBbXTtcbiAgICBmb3IgKGxldCBpID0gMDsgaSA8IDM7IGkrKykgeyBjb25zdCB0cl8gPSBlbChcInRyXCIpOyBmb3IgKGxldCBqID0gMDsgaiA8IDM7IGorKykgeyBjb25zdCB0ZCA9IGVsKFwidGRcIik7IHRkLnN0eWxlLmNzc1RleHQgPSBcInBhZGRpbmc6MnB4O2JvcmRlcjpub25lXCI7IGNvbnN0IHMgPSBlbChcInNlbGVjdFwiKTsgcy5zdHlsZS5jc3NUZXh0ID0gXCJmb250OmluaGVyaXQ7Zm9udC1zaXplOjAuOXJlbTtwYWRkaW5nOjAuMXJlbSAwO2JvcmRlcjoycHggc29saWQgI2M4YzhjODtib3JkZXItcmFkaXVzOjRweFwiO1xuICAgICAgcy5hcHBlbmQoZWwoXCJvcHRpb25cIiwgXCJcIiwgXCI/XCIpKTsgVkFMUy5mb3JFYWNoKChbeCwgdF0pID0+IHsgY29uc3QgbyA9IGVsKFwib3B0aW9uXCIpOyBvLnZhbHVlID0geDsgby50ZXh0Q29udGVudCA9IHQ7IHMuYXBwZW5kKG8pOyB9KTsgcy5vbmNoYW5nZSA9ICgpID0+IHsgcy5zdHlsZS5ib3JkZXJDb2xvciA9IFwiI2M4YzhjOFwiOyBmYi5pbm5lckhUTUwgPSBcIlwiOyB9OyB0ZC5hcHBlbmQocyk7IHRyXy5hcHBlbmQodGQpOyBzZWxzLnB1c2gocyk7IH0gZ3JpZC5hcHBlbmQodHJfKTsgfVxuICAgIGNvbnN0IGVxbiA9IGVsKFwiZGl2XCIpOyBlcW4uc3R5bGUuY3NzVGV4dCA9IFwiZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6MC4zcmVtO2ZsZXgtd3JhcDpub3dyYXA7bWFyZ2luOjAuNHJlbSAwO292ZXJmbG93LXg6YXV0b1wiO1xuICAgIGNvbnN0IHZlYyA9IHMgPT4gYDx0YWJsZSBzdHlsZT1cImRpc3BsYXk6aW5saW5lLXRhYmxlO2JvcmRlci1jb2xsYXBzZTpzZXBhcmF0ZTtib3JkZXItbGVmdDoycHggc29saWQgJHtJTkt9O2JvcmRlci1yaWdodDoycHggc29saWQgJHtJTkt9O2JvcmRlci1yYWRpdXM6NnB4O3BhZGRpbmc6MCAzcHg7d2lkdGg6YXV0bztiYWNrZ3JvdW5kOm5vbmVcIj4ke3MubWFwKHggPT4gYDx0cj48dGQgc3R5bGU9XCJwYWRkaW5nOjNweCA2cHg7Ym9yZGVyOm5vbmU7dGV4dC1hbGlnbjpjZW50ZXJcIj4ke3h9PC90ZD48L3RyPmApLmpvaW4oXCJcIil9PC90YWJsZT5gO1xuICAgIGVxbi5pbm5lckhUTUwgPSB2ZWMoW1wiPGk+eDwvaT7igLJcIiwgXCI8aT55PC9pPuKAslwiLCBcIjxpPno8L2k+4oCyXCJdKSArIFwiPHNwYW4+PTwvc3Bhbj5cIjsgZXFuLmFwcGVuZChncmlkKTsgZXFuLmluc2VydEFkamFjZW50SFRNTChcImJlZm9yZWVuZFwiLCB2ZWMoW1wiPGk+eDwvaT5cIiwgXCI8aT55PC9pPlwiLCBcIjxpPno8L2k+XCJdKSk7XG4gICAgY29uc3Qgcm93ID0gZWwoXCJkaXZcIik7IGNvbnN0IGNoZWNrID0gYnRuKFwiQ2hlY2tcIiwgdHJ1ZSksIHNob3cgPSBidG4oXCJTaG93IHRoZSBhbnN3ZXJcIiksIGNsZWFyID0gYnRuKFwiQ2xlYXJcIik7IHJvdy5hcHBlbmQoY2hlY2ssIHNob3csIGNsZWFyKTtcbiAgICBjb25zdCBmYiA9IGVsKFwiZGl2XCIpOyBmYi5zdHlsZS5tYXJnaW5Ub3AgPSBcIjAuM3JlbVwiO1xuICAgIHJpZ2h0LmFwcGVuZChkZXNjLCBlbChcInBcIiwgXCJcIiwgXCJGaWxsIGluIHRoZSBtYXRyaXggdGhhdCB0dXJucyAoPGk+eDwvaT4sIDxpPnk8L2k+LCA8aT56PC9pPikgaW50byAoPGk+eDwvaT7igLIsIDxpPnk8L2k+4oCyLCA8aT56PC9pPuKAsiksIHRoZW4gY2hlY2sgaXQuXCIpLCBlcW4sIHJvdywgZmIsIGNvb3Jkcyk7XG4gICAgY29uc3QgdG9wID0gZWwoXCJkaXZcIik7IHRvcC5zdHlsZS5jc3NUZXh0ID0gXCJkaXNwbGF5OmZsZXg7ZmxleC13cmFwOndyYXA7Z2FwOjEuMjVyZW07YWxpZ24taXRlbXM6ZmxleC1zdGFydFwiOyB0b3AuYXBwZW5kKGxlZnQsIHJpZ2h0KTtcbiAgICBmdW5jdGlvbiB1cGRhdGUoKSB7XG4gICAgICBjb25zdCBvcCA9IHN0YXRlLm9wOyBkZXNjLmlubmVySFRNTCA9IGA8Yj4ke29wLm59LjwvYj4gJHtvcC5kfWA7XG4gICAgICBjb25zdCBQID0gWzAuODUsIDAuNDUsIDAuN10sIFEgPSBhcHAob3AuTSwgUCk7XG4gICAgICBjb29yZHMuaW5uZXJIVE1MID0gc3RhdGUuc2hvd0ltYWdlID8gYFAgPSAoJHtQLm1hcChmbXROKS5qb2luKFwiLCBcIil9KSBtb3ZlcyB0byBQ4oCyID0gKCR7US5tYXAoeCA9PiAoTWF0aC5hYnMoeCkgPCAxZS05ID8gMCA6IHgpLnRvRml4ZWQoMikucmVwbGFjZShcIi1cIiwgXCLiiJJcIikpLmpvaW4oXCIsIFwiKX0pLmAgOiBcIlwiO1xuICAgICAgdi5kcmF3KCk7XG4gICAgfVxuICAgIGxldCByYWYgPSBudWxsO1xuICAgIHBsYXkub25jbGljayA9ICgpID0+IHsgY2FuY2VsQW5pbWF0aW9uRnJhbWUocmFmKTsgc3RhdGUuc2hvd0ltYWdlID0gZmFsc2U7IGNvbnN0IHQwID0gcGVyZm9ybWFuY2Uubm93KCksIGR1ciA9IHN0YXRlLm9wLmtpbmQgPT09IFwiaWRcIiA/IDMwMCA6IDE1MDA7XG4gICAgICBjb25zdCBzdGVwID0gbm93ID0+IHsgc3RhdGUudCA9IE1hdGgubWluKDEsIChub3cgLSB0MCkgLyBkdXIpOyBpZiAoc3RhdGUudCA+PSAxKSB7IHN0YXRlLnNob3dJbWFnZSA9IHRydWU7IHN0YXRlLnQgPSAwOyB9IHVwZGF0ZSgpOyBpZiAoIXN0YXRlLnNob3dJbWFnZSkgcmFmID0gcmVxdWVzdEFuaW1hdGlvbkZyYW1lKHN0ZXApOyB9OyByYWYgPSByZXF1ZXN0QW5pbWF0aW9uRnJhbWUoc3RlcCk7IH07XG4gICAgYXhCb3gub25jaGFuZ2UgPSAoKSA9PiB7IHN0YXRlLnNob3dBeGVzID0gYXhCb3guY2hlY2tlZDsgdXBkYXRlKCk7IH07XG4gICAgc2VsLm9uY2hhbmdlID0gKCkgPT4geyBjYW5jZWxBbmltYXRpb25GcmFtZShyYWYpOyBzdGF0ZS5vcCA9IE9QU1src2VsLnZhbHVlXTsgc3RhdGUudCA9IDA7IHN0YXRlLnNob3dJbWFnZSA9IGZhbHNlOyBzZWxzLmZvckVhY2gocyA9PiB7IHMudmFsdWUgPSBcIj9cIjsgcy5zdHlsZS5ib3JkZXJDb2xvciA9IFwiI2M4YzhjOFwiOyB9KTsgZmIuaW5uZXJIVE1MID0gXCJcIjsgdXBkYXRlKCk7IH07XG4gICAgY2xlYXIub25jbGljayA9ICgpID0+IHsgc2Vscy5mb3JFYWNoKHMgPT4geyBzLnZhbHVlID0gXCI/XCI7IHMuc3R5bGUuYm9yZGVyQ29sb3IgPSBcIiNjOGM4YzhcIjsgfSk7IGZiLmlubmVySFRNTCA9IFwiXCI7IH07XG4gICAgZnVuY3Rpb24gdmVyZGljdChhbGxSaWdodCwgd3JvbmcpIHtcbiAgICAgIGNvbnN0IE0gPSBzdGF0ZS5vcC5NLCBkID0gW01bMF1bMF0sIE1bMV1bMV0sIE1bMl1bMl1dO1xuICAgICAgaWYgKGFsbFJpZ2h0KSBmYi5pbm5lckhUTUwgPSBgPHA+PGI+UmlnaHQuPC9iPiBJdHMgY2hhcmFjdGVyIGlzIHRoZSB0cmFjZSwgdGhlIHN1bSBvZiB0aGUgZGlhZ29uYWw6IM+HID0gJHtkLm1hcChmbXQpLmpvaW4oXCIgKyBcIikucmVwbGFjZSgvXFwrIOKIki9nLCBcIuKIkiBcIil9ID0gJHtmbXROKHRyKE0pKX0uPC9wPmA7XG4gICAgICBlbHNlIGZiLmlubmVySFRNTCA9IGA8cD48YiBzdHlsZT1cImNvbG9yOiR7UkVEfVwiPiR7d3Jvbmd9IG9mIDkgZW50cmllcyAke3dyb25nID09PSAxID8gXCJpc1wiIDogXCJhcmVcIn0gbm90IHJpZ2h0IHlldDwvYj4gKG91dGxpbmVkIGluIHJlZCkuIENvbHVtbiAxIGlzIHdoZXJlIHRoZSA8aT54PC9pPiBheGlzIGVuZHMgdXAsIGNvbHVtbiAyIHRoZSA8aT55PC9pPiBheGlzLCBhbmQgY29sdW1uIDMgdGhlIDxpPno8L2k+IGF4aXMuIFRpY2sgdGhlIGhpbnQgYm94IHRvIHNlZSB0aGVtLjwvcD5gO1xuICAgIH1cbiAgICBjaGVjay5vbmNsaWNrID0gKCkgPT4geyBjb25zdCBNID0gc3RhdGUub3AuTTsgbGV0IHdyb25nID0gMCwgYmxhbmsgPSAwO1xuICAgICAgc2Vscy5mb3JFYWNoKChzLCBrKSA9PiB7IGNvbnN0IHdhbnQgPSBNW01hdGguZmxvb3IoayAvIDMpXVtrICUgM107IGlmIChzLnZhbHVlID09PSBcIj9cIikgeyBibGFuaysrOyB3cm9uZysrOyBzLnN0eWxlLmJvcmRlckNvbG9yID0gUkVEOyB9IGVsc2UgeyBjb25zdCBvayA9IE1hdGguYWJzKCtzLnZhbHVlIC0gd2FudCkgPCAxZS02OyBzLnN0eWxlLmJvcmRlckNvbG9yID0gb2sgPyBJTksgOiBSRUQ7IGlmICghb2spIHdyb25nKys7IH0gfSk7XG4gICAgICB2ZXJkaWN0KHdyb25nID09PSAwLCB3cm9uZyk7IH07XG4gICAgc2hvdy5vbmNsaWNrID0gKCkgPT4geyBjb25zdCBNID0gc3RhdGUub3AuTTsgc2Vscy5mb3JFYWNoKChzLCBrKSA9PiB7IGNvbnN0IHdhbnQgPSBNW01hdGguZmxvb3IoayAvIDMpXVtrICUgM107IHMudmFsdWUgPSBWQUxTLmZpbmQoKFt4XSkgPT4gTWF0aC5hYnMoeCAtIHdhbnQpIDwgMWUtNilbMF07IHMuc3R5bGUuYm9yZGVyQ29sb3IgPSBJTks7IH0pOyB2ZXJkaWN0KHRydWUsIDApOyB9O1xuICAgIHVwZGF0ZSgpOyBib2R5LmFwcGVuZChwaWNrLCB0b3ApO1xuICB9XG5cbiAgZnVuY3Rpb24gcGFydEIoYm9keSkge1xuICAgIGxldCBnID0gR1JPVVBTLkMydiwgZmlsbGVkID0ge30sIHJpZ2h0ID0gMCwgY3VyID0gbnVsbDtcbiAgICBjb25zdCBwaWNrID0gZWwoXCJkaXZcIiwgXCJlYy1waWNrZXJcIik7IGNvbnN0IGxhYiA9IGVsKFwibGFiZWxcIiwgXCJcIiwgXCJQb2ludCBncm91cCBcIik7IGNvbnN0IHNlbCA9IGVsKFwic2VsZWN0XCIpO1xuICAgIE9iamVjdC5lbnRyaWVzKEdST1VQUykuZm9yRWFjaCgoW2ssIEddKSA9PiB7IGNvbnN0IG8gPSBlbChcIm9wdGlvblwiKTsgby52YWx1ZSA9IGs7IG8udGV4dENvbnRlbnQgPSBHLm4ucmVwbGFjZSgvPFtePl0rPi9nLCBcIlwiKTsgc2VsLmFwcGVuZChvKTsgfSk7IGxhYi5hcHBlbmQoc2VsKTsgcGljay5hcHBlbmQobGFiKTtcbiAgICBjb25zdCBpbnRybyA9IGVsKFwicFwiLCBcIlwiLCBcIkNsaWNrIGFuIGVtcHR5IGNlbGwuIEVhY2ggZW50cnkgaXMgKHJvdykgw5cgKGNvbHVtbik6IGRvIHRoZSBjb2x1bW4gb3BlcmF0aW9uIGZpcnN0LCB0aGVuIHRoZSByb3cgb3BlcmF0aW9uLiBEZWNpZGUgd2hpY2ggc2luZ2xlIG9wZXJhdGlvbiB0aGUgcGFpciBpcyBlcXVhbCB0bywgYW5kIHRoZSBtYXRyaWNlcyB3aWxsIGNoZWNrIGl0LlwiKTtcbiAgICBjb25zdCB0YmwgPSBlbChcInRhYmxlXCIpOyB0Ymwuc3R5bGUuY3NzVGV4dCA9IFwid2lkdGg6YXV0bztib3JkZXItY29sbGFwc2U6Y29sbGFwc2U7bWFyZ2luOjAuNHJlbSAwO2JhY2tncm91bmQ6I0ZGRlwiO1xuICAgIGNvbnN0IGFzayA9IGVsKFwiZGl2XCIpOyBjb25zdCBzY29yZSA9IGVsKFwicFwiLCBcImVjLXNtYWxsXCIpOyBjb25zdCBkb25lID0gZWwoXCJkaXZcIik7XG4gICAgY29uc3Qgcm93MiA9IGVsKFwiZGl2XCIpOyBjb25zdCBmaWxsID0gYnRuKFwiRmlsbCBpbiB0aGUgcmVzdFwiKSwgcmVzZXQgPSBidG4oXCJTdGFydCBhZ2FpblwiKTsgcm93Mi5hcHBlbmQoZmlsbCwgcmVzZXQpO1xuICAgIGZ1bmN0aW9uIGRyYXdUYWJsZSgpIHtcbiAgICAgIHRibC5pbm5lckhUTUwgPSBcIlwiOyBjb25zdCBoID0gZy5vcHMubGVuZ3RoO1xuICAgICAgY29uc3QgaHIgPSBlbChcInRyXCIpOyBoci5hcHBlbmQoZWwoXCJ0aFwiLCBcIlwiLCBnLm4pKTsgZy5vcHMuZm9yRWFjaChvID0+IHsgY29uc3QgdGggPSBlbChcInRoXCIsIFwiXCIsIG9bMF0pOyBoci5hcHBlbmQodGgpOyB9KTsgdGJsLmFwcGVuZChocik7XG4gICAgICBbLi4udGJsLnF1ZXJ5U2VsZWN0b3JBbGwoXCJ0aFwiKV0uZm9yRWFjaCh0aCA9PiB0aC5zdHlsZS5jc3NUZXh0ID0gXCJwYWRkaW5nOjRweCA5cHg7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JhY2tncm91bmQ6I0Y0RjRGNDt0ZXh0LWFsaWduOmNlbnRlclwiKTtcbiAgICAgIGcub3BzLmZvckVhY2goKGEsIGkpID0+IHsgY29uc3QgdHJfID0gZWwoXCJ0clwiKTsgY29uc3QgdGggPSBlbChcInRoXCIsIFwiXCIsIGFbMF0pOyB0aC5zdHlsZS5jc3NUZXh0ID0gXCJwYWRkaW5nOjRweCA5cHg7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JhY2tncm91bmQ6I0Y0RjRGNDt0ZXh0LWFsaWduOmNlbnRlclwiOyB0cl8uYXBwZW5kKHRoKTtcbiAgICAgICAgZy5vcHMuZm9yRWFjaCgoYiwgaikgPT4geyBjb25zdCB0ZCA9IGVsKFwidGRcIik7IHRkLnN0eWxlLmNzc1RleHQgPSBcInBhZGRpbmc6MnB4O2JvcmRlcjoxcHggc29saWQgI2QwZDBkMDt0ZXh0LWFsaWduOmNlbnRlcjttaW4td2lkdGg6NC4ycmVtXCI7XG4gICAgICAgICAgY29uc3Qga2V5ID0gaSArIFwiLFwiICsgajtcbiAgICAgICAgICBpZiAoZmlsbGVkW2tleV0pIHsgdGQuaW5uZXJIVE1MID0gZy5vcHNbZmlsbGVkW2tleV0uYW5zXVswXTsgdGQuc3R5bGUuY29sb3IgPSBmaWxsZWRba2V5XS5vayA/IElOSyA6IFJFRDsgdGQuc3R5bGUuZm9udFdlaWdodCA9IGZpbGxlZFtrZXldLm9rID8gNDAwIDogNjAwOyB9XG4gICAgICAgICAgZWxzZSB7IGNvbnN0IGJfID0gYnRuKFwiP1wiKTsgYl8uc3R5bGUuY3NzVGV4dCA9IFwibWFyZ2luOjA7cGFkZGluZzowLjFyZW0gMC42cmVtO1wiICsgKGN1ciA9PT0ga2V5ID8gYGJvcmRlci1jb2xvcjoke1JFRH07Y29sb3I6JHtSRUR9YCA6IFwiXCIpOyBiXy5vbmNsaWNrID0gKCkgPT4geyBjdXIgPSBrZXk7IGRyYXdUYWJsZSgpOyBhc2tDZWxsKGksIGopOyB9OyB0ZC5hcHBlbmQoYl8pOyB9XG4gICAgICAgICAgdHJfLmFwcGVuZCh0ZCk7IH0pOyB0YmwuYXBwZW5kKHRyXyk7IH0pO1xuICAgICAgY29uc3QgbiA9IE9iamVjdC5rZXlzKGZpbGxlZCkubGVuZ3RoOyBzY29yZS50ZXh0Q29udGVudCA9IGAke259IG9mICR7aCAqIGh9IGNlbGxzIGZpbGxlZDsgJHtyaWdodH0gcmlnaHQgZmlyc3QgdGltZS5gO1xuICAgICAgaWYgKG4gPT09IGggKiBoKSBmaW5pc2goKTtcbiAgICB9XG4gICAgZnVuY3Rpb24gYXNrQ2VsbChpLCBqKSB7XG4gICAgICBhc2suaW5uZXJIVE1MID0gXCJcIjsgY29uc3QgQSA9IGcub3BzW2ldLCBCID0gZy5vcHNbal0sIFAgPSBtdWwoQVsxXSwgQlsxXSksIGFucyA9IGZpbmRPcChnLCBQKTtcbiAgICAgIGFzay5hcHBlbmQoZWwoXCJwXCIsIFwiXCIsIGA8Yj4ke0FbMF19IMOXICR7QlswXX08L2I+OiBmaXJzdCAke0JbMF19LCB0aGVuICR7QVswXX0uIFdoaWNoIG9wZXJhdGlvbiBpcyBpdD9gKSk7XG4gICAgICBjb25zdCByID0gZWwoXCJkaXZcIik7IHIuc3R5bGUuY3NzVGV4dCA9IFwiZGlzcGxheTpmbGV4O2dhcDowLjM1cmVtO2ZsZXgtd3JhcDp3cmFwXCI7XG4gICAgICBnLm9wcy5mb3JFYWNoKChvLCBrKSA9PiB7IGNvbnN0IHggPSBidG4ob1swXSk7IHgub25jbGljayA9ICgpID0+IHsgY29uc3Qgb2sgPSBrID09PSBhbnM7IGZpbGxlZFtpICsgXCIsXCIgKyBqXSA9IHthbnMsIG9rfTsgaWYgKG9rKSByaWdodCsrOyBjdXIgPSBudWxsO1xuICAgICAgICBhc2suaW5uZXJIVE1MID0gYDxwPjxiIHN0eWxlPVwiY29sb3I6JHtvayA/IElOSyA6IFJFRH1cIj4ke29rID8gXCJSaWdodC5cIiA6IGBJdCBpcyAke2cub3BzW2Fuc11bMF19LmB9PC9iPjwvcD48ZGl2IHN0eWxlPVwiZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtmbGV4LXdyYXA6d3JhcDtnYXA6MC4ycmVtXCI+JHttYXRIVE1MKEFbMV0sIHRydWUpfTxzcGFuPsOXPC9zcGFuPiR7bWF0SFRNTChCWzFdLCB0cnVlKX08c3Bhbj49PC9zcGFuPiR7bWF0SFRNTChQLCB0cnVlKX08c3Bhbj49ICR7Zy5vcHNbYW5zXVswXX08L3NwYW4+PC9kaXY+YDtcbiAgICAgICAgZHJhd1RhYmxlKCk7IH07IHIuYXBwZW5kKHgpOyB9KTtcbiAgICAgIGFzay5hcHBlbmQocik7XG4gICAgfVxuICAgIGZ1bmN0aW9uIGZpbmlzaCgpIHtcbiAgICAgIGNvbnN0IHN5bSA9IGcub3BzLmV2ZXJ5KChfLCBpKSA9PiBnLm9wcy5ldmVyeSgoXywgaikgPT4gc2FtZShtdWwoZy5vcHNbaV1bMV0sIGcub3BzW2pdWzFdKSwgbXVsKGcub3BzW2pdWzFdLCBnLm9wc1tpXVsxXSkpKSk7XG4gICAgICBkb25lLmlubmVySFRNTCA9IGA8cD48Yj5UYWJsZSBjb21wbGV0ZS48L2I+IEV2ZXJ5IHByb2R1Y3QgaXMgYW5vdGhlciBvcGVyYXRpb24gb2YgdGhlIGdyb3VwIChjbG9zdXJlKSwgRSBhcHBlYXJzIG9uY2UgaW4gZXZlcnkgcm93IChldmVyeSBvcGVyYXRpb24gaGFzIGFuIGludmVyc2UpLCBhbmQgZWFjaCBvcGVyYXRpb24gYXBwZWFycyBleGFjdGx5IG9uY2UgaW4gZWFjaCByb3cgYW5kIGNvbHVtbi4gJHtzeW0gPyBcIlRoaXMgdGFibGUgaXMgc3ltbWV0cmljIGFib3V0IGl0cyBkaWFnb25hbDogaW4gdGhpcyBncm91cCB0aGUgb3JkZXIgb2YgdHdvIG9wZXJhdGlvbnMgZG9lcyBub3QgbWF0dGVyLlwiIDogXCJUaGlzIHRhYmxlIGlzIDxiPm5vdDwvYj4gc3ltbWV0cmljIGFib3V0IGl0cyBkaWFnb25hbC4gRm9yIGV4YW1wbGUsIEM8c3ViPjM8L3N1Yj4gw5cgz4M8c3ViPnY8L3N1Yj4gYW5kIM+DPHN1Yj52PC9zdWI+IMOXIEM8c3ViPjM8L3N1Yj4gYXJlIGRpZmZlcmVudCByZWZsZWN0aW9ucywgc28gaW4gQzxzdWI+M3Y8L3N1Yj4gdGhlIG9yZGVyIG1hdHRlcnMuXCJ9PC9wPmA7XG4gICAgfVxuICAgIGZpbGwub25jbGljayA9ICgpID0+IHsgZy5vcHMuZm9yRWFjaCgoYSwgaSkgPT4gZy5vcHMuZm9yRWFjaCgoYiwgaikgPT4geyBjb25zdCBrID0gaSArIFwiLFwiICsgajsgaWYgKCFmaWxsZWRba10pIGZpbGxlZFtrXSA9IHthbnM6IGZpbmRPcChnLCBtdWwoYVsxXSwgYlsxXSkpLCBvazogdHJ1ZSwgYXV0bzogdHJ1ZX07IH0pKTsgYXNrLmlubmVySFRNTCA9IFwiXCI7IGRyYXdUYWJsZSgpOyB9O1xuICAgIGZ1bmN0aW9uIHN0YXJ0KCkgeyBnID0gR1JPVVBTW3NlbC52YWx1ZV07IGZpbGxlZCA9IHt9OyByaWdodCA9IDA7IGN1ciA9IG51bGw7IGFzay5pbm5lckhUTUwgPSBcIlwiOyBkb25lLmlubmVySFRNTCA9IFwiXCI7IGRyYXdUYWJsZSgpOyB9XG4gICAgcmVzZXQub25jbGljayA9IHN0YXJ0OyBzZWwub25jaGFuZ2UgPSBzdGFydDtcbiAgICBjb25zdCBtYXRzID0gZWwoXCJkZXRhaWxzXCIpOyBtYXRzLmlubmVySFRNTCA9IFwiPHN1bW1hcnk+U2hvdyB0aGUgbWF0cmljZXMgb2YgdGhpcyBncm91cDwvc3VtbWFyeT5cIjsgY29uc3QgbWQgPSBlbChcImRpdlwiKTsgbWF0cy5hcHBlbmQobWQpO1xuICAgIGNvbnN0IGRyYXdNYXRzID0gKCkgPT4geyBtZC5pbm5lckhUTUwgPSBnLm9wcy5tYXAobyA9PiBgPHNwYW4gc3R5bGU9XCJkaXNwbGF5OmlubGluZS1mbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6MC4ycmVtO21hcmdpbjowLjNyZW0gMXJlbSAwLjNyZW0gMFwiPiR7b1swXX0gPSR7bWF0SFRNTChvWzFdLCB0cnVlKX08L3NwYW4+YCkuam9pbihcIlwiKTsgfTtcbiAgICBzZWwuYWRkRXZlbnRMaXN0ZW5lcihcImNoYW5nZVwiLCBkcmF3TWF0cyk7XG4gICAgY29uc3Qgd3JhcCA9IGVsKFwiZGl2XCIpOyB3cmFwLnN0eWxlLm92ZXJmbG93WCA9IFwiYXV0b1wiOyB3cmFwLmFwcGVuZCh0YmwpO1xuICAgIGJvZHkuYXBwZW5kKHBpY2ssIGludHJvLCBtYXRzLCB3cmFwLCBzY29yZSwgYXNrLCBkb25lLCByb3cyKTsgc3RhcnQoKTsgZHJhd01hdHMoKTtcbiAgfVxuXG4gIGZ1bmN0aW9uIHBhcnRDKGJvZHkpIHtcbiAgICBsZXQgZyA9IEdST1VQUy5DMnY7XG4gICAgY29uc3QgcGljayA9IGVsKFwiZGl2XCIsIFwiZWMtcGlja2VyXCIpOyBjb25zdCBsYWIgPSBlbChcImxhYmVsXCIsIFwiXCIsIFwiUG9pbnQgZ3JvdXAgXCIpOyBjb25zdCBzZWwgPSBlbChcInNlbGVjdFwiKTtcbiAgICBPYmplY3QuZW50cmllcyhHUk9VUFMpLmZvckVhY2goKFtrLCBHXSkgPT4geyBjb25zdCBvID0gZWwoXCJvcHRpb25cIik7IG8udmFsdWUgPSBrOyBvLnRleHRDb250ZW50ID0gRy5uLnJlcGxhY2UoLzxbXj5dKz4vZywgXCJcIik7IHNlbC5hcHBlbmQobyk7IH0pOyBsYWIuYXBwZW5kKHNlbCk7IHBpY2suYXBwZW5kKGxhYik7XG4gICAgY29uc3QgaW50cm8gPSBlbChcInBcIiwgXCJcIiwgXCJGaW5kIHRoZSBjaGFyYWN0ZXIgb2YgZWFjaCBtYXRyaXg6IGFkZCB1cCB0aGUgdGhyZWUgZW50cmllcyBvbiBpdHMgZGlhZ29uYWwuXCIpO1xuICAgIGNvbnN0IGdyaWQgPSBlbChcImRpdlwiKTsgZ3JpZC5zdHlsZS5jc3NUZXh0ID0gXCJkaXNwbGF5OmZsZXg7ZmxleC13cmFwOndyYXA7Z2FwOjAuNzVyZW0gMS4yNXJlbTttYXJnaW46MC40cmVtIDBcIjtcbiAgICBjb25zdCByb3cgPSBlbChcImRpdlwiKTsgY29uc3QgY2hlY2sgPSBidG4oXCJDaGVja1wiLCB0cnVlKTsgcm93LmFwcGVuZChjaGVjayk7IGNvbnN0IGZiID0gZWwoXCJkaXZcIik7XG4gICAgbGV0IHNlbHMgPSBbXTtcbiAgICBmdW5jdGlvbiBzdGFydCgpIHtcbiAgICAgIGcgPSBHUk9VUFNbc2VsLnZhbHVlXTsgZ3JpZC5pbm5lckhUTUwgPSBcIlwiOyBmYi5pbm5lckhUTUwgPSBcIlwiOyBzZWxzID0gW107XG4gICAgICBnLm9wcy5mb3JFYWNoKG8gPT4geyBjb25zdCBjID0gZWwoXCJkaXZcIik7IGMuc3R5bGUuY3NzVGV4dCA9IFwiZGlzcGxheTpmbGV4O2ZsZXgtZGlyZWN0aW9uOmNvbHVtbjthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjAuMnJlbVwiO1xuICAgICAgICBjLmlubmVySFRNTCA9IGA8ZGl2PiR7b1swXX08L2Rpdj4ke21hdEhUTUwob1sxXSwgdHJ1ZSl9YDsgY29uc3QgcyA9IGVsKFwic2VsZWN0XCIpOyBzLnN0eWxlLmNzc1RleHQgPSBcImZvbnQ6aW5oZXJpdDtib3JkZXI6MnB4IHNvbGlkICNjOGM4Yzg7Ym9yZGVyLXJhZGl1czo0cHhcIjtcbiAgICAgICAgcy5hcHBlbmQoZWwoXCJvcHRpb25cIiwgXCJcIiwgXCLPhyA9ID9cIikpOyBbLTMsIC0yLCAtMSwgMCwgMSwgMiwgM10uZm9yRWFjaCh4ID0+IHsgY29uc3Qgb3AgPSBlbChcIm9wdGlvblwiKTsgb3AudmFsdWUgPSB4OyBvcC50ZXh0Q29udGVudCA9IFwiz4cgPSBcIiArIFN0cmluZyh4KS5yZXBsYWNlKFwiLVwiLCBcIuKIklwiKTsgcy5hcHBlbmQob3ApOyB9KTtcbiAgICAgICAgcy5vbmNoYW5nZSA9ICgpID0+IHMuc3R5bGUuYm9yZGVyQ29sb3IgPSBcIiNjOGM4YzhcIjsgYy5hcHBlbmQocyk7IGdyaWQuYXBwZW5kKGMpOyBzZWxzLnB1c2gocyk7IH0pO1xuICAgIH1cbiAgICBjaGVjay5vbmNsaWNrID0gKCkgPT4geyBsZXQgd3JvbmcgPSAwOyBzZWxzLmZvckVhY2goKHMsIGspID0+IHsgY29uc3Qgb2sgPSBzLnZhbHVlICE9PSBcIs+HID0gP1wiICYmIE1hdGguYWJzKCtzLnZhbHVlIC0gdHIoZy5vcHNba11bMV0pKSA8IDFlLTY7IHMuc3R5bGUuYm9yZGVyQ29sb3IgPSBvayA/IElOSyA6IFJFRDsgaWYgKCFvaykgd3JvbmcrKzsgfSk7XG4gICAgICBpZiAod3JvbmcpIHsgZmIuaW5uZXJIVE1MID0gYDxwPjxiIHN0eWxlPVwiY29sb3I6JHtSRUR9XCI+JHt3cm9uZ30gbm90IHJpZ2h0IHlldC48L2I+IE9ubHkgdGhlIGRpYWdvbmFsIGNvdW50cywgZnJvbSB0b3AgbGVmdCB0byBib3R0b20gcmlnaHQ7IHRoZSBvZmYtZGlhZ29uYWwgZW50cmllcyBkbyBub3QgZW50ZXIgdGhlIGNoYXJhY3Rlci48L3A+YDsgcmV0dXJuOyB9XG4gICAgICBjb25zdCBjZWxscyA9IGcuY2xhc3Nlcy5tYXAoKFtrLCBubV0pID0+IGA8dGQgc3R5bGU9XCJwYWRkaW5nOjNweCAxMHB4O2JvcmRlcjoxcHggc29saWQgI2QwZDBkMDt0ZXh0LWFsaWduOmNlbnRlclwiPiR7Zm10Tih0cihnLm9wc1trXVsxXSkpfTwvdGQ+YCkuam9pbihcIlwiKTtcbiAgICAgIGZiLmlubmVySFRNTCA9IGA8cD48Yj5SaWdodC48L2I+IEJ5IGNsYXNzLCB0aGUgcmVwcmVzZW50YXRpb24gaXM8L3A+PHRhYmxlIHN0eWxlPVwid2lkdGg6YXV0bztib3JkZXItY29sbGFwc2U6Y29sbGFwc2U7YmFja2dyb3VuZDojRkZGXCI+PHRyPjx0aCBzdHlsZT1cInBhZGRpbmc6M3B4IDEwcHg7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwXCI+JHtnLm59PC90aD4ke2cuY2xhc3Nlcy5tYXAoKFtrLCBubV0pID0+IGA8dGggc3R5bGU9XCJwYWRkaW5nOjNweCAxMHB4O2JvcmRlcjoxcHggc29saWQgI2QwZDBkMFwiPiR7bm19PC90aD5gKS5qb2luKFwiXCIpfTwvdHI+PHRyPjx0ZCBzdHlsZT1cInBhZGRpbmc6M3B4IDEwcHg7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwXCI+zpM8c3ViPjxpPnh5ejwvaT48L3N1Yj48L3RkPiR7Y2VsbHN9PC90cj48L3RhYmxlPjxwPiR7Zy5yZWR9PC9wPmA7IH07XG4gICAgc2VsLm9uY2hhbmdlID0gc3RhcnQ7IGJvZHkuYXBwZW5kKHBpY2ssIGludHJvLCBncmlkLCByb3csIGZiKTsgc3RhcnQoKTtcbiAgfVxuXG4gIGZ1bmN0aW9uIG1hdHJpeEV4KCkge1xuICAgIGNvbnN0IHJvb3QgPSBlbChcImRpdlwiKSwgdGFicyA9IGVsKFwiZGl2XCIsIFwiZWMtcGlja2VyXCIpO1xuICAgIGNvbnN0IHBhcnRzID0gW1tcIlBhcnQgQTogYnVpbGQgYSBtYXRyaXhcIiwgcGFydEFdLCBbXCJQYXJ0IEI6IG11bHRpcGx5XCIsIHBhcnRCXSwgW1wiUGFydCBDOiBjaGFyYWN0ZXJzXCIsIHBhcnRDXV07XG4gICAgY29uc3QgYm9keSA9IGVsKFwiZGl2XCIpOyBjb25zdCBicyA9IHBhcnRzLm1hcCgoW3QsIGZdLCBrKSA9PiB7IGNvbnN0IGIgPSBidG4odCwgayA9PT0gMCk7IGIub25jbGljayA9ICgpID0+IHsgYnMuZm9yRWFjaCgoeCwgaikgPT4geC5jbGFzc05hbWUgPSBcImVjLWJ0blwiICsgKGogPT09IGsgPyBcIiBlYy1wcmltYXJ5XCIgOiBcIlwiKSk7IGJvZHkuaW5uZXJIVE1MID0gXCJcIjsgZihib2R5KTsgfTsgcmV0dXJuIGI7IH0pO1xuICAgIHRhYnMuYXBwZW5kKC4uLmJzKTsgcm9vdC5hcHBlbmQodGFicywgYm9keSk7IHBhcnRBKGJvZHkpOyByZXR1cm4gcm9vdDtcbiAgfVxuICByZXR1cm4ge21hdHJpeEV4LCBHUk9VUFMsIE9QUywgbXVsLCBzYW1lLCB0cn07XG59XG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3BnTW9sJykifV19
+</script>
+
+<nav class="pager" aria-label="Previous and next page"><a href="../chapters/06-thermodynamics.html"><small>Previous</small>6 Thermodynamics of Complexes</a><a href="../chapters/08-group-theory.html"><small>Next</small>8 Group Theory and Character Tables</a></nav>
+</main>
+<footer class="bl-foot"><p>© 2026 Seán Barry | <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
+</div>
+<script>window.Quarto={typesetMath:el=>window.MathJax&&window.MathJax.typeset([el])}</script>
+<script src="../vendor/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<script src="../runtime/quiz.js"></script>
+<script src="../runtime/popups.js"></script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<script type="module">
+Object.assign(window._ojs.paths,{runtimeToDoc:"../../chapters",runtimeToRoot:"../..",docToRoot:".."});
+window._ojs.selfContained=false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+
+</body>
+</html>

@@ -8,17 +8,18 @@
 <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,700;1,400&amp;family=Roboto+Slab:wght@700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400&amp;family=Roboto+Slab:wght@700&amp;display=swap">
 <link rel="stylesheet" href="./assets/barrylab.css">
 <link rel="stylesheet" href="./assets/group.css">
 </head>
 <body>
-<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · group.barrylab.ca @ draft (dd60541) · built 2026-12-31 15:54 UTC · not live</div>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · group.barrylab.ca @ regular-font-and-pages (85571e9) · built 2027-01-02 14:21 UTC · not live</div>
 <header class="bl-logo"><a href="https://barrylab.ca"><img src="./assets/brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
 <div class="bl-page">
 <nav class="bl-menu" aria-label="Group pages">
 <ul>
-<li class="top"><a class="name" href="./index.html">Group</a></li>
+<li class="top"><a class="name" href="./index.html">News</a></li>
+<li class="top"><a class="name" href="./people.html">People</a></li>
 <li class="top"><a class="name" href="./research.html" aria-current="page">Research</a></li>
 <li class="top"><a class="name" href="./publications.html">Publications</a></li>
 <li class="top"><a class="name" href="./collaborators.html">Collaborators</a></li>
@@ -27,31 +28,51 @@
 </nav>
 <main class="bl-text"><header id="title-block-header" class="quarto-title-block"></header>
 <h1>Research</h1>
-<p>We develop precursors and processes for atomic layer deposition (ALD), and we were the first academic research group in Canada to work in this field. As synthetic chemists, we want to know how a molecule falls apart, what it does when it meets a surface, and how to use both to design a better process. Our work over the last three years falls into three connected themes.</p>
+<p>We develop precursors and processes for atomic layer deposition (ALD), and we were the first academic research group in Canada to work in this field. As synthetic chemists, we study how molecules fall apart, their surface reactivity, and how to use both to design better processes. Our work over the last three years falls into three connected themes.</p>
 <section id="mechanism" class="level2">
 <h2>Mechanism</h2>
-<p>The surface chemistry of ALD can be described with a short list of steps borrowed from inorganic and organometallic chemistry, such as ligand association, oxidative addition, reductive elimination, and β-hydrogen elimination. We set out this framework in <a href="https://doi.org/10.1016/B978-0-443-27509-8.00007-3">a recent book chapter</a>, and we use it to work out how precursors behave and how they fail.</p>
-<p>For volatile molybdenum(VI) imides, thermolysis starts when the chelating ligand lets go at one end. <a href="https://doi.org/10.1021/acs.organomet.4c00084">Locking that ligand into a rigid ring system</a> blocks this step, and raised thermal stability by 21 to 38 °C.</p>
-<p>We then compared <a href="https://doi.org/10.1021/acs.chemmater.4c02689">bis(imido), dioxo, and mixed imido-oxo molybdenum compounds</a> that carry iminopyridine ligands. All of them release the free ligand first, but β-hydrogens open up other decomposition pathways at low temperature. That is a feature to design out when a precursor has to survive heating.</p>
+<div class="fig">
+<p><img src="images/research/mechanism.png" alt="Reaction scheme: a diatomic molecule X2 adds across two metal atoms at a surface by oxidative addition, and leaves by reductive elimination"></p>
+<p>Oxidative addition of a diatomic gas on a metal surface, and its reverse, reductive elimination.</p>
+</div>
+<p>The surface chemistry of ALD can be described as a list of steps borrowed from inorganic and organometallic chemistry, such as ligand association, oxidative addition, reductive elimination, and β-hydrogen elimination. We commonly use this framework <a href="https://doi.org/10.1016/B978-0-443-27509-8.00007-3">to discuss mechanism</a>, and it helps us to work out how precursors behave.</p>
+<p>For example, volatile molybdenum(VI) imides generally start thermolysis when the chelating ligand lets go at one end. <a href="https://doi.org/10.1021/acs.organomet.4c00084">Locking that ligand into a rigid ring system</a> blocks this step and - in this example - raised thermal stability by 21 to 38 °C.</p>
+<p>We compared <a href="https://doi.org/10.1021/acs.chemmater.4c02689">bis(imido), dioxo, and mixed imido-oxo molybdenum compounds</a> that carry iminopyridine ligands. All of these precursors tend to release the coordination ligand first, but β-hydrogens open up other decomposition pathways at low temperature. That is a feature to remove when a precursor has to survive heating, but one we can build in to promote thermal reactivity.</p>
 </section>
 <section id="small-molecule-inhibitors" class="level2">
 <h2>Small molecule inhibitors</h2>
-<p>Area-selective ALD grows a film on one material and not on its neighbour. One way to do this is to protect a surface with a small molecule inhibitor (SMI). With the Crudden and Ragogna groups, we study N-heterocyclic carbenes (NHCs) as SMIs.</p>
+<p>Area-selective ALD grows a film on one surface and not on a neighbouring surface. One way to do this is to protect a surface with a small molecule inhibitor (SMI). With our pals, the Crudden and Ragogna groups, we study N-heterocyclic carbenes (NHCs) as SMIs.</p>
 <ul>
-<li><strong>They protect metals.</strong> NHCs delivered from the vapour phase <a href="https://doi.org/10.1021/acs.chemmater.4c00412">prefer metals to dielectrics</a>, including cobalt and ruthenium, so zinc oxide can be deposited selectively on silicon dioxide. Annealing or a hydrogen plasma then removes the NHC.</li>
-<li><strong>They can be tuned.</strong> Thermal analysis of <a href="https://doi.org/10.1116/6.0004886">19 NHC derivatives</a> showed that heavier molecules are less volatile, and that bulk at the nitrogen atoms changes the temperature at which the carbene is released.</li>
-<li><strong>They reshape surfaces.</strong> A single exposure to an NHC can <a href="https://doi.org/10.1021/acsnano.4c17517">smooth rough gold</a> at the ångström scale, without adding or removing metal. We call this atomic layer restructuring.</li>
+<li><div class="fig">
+<p><img src="images/research/nhc-selective.png" alt="A bicarbonate salt loses water and carbon dioxide on heating, and the carbene binds to metal but not to the silicon dioxide beside it"></p>
+<p>Heating a bicarbonate salt releases an NHC, which binds to metal and not to the silicon dioxide beside it.</p>
+</div>
+<strong>They protect metals.</strong> NHCs delivered from the vapour phase <a href="https://doi.org/10.1021/acs.chemmater.4c00412">prefer metals to dielectrics</a>, including cobalt and ruthenium, so different metal oxides can be deposited selectively on silicon dioxide. Annealing or a hydrogen plasma can then remove the NHC.</li>
+<li><div class="fig">
+<p><img src="images/research/nhc-volatility.png" alt="Plot of 1 Torr temperature against molecular weight for the NHC salts, rising from about 90 to 190 degrees Celsius"></p>
+<p>Heavier NHC derivatives need a higher temperature to reach 1 Torr of vapour pressure (T<sub>V</sub>).</p>
+</div>
+<strong>They can be tuned.</strong> Thermal analysis of <a href="https://doi.org/10.1116/6.0004886">19 NHC derivatives</a> showed that heavier molecules are less volatile (a common rule for precursors), and that steric bulk at the nitrogen atoms changes the temperature at which the carbene is produced from its bicarbonate salt.</li>
+<li><div class="fig">
+<p><img src="images/research/restructuring.png" alt="Four cross-sections of a rough gold feature: polishing leaves cracks, deposition adds material, etching removes it, and restructuring smooths it at the same size"></p>
+<p>Ways to smooth a surface: (a) polishing, (b) deposition, (c) etching, and (d) ALR with an NHC, which adds and removes nothing.</p>
+</div>
+<strong>They smooth surfaces.</strong> A single exposure to an NHC can <a href="https://doi.org/10.1021/acsnano.4c17517">smooth rough gold</a> at the Ångström scale, without adding or removing metal. We call this atomic layer restructuring (ALR).</li>
 </ul>
 </section>
 <section id="precursors" class="level2">
 <h2>Precursors</h2>
 <p>A good precursor is volatile, thermally stable, and reactive at the right surface. Designing one is not complicated, but it is difficult.</p>
-<p>Molybdenum has been our main target. With the Lee group, we made a new <a href="https://doi.org/10.1039/D6TC00454G">molybdenum imido cyclopentadienyl chloride</a> that deposits molybdenum carbide by ALD. Annealing converts the film to metal that is more than 90% molybdenum, and the result depends on the substrate: oxygen in the film helps to remove the carbon.</p>
-<p>The mechanistic work above feeds straight back into this. Each decomposition pathway we identify becomes a design rule for the next ligand.</p>
+<div class="fig">
+<p><img src="images/research/molybdenum.jpg" alt="Molybdenum carbide is deposited on an oxygen-containing substrate, loses carbon monoxide on annealing, and becomes a molybdenum film"></p>
+<p>Molybdenum carbide film loses carbon as carbon monoxide during annealing, leaving molybdenum metal.</p>
+</div>
+<p>Lately, molybdenum has been our main target. With the Lee group, we made a new <a href="https://doi.org/10.1039/D6TC00454G">molybdenum imido cyclopentadienyl chloride called “MoNNICa”</a> that deposits molybdenum carbide by ALD. Annealing converts the film to metal (&gt; 90% molybdenum), and the result depends on the substrate. It also turns out that oxygen in the film helps to remove the carbon.</p>
+<p>Our overall understanding of mechanism informs this deposition work. Each decomposition pathway we identify can become a design rule for the next precursor.</p>
 </section>
 <section id="funding" class="level2">
 <h2>Funding</h2>
-<p>Semiconductor Research Corporation (SRC) · Carleton University · Ontario Research Fund · C2MCI · Lam Research · NSERC</p>
+<p>C2MCI · Lam Research · NSERC</p>
 
 </section>
 </main>

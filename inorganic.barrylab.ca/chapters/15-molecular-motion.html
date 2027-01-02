@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>12. Symmetry and Molecular Motion – Structure and Bonding</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Structure and Bonding, a free, interactive inorganic chemistry textbook by Seán Barry, Carleton University.">
+<link rel="canonical" href="https://inorganic.barrylab.ca/chapters/15-molecular-motion.html">
+<link rel="icon" href="../brand/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../brand/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="../barrylab.css">
+<link rel="stylesheet" href="../site_libs/quarto-html/tippy.css">
+<link rel="stylesheet" href="../site_libs/quarto-ojs/quarto-ojs.css">
+<link rel="stylesheet" href="../book.css">
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · inorganic.barrylab.ca @ regular-font-and-pages (932090a) · built 2027-01-02 14:21 UTC · not live</div>
+<header class="bl-logo"><a href="https://barrylab.ca"><img src="../brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<div class="bl-page">
+<nav class="bl-menu" aria-label="Contents">
+<details class="contents" open><summary>Contents</summary>
+<ul><li class="top"><a class="name" href="../index.html"><span>Welcome</span></a></li><li class="top"><span class="name">Chapters</span><ul class="sub"><li class="top"><a class="name" href="../chapters/01-elements-and-ions.html"><span class="n">1</span><span>Elements, Ions, and Oxidation States</span></a></li><li class="top"><a class="name" href="../chapters/02-naming-complexes.html"><span class="n">2</span><span>Naming Coordination Compounds</span></a></li><li class="top"><a class="name" href="../chapters/03-electron-counting.html"><span class="n">3</span><span>Electron Counting</span></a></li><li class="top"><a class="name" href="../chapters/04-coordination-geometry.html"><span class="n">4</span><span>Coordination Number and Geometry</span></a></li><li class="top"><a class="name" href="../chapters/05-isomerism.html"><span class="n">5</span><span>Isomerism</span></a></li><li class="top"><a class="name" href="../chapters/06-thermodynamics.html"><span class="n">6</span><span>Thermodynamics of Complexes</span></a></li><li class="top"><a class="name" href="../chapters/07-symmetry.html"><span class="n">7</span><span>Symmetry and Point Groups</span></a></li><li class="top"><a class="name" href="../chapters/08-group-theory.html"><span class="n">8</span><span>Group Theory and Character Tables</span></a></li><li class="top"><a class="name" href="../chapters/09-crystal-field.html"><span class="n">9</span><span>Crystal Field Theory</span></a></li><li class="top"><a class="name" href="../chapters/13-mo-diagrams.html"><span class="n">10</span><span>Building Molecular Orbital Diagrams</span></a></li><li class="top"><a class="name" href="../chapters/14-mo-complexes.html"><span class="n">11</span><span>Molecular Orbitals of Metal Complexes</span></a></li><li class="top"><a class="name" href="../chapters/15-molecular-motion.html" aria-current=page><span class="n">12</span><span>Symmetry and Molecular Motion</span></a><ul class="in"><li><a href="#sec-dof">12.1 Degrees of freedom</a></li><li><a href="#sec-gamma-3n">12.2 The reducible representation for all motion</a></li><li><a href="#sec-separate-motion">12.3 Separating translation, rotation, and vibration</a></li><li><a href="#sec-ir-raman">12.4 IR and Raman activity from the character table</a></li><li><a href="#sec-internal-coords">12.5 Stretches, bends, and other deformations</a></li><li><a href="#sec-co3-modes">12.6 Worked example: carbonate (D<sub>3h</sub>)</a></li><li><a href="#sec-co-stretch">12.7 Using it: CO stretches and isomers</a></li><li><a href="#check-your-understanding">12.8 Check your understanding</a></li><li><a href="#further-reading">12.9 Further reading</a></li></ul></li><li class="top"><a class="name" href="../chapters/16-term-symbols.html"><span class="n">13</span><span>Microstates and Term Symbols</span></a></li><li class="top"><a class="name" href="../chapters/17-ligand-field-spectroscopy.html"><span class="n">14</span><span>Ligand Field Spectroscopy</span></a></li></ul></li><li class="top"><a class="name" href="../references.html"><span>References</span></a></li><li class="top"><a class="name" href="../search.html">Search</a></li></ul>
+</details>
+</nav>
+<script>if(matchMedia("(max-width:760px)").matches)document.querySelector(".contents").open=false</script>
+<main class="bl-text content" id="quarto-document-content">
+<h1><span class="n">12</span> Symmetry and Molecular Motion</h1>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>After this chapter you should be able to:</p>
+<ol type="1">
+<li>Count the degrees of freedom of a molecule and the number of its vibrations.</li>
+<li>Build the reducible representation for all the motions of a molecule, Γ<sub>3<em>N</em></sub>, by counting unmoved atoms.</li>
+<li>Reduce Γ<sub>3<em>N</em></sub> and remove translations and rotations to find the symmetries of the vibrations.</li>
+<li>Predict from the character table which vibrations are IR active and which are Raman active.</li>
+<li>Sort the vibrations into stretches and bends using internal coordinates.</li>
+<li>Use the number of CO stretching bands to tell <em>cis</em> from <em>trans</em> and <em>fac</em> from <em>mer</em> isomers.</li>
+</ol>
+</div>
+</div>
+<p>Chapters 10 and 11 used symmetry to sort orbitals. The same tools sort the ways a molecule can move. Each vibration of a molecule has the symmetry of one irreducible representation of its point group, and that label decides whether the vibration shows up in an infrared (IR) spectrum, a Raman spectrum, both, or neither. This chapter shows how to find those labels from the character table alone, without solving for the motions themselves.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What you need first
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This chapter assumes that you can assign a point group (<a href="07-symmetry.html#sec-point-group" class="quarto-xref"><span>Section 7.2</span></a>), find the character of a symmetry operation from its matrix (<a href="07-symmetry.html#sec-sym-matrices" class="quarto-xref"><span>Section 7.4</span></a>), read a character table (<a href="08-group-theory.html#sec-char-table" class="quarto-xref"><span>Section 8.4</span></a>), and reduce a representation (<a href="08-group-theory.html#sec-reduction" class="quarto-xref"><span>Section 8.5.2</span></a>).</p>
+</div>
+</div>
+<section id="sec-dof" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="sec-dof"><span class="header-section-number">12.1</span> Degrees of freedom</h2>
+<p>To say where every atom of a molecule is, you need three coordinates per atom: <em>x</em>, <em>y</em>, and <em>z</em>. A molecule of <em>N</em> atoms therefore has 3<em>N</em> <strong>degrees of freedom</strong>, and any motion of the molecule, however complicated, is a combination of 3<em>N</em> independent motions.</p>
+<p>Some of those are not vibrations:</p>
+<ul>
+<li><strong>Three are translations.</strong> The whole molecule moves along <em>x</em>, <em>y</em>, or <em>z</em>, carrying its centre of mass with it.</li>
+<li><strong>Three are rotations</strong> about the <em>x</em>, <em>y</em>, and <em>z</em> axes for a nonlinear molecule. A linear molecule has only <strong>two</strong>, because rotating it about its own axis moves no atom.</li>
+</ul>
+<p>What is left are the <strong>vibrations</strong>, the motions that change bond lengths or angles while the centre of mass stays put and the molecule does not turn:</p>
+<p><span id="eq-vib-count"><span class="math display">\[
+\text{nonlinear: } 3N - 6 \qquad \text{linear: } 3N - 5.
+\qquad(12.1)\]</span></span></p>
+<p>Water (<em>N</em> = 3) has 3 vibrations, NH<sub>3</sub> has 6, CO<sub>2</sub> (linear) has 4, and SF<sub>6</sub> has 15. Each independent vibration is a <strong>normal mode</strong>: a motion in which every atom moves back and forth at the same frequency and in phase.</p>
+</section>
+<section id="sec-gamma-3n" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="sec-gamma-3n"><span class="header-section-number">12.2</span> The reducible representation for all motion</h2>
+<p>Put a set of <em>x</em>, <em>y</em>, and <em>z</em> axes on every atom. These 3<em>N</em> little vectors are the basis, and their reducible representation is called Γ<sub>3<em>N</em></sub> (or Γ<sub>tot</sub>). Its character for an operation is found exactly as in Chapter 8 (<a href="08-group-theory.html#sec-gt-basis" class="quarto-xref"><span>Section 8.2.1</span></a>), in two steps:</p>
+<ol type="1">
+<li><strong>Count the atoms that do not move.</strong> An atom that moves to another atom’s position contributes nothing to the character, because its three vectors all end up somewhere else.</li>
+<li><strong>Multiply by the contribution of one unmoved atom.</strong> That contribution is the trace of the 3 × 3 matrix for the operation (<a href="07-symmetry.html#sec-sym-matrices" class="quarto-xref"><span>Section 7.4</span></a>): 1 + 2 cos θ for a rotation by θ, and −1 + 2 cos θ for an improper rotation.</li>
+</ol>
+<p>The contributions are the same in every point group, so they are worth keeping in a table:</p>
+<div id="tbl-atom-contrib" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-atom-contrib-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12.1: The contribution of one unmoved atom to the character of Γ<sub>3<em>N</em></sub>. A reflection leaves two of the atom’s axes in place and reverses the third (1 + 1 − 1 = 1), so for σ the character is simply the number of unmoved atoms.
+</figcaption>
+<div aria-describedby="tbl-atom-contrib-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Operation</th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">C<sub>2</sub></th>
+<th style="text-align: center;">C<sub>3</sub></th>
+<th style="text-align: center;">C<sub>4</sub></th>
+<th style="text-align: center;">C<sub>6</sub></th>
+<th style="text-align: center;"><em>i</em></th>
+<th style="text-align: center;">σ</th>
+<th style="text-align: center;">S<sub>3</sub></th>
+<th style="text-align: center;">S<sub>4</sub></th>
+<th style="text-align: center;">S<sub>6</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Contribution per unmoved atom</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">−3</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−2</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Ammonia.</strong> NH<sub>3</sub> belongs to C<sub>3v</sub>, with <em>h</em> = 6. Under E all four atoms stay put: χ = 4 × 3 = 12. Under C<sub>3</sub> only the nitrogen stays put, and it contributes 0: χ = 0. Each σ<sub>v</sub> contains the nitrogen and one hydrogen: χ = 2 × 1 = 2. So</p>
+<div id="tbl-nh3-gamma" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nh3-gamma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12.2: The reducible representation Γ<sub>3<em>N</em></sub> of ammonia.
+</figcaption>
+<div aria-describedby="tbl-nh3-gamma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">C<sub>3v</sub></th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">2C<sub>3</sub></th>
+<th style="text-align: center;">3σ<sub>v</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Unmoved atoms</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Contribution per atom</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Γ<sub>3<em>N</em></sub></td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>A zero character does not mean that C<sub>3</sub> is unimportant; it only means that the vectors moved by the operation cancel in the trace.</p>
+</section>
+<section id="sec-separate-motion" class="level2 page-columns page-full" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="sec-separate-motion"><span class="header-section-number">12.3</span> Separating translation, rotation, and vibration</h2>
+<p>The reduction formula (<a href="08-group-theory.html#eq-gt-reduction" class="quarto-xref">Eq.&nbsp;<span>8.4</span></a>) splits Γ<sub>3<em>N</em></sub> into irreducible representations. For ammonia,</p>
+<p><span class="math display">\[
+\begin{aligned}
+n(\mathrm{A}_1) &amp;= \tfrac16\left[1(1)(12) + 2(1)(0) + 3(1)(2)\right] = 3, \\
+n(\mathrm{A}_2) &amp;= \tfrac16\left[1(1)(12) + 2(1)(0) + 3(-1)(2)\right] = 1, \\
+n(\mathrm{E}) &amp;= \tfrac16\left[1(2)(12) + 2(-1)(0) + 3(0)(2)\right] = 4,
+\end{aligned}
+\]</span></p>
+<p>so Γ<sub>3<em>N</em></sub> = 3A<sub>1</sub> + A<sub>2</sub> + 4E. Counting the E sets twice, that is 3 + 1 + 8 = 12 motions, as it must be.</p>
+<p>The character table now does the sorting. Translations have the symmetry of <em>x</em>, <em>y</em>, and <em>z</em>, and rotations the symmetry of <em>R</em><sub><em>x</em></sub>, <em>R</em><sub><em>y</em></sub>, and <em>R</em><sub><em>z</em></sub>, both read from the first function column. In C<sub>3v</sub>, <em>z</em> is A<sub>1</sub> and (<em>x</em>, <em>y</em>) is E, so Γ<sub>trans</sub> = A<sub>1</sub> + E. <em>R</em><sub><em>z</em></sub> is A<sub>2</sub> and (<em>R</em><sub><em>x</em></sub>, <em>R</em><sub><em>y</em></sub>) is E, so Γ<sub>rot</sub> = A<sub>2</sub> + E. What remains is vibration:</p>
+<p><span class="math display">\[
+\Gamma_\text{vib} = \Gamma_{3N} - \Gamma_\text{trans} - \Gamma_\text{rot} = (3\mathrm{A}_1 + \mathrm{A}_2 + 4\mathrm{E}) - (\mathrm{A}_1 + \mathrm{E}) - (\mathrm{A}_2 + \mathrm{E}) = 2\mathrm{A}_1 + 2\mathrm{E}.
+\]</span></p>
+<p>That is 2 + 4 = 6 vibrations, and 3<em>N</em> − 6 = 6. Ammonia has four distinct vibrational frequencies: two of A<sub>1</sub> symmetry, and two doubly degenerate pairs of E symmetry.</p>
+<p><strong>Linear molecules.</strong> D<sub>∞h</sub> and C<sub>∞v</sub> have infinitely many operations, so the reduction formula cannot be used directly. Working in a subgroup gives the result for CO<sub>2</sub>: Γ<sub>vib</sub> = Σ<sub>g</sub><sup>+</sup> + Σ<sub>u</sub><sup>+</sup> + Π<sub>u</sub>, which is the symmetric stretch, the antisymmetric stretch, and a doubly degenerate bend, 3<em>N</em> − 5 = 4 vibrations in all.</p>
+<p>Simulation 12.1 does every step for six molecules. Choose an operation to see which atoms stay put.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 12.1: Build Γ<sub>3<em>N</em></sub> and find the vibrations</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-2-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Each molecule is placed with its principal axis along <em>z</em>, in the orientation used by the character tables of Chapter 8 <span class="citation" data-cites="Cotton1990">(<a href="../references.html#ref-Cotton1990" role="doc-biblioref">Cotton 1990</a>)</span>. Characters are computed from the 3 × 3 matrix of one operation in each class, applied to the atom positions. The stretch row counts the bonds to the central atom that are left in place.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>In NH<sub>3</sub>, step through E, C<sub>3</sub>, and σ<sub>v</sub> and check each character against <a href="#tbl-nh3-gamma" class="quarto-xref">Table&nbsp;<span>12.2</span></a>.</li>
+<li>In SF<sub>6</sub>, find the operations whose character is zero. Why do C<sub>3</sub> and S<sub>6</sub> give zero although the sulfur atom stays put?</li>
+<li>Compare CH<sub>4</sub> and SF<sub>6</sub>. Which has vibrations that are neither IR nor Raman active?</li>
+</ul>
+<p>The simulation subtracts Γ<sub>trans</sub> and Γ<sub>rot</sub> for you. To do it by hand without the function columns: Γ<sub>trans</sub> has the character of one unmoved atom (<a href="#tbl-atom-contrib" class="quarto-xref">Table&nbsp;<span>12.1</span></a>) for every operation. Γ<sub>rot</sub> has the same character for proper rotations, and the opposite sign for improper ones (1 − 2 cos θ), because a rotation about an axis is unchanged by inversion.</p>
+</section>
+<section id="sec-ir-raman" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="sec-ir-raman"><span class="header-section-number">12.4</span> IR and Raman activity from the character table</h2>
+<p>Knowing the symmetry of each vibration is useful because the <strong>selection rules</strong> are written in the same language <span class="citation" data-cites="HarrisBertolucci1978">(<a href="../references.html#ref-HarrisBertolucci1978" role="doc-biblioref">Harris and Bertolucci 1978</a>)</span>:</p>
+<ul>
+<li><strong>IR active.</strong> A vibration absorbs infrared light only if it changes the dipole moment of the molecule. A dipole moment is a vector, with components that transform as <em>x</em>, <em>y</em>, and <em>z</em>. So a vibration is IR active if its irreducible representation is the one, or one of those, that contains <em>x</em>, <em>y</em>, or <em>z</em> in the first function column.</li>
+<li><strong>Raman active.</strong> A vibration scatters light with a shift in frequency (Raman scattering) only if it changes the polarizability of the molecule, a quantity with the symmetry of the products <em>x</em><sup>2</sup>, <em>xy</em>, <em>xz</em>, and so on. So a vibration is Raman active if its irreducible representation contains a quadratic function in the second function column.</li>
+</ul>
+<p>In C<sub>3v</sub>, A<sub>1</sub> contains <em>z</em> and <em>x</em><sup>2</sup> + <em>y</em><sup>2</sup>, and E contains (<em>x</em>, <em>y</em>) and (<em>x</em><sup>2</sup> − <em>y</em><sup>2</sup>, <em>xy</em>). Every vibration of ammonia is therefore both IR and Raman active.</p>
+<p><strong>The rule of mutual exclusion.</strong> In a molecule with a centre of inversion, <em>x</em>, <em>y</em>, and <em>z</em> change sign under <em>i</em> and belong to u representations, while every quadratic function is unchanged and belongs to g representations. No vibration can be both. In CO<sub>2</sub>, the symmetric stretch (Σ<sub>g</sub><sup>+</sup>) is seen only in the Raman spectrum, and the antisymmetric stretch (Σ<sub>u</sub><sup>+</sup>, 2349 cm<sup>−1</sup>) and the bend (Π<sub>u</sub>, 667 cm<sup>−1</sup>) only in the IR <span class="citation" data-cites="Shimanouchi1972">(<a href="../references.html#ref-Shimanouchi1972" role="doc-biblioref">Shimanouchi 1972</a>)</span>. A molecule whose IR and Raman spectra share no bands very likely has a centre of inversion.</p>
+<p>Some vibrations belong to irreducible representations that contain neither kind of function. They are <strong>silent</strong>: present in the molecule, but invisible to both techniques. The T<sub>2u</sub> bend of SF<sub>6</sub> is an example.</p>
+</section>
+<section id="sec-internal-coords" class="level2 page-columns page-full" data-number="12.5">
+<h2 data-number="12.5" class="anchored" data-anchor-id="sec-internal-coords"><span class="header-section-number">12.5</span> Stretches, bends, and other deformations</h2>
+<p>Γ<sub>vib</sub> gives the symmetries but not the kind of motion. A second reducible representation, built from <strong>internal coordinates</strong>, gives that <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>:</p>
+<ul>
+<li>For <strong>stretches</strong>, the basis is the set of bonds. Count the bonds that are left in place by each operation.</li>
+<li>For <strong>bends</strong>, the basis is the set of bond angles. Count the angles that are left in place.</li>
+</ul>
+<p>Whatever is in Γ<sub>vib</sub> and not accounted for by stretches and bends is an out-of-plane wag, a twist, or a rock.</p>
+<p><strong>Ammonia.</strong> The three N–H bonds give Γ<sub>stretch</sub> = 3, 0, 1, and the three H–N–H angles give exactly the same numbers. Both reduce to A<sub>1</sub> + E:</p>
+<p><span class="math display">\[
+n(\mathrm{A}_1) = \tfrac16\left[3 + 0 + 3(1)(1)\right] = 1, \qquad n(\mathrm{E}) = \tfrac16\left[2(3) + 0 + 0\right] = 1.
+\]</span></p>
+<p>So ammonia has a symmetric stretch (A<sub>1</sub>), a degenerate pair of antisymmetric stretches (E), a symmetric bend (A<sub>1</sub>), the “umbrella” motion, and a degenerate pair of bends (E). Together they account for Γ<sub>vib</sub> = 2A<sub>1</sub> + 2E exactly, so there is nothing left over.</p>
+<div id="tbl-nh3-modes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nh3-modes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12.3: The fundamental vibrations of gaseous ammonia <span class="citation" data-cites="Shimanouchi1972">(<a href="../references.html#ref-Shimanouchi1972" role="doc-biblioref">Shimanouchi 1972</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-nh3-modes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Mode</th>
+<th style="text-align: center;">Symmetry</th>
+<th style="text-align: left;">Description</th>
+<th style="text-align: center;">Observed (cm<sup>−1</sup>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ν<sub>1</sub></td>
+<td style="text-align: center;">A<sub>1</sub></td>
+<td style="text-align: left;">Symmetric N–H stretch</td>
+<td style="text-align: center;">3337</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ν<sub>3</sub></td>
+<td style="text-align: center;">E</td>
+<td style="text-align: left;">Antisymmetric N–H stretch</td>
+<td style="text-align: center;">3444</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ν<sub>4</sub></td>
+<td style="text-align: center;">E</td>
+<td style="text-align: left;">Antisymmetric H–N–H bend</td>
+<td style="text-align: center;">1627</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ν<sub>2</sub></td>
+<td style="text-align: center;">A<sub>1</sub></td>
+<td style="text-align: left;">Symmetric bend (umbrella)</td>
+<td style="text-align: center;">950</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The table shows the usual order: <strong>stretches lie higher than bends</strong>, because stretching a bond takes more force than bending it. Within each kind, the motions in which the bonds or angles change together and in opposite directions have different frequencies, so each irreducible representation gives its own band.</p>
+<p>A count of internal coordinates can include a <strong>redundant</strong> combination that is not a real motion. In a planar AX<sub>3</sub> molecule, the three X–A–X angles always add up to 360°, so they cannot all open at once. The totally symmetric combination of the angles then drops out, as the carbonate example below shows.</p>
+<p>Simulation 12.2 shows the normal modes themselves, computed for a simple model of each molecule, and labels each one by the symmetry it actually has.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 12.2: Watch the normal modes</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-5-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-5-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-5-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-6" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Model: a valence force field with one stretching constant for the bonds to the central atom, one bending constant for the angles between them, and, for planar molecules, an out-of-plane term. The modes come from the mass-weighted Hessian, computed numerically. Frequencies are those of this simple model, in the right order and the right region, but not the measured values (<a href="#tbl-nh3-modes" class="quarto-xref">Table&nbsp;<span>12.3</span></a>, <a href="#tbl-co3-modes" class="quarto-xref">Table&nbsp;<span>12.4</span></a>). Each mode’s symmetry label is found by applying every class of operations to the computed motion and matching the characters to the character table. Degenerate modes can be shown as any combination of their partners; the ones shown are those the calculation returns.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>In water, compare the symmetric stretch with the antisymmetric one. Which mirror plane does each keep?</li>
+<li>In NH<sub>3</sub>, find the umbrella mode. Which motion of the nitrogen keeps the centre of mass still?</li>
+<li>In CO<sub>3</sub><sup>2−</sup>, find the mode that moves the atoms out of the plane. Why is it the only one of its symmetry?</li>
+<li>In SF<sub>6</sub>, find a mode that is inactive in both IR and Raman.</li>
+</ul>
+</section>
+<section id="sec-co3-modes" class="level2" data-number="12.6">
+<h2 data-number="12.6" class="anchored" data-anchor-id="sec-co3-modes"><span class="header-section-number">12.6</span> Worked example: carbonate (D<sub>3h</sub>)</h2>
+<p><strong>Γ<sub>3<em>N</em></sub>.</strong> CO<sub>3</sub><sup>2−</sup> has <em>N</em> = 4 and belongs to D<sub>3h</sub> (<em>h</em> = 12). Using <a href="#tbl-atom-contrib" class="quarto-xref">Table&nbsp;<span>12.1</span></a>: under E, all four atoms stay put (χ = 12). Under C<sub>3</sub> only carbon does, and it contributes 0. Each C<sub>2</sub>′ axis passes through carbon and one oxygen (χ = 2 × −1 = −2). σ<sub>h</sub> is the molecular plane, so all four atoms stay put (χ = 4 × 1 = 4). S<sub>3</sub> leaves only carbon (χ = −2). Each σ<sub>v</sub> contains carbon and one oxygen (χ = 2). So Γ<sub>3<em>N</em></sub> = 12, 0, −2, 4, −2, 2.</p>
+<p><strong>Reduction.</strong> With the D<sub>3h</sub> characters (<a href="13-mo-diagrams.html#tbl-d3h-carbonate" class="quarto-xref">Table&nbsp;<span>10.6</span></a>),</p>
+<p><span class="math display">\[
+\Gamma_{3N} = \mathrm{A}_1' + \mathrm{A}_2' + 3\mathrm{E}' + 2\mathrm{A}_2'' + \mathrm{E}''.
+\]</span></p>
+<p>From the function column, Γ<sub>trans</sub> = E′ + A<sub>2</sub>″ and Γ<sub>rot</sub> = A<sub>2</sub>′ + E″, so</p>
+<p><span class="math display">\[
+\Gamma_\text{vib} = \mathrm{A}_1' + 2\mathrm{E}' + \mathrm{A}_2'',
+\]</span></p>
+<p>1 + 4 + 1 = 6 vibrations, and 3<em>N</em> − 6 = 6.</p>
+<p><strong>Activity.</strong> E′ contains (<em>x</em>, <em>y</em>) and A<sub>2</sub>″ contains <em>z</em>, so the two E′ modes and the A<sub>2</sub>″ mode are IR active. A<sub>1</sub>′ contains <em>x</em><sup>2</sup> + <em>y</em><sup>2</sup> and <em>z</em><sup>2</sup>, and E′ contains (<em>x</em><sup>2</sup> − <em>y</em><sup>2</sup>, <em>xy</em>), so the A<sub>1</sub>′ mode and both E′ modes are Raman active. Three bands are expected in each spectrum, with the E′ pair in both.</p>
+<p><strong>Internal coordinates.</strong> The three C–O bonds give Γ<sub>stretch</sub> = 3, 0, 1, 3, 0, 1 = A<sub>1</sub>′ + E′: a symmetric stretch and an antisymmetric pair. The three O–C–O angles give the same numbers, but their A<sub>1</sub>′ combination is redundant (the angles add up to 360°), so the in-plane bends are E′ only. That leaves A<sub>2</sub>″ in Γ<sub>vib</sub>: an <strong>out-of-plane</strong> motion, in which carbon moves up through the plane of the oxygens while they move down.</p>
+<div id="tbl-co3-modes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-co3-modes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12.4: The internal vibrations of the carbonate ion. The ranges are those found in carbonate minerals, where the surroundings shift each band slightly <span class="citation" data-cites="ZhuravlevAtuchin2021">(<a href="../references.html#ref-ZhuravlevAtuchin2021" role="doc-biblioref">Zhuravlev and Atuchin 2021</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-co3-modes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 22%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Mode</th>
+<th style="text-align: center;">Symmetry</th>
+<th style="text-align: left;">Description</th>
+<th style="text-align: left;">Activity</th>
+<th style="text-align: center;">Range in carbonate minerals (cm<sup>−1</sup>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ν<sub>3</sub></td>
+<td style="text-align: center;">E′</td>
+<td style="text-align: left;">Antisymmetric C–O stretch</td>
+<td style="text-align: left;">IR, Raman</td>
+<td style="text-align: center;">1350–1600</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ν<sub>1</sub></td>
+<td style="text-align: center;">A<sub>1</sub>′</td>
+<td style="text-align: left;">Symmetric C–O stretch</td>
+<td style="text-align: left;">Raman</td>
+<td style="text-align: center;">1000–1100</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ν<sub>2</sub></td>
+<td style="text-align: center;">A<sub>2</sub>″</td>
+<td style="text-align: left;">Out-of-plane deformation</td>
+<td style="text-align: left;">IR</td>
+<td style="text-align: center;">840–910</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ν<sub>4</sub></td>
+<td style="text-align: center;">E′</td>
+<td style="text-align: left;">In-plane bend</td>
+<td style="text-align: left;">IR, Raman</td>
+<td style="text-align: center;">650–720</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>This is a practical test. The sharp Raman band near 1085 cm<sup>−1</sup> is the standard fingerprint of carbonate, and the symmetric stretch is absent from the IR spectrum of a free carbonate ion: if it appears, the ion has lost its D<sub>3h</sub> symmetry, for example by binding to a metal through one oxygen.</p>
+</section>
+<section id="sec-co-stretch" class="level2 page-columns page-full" data-number="12.7">
+<h2 data-number="12.7" class="anchored" data-anchor-id="sec-co-stretch"><span class="header-section-number">12.7</span> Using it: CO stretches and isomers</h2>
+<p>Terminal CO ligands have strong, sharp C–O stretching bands at about 1850–2150 cm<sup>−1</sup> (<a href="14-mo-complexes.html#sec-pi-acceptor" class="quarto-xref"><span>Section 11.2.3</span></a>), well away from most other vibrations. Their number depends only on how the CO ligands are arranged, and that makes IR spectroscopy a quick way to tell isomers apart <span class="citation" data-cites="Cotton1990 Nakamoto2009">(<a href="../references.html#ref-Cotton1990" role="doc-biblioref">Cotton 1990</a>; <a href="../references.html#ref-Nakamoto2009" role="doc-biblioref">Nakamoto 2009</a>)</span>.</p>
+<p>The method is a short version of the one above. Take the C–O bonds as the basis, so that the character for each operation is simply the <strong>number of CO ligands left in place</strong>. Reduce, then count the irreducible representations that contain <em>x</em>, <em>y</em>, or <em>z</em>, as many times as each appears. Each gives one IR band, whatever its dimension: 2A<sub>1</sub> gives two bands, and a degenerate E pair gives one.</p>
+<p><strong>M(CO)<sub>6</sub>.</strong> Γ<sub>CO</sub> has the same characters as Γ<sub>σ</sub> of an octahedral complex, 6, 0, 0, 2, 2, 0, 0, 0, 4, 2, and reduces to A<sub>1g</sub> + E<sub>g</sub> + T<sub>1u</sub> (<a href="14-mo-complexes.html#sec-mo-ml6" class="quarto-xref"><span>Section 11.1</span></a>). Only T<sub>1u</sub> is IR active, so Cr(CO)<sub>6</sub> and its relatives show a single C–O band in the IR, near 2000 cm<sup>−1</sup> for Cr(CO)<sub>6</sub> <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>. The Raman spectrum has the other two.</p>
+<p><strong>Isomers.</strong> For the geometric isomers of Chapter 5 (<a href="05-isomerism.html#sec-geo-oct" class="quarto-xref"><span>Section 5.2.2</span></a>), the counts differ:</p>
+<div id="tbl-co-isomers" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-co-isomers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;12.5: The number of C–O stretching bands predicted for common isomers, treating L as a point and the CO ligands as the only stretches.
+</figcaption>
+<div aria-describedby="tbl-co-isomers-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Complex</th>
+<th style="text-align: center;">Point group</th>
+<th style="text-align: left;">Γ<sub>CO</sub></th>
+<th style="text-align: center;">IR bands</th>
+<th style="text-align: center;">Raman bands</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><em>trans</em>-M(CO)<sub>2</sub>L<sub>4</sub></td>
+<td style="text-align: center;">D<sub>4h</sub></td>
+<td style="text-align: left;">A<sub>1g</sub> + A<sub>2u</sub></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>cis</em>-M(CO)<sub>2</sub>L<sub>4</sub></td>
+<td style="text-align: center;">C<sub>2v</sub></td>
+<td style="text-align: left;">A<sub>1</sub> + B<sub>1</sub></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>mer</em>-M(CO)<sub>3</sub>L<sub>3</sub></td>
+<td style="text-align: center;">C<sub>2v</sub></td>
+<td style="text-align: left;">2A<sub>1</sub> + B<sub>1</sub></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>fac</em>-M(CO)<sub>3</sub>L<sub>3</sub></td>
+<td style="text-align: center;">C<sub>3v</sub></td>
+<td style="text-align: left;">A<sub>1</sub> + E</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>trans</em>-M(CO)<sub>4</sub>L<sub>2</sub></td>
+<td style="text-align: center;">D<sub>4h</sub></td>
+<td style="text-align: left;">A<sub>1g</sub> + B<sub>1g</sub> + E<sub>u</sub></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>cis</em>-M(CO)<sub>4</sub>L<sub>2</sub></td>
+<td style="text-align: center;">C<sub>2v</sub></td>
+<td style="text-align: left;">2A<sub>1</sub> + B<sub>1</sub> + B<sub>2</sub></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">M(CO)<sub>5</sub>L</td>
+<td style="text-align: center;">C<sub>4v</sub></td>
+<td style="text-align: left;">2A<sub>1</sub> + B<sub>1</sub> + E</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>So a compound of formula M(CO)<sub>4</sub>L<sub>2</sub> that shows four C–O bands in the IR is the <em>cis</em> isomer, and one that shows a single strong band is <em>trans</em>. The prediction gives the largest number of bands to expect: two bands can overlap, and a band can be too weak to see, but more bands than predicted mean the structure is wrong.</p>
+<div class="sim-box column-page">
+<p><span class="sim-title">Simulation 12.3: Count the CO stretching bands</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-7" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-8" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>The CO ligands are treated as identical, and the other ligands L as points, so each complex has the highest symmetry its arrangement allows. Real ligands such as PPh<sub>3</sub> lower the symmetry slightly, which can split degenerate bands or make weak bands appear.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Compare <em>cis</em>- and <em>trans</em>-M(CO)<sub>2</sub>L<sub>4</sub>. Which mirror planes does each have, and which IR band of the <em>cis</em> isomer has no counterpart in the <em>trans</em> isomer?</li>
+<li>Compare <em>fac</em>- and <em>mer</em>-M(CO)<sub>3</sub>L<sub>3</sub>. Why does the <em>mer</em> isomer give one more band?</li>
+<li>In <em>trans</em>-M(CO)<sub>4</sub>L<sub>2</sub>, which bands are seen in the Raman spectrum but not in the IR?</li>
+</ul>
+</section>
+<section id="check-your-understanding" class="level2" data-number="12.8">
+<h2 data-number="12.8" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">12.8</span> Check your understanding</h2>
+<div class="quiz">
+<p>How many vibrations does SF<sub>6</sub> have?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">18</label></li>
+<li><label><input type="checkbox" checked="">15</label></li>
+<li><label><input type="checkbox">13</label></li>
+<li><label><input type="checkbox">21</label></li>
+</ul>
+<div class="explanation">
+<p>SF<sub>6</sub> has <em>N</em> = 7 atoms and is nonlinear, so 3<em>N</em> − 6 = 21 − 6 = 15 (<a href="#sec-dof" class="quarto-xref"><span>Section 12.1</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>In Γ<sub>3<em>N</em></sub>, what does one unmoved atom contribute to the character of a C<sub>3</sub> rotation?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">3</label></li>
+<li><label><input type="checkbox">1</label></li>
+<li><label><input type="checkbox" checked="">0</label></li>
+<li><label><input type="checkbox">−1</label></li>
+</ul>
+<div class="explanation">
+<p>The trace of a rotation by θ is 1 + 2 cos θ. For θ = 120°, that is 1 − 1 = 0 (<a href="#tbl-atom-contrib" class="quarto-xref">Table&nbsp;<span>12.1</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Ammonia has Γ<sub>vib</sub> = 2A<sub>1</sub> + 2E in C<sub>3v</sub>. Which of its vibrations are IR active?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Only the A<sub>1</sub> vibrations.</label></li>
+<li><label><input type="checkbox">Only the E vibrations.</label></li>
+<li><label><input type="checkbox" checked="">All of them, because A<sub>1</sub> contains <em>z</em> and E contains (<em>x</em>, <em>y</em>).</label></li>
+<li><label><input type="checkbox">None, because the molecule is polar.</label></li>
+</ul>
+<div class="explanation">
+<p>A vibration is IR active if it has the symmetry of <em>x</em>, <em>y</em>, or <em>z</em> (<a href="#sec-ir-raman" class="quarto-xref"><span>Section 12.4</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>The IR and Raman spectra of a molecule have no bands in common. What does this suggest?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The molecule is linear.</label></li>
+<li><label><input type="checkbox" checked="">The molecule has a centre of inversion.</label></li>
+<li><label><input type="checkbox">The molecule has no vibrations.</label></li>
+<li><label><input type="checkbox">The molecule is chiral.</label></li>
+</ul>
+<div class="explanation">
+<p>With a centre of inversion, IR-active vibrations are u and Raman-active vibrations are g, so no vibration can be both: the rule of mutual exclusion (<a href="#sec-ir-raman" class="quarto-xref"><span>Section 12.4</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>In the analysis of CO<sub>3</sub><sup>2−</sup>, the three O–C–O angles reduce to A<sub>1</sub>′ + E′, but the in-plane bends are E′ only. Why?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The A<sub>1</sub>′ combination is the same as the symmetric stretch.</label></li>
+<li><label><input type="checkbox" checked="">The three angles must add up to 360°, so the combination in which they all open at once is not a real motion.</label></li>
+<li><label><input type="checkbox">A<sub>1</sub>′ is not allowed in D<sub>3h</sub>.</label></li>
+<li><label><input type="checkbox">The A<sub>1</sub>′ bend is IR inactive and so is left out.</label></li>
+</ul>
+<div class="explanation">
+<p>That combination is a redundant coordinate (<a href="#sec-internal-coords" class="quarto-xref"><span>Section 12.5</span></a>, <a href="#sec-co3-modes" class="quarto-xref"><span>Section 12.6</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>A complex M(CO)<sub>3</sub>L<sub>3</sub> shows three C–O stretching bands in the IR. Which isomer is it?</p>
+<ul class="task-list">
+<li><label><input type="checkbox"><em>fac</em>, because C<sub>3v</sub> has three classes.</label></li>
+<li><label><input type="checkbox" checked=""><em>mer</em>, because Γ<sub>CO</sub> = 2A<sub>1</sub> + B<sub>1</sub> in C<sub>2v</sub>, and all three are IR active.</label></li>
+<li><label><input type="checkbox">Either; IR cannot tell them apart.</label></li>
+<li><label><input type="checkbox"><em>fac</em>, because its E band counts twice.</label></li>
+</ul>
+<div class="explanation">
+<p><em>fac</em> gives A<sub>1</sub> + E: two bands, since a degenerate pair gives one band (<a href="#tbl-co-isomers" class="quarto-xref">Table&nbsp;<span>12.5</span></a>).</p>
+</div>
+</div>
+</section>
+<section id="further-reading" class="level2" data-number="12.9">
+<h2 data-number="12.9" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">12.9</span> Further reading</h2>
+<ul>
+<li><span class="citation" data-cites="Cotton1990">Cotton (<a href="../references.html#ref-Cotton1990" role="doc-biblioref">1990</a>)</span>: the classic treatment of molecular vibrations by group theory, with worked examples for metal carbonyls.</li>
+<li><span class="citation" data-cites="HarrisBertolucci1978">Harris and Bertolucci (<a href="../references.html#ref-HarrisBertolucci1978" role="doc-biblioref">1978</a>)</span>: symmetry and selection rules for vibrational and electronic spectroscopy, explained from the ground up.</li>
+<li><span class="citation" data-cites="Nakamoto2009">Nakamoto (<a href="../references.html#ref-Nakamoto2009" role="doc-biblioref">2009</a>)</span>: the standard reference for the IR and Raman spectra of inorganic and coordination compounds.</li>
+<li><span class="citation" data-cites="Miessler2014">Miessler, Fischer, and Tarr (<a href="../references.html#ref-Miessler2014" role="doc-biblioref">2014</a>)</span>: a clear introduction to vibrational analysis, internal coordinates, and CO stretches.</li>
+</ul>
+<div class="cell hidden">
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-9" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Cotton1990" class="csl-entry" role="listitem">
+Cotton, F. Albert. 1990. <em>Chemical Applications of Group Theory</em>. 3rd ed. New York: Wiley.
+</div>
+<div id="ref-HarrisBertolucci1978" class="csl-entry" role="listitem">
+Harris, Daniel C., and Michael D. Bertolucci. 1978. <em>Symmetry and Spectroscopy: An Introduction to Vibrational and Electronic Spectroscopy</em>. New York: Oxford University Press.
+</div>
+<div id="ref-Miessler2014" class="csl-entry" role="listitem">
+Miessler, Gary L., Paul J. Fischer, and Donald A. Tarr. 2014. <em>Inorganic Chemistry</em>. 5th ed. Boston: Pearson.
+</div>
+<div id="ref-Nakamoto2009" class="csl-entry" role="listitem">
+Nakamoto, Kazuo. 2009. <em>Infrared and Raman Spectra of Inorganic and Coordination Compounds, Part a: Theory and Applications in Inorganic Chemistry</em>. 6th ed. Hoboken, NJ: Wiley.
+</div>
+<div id="ref-Shimanouchi1972" class="csl-entry" role="listitem">
+Shimanouchi, Takehiko. 1972. <span>“Tables of Molecular Vibrational Frequencies, Consolidated Volume <span>I</span>.”</span> NSRDS-NBS 39. Washington, DC: National Bureau of Standards. <a href="https://doi.org/10.6028/NBS.NSRDS.39">https://doi.org/10.6028/NBS.NSRDS.39</a>.
+</div>
+<div id="ref-ZhuravlevAtuchin2021" class="csl-entry" role="listitem">
+Zhuravlev, Yu. N., and V. V. Atuchin. 2021. <span>“First-Principle Studies of the Vibrational Properties of Carbonates Under Pressure.”</span> <em>Sensors</em> 21 (11): 3644. <a href="https://doi.org/10.3390/s21113644">https://doi.org/10.3390/s21113644</a>.
+</div>
+</div>
+</section>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBnM01vbCA9IElucHV0cy5zZWxlY3QobW1MaWIubW9sTmFtZXMsIHt2YWx1ZTogbW1MaWIubW9sTmFtZXNbMV0sIGxhYmVsOiBcIk1vbGVjdWxlXCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiZzNHcm91cCA9IG1tTGliLkdbbW1MaWIuRC5tb2xzLmZpbmQoZCA9PiBkLm5hbWUgPT09IGczTW9sKS5nXVxudmlld29mIGczQ2xzID0gSW5wdXRzLnJhZGlvKGczR3JvdXAuY2xzLm1hcCgoYywgaSkgPT4gaSksIHt2YWx1ZTogMSwgbGFiZWw6IFwiT3BlcmF0aW9uIHNob3duXCIsIGZvcm1hdDogaSA9PiBnM0dyb3VwLmNsc1tpXVswXX0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTMiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJtbUxpYi5nYW1tYTNOKGczTW9sLCBnM0NscylcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNCIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBubU1vbCA9IElucHV0cy5zZWxlY3QobW1MaWIubW9sTmFtZXMsIHt2YWx1ZTogbW1MaWIubW9sTmFtZXNbMV0sIGxhYmVsOiBcIk1vbGVjdWxlXCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC01IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoibm1EYXRhID0gbW1MaWIubm9ybWFsTW9kZXMobm1Nb2wpXG52aWV3b2Ygbm1Nb2RlID0gSW5wdXRzLnNlbGVjdChubURhdGEubW9kZXMubWFwKGQgPT4gZC5sYWJlbCksIHtsYWJlbDogXCJOb3JtYWwgbW9kZVwifSlcbnZpZXdvZiBubVNob3cgPSBJbnB1dHMucmFkaW8oW1wiQW5pbWF0ZVwiLCBcIkFycm93c1wiXSwge3ZhbHVlOiBcIkFuaW1hdGVcIiwgbGFiZWw6IFwiU2hvd1wifSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Im1tTGliLmFuaW1hdGVNb2RlKG5tTW9sLCBubU1vZGUsIG5tU2hvdywgaW52YWxpZGF0aW9uKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC03IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIGNvTmFtZSA9IElucHV0cy5zZWxlY3QobW1MaWIuY29OYW1lcywge3ZhbHVlOiBtbUxpYi5jb05hbWVzWzVdLCBsYWJlbDogXCJDb21wbGV4XCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC04IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoibW1MaWIuY29CYW5kcyhjb05hbWUpXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTkiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJtbUxpYiA9IHtcbiAgY29uc3QgUkVEID0gXCIjRTkxQzI0XCIsIEdSRVkgPSBcIiM4QzhDOENcIiwgREFSSyA9IFwiIzRENEQ0RFwiLCBJTksgPSBcIiMxQTFBMUFcIiwgTElHSFQgPSBcIiNGNEY0RjRcIjtcbiAgY29uc3QgRCA9IHtcImdyb3Vwc1wiOiB7XCJDMnZcIjoge1wiY2xzXCI6IFtbXCJFXCIsIDEsIFtbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDEuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIkPigoJcIiwgMSwgW1stMS4wLCAtMC4wLCAwLjBdLCBbMC4wLCAtMS4wLCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXSwgW1wiz4PhtaUoeHopXCIsIDEsIFtbMS4wLCAwLjAsIDAuMF0sIFswLjAsIC0xLjAsIDAuMF0sIFswLjAsIDAuMCwgMS4wXV1dLCBbXCLPg+G1peKAsih5eilcIiwgMSwgW1stMS4wLCAwLjAsIDAuMF0sIFswLjAsIDEuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV1dLCBcImlyclwiOiB7XCJB4oKBXCI6IFsxLCAxLCAxLCAxXSwgXCJB4oKCXCI6IFsxLCAxLCAtMSwgLTFdLCBcIkLigoFcIjogWzEsIC0xLCAxLCAtMV0sIFwiQuKCglwiOiBbMSwgLTEsIC0xLCAxXX0sIFwibGluXCI6IHtcIkHigoFcIjogW1wielwiXSwgXCJB4oKCXCI6IFtcIlJ6XCJdLCBcIkLigoFcIjogW1wieFwiLCBcIlJ5XCJdLCBcIkLigoJcIjogW1wieVwiLCBcIlJ4XCJdfSwgXCJxdWFkXCI6IHtcIkHigoFcIjogW1wieMKyXCIsIFwiecKyXCIsIFwiesKyXCJdLCBcIkHigoJcIjogW1wieHlcIl0sIFwiQuKCgVwiOiBbXCJ4elwiXSwgXCJC4oKCXCI6IFtcInl6XCJdfX0sIFwiQzN2XCI6IHtcImNsc1wiOiBbW1wiRVwiLCAxLCBbWzEuMCwgMC4wLCAwLjBdLCBbMC4wLCAxLjAsIDAuMF0sIFswLjAsIDAuMCwgMS4wXV1dLCBbXCIyQ+KCg1wiLCAyLCBbWy0wLjUsIC0wLjg2NjAyNTQwMzc4NCwgMC4wXSwgWzAuODY2MDI1NDAzNzg0LCAtMC41LCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXSwgW1wiM8+D4bWlXCIsIDMsIFtbMS4wLCAwLjAsIDAuMF0sIFswLjAsIC0xLjAsIDAuMF0sIFswLjAsIDAuMCwgMS4wXV1dXSwgXCJpcnJcIjoge1wiQeKCgVwiOiBbMSwgMSwgMV0sIFwiQeKCglwiOiBbMSwgMSwgLTFdLCBcIkVcIjogWzIsIC0xLCAwXX0sIFwibGluXCI6IHtcIkHigoFcIjogW1wielwiXSwgXCJB4oKCXCI6IFtcIlJ6XCJdLCBcIkVcIjogW1wiKHgsIHkpXCIsIFwiKFJ4LCBSeSlcIl19LCBcInF1YWRcIjoge1wiQeKCgVwiOiBbXCJ4wrIrecKyXCIsIFwiesKyXCJdLCBcIkVcIjogW1wiKHjCsuKIknnCsiwgeHkpXCIsIFwiKHh6LCB5eilcIl19fSwgXCJDNHZcIjoge1wiY2xzXCI6IFtbXCJFXCIsIDEsIFtbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDEuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIjJD4oKEXCIsIDIsIFtbMC4wLCAtMS4wLCAwLjBdLCBbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDAuMCwgMS4wXV1dLCBbXCJD4oKCXCIsIDEsIFtbLTEuMCwgLTAuMCwgMC4wXSwgWzAuMCwgLTEuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIjLPg+G1pVwiLCAyLCBbWzEuMCwgMC4wLCAwLjBdLCBbMC4wLCAtMS4wLCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXSwgW1wiMs+DZFwiLCAyLCBbWzAuMCwgMS4wLCAwLjBdLCBbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDAuMCwgMS4wXV1dXSwgXCJpcnJcIjoge1wiQeKCgVwiOiBbMSwgMSwgMSwgMSwgMV0sIFwiQeKCglwiOiBbMSwgMSwgMSwgLTEsIC0xXSwgXCJC4oKBXCI6IFsxLCAtMSwgMSwgMSwgLTFdLCBcIkLigoJcIjogWzEsIC0xLCAxLCAtMSwgMV0sIFwiRVwiOiBbMiwgMCwgLTIsIDAsIDBdfSwgXCJsaW5cIjoge1wiQeKCgVwiOiBbXCJ6XCJdLCBcIkHigoJcIjogW1wiUnpcIl0sIFwiRVwiOiBbXCIoeCwgeSlcIiwgXCIoUngsIFJ5KVwiXX0sIFwicXVhZFwiOiB7XCJB4oKBXCI6IFtcInjCsit5wrJcIiwgXCJ6wrJcIl0sIFwiQuKCgVwiOiBbXCJ4wrLiiJJ5wrJcIl0sIFwiQuKCglwiOiBbXCJ4eVwiXSwgXCJFXCI6IFtcIih4eiwgeXopXCJdfX0sIFwiRDNoXCI6IHtcImNsc1wiOiBbW1wiRVwiLCAxLCBbWzEuMCwgMC4wLCAwLjBdLCBbMC4wLCAxLjAsIDAuMF0sIFswLjAsIDAuMCwgMS4wXV1dLCBbXCIyQ+KCg1wiLCAyLCBbWy0wLjUsIC0wLjg2NjAyNTQwMzc4NCwgMC4wXSwgWzAuODY2MDI1NDAzNzg0LCAtMC41LCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXSwgW1wiM0PigoLigLJcIiwgMywgW1sxLjAsIDAuMCwgMC4wXSwgWzAuMCwgLTEuMCwgLTAuMF0sIFswLjAsIDAuMCwgLTEuMF1dXSwgW1wiz4NoXCIsIDEsIFtbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDEuMCwgMC4wXSwgWzAuMCwgMC4wLCAtMS4wXV1dLCBbXCIyU+KCg1wiLCAyLCBbWy0wLjUsIC0wLjg2NjAyNTQwMzc4NCwgMC4wXSwgWzAuODY2MDI1NDAzNzg0LCAtMC41LCAwLjBdLCBbMC4wLCAwLjAsIC0xLjBdXV0sIFtcIjPPg+G1pVwiLCAzLCBbWzEuMCwgMC4wLCAwLjBdLCBbMC4wLCAtMS4wLCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXV0sIFwiaXJyXCI6IHtcIkHigoHigLJcIjogWzEsIDEsIDEsIDEsIDEsIDFdLCBcIkHigoLigLJcIjogWzEsIDEsIC0xLCAxLCAxLCAtMV0sIFwiReKAslwiOiBbMiwgLTEsIDAsIDIsIC0xLCAwXSwgXCJB4oKB4oCzXCI6IFsxLCAxLCAxLCAtMSwgLTEsIC0xXSwgXCJB4oKC4oCzXCI6IFsxLCAxLCAtMSwgLTEsIC0xLCAxXSwgXCJF4oCzXCI6IFsyLCAtMSwgMCwgLTIsIDEsIDBdfSwgXCJsaW5cIjoge1wiQeKCguKAslwiOiBbXCJSelwiXSwgXCJF4oCyXCI6IFtcIih4LCB5KVwiXSwgXCJB4oKC4oCzXCI6IFtcInpcIl0sIFwiReKAs1wiOiBbXCIoUngsIFJ5KVwiXX0sIFwicXVhZFwiOiB7XCJB4oKB4oCyXCI6IFtcInjCsit5wrJcIiwgXCJ6wrJcIl0sIFwiReKAslwiOiBbXCIoeMKy4oiSecKyLCB4eSlcIl0sIFwiReKAs1wiOiBbXCIoeHosIHl6KVwiXX19LCBcIkQ0aFwiOiB7XCJjbHNcIjogW1tcIkVcIiwgMSwgW1sxLjAsIDAuMCwgMC4wXSwgWzAuMCwgMS4wLCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXSwgW1wiMkPigoRcIiwgMiwgW1swLjAsIC0xLjAsIDAuMF0sIFsxLjAsIDAuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIkPigoJcIiwgMSwgW1stMS4wLCAtMC4wLCAwLjBdLCBbMC4wLCAtMS4wLCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXSwgW1wiMkPigoLigLJcIiwgMiwgW1sxLjAsIDAuMCwgMC4wXSwgWzAuMCwgLTEuMCwgLTAuMF0sIFswLjAsIDAuMCwgLTEuMF1dXSwgW1wiMkPigoLigLNcIiwgMiwgW1stMC4wLCAxLjAsIDAuMF0sIFsxLjAsIC0wLjAsIC0wLjBdLCBbLTAuMCwgMC4wLCAtMS4wXV1dLCBbXCJpXCIsIDEsIFtbLTEuMCwgLTAuMCwgLTAuMF0sIFstMC4wLCAtMS4wLCAtMC4wXSwgWy0wLjAsIC0wLjAsIC0xLjBdXV0sIFtcIjJT4oKEXCIsIDIsIFtbMC4wLCAtMS4wLCAwLjBdLCBbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDAuMCwgLTEuMF1dXSwgW1wiz4NoXCIsIDEsIFtbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDEuMCwgMC4wXSwgWzAuMCwgMC4wLCAtMS4wXV1dLCBbXCIyz4PhtaVcIiwgMiwgW1sxLjAsIDAuMCwgMC4wXSwgWzAuMCwgLTEuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIjLPg2RcIiwgMiwgW1swLjAsIDEuMCwgMC4wXSwgWzEuMCwgMC4wLCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXV0sIFwiaXJyXCI6IHtcIkHigoFnXCI6IFsxLCAxLCAxLCAxLCAxLCAxLCAxLCAxLCAxLCAxXSwgXCJB4oKCZ1wiOiBbMSwgMSwgMSwgLTEsIC0xLCAxLCAxLCAxLCAtMSwgLTFdLCBcIkLigoFnXCI6IFsxLCAtMSwgMSwgMSwgLTEsIDEsIC0xLCAxLCAxLCAtMV0sIFwiQuKCgmdcIjogWzEsIC0xLCAxLCAtMSwgMSwgMSwgLTEsIDEsIC0xLCAxXSwgXCJFZ1wiOiBbMiwgMCwgLTIsIDAsIDAsIDIsIDAsIC0yLCAwLCAwXSwgXCJB4oKBdVwiOiBbMSwgMSwgMSwgMSwgMSwgLTEsIC0xLCAtMSwgLTEsIC0xXSwgXCJB4oKCdVwiOiBbMSwgMSwgMSwgLTEsIC0xLCAtMSwgLTEsIC0xLCAxLCAxXSwgXCJC4oKBdVwiOiBbMSwgLTEsIDEsIDEsIC0xLCAtMSwgMSwgLTEsIC0xLCAxXSwgXCJC4oKCdVwiOiBbMSwgLTEsIDEsIC0xLCAxLCAtMSwgMSwgLTEsIDEsIC0xXSwgXCJFdVwiOiBbMiwgMCwgLTIsIDAsIDAsIC0yLCAwLCAyLCAwLCAwXX0sIFwibGluXCI6IHtcIkHigoJnXCI6IFtcIlJ6XCJdLCBcIkVnXCI6IFtcIihSeCwgUnkpXCJdLCBcIkHigoJ1XCI6IFtcInpcIl0sIFwiRXVcIjogW1wiKHgsIHkpXCJdfSwgXCJxdWFkXCI6IHtcIkHigoFnXCI6IFtcInjCsit5wrJcIiwgXCJ6wrJcIl0sIFwiQuKCgWdcIjogW1wieMKy4oiSecKyXCJdLCBcIkLigoJnXCI6IFtcInh5XCJdLCBcIkVnXCI6IFtcIih4eiwgeXopXCJdfX0sIFwiVGRcIjoge1wiY2xzXCI6IFtbXCJFXCIsIDEsIFtbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDEuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIjhD4oKDXCIsIDgsIFtbMC4wLCAtMC4wLCAxLjBdLCBbMS4wLCAwLjAsIC0wLjBdLCBbLTAuMCwgMS4wLCAwLjBdXV0sIFtcIjND4oKCXCIsIDMsIFtbLTEuMCwgLTAuMCwgMC4wXSwgWzAuMCwgLTEuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIjZT4oKEXCIsIDYsIFtbMC4wLCAtMS4wLCAwLjBdLCBbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDAuMCwgLTEuMF1dXSwgW1wiNs+DZFwiLCA2LCBbWzAuMCwgMS4wLCAwLjBdLCBbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDAuMCwgMS4wXV1dXSwgXCJpcnJcIjoge1wiQeKCgVwiOiBbMSwgMSwgMSwgMSwgMV0sIFwiQeKCglwiOiBbMSwgMSwgMSwgLTEsIC0xXSwgXCJFXCI6IFsyLCAtMSwgMiwgMCwgMF0sIFwiVOKCgVwiOiBbMywgMCwgLTEsIDEsIC0xXSwgXCJU4oKCXCI6IFszLCAwLCAtMSwgLTEsIDFdfSwgXCJsaW5cIjoge1wiVOKCgVwiOiBbXCIoUngsIFJ5LCBSeilcIl0sIFwiVOKCglwiOiBbXCIoeCwgeSwgeilcIl19LCBcInF1YWRcIjoge1wiQeKCgVwiOiBbXCJ4wrIrecKyK3rCslwiXSwgXCJFXCI6IFtcIigyesKy4oiSeMKy4oiSecKyLCB4wrLiiJJ5wrIpXCJdLCBcIlTigoJcIjogW1wiKHh5LCB4eiwgeXopXCJdfX0sIFwiT2hcIjoge1wiY2xzXCI6IFtbXCJFXCIsIDEsIFtbMS4wLCAwLjAsIDAuMF0sIFswLjAsIDEuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIjhD4oKDXCIsIDgsIFtbMC4wLCAtMC4wLCAxLjBdLCBbMS4wLCAwLjAsIC0wLjBdLCBbLTAuMCwgMS4wLCAwLjBdXV0sIFtcIjZD4oKCXCIsIDYsIFtbLTAuMCwgMS4wLCAwLjBdLCBbMS4wLCAtMC4wLCAtMC4wXSwgWy0wLjAsIDAuMCwgLTEuMF1dXSwgW1wiNkPigoRcIiwgNiwgW1swLjAsIC0xLjAsIDAuMF0sIFsxLjAsIDAuMCwgMC4wXSwgWzAuMCwgMC4wLCAxLjBdXV0sIFtcIjND4oKCICg9IEPigoTCsilcIiwgMywgW1stMS4wLCAtMC4wLCAwLjBdLCBbMC4wLCAtMS4wLCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXSwgW1wiaVwiLCAxLCBbWy0xLjAsIC0wLjAsIC0wLjBdLCBbLTAuMCwgLTEuMCwgLTAuMF0sIFstMC4wLCAtMC4wLCAtMS4wXV1dLCBbXCI2U+KChFwiLCA2LCBbWzAuMCwgLTEuMCwgMC4wXSwgWzEuMCwgMC4wLCAwLjBdLCBbMC4wLCAwLjAsIC0xLjBdXV0sIFtcIjhT4oKGXCIsIDgsIFtbLTAuMCwgLTEuMCwgLTAuMF0sIFstMC4wLCAtMC4wLCAtMS4wXSwgWy0xLjAsIC0wLjAsIC0wLjBdXV0sIFtcIjPPg2hcIiwgMywgW1sxLjAsIDAuMCwgMC4wXSwgWzAuMCwgMS4wLCAwLjBdLCBbMC4wLCAwLjAsIC0xLjBdXV0sIFtcIjbPg2RcIiwgNiwgW1swLjAsIDEuMCwgMC4wXSwgWzEuMCwgMC4wLCAwLjBdLCBbMC4wLCAwLjAsIDEuMF1dXV0sIFwiaXJyXCI6IHtcIkHigoFnXCI6IFsxLCAxLCAxLCAxLCAxLCAxLCAxLCAxLCAxLCAxXSwgXCJB4oKCZ1wiOiBbMSwgMSwgLTEsIC0xLCAxLCAxLCAtMSwgMSwgMSwgLTFdLCBcIkVnXCI6IFsyLCAtMSwgMCwgMCwgMiwgMiwgMCwgLTEsIDIsIDBdLCBcIlTigoFnXCI6IFszLCAwLCAtMSwgMSwgLTEsIDMsIDEsIDAsIC0xLCAtMV0sIFwiVOKCgmdcIjogWzMsIDAsIDEsIC0xLCAtMSwgMywgLTEsIDAsIC0xLCAxXSwgXCJB4oKBdVwiOiBbMSwgMSwgMSwgMSwgMSwgLTEsIC0xLCAtMSwgLTEsIC0xXSwgXCJB4oKCdVwiOiBbMSwgMSwgLTEsIC0xLCAxLCAtMSwgMSwgLTEsIC0xLCAxXSwgXCJFdVwiOiBbMiwgLTEsIDAsIDAsIDIsIC0yLCAwLCAxLCAtMiwgMF0sIFwiVOKCgXVcIjogWzMsIDAsIC0xLCAxLCAtMSwgLTMsIC0xLCAwLCAxLCAxXSwgXCJU4oKCdVwiOiBbMywgMCwgMSwgLTEsIC0xLCAtMywgMSwgMCwgMSwgLTFdfSwgXCJsaW5cIjoge1wiVOKCgWdcIjogW1wiKFJ4LCBSeSwgUnopXCJdLCBcIlTigoF1XCI6IFtcIih4LCB5LCB6KVwiXX0sIFwicXVhZFwiOiB7XCJB4oKBZ1wiOiBbXCJ4wrIrecKyK3rCslwiXSwgXCJFZ1wiOiBbXCIoMnrCsuKIknjCsuKIknnCsiwgeMKy4oiSecKyKVwiXSwgXCJU4oKCZ1wiOiBbXCIoeHksIHh6LCB5eilcIl19fX0sIFwibW9sc1wiOiBbe1wia2V5XCI6IFwiSDJPXCIsIFwibmFtZVwiOiBcIkjigoJPIChDMnYpXCIsIFwiZ1wiOiBcIkMydlwiLCBcImVsXCI6IFtcIk9cIiwgXCJIXCIsIFwiSFwiXSwgXCJ4XCI6IFtbMC4wLCAwLjAsIDAuMDY1Nl0sIFswLjc1NywgMC4wLCAtMC41MjA1XSwgWy0wLjc1NywgMC4wLCAtMC41MjA1XV0sIFwibVwiOiBbMTUuOTk5LCAxLjAwOCwgMS4wMDhdLCBcImtyXCI6IDcuNywgXCJrYVwiOiAwLjcsIFwia29cIjogMCwgXCJrcnJcIjogLTAuMX0sIHtcImtleVwiOiBcIk5IM1wiLCBcIm5hbWVcIjogXCJOSOKCgyAoQzN2KVwiLCBcImdcIjogXCJDM3ZcIiwgXCJlbFwiOiBbXCJOXCIsIFwiSFwiLCBcIkhcIiwgXCJIXCJdLCBcInhcIjogW1swLjAsIDAuMCwgMC4wXSwgWzAuOTM3NywgMC4wLCAtMC4zODE2XSwgWy0wLjQ2ODg0OTk5OTk5OTk5OTc3LCAwLjgxMjA3MjAyMTEyODY2ODIsIC0wLjM4MTZdLCBbLTAuNDY4ODUwMDAwMDAwMDAwNDMsIC0wLjgxMjA3MjAyMTEyODY2NzgsIC0wLjM4MTZdXSwgXCJtXCI6IFsxNC4wMDcsIDEuMDA4LCAxLjAwOCwgMS4wMDhdLCBcImtyXCI6IDYuNCwgXCJrYVwiOiAwLjU1LCBcImtvXCI6IDAsIFwia3JyXCI6IDB9LCB7XCJrZXlcIjogXCJDSDRcIiwgXCJuYW1lXCI6IFwiQ0jigoQgKFRkKVwiLCBcImdcIjogXCJUZFwiLCBcImVsXCI6IFtcIkNcIiwgXCJIXCIsIFwiSFwiLCBcIkhcIiwgXCJIXCJdLCBcInhcIjogW1swLjAsIDAuMCwgMC4wXSwgWzAuNjI3NTc5NzQyNjA5MTIzMiwgMC42Mjc1Nzk3NDI2MDkxMjMyLCAwLjYyNzU3OTc0MjYwOTEyMzJdLCBbMC42Mjc1Nzk3NDI2MDkxMjMyLCAtMC42Mjc1Nzk3NDI2MDkxMjMyLCAtMC42Mjc1Nzk3NDI2MDkxMjMyXSwgWy0wLjYyNzU3OTc0MjYwOTEyMzIsIDAuNjI3NTc5NzQyNjA5MTIzMiwgLTAuNjI3NTc5NzQyNjA5MTIzMl0sIFstMC42Mjc1Nzk3NDI2MDkxMjMyLCAtMC42Mjc1Nzk3NDI2MDkxMjMyLCAwLjYyNzU3OTc0MjYwOTEyMzJdXSwgXCJtXCI6IFsxMi4wMTEsIDEuMDA4LCAxLjAwOCwgMS4wMDgsIDEuMDA4XSwgXCJrclwiOiA1LjAsIFwia2FcIjogMC41LCBcImtvXCI6IDAsIFwia3JyXCI6IDB9LCB7XCJrZXlcIjogXCJDTzNcIiwgXCJuYW1lXCI6IFwiQ0/igoPCsuKBuyAoRDNoKVwiLCBcImdcIjogXCJEM2hcIiwgXCJlbFwiOiBbXCJDXCIsIFwiT1wiLCBcIk9cIiwgXCJPXCJdLCBcInhcIjogW1swLjAsIDAuMCwgMC4wXSwgWzEuMjksIDAuMCwgMC4wXSwgWy0wLjY0NDk5OTk5OTk5OTk5OTcsIDEuMTE3MTcyNzcwODgxOTI2LCAwLjBdLCBbLTAuNjQ1MDAwMDAwMDAwMDAwNiwgLTEuMTE3MTcyNzcwODgxOTI1NSwgMC4wXV0sIFwibVwiOiBbMTIuMDExLCAxNS45OTksIDE1Ljk5OSwgMTUuOTk5XSwgXCJrclwiOiA3LjAsIFwia2FcIjogMi4wLCBcImtvXCI6IDAuMTYsIFwia3JyXCI6IDEuMH0sIHtcImtleVwiOiBcIlB0Q2w0XCIsIFwibmFtZVwiOiBcIltQdENs4oKEXcKy4oG7IChENGgpXCIsIFwiZ1wiOiBcIkQ0aFwiLCBcImVsXCI6IFtcIlB0XCIsIFwiQ2xcIiwgXCJDbFwiLCBcIkNsXCIsIFwiQ2xcIl0sIFwieFwiOiBbWzAuMCwgMC4wLCAwLjBdLCBbMi4zMSwgMC4wLCAwLjBdLCBbMC4wLCAyLjMxLCAwLjBdLCBbLTIuMzEsIDAuMCwgMC4wXSwgWzAuMCwgLTIuMzEsIDAuMF1dLCBcIm1cIjogWzE5NS4wOCwgMzUuNDUsIDM1LjQ1LCAzNS40NSwgMzUuNDVdLCBcImtyXCI6IDEuOCwgXCJrYVwiOiAwLjM1LCBcImtvXCI6IDAuMSwgXCJrcnJcIjogMC4xNX0sIHtcImtleVwiOiBcIlNGNlwiLCBcIm5hbWVcIjogXCJTRuKChiAoT2gpXCIsIFwiZ1wiOiBcIk9oXCIsIFwiZWxcIjogW1wiU1wiLCBcIkZcIiwgXCJGXCIsIFwiRlwiLCBcIkZcIiwgXCJGXCIsIFwiRlwiXSwgXCJ4XCI6IFtbMC4wLCAwLjAsIDAuMF0sIFsxLjU2LCAwLjAsIDAuMF0sIFstMS41NiwgMC4wLCAwLjBdLCBbMC4wLCAxLjU2LCAwLjBdLCBbMC4wLCAtMS41NiwgMC4wXSwgWzAuMCwgMC4wLCAxLjU2XSwgWzAuMCwgMC4wLCAtMS41Nl1dLCBcIm1cIjogWzMyLjA2LCAxOC45OTgsIDE4Ljk5OCwgMTguOTk4LCAxOC45OTgsIDE4Ljk5OCwgMTguOTk4XSwgXCJrclwiOiA1LjAsIFwia2FcIjogMS4wLCBcImtvXCI6IDAsIFwia3JyXCI6IDAuNH1dLCBcImNvXCI6IFt7XCJuYW1lXCI6IFwiTShDTynigoZcIiwgXCJnXCI6IFwiT2hcIiwgXCJjb1wiOiBbWzEsIDAsIDBdLCBbLTEsIDAsIDBdLCBbMCwgMSwgMF0sIFswLCAtMSwgMF0sIFswLCAwLCAxXSwgWzAsIDAsIC0xXV0sIFwiTFwiOiBbXX0sIHtcIm5hbWVcIjogXCJNKENPKeKChUxcIiwgXCJnXCI6IFwiQzR2XCIsIFwiY29cIjogW1swLCAwLCAxXSwgWzEsIDAsIDBdLCBbLTEsIDAsIDBdLCBbMCwgMSwgMF0sIFswLCAtMSwgMF1dLCBcIkxcIjogW1swLCAwLCAtMV1dfSwge1wibmFtZVwiOiBcInRyYW5zLU0oQ08p4oKCTOKChFwiLCBcImdcIjogXCJENGhcIiwgXCJjb1wiOiBbWzAsIDAsIDFdLCBbMCwgMCwgLTFdXSwgXCJMXCI6IFtbMSwgMCwgMF0sIFstMSwgMCwgMF0sIFswLCAxLCAwXSwgWzAsIC0xLCAwXV19LCB7XCJuYW1lXCI6IFwiY2lzLU0oQ08p4oKCTOKChFwiLCBcImdcIjogXCJDMnZcIiwgXCJjb1wiOiBbWzAuNzA3MTA2NzgxMTg2NTQ3NSwgMCwgMC43MDcxMDY3ODExODY1NDc1XSwgWy0wLjcwNzEwNjc4MTE4NjU0NzUsIDAsIDAuNzA3MTA2NzgxMTg2NTQ3NV1dLCBcIkxcIjogW1stMC43MDcxMDY3ODExODY1NDc1LCAwLCAtMC43MDcxMDY3ODExODY1NDc1XSwgWzAuNzA3MTA2NzgxMTg2NTQ3NSwgMCwgLTAuNzA3MTA2NzgxMTg2NTQ3NV0sIFswLCAxLCAwXSwgWzAsIC0xLCAwXV19LCB7XCJuYW1lXCI6IFwidHJhbnMtTShDTynigoRM4oKCXCIsIFwiZ1wiOiBcIkQ0aFwiLCBcImNvXCI6IFtbMSwgMCwgMF0sIFstMSwgMCwgMF0sIFswLCAxLCAwXSwgWzAsIC0xLCAwXV0sIFwiTFwiOiBbWzAsIDAsIDFdLCBbMCwgMCwgLTFdXX0sIHtcIm5hbWVcIjogXCJjaXMtTShDTynigoRM4oKCXCIsIFwiZ1wiOiBcIkMydlwiLCBcImNvXCI6IFtbLTAuNzA3MTA2NzgxMTg2NTQ3NSwgMCwgLTAuNzA3MTA2NzgxMTg2NTQ3NV0sIFswLjcwNzEwNjc4MTE4NjU0NzUsIDAsIC0wLjcwNzEwNjc4MTE4NjU0NzVdLCBbMCwgMSwgMF0sIFswLCAtMSwgMF1dLCBcIkxcIjogW1swLjcwNzEwNjc4MTE4NjU0NzUsIDAsIDAuNzA3MTA2NzgxMTg2NTQ3NV0sIFstMC43MDcxMDY3ODExODY1NDc1LCAwLCAwLjcwNzEwNjc4MTE4NjU0NzVdXX0sIHtcIm5hbWVcIjogXCJmYWMtTShDTynigoNM4oKDXCIsIFwiZ1wiOiBcIkMzdlwiLCBcImNvXCI6IFtbMC44MTY0OTY1ODA5Mjc3MjYsIDAsIDAuNTc3MzUwMjY5MTg5NjI1OF0sIFstMC40MDgyNDgyOTA0NjM4NjI4NSwgMC43MDcxMDY3ODExODY1NDc2LCAwLjU3NzM1MDI2OTE4OTYyNThdLCBbLTAuNDA4MjQ4MjkwNDYzODYzNCwgLTAuNzA3MTA2NzgxMTg2NTQ3NCwgMC41NzczNTAyNjkxODk2MjU4XV0sIFwiTFwiOiBbWy0wLjgxNjQ5NjU4MDkyNzcyNiwgMCwgLTAuNTc3MzUwMjY5MTg5NjI1OF0sIFswLjQwODI0ODI5MDQ2Mzg2Mjg1LCAtMC43MDcxMDY3ODExODY1NDc2LCAtMC41NzczNTAyNjkxODk2MjU4XSwgWzAuNDA4MjQ4MjkwNDYzODYzNCwgMC43MDcxMDY3ODExODY1NDc0LCAtMC41NzczNTAyNjkxODk2MjU4XV19LCB7XCJuYW1lXCI6IFwibWVyLU0oQ08p4oKDTOKCg1wiLCBcImdcIjogXCJDMnZcIiwgXCJjb1wiOiBbWzAsIDAsIDFdLCBbMSwgMCwgMF0sIFstMSwgMCwgMF1dLCBcIkxcIjogW1swLCAwLCAtMV0sIFswLCAxLCAwXSwgWzAsIC0xLCAwXV19LCB7XCJuYW1lXCI6IFwiRmUoQ08p4oKFLCB0cmlnb25hbCBiaXB5cmFtaWRhbFwiLCBcImdcIjogXCJEM2hcIiwgXCJjb1wiOiBbWzAsIDAsIDFdLCBbMCwgMCwgLTFdLCBbMSwgMCwgMF0sIFstMC40OTk5OTk5OTk5OTk5OTk4LCAwLjg2NjAyNTQwMzc4NDQzODcsIDBdLCBbLTAuNTAwMDAwMDAwMDAwMDAwNCwgLTAuODY2MDI1NDAzNzg0NDM4NCwgMF1dLCBcIkxcIjogW119LCB7XCJuYW1lXCI6IFwiTmkoQ08p4oKELCB0ZXRyYWhlZHJhbFwiLCBcImdcIjogXCJUZFwiLCBcImNvXCI6IFtbMC41NzczNTAyNjkxODk2MjU4LCAwLjU3NzM1MDI2OTE4OTYyNTgsIDAuNTc3MzUwMjY5MTg5NjI1OF0sIFswLjU3NzM1MDI2OTE4OTYyNTgsIC0wLjU3NzM1MDI2OTE4OTYyNTgsIC0wLjU3NzM1MDI2OTE4OTYyNThdLCBbLTAuNTc3MzUwMjY5MTg5NjI1OCwgMC41NzczNTAyNjkxODk2MjU4LCAtMC41NzczNTAyNjkxODk2MjU4XSwgWy0wLjU3NzM1MDI2OTE4OTYyNTgsIC0wLjU3NzM1MDI2OTE4OTYyNTgsIDAuNTc3MzUwMjY5MTg5NjI1OF1dLCBcIkxcIjogW119XX07XG4gIGNvbnN0IEcgPSBELmdyb3VwcztcbiAgICAvLyBpcnJlZHVjaWJsZS1yZXByZXNlbnRhdGlvbiBsYWJlbCBhcyBIVE1MOiBB4oKBZyDihpIgQTxzdWI+MWc8L3N1Yj5cbiAgY29uc3QgaXJIdG1sID0gcyA9PiB7XG4gICAgY29uc3QgbSA9IHMubWF0Y2goL14oW0FCRVRdKShb4oKALeKCiV0qKShbZ3VdPykoW+KAsuKAs10qKSQvKTtcbiAgICBpZiAoIW0pIHJldHVybiBzO1xuICAgIGNvbnN0IGRpZ2l0cyA9IG1bMl0ucmVwbGFjZSgvW+KCgC3igoldL2csIGMgPT4gXCLigoDigoHigoLigoPigoTigoXigobigofigojigolcIi5pbmRleE9mKGMpKTtcbiAgICByZXR1cm4gYCR7bVsxXX0ke2RpZ2l0cyB8fCBtWzNdID8gYDxzdWI+JHtkaWdpdHN9JHttWzNdfTwvc3ViPmAgOiBcIlwifSR7bVs0XX1gO1xuICB9O1xuICBjb25zdCBpckxvd2VyID0gcyA9PiBpckh0bWwocykucmVwbGFjZSgvXltBQkVUXS8sIGMgPT4gYy50b0xvd2VyQ2FzZSgpKTtcbiAgY29uc3QgY2xzSHRtbCA9IHMgPT4gcy5yZXBsYWNlKC8oW0NTXSkoW+KCgC3igoldKykvZywgKG0sIGEsIG4pID0+IGAke2F9PHN1Yj4ke24ucmVwbGFjZSgvW+KCgC3igoldL2csIGMgPT4gXCLigoDigoHigoLigoPigoTigoXigobigofigojigolcIi5pbmRleE9mKGMpKX08L3N1Yj5gKVxuICAgIC5yZXBsYWNlKC/PgyhbaHZkXSkvZywgXCLPgzxzdWI+JDE8L3N1Yj5cIikucmVwbGFjZSgvz4PhtaUvZywgXCLPgzxzdWI+djwvc3ViPlwiKTtcbiAgY29uc3QgZ0h0bWwgPSBnID0+IGcucmVwbGFjZSgvXihbQ0RUT10pKC4qKSQvLCAobSwgYSwgYikgPT4gYCR7YX08c3ViPiR7Yn08L3N1Yj5gKTtcblxuICBjb25zdCBtdiA9IChSLCB2KSA9PiBbMCwgMSwgMl0ubWFwKGkgPT4gUltpXVswXSAqIHZbMF0gKyBSW2ldWzFdICogdlsxXSArIFJbaV1bMl0gKiB2WzJdKTtcbiAgY29uc3QgY2xvc2UgPSAoYSwgYiwgdCA9IDFlLTUpID0+IE1hdGguYWJzKGFbMF0gLSBiWzBdKSA8IHQgJiYgTWF0aC5hYnMoYVsxXSAtIGJbMV0pIDwgdCAmJiBNYXRoLmFicyhhWzJdIC0gYlsyXSkgPCB0O1xuICBjb25zdCB0cmFjZSA9IFIgPT4gUlswXVswXSArIFJbMV1bMV0gKyBSWzJdWzJdO1xuICBjb25zdCBkZXQgPSBSID0+IFJbMF1bMF0gKiAoUlsxXVsxXSAqIFJbMl1bMl0gLSBSWzFdWzJdICogUlsyXVsxXSkgLSBSWzBdWzFdICogKFJbMV1bMF0gKiBSWzJdWzJdIC0gUlsxXVsyXSAqIFJbMl1bMF0pICsgUlswXVsyXSAqIChSWzFdWzBdICogUlsyXVsxXSAtIFJbMV1bMV0gKiBSWzJdWzBdKTtcblxuICBmdW5jdGlvbiByZWR1Y2UoZ25hbWUsIGNoaSkge1xuICAgIGNvbnN0IGcgPSBHW2duYW1lXSwgc2l6ZXMgPSBnLmNscy5tYXAoYyA9PiBjWzFdKSwgaCA9IHNpemVzLnJlZHVjZSgoYSwgYikgPT4gYSArIGIsIDApO1xuICAgIGNvbnN0IG91dCA9IFtdO1xuICAgIGZvciAoY29uc3QgW2ssIHJvd10gb2YgT2JqZWN0LmVudHJpZXMoZy5pcnIpKSB7XG4gICAgICBjb25zdCBuID0gc2l6ZXMucmVkdWNlKChzLCBzeiwgaSkgPT4gcyArIHN6ICogcm93W2ldICogY2hpW2ldLCAwKSAvIGg7XG4gICAgICBpZiAoTWF0aC5hYnMobikgPiAxZS02KSBvdXQucHVzaChbaywgTWF0aC5yb3VuZChuICogMTAwMCkgLyAxMDAwXSk7XG4gICAgfVxuICAgIHJldHVybiBvdXQ7XG4gIH1cbiAgY29uc3QgZm10ID0gKGxpc3QsIGxvd2VyID0gdHJ1ZSkgPT4gbGlzdC5sZW5ndGggPyBsaXN0Lm1hcCgoW2ssIG5dKSA9PiBgJHtuID09PSAxID8gXCJcIiA6IG59JHtsb3dlciA/IGlyTG93ZXIoaykgOiBpckh0bWwoayl9YCkuam9pbihcIiArIFwiKSA6IFwibm9uZVwiO1xuICBjb25zdCBpc1RyYW5zID0gKGcsIGspID0+IChHW2ddLmxpbltrXSB8fCBbXSkuc29tZShmID0+ICFmLmluY2x1ZGVzKFwiUlwiKSk7XG4gIGNvbnN0IGlzUm90ID0gKGcsIGspID0+IChHW2ddLmxpbltrXSB8fCBbXSkuc29tZShmID0+IGYuaW5jbHVkZXMoXCJSXCIpKTtcbiAgY29uc3QgaXNSYW1hbiA9IChnLCBrKSA9PiAhIUdbZ10ucXVhZFtrXTtcbiAgY29uc3Qgc3VidHJhY3QgPSAoYSwgYikgPT4ge1xuICAgIGNvbnN0IG0gPSBuZXcgTWFwKGEpO1xuICAgIGZvciAoY29uc3QgW2ssIG5dIG9mIGIpIG0uc2V0KGssIChtLmdldChrKSB8fCAwKSAtIG4pO1xuICAgIHJldHVybiBbLi4ubV0uZmlsdGVyKChbLCBuXSkgPT4gTWF0aC5hYnMobikgPiAxZS02KTtcbiAgfTtcbiAgY29uc3QgZGltT2YgPSAoZywgaykgPT4gR1tnXS5pcnJba11bMF07XG5cbiAgLy8gLS0tLS0tLS0tLSAzRCB2aWV3IC0tLS0tLS0tLS1cbiAgZnVuY3Rpb24gcm90TSh5YXcsIHBpdGNoKSB7XG4gICAgY29uc3QgY3kgPSBNYXRoLmNvcyh5YXcpLCBzeSA9IE1hdGguc2luKHlhdyksIGNwID0gTWF0aC5jb3MocGl0Y2gpLCBzcCA9IE1hdGguc2luKHBpdGNoKTtcbiAgICAvLyByb3RhdGUgYWJvdXQgeiAoeWF3KSwgdGhlbiBhYm91dCB0aGUgc2NyZWVuIHggYXhpcyAocGl0Y2gpXG4gICAgcmV0dXJuIFtbY3ksIC1zeSwgMF0sIFtzcCAqIHN5LCBzcCAqIGN5LCBjcF0sIFtjcCAqIHN5LCBjcCAqIGN5LCAtc3BdXTtcbiAgfVxuICBjb25zdCBlbENvbG9yID0ge0g6IFwiI0ZGRkZGRlwiLCBDOiBcIiM0RDRENERcIiwgTjogXCIjOEM4QzhDXCIsIE86IFJFRCwgRjogXCIjQjlEOUE4XCIsIFM6IFwiI0U4QzU0N1wiLCBDbDogXCIjOUJDNDhBXCIsIFB0OiBcIiNCMEIwQjBcIiwgTTogXCIjNEQ0RDREXCJ9O1xuICBjb25zdCBlbFIgPSB7SDogNywgQzogMTAsIE46IDEwLCBPOiAxMCwgRjogOSwgUzogMTIsIENsOiAxMSwgUHQ6IDEzLCBNOiAxMn07XG4gIGZ1bmN0aW9uIHZpZXdlcihvcHRzKSB7XG4gICAgLy8gb3B0czogYXRvbXMgW3twLCBlbCwgaGl9XSwgYm9uZHMgW1tpLGpdXSwgZXh0cmEoTSxwcm9qKSAtPiBzdmcgc3RyaW5nLCBXLCBILCBzY2FsZSwgZHJhdyBvbiBkZW1hbmRcbiAgICBjb25zdCBXID0gb3B0cy5XIHx8IDM2MCwgSCA9IG9wdHMuSCB8fCAzMDA7XG4gICAgY29uc3Qgc3RhdGUgPSB7eWF3OiBvcHRzLnlhdyA/PyAwLjYsIHBpdGNoOiBvcHRzLnBpdGNoID8/IC0wLjM1fTtcbiAgICBjb25zdCBzdmcgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50TlMoXCJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Z1wiLCBcInN2Z1wiKTtcbiAgICBzdmcuc2V0QXR0cmlidXRlKFwidmlld0JveFwiLCBgMCAwICR7V30gJHtIfWApO1xuICAgIHN2Zy5zZXRBdHRyaWJ1dGUoXCJ3aWR0aFwiLCBcIjEwMCVcIik7XG4gICAgc3ZnLnN0eWxlLm1heFdpZHRoID0gVyArIFwicHhcIjsgc3ZnLnN0eWxlLnRvdWNoQWN0aW9uID0gXCJub25lXCI7IHN2Zy5zdHlsZS5jdXJzb3IgPSBcImdyYWJcIjtcbiAgICBzdmcuc3R5bGUuYmFja2dyb3VuZCA9IExJR0hUOyBzdmcuc3R5bGUuYm9yZGVyUmFkaXVzID0gXCI2cHhcIjtcbiAgICBsZXQgZHJhZyA9IG51bGw7XG4gICAgc3ZnLmFkZEV2ZW50TGlzdGVuZXIoXCJwb2ludGVyZG93blwiLCBlID0+IHsgZHJhZyA9IFtlLmNsaWVudFgsIGUuY2xpZW50WSwgc3RhdGUueWF3LCBzdGF0ZS5waXRjaF07IHN2Zy5zZXRQb2ludGVyQ2FwdHVyZShlLnBvaW50ZXJJZCk7IH0pO1xuICAgIHN2Zy5hZGRFdmVudExpc3RlbmVyKFwicG9pbnRlcm1vdmVcIiwgZSA9PiB7IGlmICghZHJhZykgcmV0dXJuOyBzdGF0ZS55YXcgPSBkcmFnWzJdICsgKGUuY2xpZW50WCAtIGRyYWdbMF0pICogMC4wMTsgc3RhdGUucGl0Y2ggPSBNYXRoLm1heCgtMS41LCBNYXRoLm1pbigxLjUsIGRyYWdbM10gKyAoZS5jbGllbnRZIC0gZHJhZ1sxXSkgKiAwLjAxKSk7IHJlbmRlcigpOyB9KTtcbiAgICBzdmcuYWRkRXZlbnRMaXN0ZW5lcihcInBvaW50ZXJ1cFwiLCAoKSA9PiB7IGRyYWcgPSBudWxsOyB9KTtcbiAgICBsZXQgZnJhbWUgPSAoKSA9PiBvcHRzLmZyYW1lID8gb3B0cy5mcmFtZSgpIDogb3B0cztcbiAgICBmdW5jdGlvbiByZW5kZXIoKSB7XG4gICAgICBjb25zdCBmID0gZnJhbWUoKTtcbiAgICAgIGNvbnN0IE0gPSByb3RNKHN0YXRlLnlhdywgc3RhdGUucGl0Y2gpO1xuICAgICAgY29uc3Qgc2MgPSBmLnNjYWxlIHx8IDcwO1xuICAgICAgY29uc3QgcHJvaiA9IHAgPT4geyBjb25zdCBxID0gbXYoTSwgcCk7IHJldHVybiBbVyAvIDIgKyBzYyAqIHFbMF0sIEggLyAyIC0gc2MgKiBxWzFdLCBxWzJdXTsgfTtcbiAgICAgIGxldCBzID0gXCJcIjtcbiAgICAgIGlmIChmLnVuZGVyKSBzICs9IGYudW5kZXIocHJvaik7XG4gICAgICBjb25zdCBQID0gZi5hdG9tcy5tYXAoYSA9PiBwcm9qKGEucCkpO1xuICAgICAgLy8gYm9uZHMsIHNvcnRlZCBieSBkZXB0aFxuICAgICAgY29uc3QgaXRlbXMgPSBbXTtcbiAgICAgIGZvciAoY29uc3QgW2ksIGpdIG9mIGYuYm9uZHMpIGl0ZW1zLnB1c2goe3o6IChQW2ldWzJdICsgUFtqXVsyXSkgLyAyIC0gMC4wMSwgc3ZnOiBgPGxpbmUgeDE9XCIke1BbaV1bMF19XCIgeTE9XCIke1BbaV1bMV19XCIgeDI9XCIke1Bbal1bMF19XCIgeTI9XCIke1Bbal1bMV19XCIgc3Ryb2tlPVwiJHtmLmJvbmRDb2xvciA/IGYuYm9uZENvbG9yKGksIGopIDogR1JFWX1cIiBzdHJva2Utd2lkdGg9XCI1XCIgc3Ryb2tlLWxpbmVjYXA9XCJyb3VuZFwiLz5gfSk7XG4gICAgICBmLmF0b21zLmZvckVhY2goKGEsIGkpID0+IHtcbiAgICAgICAgY29uc3QgciA9IChlbFJbYS5lbF0gfHwgMTApICogKGYuYXRvbVNjYWxlIHx8IDEpO1xuICAgICAgICBpdGVtcy5wdXNoKHt6OiBQW2ldWzJdLCBzdmc6IGA8Y2lyY2xlIGN4PVwiJHtQW2ldWzBdfVwiIGN5PVwiJHtQW2ldWzFdfVwiIHI9XCIke3J9XCIgZmlsbD1cIiR7YS5maWxsIHx8IGVsQ29sb3JbYS5lbF0gfHwgXCIjY2NjXCJ9XCIgc3Ryb2tlPVwiJHthLmhpID8gUkVEIDogREFSS31cIiBzdHJva2Utd2lkdGg9XCIke2EuaGkgPyAzLjUgOiAxfVwiLz5gICsgKGEubGFiZWwgPyBgPHRleHQgeD1cIiR7UFtpXVswXX1cIiB5PVwiJHtQW2ldWzFdICsgNH1cIiB0ZXh0LWFuY2hvcj1cIm1pZGRsZVwiIGZvbnQtc2l6ZT1cIjEwXCIgZmlsbD1cIiR7SU5LfVwiPiR7YS5sYWJlbH08L3RleHQ+YCA6IFwiXCIpfSk7XG4gICAgICB9KTtcbiAgICAgIGl0ZW1zLnNvcnQoKGEsIGIpID0+IGIueiAtIGEueik7XG4gICAgICBzICs9IGl0ZW1zLm1hcChkID0+IGQuc3ZnKS5qb2luKFwiXCIpO1xuICAgICAgaWYgKGYub3ZlcikgcyArPSBmLm92ZXIocHJvaik7XG4gICAgICBzdmcuaW5uZXJIVE1MID0gcztcbiAgICB9XG4gICAgcmVuZGVyKCk7XG4gICAgcmV0dXJuIHtzdmcsIHJlbmRlciwgc3RhdGV9O1xuICB9XG4gIGNvbnN0IGFycm93ID0gKHgxLCB5MSwgeDIsIHkyLCBjb2wpID0+IHtcbiAgICBjb25zdCBkeCA9IHgyIC0geDEsIGR5ID0geTIgLSB5MSwgTCA9IE1hdGguaHlwb3QoZHgsIGR5KTtcbiAgICBpZiAoTCA8IDIpIHJldHVybiBcIlwiO1xuICAgIGNvbnN0IHV4ID0gZHggLyBMLCB1eSA9IGR5IC8gTCwgaHggPSB4MiAtIDcgKiB1eCwgaHkgPSB5MiAtIDcgKiB1eTtcbiAgICByZXR1cm4gYDxsaW5lIHgxPVwiJHt4MX1cIiB5MT1cIiR7eTF9XCIgeDI9XCIke2h4fVwiIHkyPVwiJHtoeX1cIiBzdHJva2U9XCIke2NvbH1cIiBzdHJva2Utd2lkdGg9XCIyLjJcIi8+PHBhdGggZD1cIk0ke3gyfSwke3kyfSBMJHtoeCAtIDQgKiB1eX0sJHtoeSArIDQgKiB1eH0gTCR7aHggKyA0ICogdXl9LCR7aHkgLSA0ICogdXh9IHpcIiBmaWxsPVwiJHtjb2x9XCIvPmA7XG4gIH07XG4gIC8vIHRoZSBzeW1tZXRyeSBlbGVtZW50IG9mIGEgY2xhc3MgcmVwcmVzZW50YXRpdmUsIGZvciBkcmF3aW5nXG4gIGZ1bmN0aW9uIGVsZW1lbnQoUikge1xuICAgIGNvbnN0IHRyID0gdHJhY2UoUiksIGR0ID0gZGV0KFIpO1xuICAgIGlmIChNYXRoLmFicyh0ciAtIDMpIDwgMWUtOSkgcmV0dXJuIHtraW5kOiBcIkVcIn07XG4gICAgaWYgKE1hdGguYWJzKHRyICsgMykgPCAxZS05KSByZXR1cm4ge2tpbmQ6IFwiaVwifTtcbiAgICAvLyBlaWdlbnZlY3RvciB3aXRoIGVpZ2VudmFsdWUgZHQgKGF4aXMgZm9yIHJvdGF0aW9ucyBhbmQgU19uOyBub3JtYWwgZm9yIHBsYW5lcylcbiAgICBjb25zdCBBID0gUi5tYXAoKHIsIGkpID0+IHIubWFwKCh4LCBqKSA9PiB4IC0gKGkgPT09IGogPyBkdCA6IDApKSk7XG4gICAgY29uc3QgYyA9IFtjcm9zcyhBWzBdLCBBWzFdKSwgY3Jvc3MoQVswXSwgQVsyXSksIGNyb3NzKEFbMV0sIEFbMl0pXS5zb3J0KChhLCBiKSA9PiBNYXRoLmh5cG90KC4uLmIpIC0gTWF0aC5oeXBvdCguLi5hKSlbMF07XG4gICAgY29uc3QgbiA9IE1hdGguaHlwb3QoLi4uYyksIHYgPSBjLm1hcCh4ID0+IHggLyBuKTtcbiAgICBpZiAoZHQgPCAwICYmIE1hdGguYWJzKHRyIC0gMSkgPCAxZS05KSByZXR1cm4ge2tpbmQ6IFwicGxhbmVcIiwgbjogdn07XG4gICAgcmV0dXJuIHtraW5kOiBkdCA+IDAgPyBcImF4aXNcIiA6IFwiU2F4aXNcIiwgdn07XG4gIH1cbiAgZnVuY3Rpb24gY3Jvc3MoYSwgYikgeyByZXR1cm4gW2FbMV0gKiBiWzJdIC0gYVsyXSAqIGJbMV0sIGFbMl0gKiBiWzBdIC0gYVswXSAqIGJbMl0sIGFbMF0gKiBiWzFdIC0gYVsxXSAqIGJbMF1dOyB9XG4gIGZ1bmN0aW9uIGVsZW1lbnRTdmcoZWwsIHByb2osIEwgPSAxLjkpIHtcbiAgICBpZiAoZWwua2luZCA9PT0gXCJFXCIpIHJldHVybiBcIlwiO1xuICAgIGlmIChlbC5raW5kID09PSBcImlcIikgeyBjb25zdCBbeCwgeV0gPSBwcm9qKFswLCAwLCAwXSk7IHJldHVybiBgPGNpcmNsZSBjeD1cIiR7eH1cIiBjeT1cIiR7eX1cIiByPVwiNFwiIGZpbGw9XCIke1JFRH1cIi8+YDsgfVxuICAgIGlmIChlbC5raW5kID09PSBcInBsYW5lXCIpIHtcbiAgICAgIGNvbnN0IG4gPSBlbC5uLCBhID0gTWF0aC5hYnMoblsyXSkgPCAwLjkgPyBbMCwgMCwgMV0gOiBbMSwgMCwgMF07XG4gICAgICBsZXQgdSA9IGNyb3NzKG4sIGEpOyBjb25zdCB1biA9IE1hdGguaHlwb3QoLi4udSk7IHUgPSB1Lm1hcCh4ID0+IHggLyB1bik7IGNvbnN0IHcgPSBjcm9zcyhuLCB1KTtcbiAgICAgIGNvbnN0IHB0cyA9IFtbMSwgMV0sIFsxLCAtMV0sIFstMSwgLTFdLCBbLTEsIDFdXS5tYXAoKFtzLCB0XSkgPT4gcHJvaihbMCwgMSwgMl0ubWFwKGkgPT4gTCAqIChzICogdVtpXSArIHQgKiB3W2ldKSkpKTtcbiAgICAgIHJldHVybiBgPHBvbHlnb24gcG9pbnRzPVwiJHtwdHMubWFwKHAgPT4gcFswXSArIFwiLFwiICsgcFsxXSkuam9pbihcIiBcIil9XCIgZmlsbD1cIiR7UkVEfVwiIGZpbGwtb3BhY2l0eT1cIjAuMTJcIiBzdHJva2U9XCIke1JFRH1cIiBzdHJva2Utb3BhY2l0eT1cIjAuNVwiLz5gO1xuICAgIH1cbiAgICBjb25zdCBhID0gcHJvaihlbC52Lm1hcCh4ID0+IHggKiBMKSksIGIgPSBwcm9qKGVsLnYubWFwKHggPT4gLXggKiBMKSk7XG4gICAgcmV0dXJuIGA8bGluZSB4MT1cIiR7YVswXX1cIiB5MT1cIiR7YVsxXX1cIiB4Mj1cIiR7YlswXX1cIiB5Mj1cIiR7YlsxXX1cIiBzdHJva2U9XCIke1JFRH1cIiBzdHJva2Utd2lkdGg9XCIyXCIgc3Ryb2tlLWRhc2hhcnJheT1cIiR7ZWwua2luZCA9PT0gXCJTYXhpc1wiID8gXCI2IDRcIiA6IFwiMFwifVwiLz5gO1xuICB9XG5cbiAgLy8gLS0tLS0tLS0tLSBTaW11bGF0aW9uIDEyLjE6IM6TM04gZm9yIGEgbW9sZWN1bGUgLS0tLS0tLS0tLVxuICBjb25zdCBtb2xOYW1lcyA9IEQubW9scy5tYXAobSA9PiBtLm5hbWUpO1xuICBmdW5jdGlvbiBnYW1tYTNOKG5hbWUsIGNsc0luZGV4KSB7XG4gICAgY29uc3QgbSA9IEQubW9scy5maW5kKGQgPT4gZC5uYW1lID09PSBuYW1lKSwgZyA9IEdbbS5nXSwgTiA9IG0ueC5sZW5ndGg7XG4gICAgY29uc3QgdW5tb3ZlZCA9IGcuY2xzLm1hcChjID0+IG0ueC5tYXAoKHAsIGkpID0+IGNsb3NlKG12KGNbMl0sIHApLCBwKSA/IGkgOiAtMSkuZmlsdGVyKGkgPT4gaSA+PSAwKSk7XG4gICAgY29uc3QgY29udHJpYiA9IGcuY2xzLm1hcChjID0+IHRyYWNlKGNbMl0pKTtcbiAgICBjb25zdCBjaGkgPSB1bm1vdmVkLm1hcCgodSwgaykgPT4gdS5sZW5ndGggKiBjb250cmliW2tdKTtcbiAgICBjb25zdCBjaGlTID0gdW5tb3ZlZC5tYXAodSA9PiB1LmZpbHRlcihpID0+IGkgPiAwKS5sZW5ndGgpOyAgIC8vIHN0cmV0Y2hlczogYm9uZHMgdG8gdGhlIGNlbnRyYWwgYXRvbSBsZWZ0IGluIHBsYWNlXG4gICAgY29uc3QgdG90ID0gcmVkdWNlKG0uZywgY2hpKTtcbiAgICBjb25zdCB0cmFucyA9IHJlZHVjZShtLmcsIGcuY2xzLm1hcChjID0+IHRyYWNlKGNbMl0pKSk7XG4gICAgY29uc3Qgcm90ID0gcmVkdWNlKG0uZywgZy5jbHMubWFwKGMgPT4gZGV0KGNbMl0pICogdHJhY2UoY1syXSkpKTtcbiAgICBjb25zdCB2aWIgPSBzdWJ0cmFjdChzdWJ0cmFjdCh0b3QsIHRyYW5zKSwgcm90KTtcbiAgICBjb25zdCBzdHIgPSByZWR1Y2UobS5nLCBjaGlTKTtcbiAgICBjb25zdCBvdGhlciA9IHN1YnRyYWN0KHZpYiwgc3RyKTtcbiAgICBjb25zdCBudmliID0gdmliLnJlZHVjZSgocywgW2ssIG5dKSA9PiBzICsgbiAqIGRpbU9mKG0uZywgayksIDApO1xuICAgIGNvbnN0IHIyID0gdiA9PiBNYXRoLnJvdW5kKHYgKiAxMDApIC8gMTAwO1xuICAgIGNvbnN0IGhlYWQgPSBnLmNscy5tYXAoKGMsIGspID0+IGA8dGggc3R5bGU9XCJ0ZXh0LWFsaWduOmNlbnRlcjske2sgPT09IGNsc0luZGV4ID8gXCJiYWNrZ3JvdW5kOiNGREUzRTRcIiA6IFwiXCJ9XCI+JHtjbHNIdG1sKGNbMF0pfTwvdGg+YCkuam9pbihcIlwiKTtcbiAgICBjb25zdCByb3cgPSAobGFiLCB2YWxzKSA9PiBgPHRyPjx0ZD4ke2xhYn08L3RkPiR7dmFscy5tYXAoKHYsIGspID0+IGA8dGQgc3R5bGU9XCJ0ZXh0LWFsaWduOmNlbnRlcjske2sgPT09IGNsc0luZGV4ID8gXCJiYWNrZ3JvdW5kOiNGREUzRTRcIiA6IFwiXCJ9XCI+JHt2fTwvdGQ+YCkuam9pbihcIlwiKX08L3RyPmA7XG4gICAgY29uc3QgdGFibGUgPSBgPGRpdiBzdHlsZT1cIm92ZXJmbG93LXg6YXV0b1wiPjx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtXCIgc3R5bGU9XCJmb250LXNpemU6MC45MnJlbTttaW4td2lkdGg6NDIwcHhcIj48dGhlYWQ+PHRyPjx0aD4ke2dIdG1sKG0uZyl9PC90aD4ke2hlYWR9PC90cj48L3RoZWFkPjx0Ym9keT5cbiAgICAgICR7cm93KFwiVW5tb3ZlZCBhdG9tc1wiLCB1bm1vdmVkLm1hcCh1ID0+IHUubGVuZ3RoKSl9XG4gICAgICAke3JvdyhcIkNvbnRyaWJ1dGlvbiBwZXIgdW5tb3ZlZCBhdG9tICgxIMKxIDIgY29zIM64KVwiLCBjb250cmliLm1hcChyMikpfVxuICAgICAgJHtyb3coXCI8Yj7PhyjOkzxzdWI+MzxpPk48L2k+PC9zdWI+KTwvYj5cIiwgY2hpLm1hcCh2ID0+IGA8Yj4ke3IyKHYpfTwvYj5gKSl9XG4gICAgICAke3JvdyhcIlVubW92ZWQgYm9uZHMgKM+HIG9mIM6TPHN1Yj5zdHJldGNoPC9zdWI+KVwiLCBjaGlTKX1cbiAgICAgIDwvdGJvZHk+PC90YWJsZT48L2Rpdj5gO1xuICAgIGNvbnN0IGlyID0gdmliLmZpbHRlcigoW2tdKSA9PiBpc1RyYW5zKG0uZywgaykpLCByYSA9IHZpYi5maWx0ZXIoKFtrXSkgPT4gaXNSYW1hbihtLmcsIGspKTtcbiAgICBjb25zdCBib3RoID0gdmliLmZpbHRlcigoW2tdKSA9PiBpc1RyYW5zKG0uZywgaykgJiYgaXNSYW1hbihtLmcsIGspKSwgc2lsZW50ID0gdmliLmZpbHRlcigoW2tdKSA9PiAhaXNUcmFucyhtLmcsIGspICYmICFpc1JhbWFuKG0uZywgaykpO1xuICAgIGNvbnN0IHJlcyA9IGA8cCBzdHlsZT1cIm1hcmdpbi1ib3R0b206MC4zcmVtXCI+zpM8c3ViPjM8aT5OPC9pPjwvc3ViPiA9ICR7Zm10KHRvdCwgZmFsc2UpfSAmbmJzcDsoJHszICogTn0gbW90aW9ucyk8L3A+XG4gICAgICA8cCBzdHlsZT1cIm1hcmdpbi1ib3R0b206MC4zcmVtXCI+4oiSIM6TPHN1Yj50cmFuczwvc3ViPiAoPGk+eDwvaT4sIDxpPnk8L2k+LCA8aT56PC9pPikgPSAke2ZtdCh0cmFucywgZmFsc2UpfSAmbmJzcDsg4oiSIM6TPHN1Yj5yb3Q8L3N1Yj4gKDxpPlI8c3ViPng8L3N1Yj48L2k+LCA8aT5SPHN1Yj55PC9zdWI+PC9pPiwgPGk+UjxzdWI+ejwvc3ViPjwvaT4pID0gJHtmbXQocm90LCBmYWxzZSl9PC9wPlxuICAgICAgPHAgc3R5bGU9XCJtYXJnaW4tYm90dG9tOjAuM3JlbVwiPjxiPs6TPHN1Yj52aWI8L3N1Yj4gPSAke2ZtdCh2aWIsIGZhbHNlKX08L2I+OiAke252aWJ9IHZpYnJhdGlvbnMsIGFuZCAzPGk+TjwvaT4g4oiSIDYgPSAkezMgKiBOIC0gNn0uPC9wPlxuICAgICAgPHAgc3R5bGU9XCJtYXJnaW4tYm90dG9tOjAuM3JlbVwiPlN0cmV0Y2hlczogJHtmbXQoc3RyLCBmYWxzZSl9LiBCZW5kcyBhbmQgb3RoZXIgZGVmb3JtYXRpb25zLCBieSBkaWZmZXJlbmNlOiAke2ZtdChvdGhlciwgZmFsc2UpfS48L3A+XG4gICAgICA8cCBzdHlsZT1cIm1hcmdpbi1ib3R0b206MC4zcmVtXCI+SVIgYWN0aXZlIChzYW1lIHN5bW1ldHJ5IGFzIDxpPng8L2k+LCA8aT55PC9pPiwgb3IgPGk+ejwvaT4pOiAke2ZtdChpciwgZmFsc2UpfS4gUmFtYW4gYWN0aXZlIChzYW1lIHN5bW1ldHJ5IGFzIGEgcXVhZHJhdGljIGZ1bmN0aW9uKTogJHtmbXQocmEsIGZhbHNlKX0uJHtib3RoLmxlbmd0aCA/IFwiXCIgOiAoaXIubGVuZ3RoICYmIHJhLmxlbmd0aCA/IFwiIE5vIHZpYnJhdGlvbiBpcyBib3RoOiB0aGUgbW9sZWN1bGUgaGFzIGEgY2VudHJlIG9mIGludmVyc2lvbi5cIiA6IFwiXCIpfSR7c2lsZW50Lmxlbmd0aCA/IGAgSW5hY3RpdmUgaW4gYm90aDogJHtmbXQoc2lsZW50LCBmYWxzZSl9LmAgOiBcIlwifTwvcD5gO1xuICAgIGNvbnN0IHNlbCA9IHVubW92ZWRbY2xzSW5kZXhdO1xuICAgIGNvbnN0IHYgPSB2aWV3ZXIoe2F0b21zOiBtLngubWFwKChwLCBpKSA9PiAoe3AsIGVsOiBtLmVsW2ldLCBoaTogc2VsLmluY2x1ZGVzKGkpfSkpLCBib25kczogbS54LnNsaWNlKDEpLm1hcCgoXywgaSkgPT4gWzAsIGkgKyAxXSksXG4gICAgICB1bmRlcjogcHJvaiA9PiBlbGVtZW50U3ZnKGVsZW1lbnQoZy5jbHNbY2xzSW5kZXhdWzJdKSwgcHJvaiksIHNjYWxlOiBtLmcgPT09IFwiRDRoXCIgPyA0NiA6IChtLmcgPT09IFwiT2hcIiA/IDYyIDogODUpfSk7XG4gICAgY29uc3QgY2FwID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcInBcIik7XG4gICAgY2FwLnN0eWxlLmZvbnRTaXplID0gXCIwLjg1cmVtXCI7IGNhcC5zdHlsZS5jb2xvciA9IERBUks7XG4gICAgY2FwLmlubmVySFRNTCA9IGBTaG93bjogb25lICR7Y2xzSHRtbChnLmNsc1tjbHNJbmRleF1bMF0pLnJlcGxhY2UoL15cXGQrLywgXCJcIil9IG9wZXJhdGlvbiAocmVkOyBkYXNoZWQgbGluZSA9IGltcHJvcGVyIGF4aXMpLiBBdG9tcyByaW5nZWQgaW4gcmVkIHN0YXkgcHV0LiBEcmFnIHRvIHR1cm4gdGhlIG1vbGVjdWxlLmA7XG4gICAgY29uc3Qgd3JhcCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7XG4gICAgd3JhcC5zdHlsZS5kaXNwbGF5ID0gXCJncmlkXCI7IHdyYXAuc3R5bGUuZ3JpZFRlbXBsYXRlQ29sdW1ucyA9IFwibWlubWF4KDI2MHB4LCAzNjBweCkgMWZyXCI7IHdyYXAuc3R5bGUuZ2FwID0gXCIxcmVtXCI7IHdyYXAuc3R5bGUuYWxpZ25JdGVtcyA9IFwic3RhcnRcIjtcbiAgICBjb25zdCBsZWZ0ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTsgbGVmdC5hcHBlbmQodi5zdmcsIGNhcCk7XG4gICAgY29uc3QgcmlnaHQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyByaWdodC5pbm5lckhUTUwgPSB0YWJsZSArIHJlcztcbiAgICB3cmFwLmFwcGVuZChsZWZ0LCByaWdodCk7XG4gICAgY29uc3Qgb3V0ZXIgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyBvdXRlci5jbGFzc05hbWUgPSBcIm1tLWdyaWRcIjsgb3V0ZXIuYXBwZW5kKHdyYXApO1xuICAgIHJldHVybiBvdXRlcjtcbiAgfVxuXG4gIC8vIC0tLS0tLS0tLS0gU2ltdWxhdGlvbiAxMi4yOiBub3JtYWwgbW9kZXMgLS0tLS0tLS0tLVxuICBmdW5jdGlvbiBqYWNvYmkoQTApIHtcbiAgICBjb25zdCBuID0gQTAubGVuZ3RoLCBBID0gQTAubWFwKHIgPT4gci5zbGljZSgpKSwgViA9IEEubWFwKChyLCBpKSA9PiByLm1hcCgoXywgaikgPT4gKGkgPT09IGogPyAxIDogMCkpKTtcbiAgICBmb3IgKGxldCBzd2VlcCA9IDA7IHN3ZWVwIDwgMTAwOyBzd2VlcCsrKSB7XG4gICAgICBsZXQgb2ZmID0gMDtcbiAgICAgIGZvciAobGV0IHAgPSAwOyBwIDwgbjsgcCsrKSBmb3IgKGxldCBxID0gcCArIDE7IHEgPCBuOyBxKyspIG9mZiArPSBBW3BdW3FdICogQVtwXVtxXTtcbiAgICAgIGlmIChvZmYgPCAxZS0yMikgYnJlYWs7XG4gICAgICBmb3IgKGxldCBwID0gMDsgcCA8IG47IHArKykgZm9yIChsZXQgcSA9IHAgKyAxOyBxIDwgbjsgcSsrKSB7XG4gICAgICAgIGlmIChNYXRoLmFicyhBW3BdW3FdKSA8IDFlLTE1KSBjb250aW51ZTtcbiAgICAgICAgY29uc3QgdGggPSAoQVtxXVtxXSAtIEFbcF1bcF0pIC8gKDIgKiBBW3BdW3FdKTtcbiAgICAgICAgY29uc3QgdCA9IE1hdGguc2lnbih0aCB8fCAxKSAvIChNYXRoLmFicyh0aCkgKyBNYXRoLnNxcnQodGggKiB0aCArIDEpKTtcbiAgICAgICAgY29uc3QgYyA9IDEgLyBNYXRoLnNxcnQodCAqIHQgKyAxKSwgcyA9IHQgKiBjO1xuICAgICAgICBmb3IgKGxldCBrID0gMDsgayA8IG47IGsrKykgeyBjb25zdCBhID0gQVtrXVtwXSwgYiA9IEFba11bcV07IEFba11bcF0gPSBjICogYSAtIHMgKiBiOyBBW2tdW3FdID0gcyAqIGEgKyBjICogYjsgfVxuICAgICAgICBmb3IgKGxldCBrID0gMDsgayA8IG47IGsrKykgeyBjb25zdCBhID0gQVtwXVtrXSwgYiA9IEFbcV1ba107IEFbcF1ba10gPSBjICogYSAtIHMgKiBiOyBBW3FdW2tdID0gcyAqIGEgKyBjICogYjsgfVxuICAgICAgICBmb3IgKGxldCBrID0gMDsgayA8IG47IGsrKykgeyBjb25zdCBhID0gVltrXVtwXSwgYiA9IFZba11bcV07IFZba11bcF0gPSBjICogYSAtIHMgKiBiOyBWW2tdW3FdID0gcyAqIGEgKyBjICogYjsgfVxuICAgICAgfVxuICAgIH1cbiAgICByZXR1cm4ge3ZhbHM6IEEubWFwKChyLCBpKSA9PiByW2ldKSwgdmVjczogVn07XG4gIH1cbiAgY29uc3QgY2FjaGUgPSB7fTtcbiAgZnVuY3Rpb24gZW5lcmd5KFgsIG0pIHtcbiAgICBjb25zdCBOID0gbS54Lmxlbmd0aCwgUCA9IGkgPT4gW1hbMyAqIGldLCBYWzMgKiBpICsgMV0sIFhbMyAqIGkgKyAyXV07XG4gICAgY29uc3Qgc3ViMyA9IChhLCBiKSA9PiBbYVswXSAtIGJbMF0sIGFbMV0gLSBiWzFdLCBhWzJdIC0gYlsyXV0sIGRvdCA9IChhLCBiKSA9PiBhWzBdICogYlswXSArIGFbMV0gKiBiWzFdICsgYVsyXSAqIGJbMl07XG4gICAgY29uc3QgbnJtID0gYSA9PiBNYXRoLnNxcnQoZG90KGEsIGEpKTtcbiAgICBjb25zdCBjMCA9IG0ueFswXSwgWDAgPSBtLngubWFwKHAgPT4gc3ViMyhwLCBjMCkpOyAgIC8vIGVxdWlsaWJyaXVtIGJvbmQgdmVjdG9ycyBmcm9tIHRoZSBjZW50cmFsIGF0b21cbiAgICBsZXQgRSA9IDA7IGNvbnN0IGMgPSBQKDApO1xuICAgIGNvbnN0IGRyID0gW107XG4gICAgZm9yIChsZXQgaSA9IDE7IGkgPCBOOyBpKyspIGRyLnB1c2gobnJtKHN1YjMoUChpKSwgYykpIC0gbnJtKFgwW2ldKSk7XG4gICAgZm9yIChsZXQgaSA9IDA7IGkgPCBkci5sZW5ndGg7IGkrKykgeyBFICs9IDAuNSAqIG0ua3IgKiBkcltpXSAqKiAyOyBmb3IgKGxldCBqID0gaSArIDE7IGogPCBkci5sZW5ndGg7IGorKykgRSArPSBtLmtyciAqIGRyW2ldICogZHJbal07IH1cbiAgICBmb3IgKGxldCBpID0gMTsgaSA8IE47IGkrKykgZm9yIChsZXQgaiA9IGkgKyAxOyBqIDwgTjsgaisrKSB7XG4gICAgICBjb25zdCB0MCA9IE1hdGguYWNvcyhNYXRoLm1heCgtMSwgTWF0aC5taW4oMSwgZG90KFgwW2ldLCBYMFtqXSkgLyBucm0oWDBbaV0pIC8gbnJtKFgwW2pdKSkpKTtcbiAgICAgIGlmICh0MCA+IDE3MCAqIE1hdGguUEkgLyAxODApIGNvbnRpbnVlO1xuICAgICAgY29uc3QgdSA9IHN1YjMoUChpKSwgYyksIHYgPSBzdWIzKFAoaiksIGMpO1xuICAgICAgY29uc3QgdCA9IE1hdGguYWNvcyhNYXRoLm1heCgtMSwgTWF0aC5taW4oMSwgZG90KHUsIHYpIC8gbnJtKHUpIC8gbnJtKHYpKSkpO1xuICAgICAgRSArPSAwLjUgKiBtLmthICogKHQgLSB0MCkgKiogMjtcbiAgICB9XG4gICAgaWYgKG0ua28gPiAwICYmIG0ueC5ldmVyeShwID0+IE1hdGguYWJzKHBbMl0pIDwgMWUtOSkpIHtcbiAgICAgIGZvciAobGV0IGkgPSAxOyBpIDwgTjsgaSsrKSBmb3IgKGxldCBqID0gMTsgaiA8IE47IGorKykgZm9yIChsZXQgayA9IGogKyAxOyBrIDwgTjsgaysrKSB7XG4gICAgICAgIGlmIChpID09PSBqIHx8IGkgPT09IGspIGNvbnRpbnVlO1xuICAgICAgICBpZiAobnJtKGNyb3NzKFgwW2pdLCBYMFtrXSkpIDwgMWUtNikgY29udGludWU7XG4gICAgICAgIGNvbnN0IG4gPSBjcm9zcyhzdWIzKFAoaiksIGMpLCBzdWIzKFAoayksIGMpKSwgbm4gPSBucm0obik7XG4gICAgICAgIEUgKz0gMC41ICogbS5rbyAqIChkb3Qoc3ViMyhQKGkpLCBjKSwgbikgLyBubikgKiogMjtcbiAgICAgIH1cbiAgICB9XG4gICAgcmV0dXJuIEU7XG4gIH1cbiAgZnVuY3Rpb24gbm9ybWFsTW9kZXMobmFtZSkge1xuICAgIGlmIChjYWNoZVtuYW1lXSkgcmV0dXJuIGNhY2hlW25hbWVdO1xuICAgIGNvbnN0IG0gPSBELm1vbHMuZmluZChkID0+IGQubmFtZSA9PT0gbmFtZSksIE4gPSBtLngubGVuZ3RoLCBuID0gMyAqIE4sIHgwID0gbS54LmZsYXQoKSwgc3QgPSAxZS00O1xuICAgIGNvbnN0IEggPSBBcnJheS5mcm9tKHtsZW5ndGg6IG59LCAoKSA9PiBuZXcgQXJyYXkobikuZmlsbCgwKSk7XG4gICAgZm9yIChsZXQgYSA9IDA7IGEgPCBuOyBhKyspIGZvciAobGV0IGIgPSBhOyBiIDwgbjsgYisrKSB7XG4gICAgICBjb25zdCBmID0gKGRhLCBkYikgPT4geyBjb25zdCB4ID0geDAuc2xpY2UoKTsgeFthXSArPSBkYTsgeFtiXSArPSBkYjsgcmV0dXJuIGVuZXJneSh4LCBtKTsgfTtcbiAgICAgIEhbYV1bYl0gPSBIW2JdW2FdID0gKGYoc3QsIHN0KSAtIGYoc3QsIC1zdCkgLSBmKC1zdCwgc3QpICsgZigtc3QsIC1zdCkpIC8gKDQgKiBzdCAqIHN0KTtcbiAgICB9XG4gICAgY29uc3QgbXMgPSBtLm0uZmxhdE1hcCh2ID0+IFt2LCB2LCB2XSk7XG4gICAgY29uc3QgSG0gPSBILm1hcCgociwgaSkgPT4gci5tYXAoKHgsIGopID0+IHggLyBNYXRoLnNxcnQobXNbaV0gKiBtc1tqXSkpKTtcbiAgICBjb25zdCB7dmFscywgdmVjc30gPSBqYWNvYmkoSG0pO1xuICAgIGNvbnN0IGlkeCA9IHZhbHMubWFwKChfLCBpKSA9PiBpKS5zb3J0KChhLCBiKSA9PiB2YWxzW2FdIC0gdmFsc1tiXSkuZmlsdGVyKGkgPT4gdmFsc1tpXSA+IDFlLTYpO1xuICAgIGNvbnN0IGcgPSBHW20uZ107XG4gICAgLy8gcGVybXV0YXRpb24gb2YgYXRvbXMgdW5kZXIgZWFjaCBjbGFzcyByZXByZXNlbnRhdGl2ZVxuICAgIGNvbnN0IHBlcm0gPSBnLmNscy5tYXAoYyA9PiBtLngubWFwKHAgPT4gbS54LmZpbmRJbmRleChxID0+IGNsb3NlKG12KGNbMl0sIHApLCBxLCAxZS02KSkpKTtcbiAgICBjb25zdCBjb2wgPSBpID0+IHZlY3MubWFwKHIgPT4gcltpXSk7XG4gICAgLy8gY2hhcmFjdGVyIG9mIGEgc2V0IG9mIG1hc3Mtd2VpZ2h0ZWQgdmVjdG9ycyB1bmRlciBvcGVyYXRpb24ga1xuICAgIGNvbnN0IGNoYXJPZiA9IChzZXQsIGspID0+IHtcbiAgICAgIGNvbnN0IFIgPSBnLmNsc1trXVsyXSwgcG0gPSBwZXJtW2tdO1xuICAgICAgbGV0IHMgPSAwO1xuICAgICAgZm9yIChjb25zdCB2IG9mIHNldCkge1xuICAgICAgICBjb25zdCB3ID0gbmV3IEFycmF5KG4pLmZpbGwoMCk7XG4gICAgICAgIGZvciAobGV0IGEgPSAwOyBhIDwgTjsgYSsrKSB7IGNvbnN0IHIgPSBtdihSLCBbdlszICogYV0sIHZbMyAqIGEgKyAxXSwgdlszICogYSArIDJdXSk7IGNvbnN0IGIgPSBwbVthXTsgd1szICogYl0gPSByWzBdOyB3WzMgKiBiICsgMV0gPSByWzFdOyB3WzMgKiBiICsgMl0gPSByWzJdOyB9XG4gICAgICAgIHMgKz0gdi5yZWR1Y2UoKHQsIHgsIGkpID0+IHQgKyB4ICogd1tpXSwgMCk7XG4gICAgICB9XG4gICAgICByZXR1cm4gcztcbiAgICB9O1xuICAgIGNvbnN0IGdyb3VwcyA9IFtdO1xuICAgIGZvciAoY29uc3QgaSBvZiBpZHgpIHtcbiAgICAgIGNvbnN0IGxhc3QgPSBncm91cHMuYXQoLTEpO1xuICAgICAgaWYgKGxhc3QgJiYgTWF0aC5hYnModmFsc1tpXSAtIGxhc3QubGFtKSAvIGxhc3QubGFtIDwgMWUtNCkgbGFzdC5pZHMucHVzaChpKTsgZWxzZSBncm91cHMucHVzaCh7bGFtOiB2YWxzW2ldLCBpZHM6IFtpXX0pO1xuICAgIH1cbiAgICBjb25zdCBtb2RlcyA9IFtdO1xuICAgIGdyb3Vwcy5mb3JFYWNoKGdyID0+IHtcbiAgICAgIGNvbnN0IHNldCA9IGdyLmlkcy5tYXAoY29sKTtcbiAgICAgIGNvbnN0IGNoaSA9IGcuY2xzLm1hcCgoXywgaykgPT4gY2hhck9mKHNldCwgaykpO1xuICAgICAgY29uc3QgbGFiID0gT2JqZWN0LmVudHJpZXMoZy5pcnIpLmZpbmQoKFssIHJvd10pID0+IHJvdy5ldmVyeSgoeCwgaykgPT4gTWF0aC5hYnMoeCAtIGNoaVtrXSkgPCAxZS0zKSk7XG4gICAgICBjb25zdCBzeW0gPSBsYWIgPyBsYWJbMF0gOiBcIj9cIjtcbiAgICAgIGNvbnN0IGNtID0gMTMwMi44ICogTWF0aC5zcXJ0KGdyLmxhbSk7XG4gICAgICBnci5pZHMuZm9yRWFjaCgoaWQsIHApID0+IHtcbiAgICAgICAgY29uc3QgdiA9IGNvbChpZCksIGRpc3AgPSB2Lm1hcCgoeCwgaSkgPT4geCAvIE1hdGguc3FydChtc1tpXSkpO1xuICAgICAgICBjb25zdCBteCA9IE1hdGgubWF4KC4uLmRpc3AubWFwKE1hdGguYWJzKSk7XG4gICAgICAgIG1vZGVzLnB1c2goe3N5bSwgY20sIHBhcnQ6IHAsIGRlZzogZ3IuaWRzLmxlbmd0aCwgZGlzcDogZGlzcC5tYXAoeCA9PiB4IC8gbXgpLCBpcjogaXNUcmFucyhtLmcsIHN5bSksIHJhbWFuOiBpc1JhbWFuKG0uZywgc3ltKX0pO1xuICAgICAgfSk7XG4gICAgfSk7XG4gICAgbW9kZXMuc29ydCgoYSwgYikgPT4gYi5jbSAtIGEuY20gfHwgYS5wYXJ0IC0gYi5wYXJ0KTtcbiAgICAvLyBzdHJldGNoIGNoYXJhY3RlcjogZnJhY3Rpb24gb2YgbW90aW9uIGFsb25nIGJvbmRzXG4gICAgbW9kZXMuZm9yRWFjaChtZCA9PiB7XG4gICAgICBsZXQgYWxvbmcgPSAwLCB0b3QgPSAwO1xuICAgICAgZm9yIChsZXQgYSA9IDE7IGEgPCBOOyBhKyspIHtcbiAgICAgICAgY29uc3QgYnYgPSBbMCwgMSwgMl0ubWFwKGkgPT4gbS54W2FdW2ldIC0gbS54WzBdW2ldKSwgdSA9IGJ2Lm1hcCh4ID0+IHggLyBNYXRoLmh5cG90KC4uLmJ2KSk7XG4gICAgICAgIGNvbnN0IHJlbCA9IFswLCAxLCAyXS5tYXAoaSA9PiBtZC5kaXNwWzMgKiBhICsgaV0gLSBtZC5kaXNwW2ldKTtcbiAgICAgICAgYWxvbmcgKz0gKHJlbFswXSAqIHVbMF0gKyByZWxbMV0gKiB1WzFdICsgcmVsWzJdICogdVsyXSkgKiogMjsgdG90ICs9IHJlbFswXSAqKiAyICsgcmVsWzFdICoqIDIgKyByZWxbMl0gKiogMjtcbiAgICAgIH1cbiAgICAgIG1kLmtpbmQgPSB0b3QgPiAwICYmIGFsb25nIC8gdG90ID4gMC41ID8gXCJtb3N0bHkgc3RyZXRjaGluZ1wiIDogXCJtb3N0bHkgYmVuZGluZ1wiO1xuICAgIH0pO1xuICAgIGxldCBrID0gMCwgbGFzdEtleSA9IFwiXCI7XG4gICAgbW9kZXMuZm9yRWFjaChtZCA9PiB7XG4gICAgICBjb25zdCBrZXkgPSBtZC5zeW0gKyBtZC5jbS50b0ZpeGVkKDMpO1xuICAgICAgaWYgKGtleSAhPT0gbGFzdEtleSkgeyBrKys7IGxhc3RLZXkgPSBrZXk7IH1cbiAgICAgIGNvbnN0IGFjdCA9IFttZC5pciA/IFwiSVJcIiA6IG51bGwsIG1kLnJhbWFuID8gXCJSYW1hblwiIDogbnVsbF0uZmlsdGVyKEJvb2xlYW4pLmpvaW4oXCIsIFwiKSB8fCBcImluYWN0aXZlXCI7XG4gICAgICBtZC5sYWJlbCA9IGAke21kLnN5bX0sIGFib3V0ICR7TWF0aC5yb3VuZChtZC5jbSAvIDEwKSAqIDEwfSBjbeKBu8K5ICgke21kLmtpbmR9OyAke2FjdH0pJHttZC5kZWcgPiAxID8gYCDigJQgcGFydG5lciAke21kLnBhcnQgKyAxfSBvZiAke21kLmRlZ31gIDogXCJcIn1gO1xuICAgIH0pO1xuICAgIHJldHVybiAoY2FjaGVbbmFtZV0gPSB7bW9sOiBtLCBtb2Rlc30pO1xuICB9XG4gIGZ1bmN0aW9uIGFuaW1hdGVNb2RlKG5hbWUsIGxhYmVsLCBzaG93LCBpbnZhbGlkYXRpb24pIHtcbiAgICBjb25zdCB7bW9sOiBtLCBtb2Rlc30gPSBub3JtYWxNb2RlcyhuYW1lKTtcbiAgICBjb25zdCBtZCA9IG1vZGVzLmZpbmQoZCA9PiBkLmxhYmVsID09PSBsYWJlbCkgfHwgbW9kZXNbMF07XG4gICAgbGV0IHQwID0gcGVyZm9ybWFuY2Uubm93KCksIHBoYXNlID0gMDtcbiAgICBjb25zdCBhbmltID0gc2hvdyA9PT0gXCJBbmltYXRlXCIsIEEgPSBhbmltID8gMC4yOCA6IDA7XG4gICAgY29uc3QgdiA9IHZpZXdlcih7ZnJhbWU6ICgpID0+IHtcbiAgICAgIGNvbnN0IHMgPSBNYXRoLnNpbihwaGFzZSk7XG4gICAgICByZXR1cm4ge1xuICAgICAgICBhdG9tczogbS54Lm1hcCgocCwgaSkgPT4gKHtwOiBbMCwgMSwgMl0ubWFwKGogPT4gcFtqXSArIEEgKiBzICogbWQuZGlzcFszICogaSArIGpdKSwgZWw6IG0uZWxbaV19KSksXG4gICAgICAgIGJvbmRzOiBtLnguc2xpY2UoMSkubWFwKChfLCBpKSA9PiBbMCwgaSArIDFdKSxcbiAgICAgICAgc2NhbGU6IG0uZyA9PT0gXCJENGhcIiA/IDQ2IDogKG0uZyA9PT0gXCJPaFwiID8gNjIgOiA4NSksXG4gICAgICAgIG92ZXI6IHByb2ogPT4gYW5pbSA/IFwiXCIgOiBtLngubWFwKChwLCBpKSA9PiB7XG4gICAgICAgICAgY29uc3QgYSA9IHByb2oocCksIGIgPSBwcm9qKFswLCAxLCAyXS5tYXAoaiA9PiBwW2pdICsgMC42ICogbWQuZGlzcFszICogaSArIGpdKSk7XG4gICAgICAgICAgcmV0dXJuIE1hdGguaHlwb3QoYlswXSAtIGFbMF0sIGJbMV0gLSBhWzFdKSA+IDQgPyBhcnJvdyhhWzBdLCBhWzFdLCBiWzBdLCBiWzFdLCBcIiMxRjZGQjJcIikgOiBcIlwiO1xuICAgICAgICB9KS5qb2luKFwiXCIpXG4gICAgICB9O1xuICAgIH0sIFc6IDM4MCwgSDogMzIwfSk7XG4gICAgbGV0IHJhZjtcbiAgICBjb25zdCBsb29wID0gbm93ID0+IHsgcGhhc2UgPSAoKG5vdyAtIHQwKSAvIDEwMDApICogMiAqIE1hdGguUEkgKiAwLjc7IHYucmVuZGVyKCk7IHJhZiA9IHJlcXVlc3RBbmltYXRpb25GcmFtZShsb29wKTsgfTtcbiAgICBpZiAoYW5pbSkgcmFmID0gcmVxdWVzdEFuaW1hdGlvbkZyYW1lKGxvb3ApO1xuICAgIGludmFsaWRhdGlvbi50aGVuKCgpID0+IGNhbmNlbEFuaW1hdGlvbkZyYW1lKHJhZikpO1xuICAgIGNvbnN0IHAgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwicFwiKTtcbiAgICBwLnN0eWxlLmZvbnRTaXplID0gXCIwLjlyZW1cIjtcbiAgICBwLmlubmVySFRNTCA9IGA8Yj4ke2lyTG93ZXIobWQuc3ltKX08L2I+JHttZC5kZWcgPiAxID8gYCAoJHttZC5kZWd9LWZvbGQgZGVnZW5lcmF0ZSlgIDogXCJcIn06ICR7bWQua2luZH0uICR7bWQuaXIgPyBcIklSIGFjdGl2ZSwgYmVjYXVzZSBpdCBoYXMgdGhlIHN5bW1ldHJ5IG9mIDxpPng8L2k+LCA8aT55PC9pPiwgb3IgPGk+ejwvaT4uXCIgOiBcIk5vdCBJUiBhY3RpdmUuXCJ9ICR7bWQucmFtYW4gPyBcIlJhbWFuIGFjdGl2ZSwgYmVjYXVzZSBpdCBoYXMgdGhlIHN5bW1ldHJ5IG9mIGEgcXVhZHJhdGljIGZ1bmN0aW9uLlwiIDogXCJOb3QgUmFtYW4gYWN0aXZlLlwifSBDaG9vc2UgPGk+QXJyb3dzPC9pPiB0byBzZWUgdGhlIGRpcmVjdGlvbiBpbiB3aGljaCBlYWNoIGF0b20gc3RhcnRzIHRvIG1vdmUuIERyYWcgdG8gdHVybiB0aGUgbW9sZWN1bGUuYDtcbiAgICBjb25zdCBkID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTsgZC5hcHBlbmQodi5zdmcsIHApOyByZXR1cm4gZDtcbiAgfVxuXG4gIC8vIC0tLS0tLS0tLS0gU2ltdWxhdGlvbiAxMi4zOiBjb3VudGluZyBDTyBzdHJldGNoZXMgLS0tLS0tLS0tLVxuICBjb25zdCBjb05hbWVzID0gRC5jby5tYXAoYyA9PiBjLm5hbWUpO1xuICBmdW5jdGlvbiBjb0JhbmRzKG5hbWUpIHtcbiAgICBjb25zdCBjID0gRC5jby5maW5kKGQgPT4gZC5uYW1lID09PSBuYW1lKSwgZyA9IEdbYy5nXTtcbiAgICBjb25zdCBjaGkgPSBnLmNscy5tYXAoayA9PiBjLmNvLmZpbHRlcih2ID0+IGNsb3NlKG12KGtbMl0sIHYpLCB2KSkubGVuZ3RoKTtcbiAgICBjb25zdCByZWQgPSByZWR1Y2UoYy5nLCBjaGkpO1xuICAgIGNvbnN0IGlyID0gcmVkLmZpbHRlcigoW2tdKSA9PiBpc1RyYW5zKGMuZywgaykpLCByYSA9IHJlZC5maWx0ZXIoKFtrXSkgPT4gaXNSYW1hbihjLmcsIGspKTtcbiAgICBjb25zdCBuSVIgPSBpci5yZWR1Y2UoKHQsIFssIG5dKSA9PiB0ICsgbiwgMCksIG5SYSA9IHJhLnJlZHVjZSgodCwgWywgbl0pID0+IHQgKyBuLCAwKTtcbiAgICBjb25zdCBoZWFkID0gZy5jbHMubWFwKGsgPT4gYDx0aCBzdHlsZT1cInRleHQtYWxpZ246Y2VudGVyXCI+JHtjbHNIdG1sKGtbMF0pfTwvdGg+YCkuam9pbihcIlwiKTtcbiAgICBjb25zdCB0YWJsZSA9IGA8ZGl2IHN0eWxlPVwib3ZlcmZsb3cteDphdXRvXCI+PHRhYmxlIGNsYXNzPVwidGFibGUgdGFibGUtc21cIiBzdHlsZT1cImZvbnQtc2l6ZTowLjkycmVtO21pbi13aWR0aDozODBweFwiPjx0aGVhZD48dHI+PHRoPiR7Z0h0bWwoYy5nKX08L3RoPiR7aGVhZH08L3RyPjwvdGhlYWQ+PHRib2R5Pjx0cj48dGQ+zpM8c3ViPkNPPC9zdWI+PC90ZD4ke2NoaS5tYXAodiA9PiBgPHRkIHN0eWxlPVwidGV4dC1hbGlnbjpjZW50ZXJcIj4ke3Z9PC90ZD5gKS5qb2luKFwiXCIpfTwvdHI+PC90Ym9keT48L3RhYmxlPjwvZGl2PmA7XG4gICAgY29uc3QgcmVzID0gYDxwIHN0eWxlPVwibWFyZ2luLWJvdHRvbTowLjNyZW1cIj7OkzxzdWI+Q088L3N1Yj4gPSAke2ZtdChyZWQsIGZhbHNlKX08L3A+XG4gICAgICA8cCBzdHlsZT1cIm1hcmdpbi1ib3R0b206MC4zcmVtXCI+PGI+SVI6ICR7bklSfSBiYW5kJHtuSVIgPT09IDEgPyBcIlwiIDogXCJzXCJ9PC9iPiAoJHtmbXQoaXIsIGZhbHNlKX0pLiA8Yj5SYW1hbjogJHtuUmF9IGJhbmQke25SYSA9PT0gMSA/IFwiXCIgOiBcInNcIn08L2I+ICgke2ZtdChyYSwgZmFsc2UpfSkuPC9wPlxuICAgICAgPHAgc3R5bGU9XCJmb250LXNpemU6MC44OHJlbTtjb2xvcjoke0RBUkt9XCI+RWFjaCBpcnJlZHVjaWJsZSByZXByZXNlbnRhdGlvbiBnaXZlcyBvbmUgYmFuZCBwZXIgdGltZSBpdCBhcHBlYXJzLCB3aGF0ZXZlciBpdHMgZGltZW5zaW9uOiAyQTxzdWI+MTwvc3ViPiBnaXZlcyB0d28gYmFuZHMsIEUgZ2l2ZXMgb25lLiBCYW5kcyBjYW4gb3ZlcmxhcCwgb3IgYmUgdG9vIHdlYWsgdG8gc2VlLCBzbyB0aGVzZSBhcmUgdGhlIGxhcmdlc3QgbnVtYmVycyB0byBleHBlY3QuPC9wPmA7XG4gICAgY29uc3QgYXRvbXMgPSBbe3A6IFswLCAwLCAwXSwgZWw6IFwiTVwiLCBsYWJlbDogXCJNXCIsIGZpbGw6IFwiI0RERERERFwifV07XG4gICAgY29uc3QgYm9uZHMgPSBbXTtcbiAgICBjLmNvLmZvckVhY2godiA9PiB7IGF0b21zLnB1c2goe3A6IHYubWFwKHggPT4gMS4xICogeCksIGVsOiBcIkNcIiwgZmlsbDogXCIjNEQ0RDREXCJ9KTsgYXRvbXMucHVzaCh7cDogdi5tYXAoeCA9PiAxLjc1ICogeCksIGVsOiBcIk9cIn0pOyBib25kcy5wdXNoKFswLCBhdG9tcy5sZW5ndGggLSAyXSwgW2F0b21zLmxlbmd0aCAtIDIsIGF0b21zLmxlbmd0aCAtIDFdKTsgfSk7XG4gICAgYy5MLmZvckVhY2godiA9PiB7IGF0b21zLnB1c2goe3A6IHYubWFwKHggPT4gMS4yICogeCksIGVsOiBcIk1cIiwgbGFiZWw6IFwiTFwiLCBmaWxsOiBcIiNGRkZGRkZcIn0pOyBib25kcy5wdXNoKFswLCBhdG9tcy5sZW5ndGggLSAxXSk7IH0pO1xuICAgIGNvbnN0IHZ3ID0gdmlld2VyKHthdG9tcywgYm9uZHMsIHNjYWxlOiA1OCwgYXRvbVNjYWxlOiAwLjg1LCBXOiAzMjAsIEg6IDI4MH0pO1xuICAgIGNvbnN0IHdyYXAgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpO1xuICAgIHdyYXAuc3R5bGUuZGlzcGxheSA9IFwiZ3JpZFwiOyB3cmFwLnN0eWxlLmdyaWRUZW1wbGF0ZUNvbHVtbnMgPSBcIm1pbm1heCgyNDBweCwgMzIwcHgpIDFmclwiOyB3cmFwLnN0eWxlLmdhcCA9IFwiMXJlbVwiOyB3cmFwLnN0eWxlLmFsaWduSXRlbXMgPSBcInN0YXJ0XCI7XG4gICAgY29uc3QgcmlnaHQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyByaWdodC5pbm5lckhUTUwgPSB0YWJsZSArIHJlcztcbiAgICB3cmFwLmFwcGVuZCh2dy5zdmcsIHJpZ2h0KTtcbiAgICBjb25zdCBvdXRlciA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7IG91dGVyLmNsYXNzTmFtZSA9IFwibW0tZ3JpZFwiOyBvdXRlci5hcHBlbmQod3JhcCk7IHJldHVybiBvdXRlcjtcbiAgfVxuXG4gIHJldHVybiB7bW9sTmFtZXMsIGNvTmFtZXMsIGdhbW1hM04sIG5vcm1hbE1vZGVzLCBhbmltYXRlTW9kZSwgY29CYW5kcywgRywgRH07XG59XG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2czTW9sJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2czQ2xzJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ25tTW9sJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ25tTW9kZScpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdubVNob3cnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnY29OYW1lJykifV19
+</script>
+
+<nav class="pager" aria-label="Previous and next page"><a href="../chapters/14-mo-complexes.html"><small>Previous</small>11 Molecular Orbitals of Metal Complexes</a><a href="../chapters/16-term-symbols.html"><small>Next</small>13 Microstates and Term Symbols</a></nav>
+</main>
+<footer class="bl-foot"><p>© 2026 Seán Barry | <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
+</div>
+<script>window.Quarto={typesetMath:el=>window.MathJax&&window.MathJax.typeset([el])}</script>
+<script src="../vendor/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<script src="../runtime/quiz.js"></script>
+<script src="../runtime/popups.js"></script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<script type="module">
+Object.assign(window._ojs.paths,{runtimeToDoc:"../../chapters",runtimeToRoot:"../..",docToRoot:".."});
+window._ojs.selfContained=false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+
+</body>
+</html>

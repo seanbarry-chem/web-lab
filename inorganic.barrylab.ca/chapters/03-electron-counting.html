@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>3. Electron Counting – Structure and Bonding</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Structure and Bonding, a free, interactive inorganic chemistry textbook by Seán Barry, Carleton University.">
+<link rel="canonical" href="https://inorganic.barrylab.ca/chapters/03-electron-counting.html">
+<link rel="icon" href="../brand/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../brand/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="../barrylab.css">
+<link rel="stylesheet" href="../site_libs/quarto-html/tippy.css">
+<link rel="stylesheet" href="../site_libs/quarto-ojs/quarto-ojs.css">
+<link rel="stylesheet" href="../book.css">
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · inorganic.barrylab.ca @ regular-font-and-pages (932090a) · built 2027-01-02 14:21 UTC · not live</div>
+<header class="bl-logo"><a href="https://barrylab.ca"><img src="../brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<div class="bl-page">
+<nav class="bl-menu" aria-label="Contents">
+<details class="contents" open><summary>Contents</summary>
+<ul><li class="top"><a class="name" href="../index.html"><span>Welcome</span></a></li><li class="top"><span class="name">Chapters</span><ul class="sub"><li class="top"><a class="name" href="../chapters/01-elements-and-ions.html"><span class="n">1</span><span>Elements, Ions, and Oxidation States</span></a></li><li class="top"><a class="name" href="../chapters/02-naming-complexes.html"><span class="n">2</span><span>Naming Coordination Compounds</span></a></li><li class="top"><a class="name" href="../chapters/03-electron-counting.html" aria-current=page><span class="n">3</span><span>Electron Counting</span></a><ul class="in"><li><a href="#sec-counting">3.1 Counting by the ionic method, with the neutral-ligand method as a check</a></li><li><a href="#sec-18e">3.2 The 18-electron rule</a></li><li><a href="#sec-16e">3.3 The 16-electron rule and square-planar d<sup>8</sup> complexes</a></li><li><a href="#sec-exceptions">3.4 When the rules are broken</a></li><li><a href="#sec-ate">3.5 Ate complexes: in names and in reactivity</a></li><li><a href="#sec-ec-quiz">3.6 Check your understanding</a></li><li><a href="#sec-ec-reading">3.7 Further reading</a></li></ul></li><li class="top"><a class="name" href="../chapters/04-coordination-geometry.html"><span class="n">4</span><span>Coordination Number and Geometry</span></a></li><li class="top"><a class="name" href="../chapters/05-isomerism.html"><span class="n">5</span><span>Isomerism</span></a></li><li class="top"><a class="name" href="../chapters/06-thermodynamics.html"><span class="n">6</span><span>Thermodynamics of Complexes</span></a></li><li class="top"><a class="name" href="../chapters/07-symmetry.html"><span class="n">7</span><span>Symmetry and Point Groups</span></a></li><li class="top"><a class="name" href="../chapters/08-group-theory.html"><span class="n">8</span><span>Group Theory and Character Tables</span></a></li><li class="top"><a class="name" href="../chapters/09-crystal-field.html"><span class="n">9</span><span>Crystal Field Theory</span></a></li><li class="top"><a class="name" href="../chapters/13-mo-diagrams.html"><span class="n">10</span><span>Building Molecular Orbital Diagrams</span></a></li><li class="top"><a class="name" href="../chapters/14-mo-complexes.html"><span class="n">11</span><span>Molecular Orbitals of Metal Complexes</span></a></li><li class="top"><a class="name" href="../chapters/15-molecular-motion.html"><span class="n">12</span><span>Symmetry and Molecular Motion</span></a></li><li class="top"><a class="name" href="../chapters/16-term-symbols.html"><span class="n">13</span><span>Microstates and Term Symbols</span></a></li><li class="top"><a class="name" href="../chapters/17-ligand-field-spectroscopy.html"><span class="n">14</span><span>Ligand Field Spectroscopy</span></a></li></ul></li><li class="top"><a class="name" href="../references.html"><span>References</span></a></li><li class="top"><a class="name" href="../search.html">Search</a></li></ul>
+</details>
+</nav>
+<script>if(matchMedia("(max-width:760px)").matches)document.querySelector(".contents").open=false</script>
+<main class="bl-text content" id="quarto-document-content">
+<h1><span class="n">3</span> Electron Counting</h1>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>After this chapter you should be able to:</p>
+<ol type="1">
+<li>Count the valence electrons at a metal centre by the ionic method, and check the count by the neutral-ligand method.</li>
+<li>Explain the 18-electron and 16-electron rules from the metal’s valence orbitals, and say which complexes should follow them.</li>
+<li>Recognize the common families of complexes that break the rules, and give the reason for each.</li>
+<li>Distinguish an “-ate” name from an ate complex, and predict how forming an ate complex changes the electron count, charge, and reactivity.</li>
+</ol>
+</div>
+</div>
+<p>The name of a complex states its ligands and the oxidation state of its metal. Those are all that an electron count needs. The count then gives a first guess at whether the complex is stable, whether it will pick up or lose a ligand, and whether it will act as a Lewis acid.</p>
+<p>This chapter ends with ate complexes, which form when a Lewis acid accepts an anionic donor. The word is close to the “-ate” ending in the name of an anionic complex (<a href="02-naming-complexes.html#sec-ate-name" class="quarto-xref"><span>Section 2.2.2</span></a>), but the two do not mean the same thing.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What you need first
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This chapter assumes that you can assign oxidation states (<a href="01-elements-and-ions.html#sec-assign-os" class="quarto-xref"><span>Section 1.4.2</span></a>), tell the inner from the outer coordination sphere (<a href="02-naming-complexes.html#sec-two-spheres" class="quarto-xref"><span>Section 2.1.2</span></a>), and read the symbols η and μ (<a href="02-naming-complexes.html#sec-kappa-eta-mu" class="quarto-xref"><span>Section 2.3.4</span></a>), and that you know the shapes of the s, p, and d orbitals. You do not need molecular orbital (MO) theory beyond the idea of bonding and antibonding orbitals. The splitting of the d orbitals is introduced where it is first needed, in <a href="#sec-18e-origin" class="quarto-xref"><span>Section 3.2.1</span></a>. Labels such as a<sub>1g</sub> and t<sub>1u</sub> can be read here as names; <a href="14-mo-complexes.html#sec-mo-ml6" class="quarto-xref"><span>Section 11.1</span></a> shows where they come from and derives the octahedral MO diagram in full.</p>
+</div>
+</div>
+<section id="sec-counting" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="sec-counting"><span class="header-section-number">3.1</span> Counting by the ionic method, with the neutral-ligand method as a check</h2>
+<section id="sec-ionic" class="level3" data-number="3.1.1">
+<h3 data-number="3.1.1" class="anchored" data-anchor-id="sec-ionic"><span class="header-section-number">3.1.1</span> The ionic method</h3>
+<p>An electron count adds the metal’s valence electrons to the electrons that the ligands share with it. This resource uses the <strong>ionic method</strong>: both electrons in each M–L bond are assigned to the ligand, so the metal is a cation in its oxidation state and each ligand is a Lewis base that donates electron <em>pairs</em>. It is the natural choice here because it gives the oxidation state and the d count along the way, and the rest of the chapter relies on those two numbers.</p>
+<p>There are four steps:</p>
+<ol type="1">
+<li><p><strong>Give each ligand its charge</strong> and find the oxidation state of the metal from the overall charge of the complex. Ignore counter-ions.</p></li>
+<li><p><strong>Find the d count:</strong></p>
+<p><span id="eq-d-count"><span class="math display">\[
+n_\mathrm{d} = \text{group number} - \text{oxidation state}
+  \qquad(3.1)\]</span></span></p></li>
+<li><p><strong>Add the electrons from each ligand</strong> (<a href="#tbl-ligand-electrons" class="quarto-xref">Table&nbsp;<span>3.1</span></a>). This is two for each donor pair.</p></li>
+<li><p><strong>Add one electron for each metal–metal bond</strong> at that metal.</p></li>
+</ol>
+<p>The overall charge is already included in the oxidation state, so do not add or subtract it again at the end.</p>
+<p>Ligands are sorted by the charge they carry when they leave with both bonding electrons <span class="citation" data-cites="Green1995">(<a href="../references.html#ref-Green1995" role="doc-biblioref">Green 1995</a>)</span>. An <strong>L</strong> ligand leaves as a neutral Lewis base, such as CO or NH<sub>3</sub>. An <strong>X</strong> ligand leaves as an anion, such as Cl<sup>−</sup> or CH<sub>3</sub><sup>−</sup>. In the ionic method, each donates two electrons. A single ligand can be a combination: η<sup>5</sup>-cyclopentadienyl, C<sub>5</sub>H<sub>5</sub><sup>−</sup>, is <strong>L<sub>2</sub>X</strong>, and donates three pairs.</p>
+<div id="tbl-ligand-electrons" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[55,15,15,15]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ligand-electrons-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.1: Charges and electrons of common ligands in the ionic method.
+</figcaption>
+<div aria-describedby="tbl-ligand-electrons-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 55%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Ligand</th>
+<th style="text-align: center;">Type</th>
+<th style="text-align: center;">Charge</th>
+<th style="text-align: center;">Electrons</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">CO, NR<sub>3</sub>, PR<sub>3</sub>, H<sub>2</sub>O, N-heterocyclic and Fischer carbenes</td>
+<td style="text-align: center;"><strong>L</strong></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">η<sup>2</sup>-Alkene, η<sup>2</sup>-H<sub>2</sub></td>
+<td style="text-align: center;"><strong>L</strong></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">H, alkyl, aryl, halide, CN, OR, NR<sub>2</sub> (terminal)</td>
+<td style="text-align: center;"><strong>X</strong></td>
+<td style="text-align: center;">1−</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">η<sup>3</sup>-Allyl</td>
+<td style="text-align: center;"><strong>LX</strong></td>
+<td style="text-align: center;">1−</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">η<sup>5</sup>-Cyclopentadienyl (Cp)</td>
+<td style="text-align: center;"><strong>L<sub>2</sub>X</strong></td>
+<td style="text-align: center;">1−</td>
+<td style="text-align: center;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">η<sup>6</sup>-Arene</td>
+<td style="text-align: center;"><strong>L<sub>3</sub></strong></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Schrock alkylidene (=CR<sub>2</sub>), oxido (=O), imido (=NR)</td>
+<td style="text-align: center;"><strong>X<sub>2</sub></strong></td>
+<td style="text-align: center;">2−</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">NO, linear (as NO<sup>+</sup>)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">1+</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">NO, bent (as NO<sup>−</sup>)</td>
+<td style="text-align: center;"><strong>X</strong></td>
+<td style="text-align: center;">1−</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The name does not mean that the bonds are ionic. Like an oxidation state, it is accounting.</p>
+</section>
+<section id="sec-count-examples" class="level3" data-number="3.1.2">
+<h3 data-number="3.1.2" class="anchored" data-anchor-id="sec-count-examples"><span class="header-section-number">3.1.2</span> Worked examples</h3>
+<div id="tbl-count-examples" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[35,22,31,12]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-count-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.2: Electron counts by the ionic method.
+</figcaption>
+<div aria-describedby="tbl-count-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 35%">
+<col style="width: 22%">
+<col style="width: 31%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Complex</th>
+<th style="text-align: left;">Metal</th>
+<th style="text-align: left;">Ligands</th>
+<th style="text-align: center;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Mo(CO)<sub>6</sub>]</td>
+<td style="text-align: left;">Mo(0), d<sup>6</sup>: 6</td>
+<td style="text-align: left;">6 CO: 12</td>
+<td style="text-align: center;"><strong>18</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">[CoCl(NH<sub>3</sub>)<sub>4</sub>(H<sub>2</sub>O)]Cl<sub>2</sub></td>
+<td style="text-align: left;">Co(III), d<sup>6</sup>: 6</td>
+<td style="text-align: left;">4 NH<sub>3</sub>: 8; H<sub>2</sub>O: 2; Cl<sup>−</sup>: 2</td>
+<td style="text-align: center;"><strong>18</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ferrocene, [Fe(η<sup>5</sup>-C<sub>5</sub>H<sub>5</sub>)<sub>2</sub>]</td>
+<td style="text-align: left;">Fe(II), d<sup>6</sup>: 6</td>
+<td style="text-align: left;">2 Cp<sup>−</sup>: 12</td>
+<td style="text-align: center;"><strong>18</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Zeise’s salt, K[PtCl<sub>3</sub>(η<sup>2</sup>-C<sub>2</sub>H<sub>4</sub>)]</td>
+<td style="text-align: left;">Pt(II), d<sup>8</sup>: 8</td>
+<td style="text-align: left;">3 Cl<sup>−</sup>: 6; C<sub>2</sub>H<sub>4</sub>: 2</td>
+<td style="text-align: center;"><strong>16</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>The cobalt complex</strong> has three chlorides, but only one is a ligand. The other two are counter-ions: they show that the complex has a 2+ charge, and they add no electrons.</p>
+<p><strong>Zeise’s salt</strong> is potassium trichlorido(η<sup>2</sup>-ethene)platinate(II). The name already gives the first step of the count: the (II) is the oxidation state, and “-ate” confirms that the complex is an anion. Platinum(II) is a d<sup>8</sup> metal in a square plane, so 16 is the expected count (<a href="#sec-16e" class="quarto-xref"><span>Section 3.3</span></a>).</p>
+</section>
+<section id="sec-neutral" class="level3" data-number="3.1.3">
+<h3 data-number="3.1.3" class="anchored" data-anchor-id="sec-neutral"><span class="header-section-number">3.1.3</span> Checking with the neutral-ligand method</h3>
+<p>Many books and papers use the <strong>neutral-ligand</strong> (or covalent) method instead, so you need to recognize it. Each M–L bond is divided so that the ligand leaves as a neutral species. The metal starts with all of its valence electrons (its group number), and the overall charge is corrected at the end: subtract one electron for each positive charge, and add one for each negative charge. The total is always the same as in the ionic method <span class="citation" data-cites="Rasmussen2015 GreenParkin2014">(<a href="../references.html#ref-Rasmussen2015" role="doc-biblioref">Rasmussen 2015</a>; <a href="../references.html#ref-GreenParkin2014" role="doc-biblioref">Green and Parkin 2014</a>)</span>.</p>
+<p>Only ligands that carry a charge in <a href="#tbl-ligand-electrons" class="quarto-xref">Table&nbsp;<span>3.1</span></a> change. <strong>L</strong> ligands still give 2, but an <strong>X</strong> ligand gives 1, allyl gives 3, Cp gives 5, an <strong>X<sub>2</sub></strong> ligand gives 2, and linear NO gives 3. For ferrocene and Zeise’s anion:</p>
+<div id="tbl-two-methods" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-two-methods-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.3: The same counts by both methods.
+</figcaption>
+<div aria-describedby="tbl-two-methods-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 35%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: center;">Ionic</th>
+<th style="text-align: center;">Neutral</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[Fe(Cp)<sub>2</sub>]</td>
+<td style="text-align: center;">6 + 2(6) = <strong>18</strong></td>
+<td style="text-align: center;">8 + 2(5) = <strong>18</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">[PtCl<sub>3</sub>(C<sub>2</sub>H<sub>4</sub>)]<sup>−</sup></td>
+<td style="text-align: center;">8 + 3(2) + 2 = <strong>16</strong></td>
+<td style="text-align: center;">10 + 3(1) + 2 + 1 (charge) = <strong>16</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div class="callout callout-style-simple callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Never mix the methods
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The usual error is to take a d count from the oxidation state (ionic) and then count Cp as five or Cl as one (neutral). If you start from the oxidation state, every <strong>X</strong> ligand must be counted as an anion.</p>
+</div>
+</div>
+</section>
+<section id="sec-count-bridges" class="level3" data-number="3.1.4">
+<h3 data-number="3.1.4" class="anchored" data-anchor-id="sec-count-bridges"><span class="header-section-number">3.1.4</span> Bridging ligands and metal–metal bonds</h3>
+<p>For a compound with more than one metal, count each metal separately:</p>
+<ul>
+<li><strong>A bridging halide, alkoxide, or amide</strong> has a lone pair for each metal. It is an <strong>X</strong> ligand to one metal and an <strong>L</strong> ligand to the other, so it gives 2 electrons to each metal (a three-centre, four-electron bridge).</li>
+<li><strong>A bridging CO (μ-CO)</strong> has only one donor pair to share, so it gives 1 electron to each metal (a three-centre, two-electron bridge).</li>
+<li><strong>A bridging hydride (μ-H)</strong> also has only one pair. Counting 1 electron to each metal treats it like μ-CO, and a metal–metal bond is then usually needed to complete the count. Some authors instead count the same pair fully at both metals and draw no metal–metal bond <span class="citation" data-cites="Rasmussen2015">(<a href="../references.html#ref-Rasmussen2015" role="doc-biblioref">Rasmussen 2015</a>)</span>. Either is acceptable; doing both counts the same electrons twice.</li>
+<li><strong>A metal–metal bond</strong> gives 1 electron to each metal for each bond between them.</li>
+</ul>
+<p>For example, each iron in [Fe(η<sup>5</sup>-C<sub>5</sub>H<sub>5</sub>)(CO)(μ-CO)]<sub>2</sub> is Fe(I), d<sup>7</sup>. The count at each iron is 7 (Fe) + 6 (Cp) + 2 (terminal CO) + 2 × 1 (two μ-CO) + 1 (Fe–Fe bond) = 18.</p>
+<p>Simulation 3.1 counts by the ionic method. Tick the first box to try each count before you see the answer, and the second to check it by the neutral-ligand method.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 3.1: Electron counter</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-1" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>The count is for one metal centre. π donation from halide, oxido, and amido ligands is not added, and NO is treated as linear. The simulation counts anything you build, and it does not check that the compound exists. The comment under the count is a guide based on the count, the d configuration, and the coordination number, not a calculation of stability.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-18e" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-18e"><span class="header-section-number">3.2</span> The 18-electron rule</h2>
+<section id="sec-18e-origin" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="sec-18e-origin"><span class="header-section-number">3.2.1</span> Where it comes from</h3>
+<p>A transition metal has nine valence orbitals: five (<em>n</em>−1)d, one <em>n</em>s, and three <em>n</em>p.&nbsp;If all nine take part in bonding or hold nonbonding pairs, the metal is surrounded by 18 electrons, the configuration of the next noble gas. Langmuir proposed this extension of the octet idea in 1921 <span class="citation" data-cites="Langmuir1921 Jensen2005">(<a href="../references.html#ref-Langmuir1921" role="doc-biblioref">Langmuir 1921</a>; <a href="../references.html#ref-Jensen2005" role="doc-biblioref">Jensen 2005</a>)</span>.</p>
+<p>Looking at which orbitals point at the ligands gives a better reason. In an octahedral complex, the ligands lie on the <em>x</em>, <em>y</em>, and <em>z</em> axes. Six of the nine metal orbitals can overlap with them head-on: the s orbital, the three p orbitals, and the two e<sub>g</sub> orbitals (d<sub><em>z</em>²</sub> and d<sub><em>x</em>²−<em>y</em>²</sub>). These six combine with the six ligand donor orbitals to give six bonding MOs and six antibonding MOs. The other three metal orbitals, the t<sub>2g</sub> set, point between the ligands. If the ligands are only σ donors, the t<sub>2g</sub> orbitals are nonbonding.</p>
+<p>Six bonding and three t<sub>2g</sub> orbitals make nine, and they hold 18 electrons. The next orbitals up are the antibonding partners of the e<sub>g</sub> set, written e<sub>g</sub>*. The gap between t<sub>2g</sub> and e<sub>g</sub>* is called Δ<sub>o</sub>. Ligands that make it small are <strong>weak-field</strong> ligands, such as water and the halides, and ligands that make it large are <strong>strong-field</strong> ligands, such as cyanide and CO. If the gap is smaller than the cost of pairing two electrons in one orbital, the d electrons spread over both sets (<strong>high spin</strong>). If it is larger, they fill t<sub>2g</sub> first (<strong>low spin</strong>). <a href="14-mo-complexes.html#sec-mo-ml6" class="quarto-xref"><span>Section 11.1</span></a> derives this diagram from symmetry.</p>
+<p>So 18 is the count at which every bonding and nonbonding orbital is full and every antibonding orbital is empty. It matters only if two things are true:</p>
+<ul>
+<li><strong>The e<sub>g</sub>* set is high enough in energy to stay empty.</strong> This needs a large Δ<sub>o</sub>.</li>
+<li><strong>The t<sub>2g</sub> set is low enough in energy that it is worth filling.</strong> This needs π-acceptor ligands such as CO, which have empty π* orbitals. The t<sub>2g</sub> electrons are shared with those orbitals (back-bonding), which makes t<sub>2g</sub> bonding. <a href="14-mo-complexes.html#sec-mo-pi" class="quarto-xref"><span>Section 11.2</span></a> gives the details.</li>
+</ul>
+</section>
+<section id="sec-18e-classes" class="level3" data-number="3.2.2">
+<h3 data-number="3.2.2" class="anchored" data-anchor-id="sec-18e-classes"><span class="header-section-number">3.2.2</span> When to expect it</h3>
+<p>Those two conditions sort octahedral complexes into three classes (<a href="#tbl-classes" class="quarto-xref">Table&nbsp;<span>3.4</span></a>).</p>
+<div id="tbl-classes" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[16,28,28,28]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-classes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.4: Three classes of octahedral complex and the electron counts they allow <span class="citation" data-cites="Rasmussen2015">(<a href="../references.html#ref-Rasmussen2015" role="doc-biblioref">Rasmussen 2015</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-classes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 28%">
+<col style="width: 28%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Weak-field ligands, first-row metals</th>
+<th style="text-align: left;">Strong σ donors, or second- and third-row metals</th>
+<th style="text-align: left;">π-Acceptor ligands, low oxidation states</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Δ<sub>o</sub></td>
+<td style="text-align: left;">Small</td>
+<td style="text-align: left;">Large</td>
+<td style="text-align: left;">Large</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">e<sub>g</sub>*</td>
+<td style="text-align: left;">Only weakly antibonding; can be occupied</td>
+<td style="text-align: left;">Strongly antibonding; stays empty</td>
+<td style="text-align: left;">Strongly antibonding; stays empty</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">t<sub>2g</sub></td>
+<td style="text-align: left;">Nonbonding or weakly antibonding</td>
+<td style="text-align: left;">Nonbonding; need not be full</td>
+<td style="text-align: left;">Bonding; should be full</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Stable counts</td>
+<td style="text-align: left;">12–22</td>
+<td style="text-align: left;">12–18</td>
+<td style="text-align: left;">18</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Examples</td>
+<td style="text-align: left;">[Cr(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> (15), [Ni(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> (20)</td>
+<td style="text-align: left;">[WCl<sub>6</sub>]<sup>2−</sup> (14), [PtCl<sub>6</sub>]<sup>2−</sup> (18)</td>
+<td style="text-align: left;">[Cr(CO)<sub>6</sub>], [Fe(CN)<sub>6</sub>]<sup>4−</sup>, [Mn(CO)<sub>6</sub>]<sup>+</sup> (all 18)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The 18-electron rule is therefore a rule for <strong>low-spin complexes of the middle transition metals with strong-field ligands</strong>, above all organometallic compounds and carbonyls. Many ordinary coordination compounds were never expected to follow it.</p>
+</section>
+<section id="sec-18e-predict" class="level3" data-number="3.2.3">
+<h3 data-number="3.2.3" class="anchored" data-anchor-id="sec-18e-predict"><span class="header-section-number">3.2.3</span> What it predicts</h3>
+<p>Where the rule applies, it is powerful. It predicts formulas: Cr(0), Fe(0), and Ni(0) have 6, 8, and 10 valence electrons, so they need six, five, and four CO ligands, and the stable neutral carbonyls are [Cr(CO)<sub>6</sub>], [Fe(CO)<sub>5</sub>], and [Ni(CO)<sub>4</sub>].</p>
+<p>Metals in odd-numbered groups cannot reach 18 with CO alone. Mn(CO)<sub>5</sub> and Co(CO)<sub>4</sub> have 17 electrons each, and they gain the missing one in three ways:</p>
+<ul>
+<li><strong>Form a metal–metal bond:</strong> [Mn<sub>2</sub>(CO)<sub>10</sub>] and [Co<sub>2</sub>(CO)<sub>8</sub>].</li>
+<li><strong>Bind an X ligand,</strong> such as hydrogen: [MnH(CO)<sub>5</sub>] and [CoH(CO)<sub>4</sub>].</li>
+<li><strong>Take an electron from a reducing agent</strong> to give an anion: [Mn(CO)<sub>5</sub>]<sup>−</sup> and [Co(CO)<sub>4</sub>]<sup>−</sup>, which are pentacarbonylmanganate(−I) and tetracarbonylcobaltate(−I).</li>
+</ul>
+<p>The last group returns to the “-ate” ending. These anions are named as metallates, but they were made by adding an electron, not a ligand. That difference matters in <a href="#sec-two-ates" class="quarto-xref"><span>Section 3.5.1</span></a>.</p>
+<p>Simulation 3.2 fills the metal orbitals of three common geometries. Use it here for the octahedron, then again in the next two sections.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 3.2: Why 18, and when not</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-4" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-5" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>The labels (a<sub>1g</sub>, t<sub>2g</sub>, and so on) are symmetry labels, explained in <a href="08-group-theory.html#sec-mulliken" class="quarto-xref"><span>Section 8.4.2</span></a>. Grey arrows are ligand electrons, and black or red arrows are metal d electrons. Energies are qualitative and not to scale. Ligand electrons are counted by the ionic method (2 for each ligand). Strong-field complexes are filled low spin, and weak-field complexes are filled high spin. The σ bond order is half the difference between the numbers of σ-bonding and σ-antibonding electrons, divided by the number of ligands. Effects of geometry changes, such as Jahn–Teller distortion, are left out.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>With π-acceptor ligands, step from d<sup>6</sup> to d<sup>7</sup>. The 19th electron has nowhere to go but e<sub>g</sub>*.</li>
+<li>Switch to weak-field ligands at d<sup>6</sup>. The count is still 18, but two of those electrons are already in e<sub>g</sub>* and some of the t<sub>2g</sub> set is half filled. An 18-electron count does not by itself mean that the rule is being obeyed for the usual reason.</li>
+</ul>
+</section>
+</section>
+<section id="sec-16e" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="sec-16e"><span class="header-section-number">3.3</span> The 16-electron rule and square-planar d<sup>8</sup> complexes</h2>
+<section id="sec-16e-origin" class="level3" data-number="3.3.1">
+<h3 data-number="3.3.1" class="anchored" data-anchor-id="sec-16e-origin"><span class="header-section-number">3.3.1</span> Where it comes from</h3>
+<p>In a square-planar complex, the four ligand donor orbitals combine with metal orbitals to form four bonding MOs. Four metal d orbitals, d<sub><em>xy</em></sub>, d<sub><em>xz</em></sub>, d<sub><em>yz</em></sub>, and d<sub><em>z</em>²</sub>, are nonbonding or nearly so. The fifth, d<sub><em>x</em>²−<em>y</em>²</sub>, points straight at the ligands and is strongly antibonding. Four bonding and four nonbonding orbitals make eight, and they hold <strong>16 electrons</strong>.</p>
+<p>The ninth orbital, metal p<sub><em>z</em></sub>, is perpendicular to the plane. Its two lobes have opposite signs above and below the plane, so its overlap with a ligand σ orbital in the plane cancels to zero, and it stays empty and high in energy. The empty p orbital on planar Al(CH<sub>3</sub>)<sub>3</sub> is there for the same reason.</p>
+<p>The 16-electron rule applies to <strong>low-spin d<sup>8</sup> metals toward the right of the transition series</strong>: Rh(I), Ir(I), Ni(II), Pd(II), Pt(II), and Au(III). Examples are [PtCl<sub>4</sub>]<sup>2−</sup>, cisplatin, Zeise’s salt, Vaska’s complex, [RhCl(PPh<sub>3</sub>)<sub>3</sub>], and [Ni(CN)<sub>4</sub>]<sup>2−</sup>.</p>
+<p>Being d<sup>8</sup> is not enough on its own:</p>
+<ul>
+<li><strong>[Fe(CO)<sub>5</sub>] is d<sup>8</sup> but has 18 electrons.</strong> Earlier d<sup>8</sup> metals in low oxidation states have higher-energy d orbitals and back-bond well, so a fifth ligand is worth binding. The complex is trigonal bipyramidal.</li>
+<li><strong>[NiCl<sub>4</sub>]<sup>2−</sup> is d<sup>8</sup> with 16 electrons but is tetrahedral and paramagnetic.</strong> Chloride is a weak-field ligand and nickel is small. The splitting is too small to pay for pairing the electrons and crowding the ligands into a plane. For the heavier metals, with larger splittings, [PdCl<sub>4</sub>]<sup>2−</sup> and [PtCl<sub>4</sub>]<sup>2−</sup> are square planar.</li>
+</ul>
+</section>
+<section id="sec-16-18" class="level3" data-number="3.3.2">
+<h3 data-number="3.3.2" class="anchored" data-anchor-id="sec-16-18"><span class="header-section-number">3.3.2</span> Moving between 16 and 18</h3>
+<p>A 16-electron complex has an empty orbital and open space above and below the plane, so it can take up a ligand. An 18-electron complex usually has to lose one before it can react. Tolman proposed that organometallic reactions, including the steps of catalytic cycles, proceed through intermediates with 16 or 18 electrons <span class="citation" data-cites="Tolman1972">(<a href="../references.html#ref-Tolman1972" role="doc-biblioref">Tolman 1972</a>)</span>. The rule of thumb is a good guide for diamagnetic complexes of the heavier metals, but first-row metals often use 15- and 17-electron intermediates and one-electron steps.</p>
+<p>Vaska’s complex shows the change clearly <span class="citation" data-cites="Vaska1961">(<a href="../references.html#ref-Vaska1961" role="doc-biblioref">Vaska and DiLuzio 1961</a>)</span>:</p>
+<p><span class="math display">\[
+\underset{\text{Ir(I), d}^8\text{, 16 e}^-}{[\mathrm{IrCl(CO)(PPh_3)_2}]} + \mathrm{H_2} \;\rightleftharpoons\; \underset{\text{Ir(III), d}^6\text{, 18 e}^-}{[\mathrm{IrCl(H)_2(CO)(PPh_3)_2}]}
+\]</span></p>
+<p>This is <strong>oxidative addition</strong>: the oxidation state, coordination number, and electron count all increase by two. The reverse is reductive elimination. Compare it with simple association of a ligand, in which the coordination number and electron count increase but the oxidation state does not. Forming an ate complex (<a href="#sec-ate" class="quarto-xref"><span>Section 3.5</span></a>) is association of an <em>anionic</em> ligand.</p>
+</section>
+</section>
+<section id="sec-exceptions" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="sec-exceptions"><span class="header-section-number">3.4</span> When the rules are broken</h2>
+<p>A count other than 18 or 16 is not a mistake, and it is not necessarily a sign of instability. It usually has one of six causes (<a href="#tbl-exceptions" class="quarto-xref">Table&nbsp;<span>3.5</span></a>).</p>
+<div id="tbl-exceptions" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,12,30,36]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-exceptions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.5: Common reasons for breaking the 18-electron rule.
+</figcaption>
+<div aria-describedby="tbl-exceptions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 12%">
+<col style="width: 30%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Cause</th>
+<th style="text-align: center;">Typical counts</th>
+<th style="text-align: left;">Examples</th>
+<th style="text-align: left;">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Weak-field ligands, usually first-row M<sup>2+</sup> and M<sup>3+</sup></td>
+<td style="text-align: center;">12–22</td>
+<td style="text-align: left;">[Cr(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> (15), [Ni(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> (20), [Zn(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> (22)</td>
+<td style="text-align: left;">Δ<sub>o</sub> is small, so e<sub>g</sub>* can be filled at little cost and t<sub>2g</sub> need not be full</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Early metals in high oxidation states</td>
+<td style="text-align: center;">8–16</td>
+<td style="text-align: left;">TiCl<sub>4</sub> (8), [W(CH<sub>3</sub>)<sub>6</sub>] (12), [Ti(η<sup>5</sup>-C<sub>5</sub>H<sub>5</sub>)<sub>2</sub>Cl<sub>2</sub>] (16)</td>
+<td style="text-align: left;">Few or no d electrons, and no room for enough ligands; π donation from the ligands makes up part of the deficit</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Crowding</td>
+<td style="text-align: center;">11–17</td>
+<td style="text-align: left;">[Fe{N(SiMe<sub>3</sub>)<sub>2</sub>}<sub>3</sub>] (11), [V(CO)<sub>6</sub>] (17)</td>
+<td style="text-align: left;">More ligands, or a metal–metal bond, will not fit</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">d<sup>10</sup> metals at the end of the series</td>
+<td style="text-align: center;">14, 16</td>
+<td style="text-align: left;">[Au(CN)<sub>2</sub>]<sup>−</sup>, [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>, [Pd(P<sup><em>t</em></sup>Bu<sub>3</sub>)<sub>2</sub>] (all 14)</td>
+<td style="text-align: left;">The <em>n</em>p orbitals are too high in energy to be used fully</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Metallocenes</td>
+<td style="text-align: center;">15–20</td>
+<td style="text-align: left;">[V(Cp)<sub>2</sub>] (15), [Co(Cp)<sub>2</sub>] (19), [Ni(Cp)<sub>2</sub>] (20)</td>
+<td style="text-align: left;">The sandwich is held together by strongly bonding MOs, and the frontier orbitals are only weakly antibonding</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The count itself is ambiguous</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: left;">NO complexes, redox-active ligands</td>
+<td style="text-align: left;">Electrons could be assigned to the metal or to the ligand</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Some comments on the less obvious cases:</p>
+<p><strong>Crowding.</strong> [V(CO)<sub>6</sub>] is a stable radical because dimerizing to share an electron would make each vanadium seven-coordinate. It is easily reduced to [V(CO)<sub>6</sub>]<sup>−</sup>, hexacarbonylvanadate(−I), which has 18 electrons. Bulky ligands are often chosen to keep a metal electron-poor and reactive on purpose.</p>
+<p><strong>Linear d<sup>10</sup> complexes.</strong> In linear ML<sub>2</sub>, two bonding MOs and five filled d orbitals make seven orbitals and 14 electrons. The two metal p orbitals perpendicular to the M–L axis stay empty. This 14-electron pattern is common enough for Au(I), Ag(I), Cu(I), and Hg(II) to be a rule of its own. Copper(I) and zinc(II) readily bind more ligands, so counts of 16 and 18 are also common for them.</p>
+<p><strong>Metallocenes.</strong> Ferrocene has 18 electrons and is stable in air. Cobaltocene has 19, with one electron in a weakly antibonding orbital, and is a strong one-electron reducing agent: it loses that electron to give the 18-electron cobaltocenium ion, [Co(Cp)<sub>2</sub>]<sup>+</sup>. The rule still predicts the chemistry, even when the compound breaks it.</p>
+<p><strong>Nitrosyls.</strong> A linear M–N–O group is counted as NO<sup>+</sup> and a bent one as NO<sup>−</sup>. The change moves two electrons between the metal and the ligand, so a metal can make room for another ligand by bending its nitrosyl.</p>
+<p><strong>f-Block and main-group metals.</strong> The 18-electron rule is not used for the lanthanides and actinides. Their f orbitals contribute little to bonding, and the coordination number is set mostly by size. For s- and p-block elements, the octet is the usual reference, and many of their reactive compounds have fewer than eight electrons. That is the starting point for ate complexes.</p>
+<p>Simulation 3.3 gives you a complex to count, and then asks why it has that count.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 3.3: Rule keeper or rule breaker?</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-6" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Counts use the ionic method and leave out π donation from chloride, amide, and alkyl ligands. Some complexes have more than one contributing cause; the answer given is the main one.</p>
+</div>
+</div>
+</section>
+<section id="sec-ate" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="sec-ate"><span class="header-section-number">3.5</span> Ate complexes: in names and in reactivity</h2>
+<section id="sec-two-ates" class="level3" data-number="3.5.1">
+<h3 data-number="3.5.1" class="anchored" data-anchor-id="sec-two-ates"><span class="header-section-number">3.5.1</span> Two meanings of “ate”</h3>
+<p><strong>In a name,</strong> “-ate” means that the complex is an anion (<a href="02-naming-complexes.html#sec-ate-name" class="quarto-xref"><span>Section 2.2.2</span></a>). It says nothing about how the anion was made or how it reacts.</p>
+<p><strong>In reactivity,</strong> an <strong>ate complex</strong> is the product of a Lewis acid and an anionic Lewis base. The central atom gains a bond, its coordination number goes up by one, and the product carries the negative charge. Georg Wittig developed the idea in the 1950s, and he described its main consequence: the groups on the central atom become more anionic in character and more reactive as nucleophiles <span class="citation" data-cites="Wittig1958 Tochtermann1966">(<a href="../references.html#ref-Wittig1958" role="doc-biblioref">Wittig 1958</a>; <a href="../references.html#ref-Tochtermann1966" role="doc-biblioref">Tochtermann 1966</a>)</span>. The counterpart is an <em>onium</em> ion, in which a Lewis base accepts a cation (<a href="#fig-ate-onium" class="quarto-xref">Figure&nbsp;<span>3.1</span></a>).</p>
+<div id="fig-ate-onium" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two reactions. Top: trimethylaluminum plus a methyl anion gives tetramethylaluminate, an ate complex; aluminum goes from 6 to 8 electrons and from coordination number 3 to 4. Bottom: ammonia plus a proton gives ammonium, an onium ion; nitrogen has 8 electrons before and after, and its coordination number goes from 3 to 4.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ate-onium-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../assets/ate-onium.svg" class="img-fluid figure-img" alt="Two reactions. Top: trimethylaluminum plus a methyl anion gives tetramethylaluminate, an ate complex; aluminum goes from 6 to 8 electrons and from coordination number 3 to 4. Bottom: ammonia plus a proton gives ammonium, an onium ion; nitrogen has 8 electrons before and after, and its coordination number goes from 3 to 4.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ate-onium-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.1: Ate and onium complexes. Red marks the incoming group and the new bond. Both reactions raise the coordination number of the central atom. An ate complex gives the central atom two more electrons; an onium ion uses a lone pair that was already there.
+</figcaption>
+</figure>
+</div>
+<p>The two meanings overlap, but not completely (<a href="#tbl-two-ates" class="quarto-xref">Table&nbsp;<span>3.6</span></a>). Every ate complex gets an “-ate” name, but not every “-ate” anion is usefully called an ate complex.</p>
+<div id="tbl-two-ates" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[14,27,22,37]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-two-ates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.6: Anions with “-ate” names, and whether they are ate complexes.
+</figcaption>
+<div aria-describedby="tbl-two-ates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 27%">
+<col style="width: 22%">
+<col style="width: 37%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Anion</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Formed by</th>
+<th style="text-align: left;">An ate complex?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">[AlH<sub>4</sub>]<sup>−</sup></td>
+<td style="text-align: left;">tetrahydridoaluminate(1−)</td>
+<td style="text-align: left;">AlH<sub>3</sub> + H<sup>−</sup></td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">[Cu(CH<sub>3</sub>)<sub>2</sub>]<sup>−</sup></td>
+<td style="text-align: left;">dimethylcuprate(1−)</td>
+<td style="text-align: left;">CuCH<sub>3</sub> + CH<sub>3</sub><sup>−</sup></td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">[Zn(CH<sub>3</sub>)<sub>4</sub>]<sup>2−</sup></td>
+<td style="text-align: left;">tetramethylzincate(2−)</td>
+<td style="text-align: left;">Zn(CH<sub>3</sub>)<sub>2</sub> + 2 CH<sub>3</sub><sup>−</sup></td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">[Fe(CO)<sub>4</sub>]<sup>2−</sup></td>
+<td style="text-align: left;">tetracarbonylferrate(2−)</td>
+<td style="text-align: left;">Reduction, with loss of CO</td>
+<td style="text-align: left;">No: it gained electrons, not a ligand</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">[Fe(CN)<sub>6</sub>]<sup>4−</sup></td>
+<td style="text-align: left;">hexacyanidoferrate(4−)</td>
+<td style="text-align: left;">Fe<sup>2+</sup> + 6 CN<sup>−</sup></td>
+<td style="text-align: left;">By formation, arguably; the term is rarely used for classical coordination compounds</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The ferrate [Fe(CO)<sub>4</sub>]<sup>2−</sup> is a useful contrast. It is also a strong nucleophile, known as Collman’s reagent in its sodium salt <span class="citation" data-cites="Collman1975">(<a href="../references.html#ref-Collman1975" role="doc-biblioref">Collman 1975</a>)</span>, but the nucleophile is the <em>metal</em>, through its d electrons. In an ate complex of a main-group or d<sup>10</sup> metal, the nucleophile is usually one of the <em>ligands</em>.</p>
+</section>
+<section id="sec-ate-count" class="level3" data-number="3.5.2">
+<h3 data-number="3.5.2" class="anchored" data-anchor-id="sec-ate-count"><span class="header-section-number">3.5.2</span> What happens to the electron count</h3>
+<p>Counting by the ionic method, each anionic donor has the same effect at the central atom:</p>
+<div id="tbl-ate-changes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ate-changes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.7: What changes when a Lewis acid becomes an ate complex.
+</figcaption>
+<div aria-describedby="tbl-ate-changes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Property</th>
+<th style="text-align: center;">Change per anionic donor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Electron count</td>
+<td style="text-align: center;">+2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Coordination number</td>
+<td style="text-align: center;">+1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Charge</td>
+<td style="text-align: center;">−1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Oxidation state</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">d-Electron count</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>This tells you which compounds can form ate complexes: <strong>those with a low-energy empty orbital</strong>, which means those that are short of their target count.</p>
+<ul>
+<li><strong>Group 13:</strong> AlR<sub>3</sub> and BR<sub>3</sub> have 6 electrons. One donor completes the octet, so they usually stop at [MR<sub>4</sub>]<sup>−</sup>. The donor fills the empty p orbital of the planar parent, which <a href="13-mo-diagrams.html#sec-mo-tma" class="quarto-xref"><span>Section 10.7</span></a> shows on an MO diagram.</li>
+<li><strong>Magnesium and zinc:</strong> MgR<sub>2</sub> has 4 electrons, and ZnR<sub>2</sub> has 14 (d<sup>10</sup> plus two pairs). Each can accept two donors: ZnR<sub>2</sub> (14) → [ZnR<sub>3</sub>]<sup>−</sup> (16) → [ZnR<sub>4</sub>]<sup>2−</sup> (18).</li>
+<li><strong>Copper(I):</strong> CuR has 12 electrons in a monomer. One donor gives the linear 14-electron [CuR<sub>2</sub>]<sup>−</sup>.</li>
+<li><strong>Early transition metals and the rare earths:</strong> high-valent and electron-poor, they accept anionic donors easily, often when this is not wanted (<a href="#sec-ate-unwanted" class="quarto-xref"><span>Section 3.5.4</span></a>).</li>
+</ul>
+<p>An 18-electron complex such as [Ni(CO)<sub>4</sub>] has no such orbital. An anionic donor must first displace a ligand, or attack a ligand instead of the metal.</p>
+</section>
+<section id="sec-ate-reactivity" class="level3" data-number="3.5.3">
+<h3 data-number="3.5.3" class="anchored" data-anchor-id="sec-ate-reactivity"><span class="header-section-number">3.5.3</span> How ate complexes react</h3>
+<p><strong>The groups become more nucleophilic.</strong> AlH<sub>3</sub> is a Lewis acid and an electrophile. [AlH<sub>4</sub>]<sup>−</sup> has no empty orbital to accept electrons, and its hydrogens are strong hydride donors. The same change turns a trialkylborane, an electrophile, into a tetraorganoborate that can transfer an alkyl group.</p>
+<p><strong>They can be tuned.</strong> An ate complex is a stronger nucleophile than its neutral parent, but milder than the organolithium or hydride that made it. Three reagents show the range:</p>
+<ul>
+<li><strong>Organocuprates.</strong> Gilman found that methylcopper, which is insoluble in ether, dissolves when a second equivalent of methyllithium is added <span class="citation" data-cites="Gilman1952">(<a href="../references.html#ref-Gilman1952" role="doc-biblioref">Gilman, Jones, and Woods 1952</a>)</span>. The product is empirically Li[Cu(CH<sub>3</sub>)<sub>2</sub>]. Methyllithium usually adds to the C=O group of an enone, but the cuprate adds to the C=C bond (conjugate addition). Copper(I) is d<sup>10</sup> with 14 electrons, and it can be oxidized to copper(III), which is d<sup>8</sup>, during C–C bond formation.</li>
+<li><strong>“Turbo” Grignard reagents.</strong> Adding LiCl to <sup><em>i</em></sup>PrMgCl makes Br/Mg exchange much faster. The proposed reason is that LiCl breaks up the magnesium aggregates and gives the metal magnesiate character, [<sup><em>i</em></sup>PrMgCl<sub>2</sub>]<sup>−</sup>Li<sup>+</sup> <span class="citation" data-cites="Krasovskiy2004">(<a href="../references.html#ref-Krasovskiy2004" role="doc-biblioref">Krasovskiy and Knochel 2004</a>)</span>.</li>
+<li><strong>Mixed-metal bases.</strong> Alkali-metal magnesiates and zincates can remove protons that neither parent compound removes as cleanly <span class="citation" data-cites="Mulvey2006">(<a href="../references.html#ref-Mulvey2006" role="doc-biblioref">Mulvey 2006</a>)</span>.</li>
+</ul>
+<p><strong>The cation is not a spectator.</strong> In weakly polar solvents, the alkali metal usually bridges to the same ligands as the central atom. Lithium dimethylcuprate in diethyl ether is a dimer, with lithium ions joining two linear C–Cu–C units into a ring. Writing Li<sup>+</sup>[Cu(CH<sub>3</sub>)<sub>2</sub>]<sup>−</sup> hides this. Changing Li<sup>+</sup> for K<sup>+</sup>, or trapping it with a crown ether, can change the structure and the reactivity.</p>
+<p><strong>Ate does not always mean reactive.</strong> If the four groups hold their electrons tightly and the charge is spread out, the anion is very unreactive. [B(C<sub>6</sub>F<sub>5</sub>)<sub>4</sub>]<sup>−</sup> is a borate and an ate complex, and it is used as a weakly coordinating anion because it does almost nothing.</p>
+<p>Simulation 3.4 adds anionic donors to a Lewis acid, one at a time.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 3.4: Make an ate complex</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-7" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Parents are drawn as monomers, although Al(CH<sub>3</sub>)<sub>3</sub>, AlH<sub>3</sub>, Mg(CH<sub>3</sub>)<sub>2</sub>, and CuCH<sub>3</sub> are aggregated in reality. Anions are drawn as free ions, without the bridging cation. Drawings show connectivity, not exact geometry. Main-group atoms are counted against 8 electrons and d-block metals against 18. Where the simulation refuses another donor, it is applying the electron count and normal coordination numbers as a rule of thumb.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Add methyl anions to Zn(CH<sub>3</sub>)<sub>2</sub> until the simulation stops you. The d count and oxidation state never change.</li>
+<li>Compare Al(CH<sub>3</sub>)<sub>3</sub> with [Ni(CO)<sub>4</sub>]. What does the nickel complex lack?</li>
+</ul>
+</section>
+<section id="sec-ate-unwanted" class="level3" data-number="3.5.4">
+<h3 data-number="3.5.4" class="anchored" data-anchor-id="sec-ate-unwanted"><span class="header-section-number">3.5.4</span> Unwanted ate complexes</h3>
+<p>Many neutral complexes are made by salt metathesis, for example:</p>
+<p><span class="math display">\[
+\mathrm{MCl_3} + 3\,\mathrm{LiNR_2} \longrightarrow \mathrm{M(NR_2)_3} + 3\,\mathrm{LiCl}
+\]</span></p>
+<p>The neutral product is electron-poor, and the flask contains two anionic donors, NR<sub>2</sub><sup>−</sup> and Cl<sup>−</sup>, with a lithium cation that likes to bridge. An ate complex can be the result: Li[M(NR<sub>2</sub>)<sub>4</sub>] if a fourth amide binds, or a product with LiCl still attached. The rare-earth diisopropylamides are a well-studied example. Both the ratio of amide to metal and the size of the metal decide whether the product is the neutral tris(amide) or an ate complex, and LiY(N<sup><em>i</em></sup>Pr<sub>2</sub>)<sub>4</sub> forms even when only two equivalents of the lithium amide are used <span class="citation" data-cites="Spallek2016">(<a href="../references.html#ref-Spallek2016" role="doc-biblioref">Spallek et al. 2016</a>)</span>.</p>
+<p>This matters in practice. Ate complexes are often less volatile than the neutral compound, they carry an alkali metal into whatever is made from them, and they can react differently. Some ways to spot and avoid them:</p>
+<ul>
+<li><strong>Check for the alkali metal and halide.</strong> Elemental analysis, a <sup>7</sup>Li NMR signal, or a flame test can show that they are there. A <sup>1</sup>H NMR spectrum with the right ligand signals does not show that they are not.</li>
+<li><strong>Control the stoichiometry,</strong> and add the ligand salt to the metal halide rather than the reverse, so that the ligand is never in excess.</li>
+<li><strong>Change the cation or the solvent.</strong> NaCl and KCl are less soluble than LiCl in ether solvents, so they are less likely to stay in the product.</li>
+<li><strong>Use a bulkier ligand.</strong> Crowding leaves no room for a fourth donor.</li>
+<li><strong>Avoid the salt altogether,</strong> for example by protonolysis of a metal alkyl or amide.</li>
+</ul>
+</section>
+</section>
+<section id="sec-ec-quiz" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="sec-ec-quiz"><span class="header-section-number">3.6</span> Check your understanding</h2>
+<div class="quiz">
+<p>Mn(CO)<sub>5</sub> does not exist as a stable molecule, but [Mn<sub>2</sub>(CO)<sub>10</sub>] does. Why?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Mn(CO)<sub>5</sub> has 18 electrons, so it has to dimerize.</label></li>
+<li><label><input type="checkbox" checked="">Mn(CO)<sub>5</sub> has 17 electrons, and a Mn–Mn bond gives each manganese one more.</label></li>
+<li><label><input type="checkbox">The dimer has bridging CO ligands that each give two electrons to both metals.</label></li>
+<li><label><input type="checkbox">Manganese is oxidized to Mn(I) in the dimer.</label></li>
+</ul>
+<div class="explanation">
+<p>Mn(0) is d<sup>7</sup>, and five CO ligands give 10 more: 17. The metal–metal bond adds one at each metal. It joins two identical atoms, so manganese is still Mn(0) (<a href="#sec-18e-predict" class="quarto-xref"><span>Section 3.2.3</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>A student counts ferrocene as Fe(II), d<sup>6</sup>, plus two Cp ligands at 5 electrons each, and gets 16. What went wrong?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Ferrocene is a 16-electron complex, so nothing is wrong.</label></li>
+<li><label><input type="checkbox">Iron should be counted as Fe(III).</label></li>
+<li><label><input type="checkbox" checked="">The methods were mixed. A d<sup>6</sup> count belongs with Cp<sup>−</sup> as a 6-electron donor.</label></li>
+<li><label><input type="checkbox">Each Cp should be counted as an η<sup>3</sup> ligand.</label></li>
+</ul>
+<div class="explanation">
+<p>Ionic: 6 + 2(6) = 18. Neutral: 8 + 2(5) = 18. Taking the metal from one method and the ligands from the other loses two electrons (<a href="#sec-neutral" class="quarto-xref"><span>Section 3.1.3</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>[Ni(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> has 20 valence electrons and is perfectly stable in water. Why?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Water donates only one electron per ligand, so the real count is 14.</label></li>
+<li><label><input type="checkbox" checked="">Water is a weak-field ligand, so the two electrons in e<sub>g</sub>* are only weakly antibonding.</label></li>
+<li><label><input type="checkbox">Nickel(II) is d<sup>8</sup>, so it follows the 16-electron rule.</label></li>
+<li><label><input type="checkbox">The counter-ions remove the two extra electrons.</label></li>
+</ul>
+<div class="explanation">
+<p>The count is 8 + 12 = 20, with the configuration t<sub>2g</sub><sup>6</sup>e<sub>g</sub>*<sup>2</sup>. With a small Δ<sub>o</sub>, occupying e<sub>g</sub>* costs little (<a href="#sec-18e-classes" class="quarto-xref"><span>Section 3.2.2</span></a>). Compare weak-field and π-acceptor ligands in Simulation 3.2.</p>
+</div>
+</div>
+<div class="quiz">
+<p>Why does a square-planar d<sup>8</sup> complex stop at 16 electrons?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">It has only eight valence orbitals.</label></li>
+<li><label><input type="checkbox">The ligands are always too bulky for a fifth to bind.</label></li>
+<li><label><input type="checkbox" checked="">Four bonding and four nonbonding orbitals are full; the orbitals left are a strongly antibonding d<sub><em>x</em>²−<em>y</em>²</sub> and a high-energy, empty p<sub><em>z</em></sub>.</label></li>
+<li><label><input type="checkbox">The d<sub><em>z</em>²</sub> orbital is empty.</label></li>
+</ul>
+<div class="explanation">
+<p>The metal still has nine valence orbitals, but p<sub><em>z</em></sub> has no σ partner in the plane (<a href="#sec-16e-origin" class="quarto-xref"><span>Section 3.3.1</span></a>). It can accept a fifth ligand, which is why these complexes undergo associative reactions and oxidative addition.</p>
+</div>
+</div>
+<div class="quiz">
+<p>Zn(CH<sub>3</sub>)<sub>2</sub> reacts with one equivalent of LiCH<sub>3</sub> to give Li[Zn(CH<sub>3</sub>)<sub>3</sub>]. What happens at zinc?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Zinc is reduced to Zn(I), and the count goes from 14 to 15.</label></li>
+<li><label><input type="checkbox">Zinc is oxidized to Zn(III), and the count goes from 14 to 16.</label></li>
+<li><label><input type="checkbox" checked="">Zinc stays Zn(II), d<sup>10</sup>, and the count goes from 14 to 16.</label></li>
+<li><label><input type="checkbox">Nothing: lithium is the only atom that changes.</label></li>
+</ul>
+<div class="explanation">
+<p>CH<sub>3</sub><sup>−</sup> arrives with its own electron pair. The electron count rises by two and the coordination number by one, but the oxidation state and d count do not change (<a href="#sec-ate-count" class="quarto-xref"><span>Section 3.5.2</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Which of these anions has an “-ate” name but is <em>not</em> an ate complex in the reactivity sense?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">[AlH<sub>4</sub>]<sup>−</sup></label></li>
+<li><label><input type="checkbox">[B(C<sub>6</sub>H<sub>5</sub>)<sub>4</sub>]<sup>−</sup></label></li>
+<li><label><input type="checkbox">[Cu(CH<sub>3</sub>)<sub>2</sub>]<sup>−</sup></label></li>
+<li><label><input type="checkbox" checked="">[Co(CO)<sub>4</sub>]<sup>−</sup></label></li>
+</ul>
+<div class="explanation">
+<p>Tetracarbonylcobaltate(−I) is made by reduction, for example of [Co<sub>2</sub>(CO)<sub>8</sub>]. It gained an electron, not an anionic ligand, and its nucleophile is the cobalt atom. The other three are a Lewis acid plus an anionic donor (<a href="#sec-two-ates" class="quarto-xref"><span>Section 3.5.1</span></a>).</p>
+</div>
+</div>
+</section>
+<section id="sec-ec-reading" class="level2" data-number="3.7">
+<h2 data-number="3.7" class="anchored" data-anchor-id="sec-ec-reading"><span class="header-section-number">3.7</span> Further reading</h2>
+<ul>
+<li><span class="citation" data-cites="Rasmussen2015">Rasmussen (<a href="../references.html#ref-Rasmussen2015" role="doc-biblioref">2015</a>)</span> is a short teaching text on the 18-electron rule and both counting methods.</li>
+<li><span class="citation" data-cites="GreenParkin2014">Green and Parkin (<a href="../references.html#ref-GreenParkin2014" role="doc-biblioref">2014</a>)</span> explains the covalent bond classification and why it is more informative than an oxidation state alone.</li>
+<li><span class="citation" data-cites="Tolman1972">Tolman (<a href="../references.html#ref-Tolman1972" role="doc-biblioref">1972</a>)</span> is the original statement of the 16- and 18-electron rule for organometallic reactions.</li>
+<li><span class="citation" data-cites="Tochtermann1966">Tochtermann (<a href="../references.html#ref-Tochtermann1966" role="doc-biblioref">1966</a>)</span> and <span class="citation" data-cites="Mulvey2006">Mulvey (<a href="../references.html#ref-Mulvey2006" role="doc-biblioref">2006</a>)</span> cover ate complexes, early and modern.</li>
+</ul>
+<div class="cell hidden">
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-8" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Collman1975" class="csl-entry" role="listitem">
+Collman, James P. 1975. <span>“Disodium Tetracarbonylferrate, a Transition Metal Analog of a <span>Grignard</span> Reagent.”</span> <em>Accounts of Chemical Research</em> 8 (10): 342–47. <a href="https://doi.org/10.1021/ar50094a004">https://doi.org/10.1021/ar50094a004</a>.
+</div>
+<div id="ref-Gilman1952" class="csl-entry" role="listitem">
+Gilman, Henry, Reuben G. Jones, and L. A. Woods. 1952. <span>“The Preparation of Methylcopper and Some Observations on the Decomposition of Organocopper Compounds.”</span> <em>The Journal of Organic Chemistry</em> 17 (12): 1630–34. <a href="https://doi.org/10.1021/jo50012a009">https://doi.org/10.1021/jo50012a009</a>.
+</div>
+<div id="ref-Green1995" class="csl-entry" role="listitem">
+Green, Malcolm L. H. 1995. <span>“A New Approach to the Formal Classification of Covalent Compounds of the Elements.”</span> <em>Journal of Organometallic Chemistry</em> 500 (1–2): 127–48. <a href="https://doi.org/10.1016/0022-328X(95)00508-N">https://doi.org/10.1016/0022-328X(95)00508-N</a>.
+</div>
+<div id="ref-GreenParkin2014" class="csl-entry" role="listitem">
+Green, Malcolm L. H., and Gerard Parkin. 2014. <span>“Application of the Covalent Bond Classification Method for the Teaching of Inorganic Chemistry.”</span> <em>Journal of Chemical Education</em> 91 (6): 807–16. <a href="https://doi.org/10.1021/ed400504f">https://doi.org/10.1021/ed400504f</a>.
+</div>
+<div id="ref-Jensen2005" class="csl-entry" role="listitem">
+Jensen, William B. 2005. <span>“The Origin of the 18-Electron Rule.”</span> <em>Journal of Chemical Education</em> 82 (1): 28. <a href="https://doi.org/10.1021/ed082p28">https://doi.org/10.1021/ed082p28</a>.
+</div>
+<div id="ref-Krasovskiy2004" class="csl-entry" role="listitem">
+Krasovskiy, Arkady, and Paul Knochel. 2004. <span>“A <span>LiCl</span>-Mediated <span>Br/Mg</span> Exchange Reaction for the Preparation of Functionalized Aryl- and Heteroarylmagnesium Compounds from Organic Bromides.”</span> <em>Angewandte Chemie International Edition</em> 43 (25): 3333–36. <a href="https://doi.org/10.1002/anie.200454084">https://doi.org/10.1002/anie.200454084</a>.
+</div>
+<div id="ref-Langmuir1921" class="csl-entry" role="listitem">
+Langmuir, Irving. 1921. <span>“Types of Valence.”</span> <em>Science</em> 54 (1386): 59–67. <a href="https://doi.org/10.1126/science.54.1386.59">https://doi.org/10.1126/science.54.1386.59</a>.
+</div>
+<div id="ref-Mulvey2006" class="csl-entry" role="listitem">
+Mulvey, Robert E. 2006. <span>“Modern Ate Chemistry: Applications of Synergic Mixed Alkali-Metal–Magnesium or –Zinc Reagents in Synthesis and Structure Building.”</span> <em>Organometallics</em> 25 (5): 1060–75. <a href="https://doi.org/10.1021/om0510223">https://doi.org/10.1021/om0510223</a>.
+</div>
+<div id="ref-Rasmussen2015" class="csl-entry" role="listitem">
+Rasmussen, Seth C. 2015. <span>“The 18-Electron Rule and Electron Counting in Transition Metal Compounds: Theory and Application.”</span> <em>ChemTexts</em> 1: 10. <a href="https://doi.org/10.1007/s40828-015-0010-4">https://doi.org/10.1007/s40828-015-0010-4</a>.
+</div>
+<div id="ref-Spallek2016" class="csl-entry" role="listitem">
+Spallek, Tatiana, Oliver Heß, Melanie Meermann-Zimmermann, Christian Meermann, Michael G. Klimpel, Frank Estler, David Schneider, et al. 2016. <span>“Synthesis and Structural Diversity of Trivalent Rare-Earth Metal Diisopropylamide Complexes.”</span> <em>Dalton Transactions</em> 45 (35): 13750–65. <a href="https://doi.org/10.1039/c6dt01568a">https://doi.org/10.1039/c6dt01568a</a>.
+</div>
+<div id="ref-Tochtermann1966" class="csl-entry" role="listitem">
+Tochtermann, W. 1966. <span>“Structures and Reactions of Organic Ate-Complexes.”</span> <em>Angewandte Chemie International Edition in English</em> 5 (4): 351–71. <a href="https://doi.org/10.1002/anie.196603511">https://doi.org/10.1002/anie.196603511</a>.
+</div>
+<div id="ref-Tolman1972" class="csl-entry" role="listitem">
+Tolman, C. A. 1972. <span>“The 16 and 18 Electron Rule in Organometallic Chemistry and Homogeneous Catalysis.”</span> <em>Chemical Society Reviews</em> 1: 337–53. <a href="https://doi.org/10.1039/cs9720100337">https://doi.org/10.1039/cs9720100337</a>.
+</div>
+<div id="ref-Vaska1961" class="csl-entry" role="listitem">
+Vaska, L., and John W. DiLuzio. 1961. <span>“Carbonyl and Hydrido-Carbonyl Complexes of Iridium by Reaction with Alcohols. <span>H</span>ydrido Complexes by Reaction with Acid.”</span> <em>Journal of the American Chemical Society</em> 83 (12): 2784–85. <a href="https://doi.org/10.1021/ja01473a054">https://doi.org/10.1021/ja01473a054</a>.
+</div>
+<div id="ref-Wittig1958" class="csl-entry" role="listitem">
+Wittig, G. 1958. <span>“Komplexbildung Und Reaktivit<span>ä</span>t in Der Metallorganischen Chemie.”</span> <em>Angewandte Chemie</em> 70 (3): 65–71. <a href="https://doi.org/10.1002/ange.19580700302">https://doi.org/10.1002/ange.19580700302</a>.
+</div>
+</div>
+</section>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6IntcbiAgY29uc3Qgb3V0ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgbGV0IGxhc3QgPSBudWxsLCBzaG93biA9IHRydWU7XG4gIGNvbnN0IGxhYiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJsYWJlbFwiKTsgbGFiLmNsYXNzTmFtZSA9IFwiZWMtY2hlY2tcIjtcbiAgY29uc3QgYm94ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImlucHV0XCIpOyBib3gudHlwZSA9IFwiY2hlY2tib3hcIjsgbGFiLmFwcGVuZChib3gsIFwiIEhpZGUgdGhlIGVsZWN0cm9ucyBzbyB0aGF0IEkgY2FuIHRyeSBmaXJzdFwiKTtcbiAgYm94LmFkZEV2ZW50TGlzdGVuZXIoXCJjaGFuZ2VcIiwgKCkgPT4geyBzaG93biA9ICFib3guY2hlY2tlZDsgcmVuZGVyKCk7IH0pO1xuICBjb25zdCBsYWIyID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImxhYmVsXCIpOyBsYWIyLmNsYXNzTmFtZSA9IFwiZWMtY2hlY2tcIjtcbiAgY29uc3QgYm90aCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJpbnB1dFwiKTsgYm90aC50eXBlID0gXCJjaGVja2JveFwiOyBsYWIyLmFwcGVuZChib3RoLCBcIiBBbHNvIHNob3cgdGhlIG5ldXRyYWwtbGlnYW5kIGNvdW50XCIpO1xuICBib3RoLmFkZEV2ZW50TGlzdGVuZXIoXCJjaGFuZ2VcIiwgKCkgPT4gcmVuZGVyKCkpO1xuICBjb25zdCBwaWNrID0gZWNMaWIucGlja2VyKGVjTGliLmNvdW50UHJlc2V0cywgcyA9PiB7IGxhc3QgPSBzOyBzaG93biA9ICFib3guY2hlY2tlZDsgcmVuZGVyKCk7IH0sIHttbTogdHJ1ZX0pO1xuICBmdW5jdGlvbiByZW5kZXIoKSB7XG4gICAgY29uc3QgcyA9IGxhc3Q7IGlmICghcykgcmV0dXJuO1xuICAgIGNvbnN0IHIgPSBlY0xpYi5kZXNjcmliZShzKTtcbiAgICBpZiAoIXIub2spIHsgb3V0LmlubmVySFRNTCA9IGA8cD4ke3IubXNnfTwvcD5gOyByZXR1cm47IH1cbiAgICBjb25zdCBjID0gZWNMaWIuY291bnQocyk7XG4gICAgY29uc3QgdiA9IHggPT4gc2hvd24gPyB4IDogXCI/XCI7XG4gICAgY29uc3Qgcm93cyA9IFtbc2hvd24gPyBgJHtzLm19KCR7ZWNMaWIucm9tYW4ocy5veCl9KSwgZDxzdXA+JHtjLmR9PC9zdXA+JHtib3RoLmNoZWNrZWQgPyBgIChncm91cCAke3IubS5ncm91cH0pYCA6IFwiXCJ9YCA6IHMubSwgdihjLmQpLCB2KHIubS5ncm91cCldXTtcbiAgICBmb3IgKGNvbnN0IGwgb2YgYy5saWdzKSByb3dzLnB1c2goW2Ake2wubiA+IDEgPyBsLm4gKyBcIiDDlyBcIiA6IFwiXCJ9JHtlY0xpYi5zdWIobC5mKX0ke2JvdGguY2hlY2tlZCB8fCAhbC5xID8gXCJcIiA6IGA8c3VwPiR7ZWNMaWIuY2hnKGwucSl9PC9zdXA+YH1gLCB2KGwuaW9uKSwgdihsLm5ldSldKTtcbiAgICBpZiAocy5tbSkgcm93cy5wdXNoKFtzLm1tID09PSAxID8gXCJN4oCTTSBib25kXCIgOiBgJHtzLm1tfSBN4oCTTSBib25kc2AsIHYocy5tbSksIHYocy5tbSldKTtcbiAgICBpZiAoYm90aC5jaGVja2VkKSByb3dzLnB1c2goW2BDaGFyZ2UgKCR7ci5xID09PSAwID8gXCIwXCIgOiBlY0xpYi5jaGcoci5xKX0pYCwgXCLigJNcIiwgdihyLnEgPT09IDAgPyAwIDogci5xID4gMCA/IGDiiJIke3IucX1gIDogYCskey1yLnF9YCldKTtcbiAgICBvdXQuaW5uZXJIVE1MID0gYDxkaXYgY2xhc3M9XCJlYy1jYXJkXCI+PGRpdiBjbGFzcz1cImVjLWZvcm11bGFcIj4ke3IuaW9uSHRtbH08L2Rpdj48L2Rpdj5cbiAgICAgIDx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtIGVjLXRhYmxlXCI+PHRoZWFkPjx0cj48dGg+PC90aD48dGg+JHtib3RoLmNoZWNrZWQgPyBcIklvbmljXCIgOiBcIkVsZWN0cm9uc1wifTwvdGg+JHtib3RoLmNoZWNrZWQgPyBcIjx0aD5OZXV0cmFsPC90aD5cIiA6IFwiXCJ9PC90cj48L3RoZWFkPjx0Ym9keT5cbiAgICAgICR7cm93cy5tYXAoYSA9PiBgPHRyPjx0ZD4ke2FbMF19PC90ZD48dGQ+JHthWzFdfTwvdGQ+JHtib3RoLmNoZWNrZWQgPyBgPHRkPiR7YVsyXX08L3RkPmAgOiBcIlwifTwvdHI+YCkuam9pbihcIlwiKX1cbiAgICAgIDx0ciBjbGFzcz1cImVjLXRvdGFsXCI+PHRkPlRvdGFsPC90ZD48dGQ+JHt2KGMuaW9uKX08L3RkPiR7Ym90aC5jaGVja2VkID8gYDx0ZD4ke3YoYy5uZXUpfTwvdGQ+YCA6IFwiXCJ9PC90cj48L3Rib2R5PjwvdGFibGU+XG4gICAgICAke3Nob3duID8gZWNMaWIuYmFyKGMuaW9uKSArIGA8cCBjbGFzcz1cImVjLXZlcmRpY3RcIj4ke2VjTGliLnZlcmRpY3QocywgYywgcil9PC9wPmAgOiBcIlwifWA7XG4gICAgaWYgKCFzaG93bikge1xuICAgICAgY29uc3QgYiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJidXR0b25cIik7IGIuY2xhc3NOYW1lID0gXCJlYy1idG4gZWMtcHJpbWFyeVwiOyBiLnRleHRDb250ZW50ID0gXCJTaG93IHRoZSBjb3VudFwiO1xuICAgICAgYi5vbmNsaWNrID0gKCkgPT4geyBzaG93biA9IHRydWU7IHJlbmRlcigpOyB9OyBvdXQuYXBwZW5kKGIpO1xuICAgIH1cbiAgfVxuICBjb25zdCBkID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTsgZC5hcHBlbmQocGljaywgbGFiLCBsYWIyLCBvdXQpOyByZW5kZXIoKTsgcmV0dXJuIGQ7XG59XG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTIiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZmlsbEdlbyA9IElucHV0cy5yYWRpbyhbXCJPY3RhaGVkcmFsIE1MNlwiLCBcIlNxdWFyZS1wbGFuYXIgTUw0XCIsIFwiTGluZWFyIE1MMlwiXSwge3ZhbHVlOiBcIk9jdGFoZWRyYWwgTUw2XCIsIGxhYmVsOiBcIkdlb21ldHJ5XCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0zIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIGZpbGxMaWcgPSBmaWxsR2VvID09PSBcIk9jdGFoZWRyYWwgTUw2XCJcbiAgPyBJbnB1dHMucmFkaW8oW1wiz4AgYWNjZXB0b3IgKENPKVwiLCBcIs+DIGRvbm9yIG9ubHkgKE5IMylcIiwgXCJXZWFrIGZpZWxkLCDPgCBkb25vciAoSDJPLCBG4oiSKVwiXSwge3ZhbHVlOiBcIs+AIGFjY2VwdG9yIChDTylcIiwgbGFiZWw6IFwiTGlnYW5kc1wifSlcbiAgOiBPYmplY3QuYXNzaWduKGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJzcGFuXCIpLCB7dmFsdWU6IFwic3Ryb25nXCJ9KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC00IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIGZpbGxEID0gSW5wdXRzLnJhbmdlKFswLCAxMF0sIHtzdGVwOiAxLCB2YWx1ZTogNiwgbGFiZWw6IFwiTWV0YWwgZCBlbGVjdHJvbnNcIn0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTUiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJlY0xpYi5maWxsRGlhZ3JhbShmaWxsR2VvLCBmaWxsTGlnLCBmaWxsRClcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImVjTGliLmRpYWdub3NlKClcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNyIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImVjTGliLmF0ZUJ1aWxkZXIoKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC04IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiZWNMaWIgPSB7XG4gIGNvbnN0IFJFRCA9IFwiI0U5MUMyNFwiLCBHUkVZID0gXCIjOEM4QzhDXCIsIERBUksgPSBcIiM0RDRENERcIiwgSU5LID0gXCIjMUExQTFBXCI7XG4gIGNvbnN0IE0gPSB7fTtcbiAgY29uc3QgYWRkID0gKGcsIGxpc3QpID0+IGxpc3Quc3BsaXQoXCI7XCIpLmZvckVhY2godCA9PiB7IGNvbnN0IFtzeW0sIG5hbWUsIGF0ZV0gPSB0LnRyaW0oKS5zcGxpdChcIixcIik7IE1bc3ltXSA9IHtzeW0sIGdyb3VwOiBnLCBuYW1lLCBhdGV9OyB9KTtcbiAgYWRkKDMsIFwiU2Msc2NhbmRpdW0sc2NhbmRhdGU7WSx5dHRyaXVtLHl0dHJhdGVcIik7XG4gIGFkZCg0LCBcIlRpLHRpdGFuaXVtLHRpdGFuYXRlO1pyLHppcmNvbml1bSx6aXJjb25hdGU7SGYsaGFmbml1bSxoYWZuYXRlXCIpO1xuICBhZGQoNSwgXCJWLHZhbmFkaXVtLHZhbmFkYXRlO05iLG5pb2JpdW0sbmlvYmF0ZTtUYSx0YW50YWx1bSx0YW50YWxhdGVcIik7XG4gIGFkZCg2LCBcIkNyLGNocm9taXVtLGNocm9tYXRlO01vLG1vbHliZGVudW0sbW9seWJkYXRlO1csdHVuZ3N0ZW4sdHVuZ3N0YXRlXCIpO1xuICBhZGQoNywgXCJNbixtYW5nYW5lc2UsbWFuZ2FuYXRlO1JlLHJoZW5pdW0scmhlbmF0ZVwiKTtcbiAgYWRkKDgsIFwiRmUsaXJvbixmZXJyYXRlO1J1LHJ1dGhlbml1bSxydXRoZW5hdGU7T3Msb3NtaXVtLG9zbWF0ZVwiKTtcbiAgYWRkKDksIFwiQ28sY29iYWx0LGNvYmFsdGF0ZTtSaCxyaG9kaXVtLHJob2RhdGU7SXIsaXJpZGl1bSxpcmlkYXRlXCIpO1xuICBhZGQoMTAsIFwiTmksbmlja2VsLG5pY2tlbGF0ZTtQZCxwYWxsYWRpdW0scGFsbGFkYXRlO1B0LHBsYXRpbnVtLHBsYXRpbmF0ZVwiKTtcbiAgYWRkKDExLCBcIkN1LGNvcHBlcixjdXByYXRlO0FnLHNpbHZlcixhcmdlbnRhdGU7QXUsZ29sZCxhdXJhdGVcIik7XG4gIGFkZCgxMiwgXCJabix6aW5jLHppbmNhdGU7Q2QsY2FkbWl1bSxjYWRtYXRlO0hnLG1lcmN1cnksbWVyY3VyYXRlXCIpO1xuICAvLyBxOiBjaGFyZ2U7IGlvbi9uZXU6IGVsZWN0cm9ucyBieSBlYWNoIG1ldGhvZDsgY246IHNpdGVzOyByOiByYW5rIGluIGEgZm9ybXVsYTsgYTogYWxwaGFiZXRpemluZyBrZXk7IGJpZzogbmVlZHMgYmlzLVxuICBjb25zdCBMID0ge1xuICAgIENIMzogIHtmOiBcIkNIM1wiLCBuYW1lOiBcIm1ldGh5bFwiLCBhOiBcIm1ldGh5bFwiLCBxOiAtMSwgaW9uOiAyLCBuZXU6IDEsIGNuOiAxLCByOiAxLCBwYXI6IHRydWV9LFxuICAgIENOOiAgIHtmOiBcIkNOXCIsIG5hbWU6IFwiY3lhbmlkb1wiLCBhOiBcImN5YW5pZG9cIiwgcTogLTEsIGlvbjogMiwgbmV1OiAxLCBjbjogMSwgcjogMiwgcGFyOiB0cnVlfSxcbiAgICBDTzogICB7ZjogXCJDT1wiLCBuYW1lOiBcImNhcmJvbnlsXCIsIGE6IFwiY2FyYm9ueWxcIiwgcTogMCwgaW9uOiAyLCBuZXU6IDIsIGNuOiAxLCByOiAzLCBwYXI6IHRydWV9LFxuICAgIEMySDQ6IHtmOiBcIs63Mi1DMkg0XCIsIG5hbWU6IFwizrc8c3VwPjI8L3N1cD4tZXRoZW5lXCIsIGE6IFwiZXRoZW5lXCIsIHE6IDAsIGlvbjogMiwgbmV1OiAyLCBjbjogMSwgcjogNCwgcGFyOiB0cnVlLCBiaWc6IHRydWV9LFxuICAgIENwOiAgIHtmOiBcIs63NS1DNUg1XCIsIG5hbWU6IFwizrc8c3VwPjU8L3N1cD4tY3ljbG9wZW50YWRpZW55bFwiLCBhOiBcImN5Y2xvcGVudGFkaWVueWxcIiwgcTogLTEsIGlvbjogNiwgbmV1OiA1LCBjbjogMywgcjogNSwgcGFyOiB0cnVlLCBiaWc6IHRydWV9LFxuICAgIEM2SDY6IHtmOiBcIs63Ni1DNkg2XCIsIG5hbWU6IFwizrc8c3VwPjY8L3N1cD4tYmVuemVuZVwiLCBhOiBcImJlbnplbmVcIiwgcTogMCwgaW9uOiA2LCBuZXU6IDYsIGNuOiAzLCByOiA2LCBwYXI6IHRydWUsIGJpZzogdHJ1ZX0sXG4gICAgQ2w6ICAge2Y6IFwiQ2xcIiwgbmFtZTogXCJjaGxvcmlkb1wiLCBhOiBcImNobG9yaWRvXCIsIHE6IC0xLCBpb246IDIsIG5ldTogMSwgY246IDEsIHI6IDd9LFxuICAgIGVuOiAgIHtmOiBcImVuXCIsIG5hbWU6IFwiZXRoYW5lLTEsMi1kaWFtaW5lXCIsIGE6IFwiZXRoYW5lLTEsMi1kaWFtaW5lXCIsIHE6IDAsIGlvbjogNCwgbmV1OiA0LCBjbjogMiwgcjogOCwgcGFyOiB0cnVlLCBiaWc6IHRydWV9LFxuICAgIEY6ICAgIHtmOiBcIkZcIiwgbmFtZTogXCJmbHVvcmlkb1wiLCBhOiBcImZsdW9yaWRvXCIsIHE6IC0xLCBpb246IDIsIG5ldTogMSwgY246IDEsIHI6IDl9LFxuICAgIEg6ICAgIHtmOiBcIkhcIiwgbmFtZTogXCJoeWRyaWRvXCIsIGE6IFwiaHlkcmlkb1wiLCBxOiAtMSwgaW9uOiAyLCBuZXU6IDEsIGNuOiAxLCByOiAxMH0sXG4gICAgSDJPOiAge2Y6IFwiSDJPXCIsIG5hbWU6IFwiYXF1YVwiLCBhOiBcImFxdWFcIiwgcTogMCwgaW9uOiAyLCBuZXU6IDIsIGNuOiAxLCByOiAxMSwgcGFyOiB0cnVlfSxcbiAgICBOSDM6ICB7ZjogXCJOSDNcIiwgbmFtZTogXCJhbW1pbmVcIiwgYTogXCJhbW1pbmVcIiwgcTogMCwgaW9uOiAyLCBuZXU6IDIsIGNuOiAxLCByOiAxMiwgcGFyOiB0cnVlfSxcbiAgICBOTzogICB7ZjogXCJOT1wiLCBuYW1lOiBcIm5pdHJvc3lsXCIsIGE6IFwibml0cm9zeWxcIiwgcTogMSwgaW9uOiAyLCBuZXU6IDMsIGNuOiAxLCByOiAxMywgcGFyOiB0cnVlfSxcbiAgICBPSDogICB7ZjogXCJPSFwiLCBuYW1lOiBcImh5ZHJveGlkb1wiLCBhOiBcImh5ZHJveGlkb1wiLCBxOiAtMSwgaW9uOiAyLCBuZXU6IDEsIGNuOiAxLCByOiAxNCwgcGFyOiB0cnVlfSxcbiAgICBQUGgzOiB7ZjogXCJQUGgzXCIsIG5hbWU6IFwidHJpcGhlbnlscGhvc3BoYW5lXCIsIGE6IFwidHJpcGhlbnlscGhvc3BoYW5lXCIsIHE6IDAsIGlvbjogMiwgbmV1OiAyLCBjbjogMSwgcjogMTUsIHBhcjogdHJ1ZSwgYmlnOiB0cnVlfVxuICB9O1xuICBjb25zdCBsYWJlbCA9IHtDSDM6IFwiQ0jigoPigbsgKG1ldGh5bClcIiwgQ046IFwiQ07igbsgKGN5YW5pZGUpXCIsIENPOiBcIkNPXCIsIEMySDQ6IFwiQ+KCgkjigoQgKGV0aGVuZSwgzrfCsilcIiwgQ3A6IFwiQ+KChUjigoXigbsgKENwLCDOt+KBtSlcIiwgQzZINjogXCJD4oKGSOKChiAoYmVuemVuZSwgzrfigbYpXCIsXG4gICAgQ2w6IFwiQ2zigbsgKGNobG9yaWRlKVwiLCBlbjogXCJlbiAoZXRoYW5lLTEsMi1kaWFtaW5lKVwiLCBGOiBcIkbigbsgKGZsdW9yaWRlKVwiLCBIOiBcIkjigbsgKGh5ZHJpZGUpXCIsIEgyTzogXCJI4oKCTyAod2F0ZXIpXCIsIE5IMzogXCJOSOKCgyAoYW1tb25pYSlcIixcbiAgICBOTzogXCJOT+KBuiAobml0cm9zeWwsIGxpbmVhcilcIiwgT0g6IFwiT0jigbsgKGh5ZHJveGlkZSlcIiwgUFBoMzogXCJQUGjigoMgKHRyaXBoZW55bHBob3NwaGFuZSlcIn07XG4gIGNvbnN0IGRpID0gW1wiXCIsIFwiXCIsIFwiZGlcIiwgXCJ0cmlcIiwgXCJ0ZXRyYVwiLCBcInBlbnRhXCIsIFwiaGV4YVwiLCBcImhlcHRhXCIsIFwib2N0YVwiXTtcbiAgY29uc3QgYmlzID0gW1wiXCIsIFwiXCIsIFwiYmlzXCIsIFwidHJpc1wiLCBcInRldHJha2lzXCIsIFwicGVudGFraXNcIiwgXCJoZXhha2lzXCIsIFwiaGVwdGFraXNcIiwgXCJvY3Rha2lzXCJdO1xuICBjb25zdCBzdWIgPSBzID0+IHMucmVwbGFjZSgvXs63KFxcZCktLywgXCLOtzxzdXA+JDE8L3N1cD4tXCIpLnJlcGxhY2UoLyhbQS1aYS16XFwpXFxdXFx9XSkoXFxkKykvZywgXCIkMTxzdWI+JDI8L3N1Yj5cIik7XG4gIGNvbnN0IGNoZyA9IHEgPT4gcSA9PT0gMCA/IFwiMFwiIDogYCR7TWF0aC5hYnMocSkgPT09IDEgPyBcIlwiIDogTWF0aC5hYnMocSl9JHtxID4gMCA/IFwiK1wiIDogXCLiiJJcIn1gO1xuICBjb25zdCByb21hbiA9IG4gPT4gbiA9PT0gMCA/IFwiMFwiIDogKG4gPCAwID8gXCLiiJJcIiA6IFwiXCIpICsgW1wiXCIsIFwiSVwiLCBcIklJXCIsIFwiSUlJXCIsIFwiSVZcIiwgXCJWXCIsIFwiVklcIiwgXCJWSUlcIiwgXCJWSUlJXCJdW01hdGguYWJzKG4pXTtcbiAgY29uc3Qgc2lnbmVkID0gbiA9PiBuID4gMCA/IGArJHtufWAgOiBuIDwgMCA/IGDiiJIkey1ufWAgOiBcIjBcIjtcbiAgY29uc3QgbWVyZ2UgPSBsaWdzID0+IHsgY29uc3QgdCA9IHt9OyBmb3IgKGNvbnN0IFtrLCBuXSBvZiBsaWdzKSBpZiAoayAmJiBuID4gMCkgdFtrXSA9ICh0W2tdIHx8IDApICsgbjsgcmV0dXJuIE9iamVjdC5lbnRyaWVzKHQpLm1hcCgoW2ssIG5dKSA9PiAoe2ssIG4sIC4uLkxba119KSk7IH07XG4gIGNvbnN0IHByZWZpeCA9IGwgPT4gbC5iaWcgPyAobC5uID09PSAxID8gYCgke2wubmFtZX0pYCA6IGAke2Jpc1tsLm5dfSgke2wubmFtZX0pYCkgOiBkaVtsLm5dICsgbC5uYW1lO1xuXG4gIGZ1bmN0aW9uIGRlc2NyaWJlKHMpIHtcbiAgICBjb25zdCBtID0gTVtzLm1dLCBscyA9IG1lcmdlKHMubGlncyk7XG4gICAgaWYgKCFscy5sZW5ndGgpIHJldHVybiB7b2s6IGZhbHNlLCBtc2c6IFwiQWRkIGF0IGxlYXN0IG9uZSBsaWdhbmQuXCJ9O1xuICAgIGlmIChscy5zb21lKGwgPT4gbC5uID4gOCkpIHJldHVybiB7b2s6IGZhbHNlLCBtc2c6IFwiVGhhdCBpcyBtb3JlIHRoYW4gZWlnaHQgb2Ygb25lIGxpZ2FuZC4gVXNlIGZld2VyLlwifTtcbiAgICBpZiAocy5veCA+IG0uZ3JvdXApIHJldHVybiB7b2s6IGZhbHNlLCBtc2c6IGAke20ubmFtZVswXS50b1VwcGVyQ2FzZSgpICsgbS5uYW1lLnNsaWNlKDEpfSBpcyBpbiBncm91cCAke20uZ3JvdXB9LCBzbyBpdCBjYW5ub3QgaGF2ZSBhbiBveGlkYXRpb24gc3RhdGUgYWJvdmUgKyR7bS5ncm91cH0uYH07XG4gICAgaWYgKG0uZ3JvdXAgLSBzLm94ID4gMTApIHJldHVybiB7b2s6IGZhbHNlLCBtc2c6IGAke20ubmFtZVswXS50b1VwcGVyQ2FzZSgpICsgbS5uYW1lLnNsaWNlKDEpfSgke3JvbWFuKHMub3gpfSkgd291bGQgYmUgZDxzdXA+JHttLmdyb3VwIC0gcy5veH08L3N1cD4sIGFuZCB0aGUgZCBvcmJpdGFscyBob2xkIG9ubHkgMTAgZWxlY3Ryb25zLiBDaG9vc2UgYSBoaWdoZXIgb3hpZGF0aW9uIHN0YXRlLmB9O1xuICAgIGNvbnN0IHEgPSBzLm94ICsgbHMucmVkdWNlKCh0LCBsKSA9PiB0ICsgbC5uICogbC5xLCAwKTtcbiAgICBjb25zdCBhbHBoYSA9IFsuLi5sc10uc29ydCgoYSwgYikgPT4gYS5hIDwgYi5hID8gLTEgOiAxKSwgZm9ybSA9IFsuLi5sc10uc29ydCgoYSwgYikgPT4gYS5yIC0gYi5yKTtcbiAgICBjb25zdCBpbm5lciA9IHMubSArIGZvcm0ubWFwKGwgPT4gbC5uID4gMSA/IChsLnBhciA/IGAoJHtzdWIobC5mKX0pPHN1Yj4ke2wubn08L3N1Yj5gIDogYCR7bC5mfTxzdWI+JHtsLm59PC9zdWI+YCkgOiAobC5wYXIgPyBgKCR7c3ViKGwuZil9KWAgOiBsLmYpKS5qb2luKFwiXCIpO1xuICAgIGNvbnN0IGlvbkh0bWwgPSBgWyR7aW5uZXJ9XSR7cSA/IGA8c3VwPiR7Y2hnKHEpfTwvc3VwPmAgOiBcIlwifWA7XG4gICAgY29uc3QgZm9ybXVsYUh0bWwgPSBxID09PSAwID8gYFske2lubmVyfV1gIDogcSA8IDAgPyBgSyR7cSA8IC0xID8gYDxzdWI+JHstcX08L3N1Yj5gIDogXCJcIn1bJHtpbm5lcn1dYCA6IGBbJHtpbm5lcn1dQ2wke3EgPiAxID8gYDxzdWI+JHtxfTwvc3ViPmAgOiBcIlwifWA7XG4gICAgY29uc3QgbWV0YWwgPSBxIDwgMCA/IGA8YiBzdHlsZT1cImNvbG9yOiR7UkVEfVwiPiR7bS5hdGV9PC9iPmAgOiBtLm5hbWU7XG4gICAgY29uc3QgbmFtZUh0bWwgPSBgJHtxIDwgMCA/IFwicG90YXNzaXVtIFwiIDogXCJcIn0ke2FscGhhLm1hcChwcmVmaXgpLmpvaW4oXCJcIil9JHttZXRhbH0oJHtyb21hbihzLm94KX0pJHtxID4gMCA/IFwiIGNobG9yaWRlXCIgOiBcIlwifWA7XG4gICAgY29uc3QgY24gPSBscy5yZWR1Y2UoKHQsIGwpID0+IHQgKyBsLm4gKiBsLmNuLCAwKTtcbiAgICBjb25zdCBjaGFyZ2VkID0gbHMuZmlsdGVyKGwgPT4gbC5xKTtcbiAgICBjb25zdCBjaGFyZ2VXb3JrID0gYCR7c2lnbmVkKHMub3gpfSAobWV0YWwpYCArIChjaGFyZ2VkLmxlbmd0aCA/IGNoYXJnZWQubWFwKGwgPT4gYCAke2wucSAqIGwubiA8IDAgPyBcIuKIklwiIDogXCIrXCJ9ICR7TWF0aC5hYnMobC5xICogbC5uKX0gKCR7bC5ufSDDlyAke2wubmFtZX0pYCkuam9pbihcIlwiKSA6IFwiLCBhbmQgYWxsIGxpZ2FuZHMgYXJlIG5ldXRyYWw6XCIpLnJlcGxhY2UoLzokLywgXCJcIik7XG4gICAgY29uc3QgYWxwaGFUZXh0ID0gYWxwaGEubWFwKGwgPT4gYDxpPiR7bC5hWzBdfTwvaT4ke2wuYS5zbGljZSgxKX0ke2wubiA+IDEgPyBgICjDlyR7bC5ufTogJHtsLmJpZyA/IGJpc1tsLm5dIDogZGlbbC5uXX0tKWAgOiBcIlwifWApLmpvaW4oXCIsIHRoZW4gXCIpICsgKGFscGhhLmxlbmd0aCA+IDEgPyBcIi4gSWdub3JlIHRoZSBjb3VudGluZyBwcmVmaXhlcy5cIiA6IFwiLlwiKTtcbiAgICByZXR1cm4ge29rOiB0cnVlLCBtLCBscywgcSwgY24sIGlvbkh0bWwsIGZvcm11bGFIdG1sLCBuYW1lSHRtbCwgY2hhcmdlV29yaywgYWxwaGE6IGFscGhhVGV4dCxcbiAgICAgIGNuV2FybjogY24gPiA5ID8gYFRoZSBjb29yZGluYXRpb24gbnVtYmVyIHdvdWxkIGJlICR7Y259LCB3aGljaCBpcyBtb3JlIHRoYW4gYSBkLWJsb2NrIG1ldGFsIGNhbiBub3JtYWxseSBob2xkLmAgOiBjbiA8IDIgPyBcIkEgY29vcmRpbmF0aW9uIG51bWJlciBvZiAxIGlzIHZlcnkgdW51c3VhbC5cIiA6IFwiXCJ9O1xuICB9XG4gIGZ1bmN0aW9uIGNvdW50KHMpIHtcbiAgICBjb25zdCBtID0gTVtzLm1dLCBscyA9IG1lcmdlKHMubGlncyksIG1tID0gcy5tbSB8fCAwO1xuICAgIGNvbnN0IHEgPSBzLm94ICsgbHMucmVkdWNlKCh0LCBsKSA9PiB0ICsgbC5uICogbC5xLCAwKSwgZCA9IG0uZ3JvdXAgLSBzLm94O1xuICAgIGNvbnN0IGxpZ3MgPSBscy5tYXAobCA9PiAoey4uLmwsIGlvbjogbC5uICogbC5pb24sIG5ldTogbC5uICogbC5uZXV9KSk7XG4gICAgcmV0dXJuIHtkLCBsaWdzLCBtZXRhbE5vdGU6IGAke3JvbWFuKHMub3gpfSwgZDxzdXA+JHtkfTwvc3VwPjsgZ3JvdXAgJHttLmdyb3VwfWAsXG4gICAgICBpb246IGQgKyBsaWdzLnJlZHVjZSgodCwgbCkgPT4gdCArIGwuaW9uLCAwKSArIG1tLCBuZXU6IG0uZ3JvdXAgKyBsaWdzLnJlZHVjZSgodCwgbCkgPT4gdCArIGwubmV1LCAwKSArIG1tIC0gcX07XG4gIH1cbiAgZnVuY3Rpb24gdmVyZGljdChzLCBjLCByKSB7XG4gICAgY29uc3QgbiA9IGMuaW9uLCB3ZWFrID0gci5scy5ldmVyeShsID0+IFtcIkgyT1wiLCBcIkZcIiwgXCJDbFwiLCBcIk9IXCIsIFwiTkgzXCIsIFwiZW5cIl0uaW5jbHVkZXMobC5rKSksIGNwcyA9IHIubHMuZmluZChsID0+IGwuayA9PT0gXCJDcFwiKSwgZmlyc3QgPSBbXCJTY1wiLFwiVGlcIixcIlZcIixcIkNyXCIsXCJNblwiLFwiRmVcIixcIkNvXCIsXCJOaVwiLFwiQ3VcIixcIlpuXCJdLmluY2x1ZGVzKHMubSk7XG4gICAgY29uc3QgcHJlID0gYDxiPiR7bn0gZWxlY3Ryb25zLjwvYj4gYDtcbiAgICBpZiAoci5jbiA+IDkpIHJldHVybiBwcmUgKyBgVGhlIGNvb3JkaW5hdGlvbiBudW1iZXIgd291bGQgYmUgJHtyLmNufS4gVGhpcyBjb21wbGV4IGlzIHRvbyBjcm93ZGVkIHRvIGV4aXN0IGFzIGRyYXduLmA7XG4gICAgaWYgKG4gPT09IDE4KSByZXR1cm4gcHJlICsgKHdlYWsgJiYgZmlyc3QgPyBcIlRoaXMgaXMgYW4gMTgtZWxlY3Ryb24gY291bnQsIGJ1dCB3aXRoIHdlYWtlci1maWVsZCBsaWdhbmRzIG9uIGEgZmlyc3Qtcm93IG1ldGFsIGl0IGlzIG5vdCBhIHJlYXNvbiBieSBpdHNlbGYgdG8gZXhwZWN0IGhpZ2ggc3RhYmlsaXR5LlwiIDogXCJUaGlzIG9iZXlzIHRoZSAxOC1lbGVjdHJvbiBydWxlLiBUbyBhZGQgYSBsaWdhbmQsIGl0IG11c3QgdXN1YWxseSBsb3NlIG9uZSBmaXJzdC5cIik7XG4gICAgaWYgKGNwcyAmJiBjcHMubiA9PT0gMiAmJiBuID49IDE1KSByZXR1cm4gcHJlICsgXCJBIG1ldGFsbG9jZW5lIG9yIGEgcmVsYXRpdmUgb2Ygb25lLiBUaGVzZSBhcmUgc3RhYmxlIGF0IGEgcmFuZ2Ugb2YgY291bnRzLCBidXQgdGhvc2UgYXdheSBmcm9tIDE4IGFyZSBvZnRlbiByZWRveCBhY3RpdmUgb3IgcmVhY3RpdmUuXCI7XG4gICAgaWYgKG4gPT09IDE2ICYmIGMuZCA9PT0gOCAmJiByLmNuID09PSA0KSByZXR1cm4gcHJlICsgXCJBIGZvdXItY29vcmRpbmF0ZSBkPHN1cD44PC9zdXA+IGNvbXBsZXg6IHRoZSAxNi1lbGVjdHJvbiBydWxlIGFwcGxpZXMgaWYgaXQgaXMgc3F1YXJlIHBsYW5hci4gSXQgaGFzIHJvb20gZm9yIGEgZmlmdGggbGlnYW5kIG9yIGZvciBveGlkYXRpdmUgYWRkaXRpb24uXCI7XG4gICAgaWYgKG4gPT09IDE0ICYmIGMuZCA9PT0gMTAgJiYgci5jbiA9PT0gMikgcmV0dXJuIHByZSArIFwiQSB0d28tY29vcmRpbmF0ZSBkPHN1cD4xMDwvc3VwPiBjb21wbGV4LiBGb3VydGVlbiBpcyB0aGUgbm9ybWFsIGNvdW50IGZvciBsaW5lYXIgQ3UoSSksIEFnKEkpLCBBdShJKSwgYW5kIEhnKElJKS5cIjtcbiAgICBpZiAoYy5kID09PSAxMCAmJiBuIDwgMTgpIHJldHVybiBwcmUgKyBcIkEgZDxzdXA+MTA8L3N1cD4gbWV0YWwgd2l0aCByb29tIGZvciBtb3JlIGxpZ2FuZHMuIENvdW50cyBvZiAxNCwgMTYsIGFuZCAxOCBhcmUgYWxsIGNvbW1vbiBoZXJlLlwiO1xuICAgIGlmIChuID4gMTgpIHJldHVybiBwcmUgKyAod2VhayA/IGBUaGUgJHtuIC0gMTh9IGVsZWN0cm9uJHtuID4gMTkgPyBcInNcIiA6IFwiXCJ9IGJleW9uZCAxOCBtdXN0IGJlIGFudGlib25kaW5nLiBXaXRoIHdlYWstZmllbGQgbGlnYW5kcywgdGhlIGNvc3QgaXMgc21hbGwuYCA6IGBUaGUgJHtuIC0gMTh9IGVsZWN0cm9uJHtuID4gMTkgPyBcInNcIiA6IFwiXCJ9IGJleW9uZCAxOCBtdXN0IGdvIGludG8gYW50aWJvbmRpbmcgb3JiaXRhbHMuIEV4cGVjdCBpdCB0byBsb3NlIGEgbGlnYW5kIG9yIGJlIGVhc2lseSBveGlkaXplZC5gKTtcbiAgICBpZiAobiA9PT0gMTcpIHJldHVybiBwcmUgKyBcIk9uZSBzaG9ydCBvZiAxOC4gTG9vayBmb3IgYSBtZXRhbOKAk21ldGFsIGJvbmQsIGEgb25lLWVsZWN0cm9uIHJlZHVjdGlvbiwgb3IgYW4gPGI+WDwvYj4gbGlnYW5kIHRvIGNvbXBsZXRlIHRoZSBjb3VudCwgdW5sZXNzIHRoZSBjb21wbGV4IGlzIGNyb3dkZWQgb3IgaGFzIHdlYWstZmllbGQgbGlnYW5kcy5cIjtcbiAgICBpZiAoci5tLmdyb3VwIDw9IDYgJiYgYy5kIDw9IDIpIHJldHVybiBwcmUgKyBcIkVsZWN0cm9uLXBvb3IsIGFzIGV4cGVjdGVkIGZvciBhbiBlYXJseSBtZXRhbCBpbiBhIGhpZ2ggb3hpZGF0aW9uIHN0YXRlLiBJdCBpcyBhIExld2lzIGFjaWQsIGFuZCBtYXkgYWNjZXB0IGFuIGFuaW9uaWMgZG9ub3IgdG8gZm9ybSBhbiBhdGUgY29tcGxleC5cIjtcbiAgICBpZiAod2VhaykgcmV0dXJuIHByZSArIFwiV2l0aCB3ZWFrLWZpZWxkIGxpZ2FuZHMsIHRoZSB0PHN1Yj4yZzwvc3ViPiBzZXQgZG9lcyBub3QgaGF2ZSB0byBiZSBmdWxsLCBzbyBjb3VudHMgYmVsb3cgMTggYXJlIG5vcm1hbC5cIjtcbiAgICByZXR1cm4gcHJlICsgYFNob3J0IG9mIDE4IGJ5ICR7MTggLSBufS4gRXhwZWN0IGl0IHRvIGJlIHJlYWN0aXZlLCBvciBwcm90ZWN0ZWQgYnkgYnVsa3kgbGlnYW5kcy5gO1xuICB9XG4gIGNvbnN0IGJhciA9IG4gPT4geyAgLy8gZWxlY3Ryb24gcnVsZXIsIDAgdG8gMjRcbiAgICBjb25zdCBXID0gNTIwLCB4ID0gdiA9PiAxNCArIHYgKiAyMC41O1xuICAgIGxldCBzID0gYDxzdmcgdmlld0JveD1cIjAgMCAke1d9IDU0XCIgc3R5bGU9XCJ3aWR0aDoxMDAlO21heC13aWR0aDoke1d9cHg7ZGlzcGxheTpibG9ja1wiIHJvbGU9XCJpbWdcIiBhcmlhLWxhYmVsPVwiJHtufSBlbGVjdHJvbnMgb24gYSBzY2FsZSBmcm9tIDAgdG8gMjQsIHdpdGggMTYgYW5kIDE4IG1hcmtlZFwiPmA7XG4gICAgZm9yIChsZXQgaSA9IDA7IGkgPCAyNDsgaSsrKSBzICs9IGA8cmVjdCB4PVwiJHt4KGkpICsgMX1cIiB5PVwiMjBcIiB3aWR0aD1cIjE4XCIgaGVpZ2h0PVwiMTRcIiByeD1cIjJcIiBmaWxsPVwiJHtpIDwgTWF0aC5taW4obiwgMTgpID8gREFSSyA6IGkgPCBuID8gUkVEIDogXCIjRTNFM0UzXCJ9XCIvPmA7XG4gICAgZm9yIChjb25zdCB2IG9mIFsxNiwgMThdKSBzICs9IGA8bGluZSB4MT1cIiR7eCh2KSArIDAuMn1cIiB4Mj1cIiR7eCh2KSArIDAuMn1cIiB5MT1cIjE1XCIgeTI9XCIzOVwiIHN0cm9rZT1cIiR7diA9PT0gMTggPyBSRUQgOiBcIiMwMDBcIn1cIiBzdHJva2Utd2lkdGg9XCIyXCIvPjx0ZXh0IHg9XCIke3godil9XCIgeT1cIjEyXCIgdGV4dC1hbmNob3I9XCJtaWRkbGVcIiBmb250LXNpemU9XCIxMlwiIGZpbGw9XCIke3YgPT09IDE4ID8gUkVEIDogXCIjMDAwXCJ9XCIgZm9udC13ZWlnaHQ9XCI2MDBcIj4ke3Z9PC90ZXh0PmA7XG4gICAgcmV0dXJuIHMgKyBgPHRleHQgeD1cIiR7eChNYXRoLm1pbihuLCAyNCkpfVwiIHk9XCI1MVwiIHRleHQtYW5jaG9yPVwibWlkZGxlXCIgZm9udC1zaXplPVwiMTJcIiBmaWxsPVwiJHtJTkt9XCI+JHtufTwvdGV4dD48L3N2Zz5gO1xuICB9O1xuXG4gIC8vIC0tLS0tLS0tLS0gY29tcGxleCBwaWNrZXIgc2hhcmVkIGJ5IHRoZSBuYW1lIGJ1aWxkZXIgYW5kIHRoZSBlbGVjdHJvbiBjb3VudGVyXG4gIGZ1bmN0aW9uIHBpY2tlcihwcmVzZXRzLCBvbkNoYW5nZSwgb3B0ID0ge30pIHtcbiAgICBjb25zdCBib3ggPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyBib3guY2xhc3NOYW1lID0gXCJlYy1waWNrZXJcIjtcbiAgICBjb25zdCBtayA9IChsYWIsIG5vZGUpID0+IHsgY29uc3QgbCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJsYWJlbFwiKTsgY29uc3QgdCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJzcGFuXCIpOyB0LnRleHRDb250ZW50ID0gbGFiOyBsLmFwcGVuZCh0LCBub2RlKTsgcmV0dXJuIGw7IH07XG4gICAgY29uc3Qgc2VsID0gcGFpcnMgPT4geyBjb25zdCBlID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcInNlbGVjdFwiKTsgZm9yIChjb25zdCBbdiwgdF0gb2YgcGFpcnMpIGUuYXBwZW5kKG5ldyBPcHRpb24odCwgdikpOyByZXR1cm4gZTsgfTtcbiAgICBjb25zdCBudW0gPSAoKSA9PiB7IGNvbnN0IGUgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiaW5wdXRcIik7IGUudHlwZSA9IFwibnVtYmVyXCI7IGUubWluID0gMDsgZS5tYXggPSA4OyBlLnN0ZXAgPSAxOyByZXR1cm4gZTsgfTtcbiAgICBjb25zdCBwcmUgPSBzZWwoWy4uLnByZXNldHMubWFwKChwLCBpKSA9PiBbaSwgcC50XSksIFtcImNcIiwgXCJCdWlsZCB5b3VyIG93blwiXV0pO1xuICAgIGNvbnN0IG1ldCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJzZWxlY3RcIik7XG4gICAgZm9yIChsZXQgZyA9IDM7IGcgPD0gMTI7IGcrKykgeyBjb25zdCBvZyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJvcHRncm91cFwiKTsgb2cubGFiZWwgPSBgR3JvdXAgJHtnfWA7IE9iamVjdC52YWx1ZXMoTSkuZmlsdGVyKG0gPT4gbS5ncm91cCA9PT0gZykuZm9yRWFjaChtID0+IG9nLmFwcGVuZChuZXcgT3B0aW9uKGAke20uc3ltfSAoJHttLm5hbWV9KWAsIG0uc3ltKSkpOyBtZXQuYXBwZW5kKG9nKTsgfVxuICAgIGNvbnN0IG94ID0gc2VsKFstMywgLTIsIC0xLCAwLCAxLCAyLCAzLCA0LCA1LCA2LCA3LCA4XS5tYXAodiA9PiBbdiwgdiA9PT0gMCA/IFwiMFwiIDogKHYgPiAwID8gXCIrXCIgOiBcIuKIklwiKSArIE1hdGguYWJzKHYpXSkpO1xuICAgIGNvbnN0IHJvd3MgPSBbMCwgMSwgMl0ubWFwKGkgPT4geyBjb25zdCBrID0gc2VsKFtbXCJcIiwgXCJub25lXCJdLCAuLi5PYmplY3Qua2V5cyhsYWJlbCkubWFwKHggPT4gW3gsIGxhYmVsW3hdXSldKSwgbiA9IG51bSgpOyBuLnNldEF0dHJpYnV0ZShcImFyaWEtbGFiZWxcIiwgYE51bWJlciBvZiBsaWdhbmQgJHtpICsgMX1gKTsgcmV0dXJuIHtrLCBufTsgfSk7XG4gICAgY29uc3QgbW0gPSBzZWwoW1swLCBcIjBcIl0sIFsxLCBcIjFcIl0sIFsyLCBcIjJcIl0sIFszLCBcIjNcIl0sIFs0LCBcIjRcIl1dKTtcbiAgICBib3guYXBwZW5kKG1rKFwiU3RhcnQgZnJvbVwiLCBwcmUpLCBtayhcIk1ldGFsXCIsIG1ldCksIG1rKFwiT3hpZGF0aW9uIHN0YXRlXCIsIG94KSk7XG4gICAgcm93cy5mb3JFYWNoKChyLCBpKSA9PiB7IGNvbnN0IHcgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwic3BhblwiKTsgdy5jbGFzc05hbWUgPSBcImVjLWxpZ1wiOyB3LmFwcGVuZChyLmssIFwiw5dcIiwgci5uKTsgY29uc3QgbCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7IGwuY2xhc3NOYW1lID0gXCJlYy1yb3dcIjsgY29uc3QgdCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJzcGFuXCIpOyB0LnRleHRDb250ZW50ID0gYExpZ2FuZCAke2kgKyAxfWA7IHIuay5zZXRBdHRyaWJ1dGUoXCJhcmlhLWxhYmVsXCIsIGBMaWdhbmQgJHtpICsgMX1gKTsgbC5hcHBlbmQodCwgdyk7IGJveC5hcHBlbmQobCk7IH0pO1xuICAgIGlmIChvcHQubW0pIGJveC5hcHBlbmQobWsoXCJN4oCTTSBib25kc1wiLCBtbSkpO1xuICAgIGNvbnN0IHN0YXRlID0gKCkgPT4gKHttOiBtZXQudmFsdWUsIG94OiArb3gudmFsdWUsIG1tOiBvcHQubW0gPyArbW0udmFsdWUgOiAwLCBsaWdzOiByb3dzLm1hcChyID0+IFtyLmsudmFsdWUsIHIuay52YWx1ZSA/IE1hdGgubWF4KDAsIE1hdGgucm91bmQoK3Iubi52YWx1ZSB8fCAwKSkgOiAwXSl9KTtcbiAgICBjb25zdCBsb2FkID0gcCA9PiB7IG1ldC52YWx1ZSA9IHAubTsgb3gudmFsdWUgPSBwLm94OyBtbS52YWx1ZSA9IHAubW0gfHwgMDsgcm93cy5mb3JFYWNoKChyLCBpKSA9PiB7IGNvbnN0IGwgPSBwLmxbaV07IHIuay52YWx1ZSA9IGwgPyBsWzBdIDogXCJcIjsgci5uLnZhbHVlID0gbCA/IGxbMV0gOiAwOyB9KTsgfTtcbiAgICBwcmUuYWRkRXZlbnRMaXN0ZW5lcihcImlucHV0XCIsIGUgPT4geyBlLnN0b3BQcm9wYWdhdGlvbigpOyBpZiAocHJlLnZhbHVlICE9PSBcImNcIikgbG9hZChwcmVzZXRzWytwcmUudmFsdWVdKTsgb25DaGFuZ2Uoc3RhdGUoKSk7IH0pO1xuICAgIGZvciAoY29uc3QgZSBvZiBbbWV0LCBveCwgbW0sIC4uLnJvd3MuZmxhdE1hcChyID0+IFtyLmssIHIubl0pXSkgZS5hZGRFdmVudExpc3RlbmVyKFwiaW5wdXRcIiwgZXYgPT4ge1xuICAgICAgZXYuc3RvcFByb3BhZ2F0aW9uKCk7IGNvbnN0IHIgPSByb3dzLmZpbmQociA9PiByLmsgPT09IGUpOyBpZiAociAmJiByLmsudmFsdWUgJiYgISgrci5uLnZhbHVlKSkgci5uLnZhbHVlID0gMTsgaWYgKHIgJiYgIXIuay52YWx1ZSkgci5uLnZhbHVlID0gMDtcbiAgICAgIHByZS52YWx1ZSA9IFwiY1wiOyBvbkNoYW5nZShzdGF0ZSgpKTsgfSk7XG4gICAgbG9hZChwcmVzZXRzWzBdKTsgb25DaGFuZ2Uoc3RhdGUoKSk7XG4gICAgcmV0dXJuIGJveDtcbiAgfVxuICBjb25zdCBuYW1lUHJlc2V0cyA9IFtcbiAgICB7dDogXCJL4oKDW0ZlKENOKeKChl1cIiwgbTogXCJGZVwiLCBveDogMywgbDogW1tcIkNOXCIsIDZdXX0sIHt0OiBcIltDbyhOSOKCgynigoZdQ2zigoNcIiwgbTogXCJDb1wiLCBveDogMywgbDogW1tcIk5IM1wiLCA2XV19LFxuICAgIHt0OiBcIltDb0NsKE5I4oKDKeKChChI4oKCTyldQ2zigoJcIiwgbTogXCJDb1wiLCBveDogMywgbDogW1tcIk5IM1wiLCA0XSwgW1wiSDJPXCIsIDFdLCBbXCJDbFwiLCAxXV19LCB7dDogXCJbUHRDbOKCgihOSOKCgynigoJdIChjaXNwbGF0aW4pXCIsIG06IFwiUHRcIiwgb3g6IDIsIGw6IFtbXCJOSDNcIiwgMl0sIFtcIkNsXCIsIDJdXX0sXG4gICAge3Q6IFwiW0lyQ2woQ08pKFBQaOKCgynigoJdIChWYXNrYSdzIGNvbXBsZXgpXCIsIG06IFwiSXJcIiwgb3g6IDEsIGw6IFtbXCJDbFwiLCAxXSwgW1wiQ09cIiwgMV0sIFtcIlBQaDNcIiwgMl1dfSwge3Q6IFwiS1tQdENs4oKDKEPigoJI4oKEKV0gKFplaXNlJ3Mgc2FsdClcIiwgbTogXCJQdFwiLCBveDogMiwgbDogW1tcIkNsXCIsIDNdLCBbXCJDMkg0XCIsIDFdXX0sXG4gICAge3Q6IFwiS+KCgltGZShDTynigoRdXCIsIG06IFwiRmVcIiwgb3g6IC0yLCBsOiBbW1wiQ09cIiwgNF1dfSwge3Q6IFwiS1tBZyhDTinigoJdXCIsIG06IFwiQWdcIiwgb3g6IDEsIGw6IFtbXCJDTlwiLCAyXV19LCB7dDogXCJbQ28oZW4p4oKDXUNs4oKDXCIsIG06IFwiQ29cIiwgb3g6IDMsIGw6IFtbXCJlblwiLCAzXV19XTtcbiAgY29uc3QgY291bnRQcmVzZXRzID0gW1xuICAgIHt0OiBcIltNbyhDTynigoZdXCIsIG06IFwiTW9cIiwgb3g6IDAsIGw6IFtbXCJDT1wiLCA2XV19LCB7dDogXCJGZXJyb2NlbmUsIFtGZShD4oKFSOKChSnigoJdXCIsIG06IFwiRmVcIiwgb3g6IDIsIGw6IFtbXCJDcFwiLCAyXV19LCB7dDogXCJbUHRDbOKCgyhD4oKCSOKChCld4oG7IChaZWlzZSdzIGFuaW9uKVwiLCBtOiBcIlB0XCIsIG94OiAyLCBsOiBbW1wiQ2xcIiwgM10sIFtcIkMySDRcIiwgMV1dfSxcbiAgICB7dDogXCJbTW7igoIoQ08p4oKB4oKAXSwgcGVyIE1uXCIsIG06IFwiTW5cIiwgb3g6IDAsIGw6IFtbXCJDT1wiLCA1XV0sIG1tOiAxfSwge3Q6IFwiW0NvSChDTynigoRdXCIsIG06IFwiQ29cIiwgb3g6IDEsIGw6IFtbXCJIXCIsIDFdLCBbXCJDT1wiLCA0XV19LCB7dDogXCJbRmUoQ08p4oKEXcKy4oG7XCIsIG06IFwiRmVcIiwgb3g6IC0yLCBsOiBbW1wiQ09cIiwgNF1dfSxcbiAgICB7dDogXCJbSXJDbChDTykoUFBo4oKDKeKCgl0gKFZhc2thJ3MgY29tcGxleClcIiwgbTogXCJJclwiLCBveDogMSwgbDogW1tcIkNsXCIsIDFdLCBbXCJDT1wiLCAxXSwgW1wiUFBoM1wiLCAyXV19LFxuICAgIHt0OiBcIltOaShI4oKCTynigoZdwrLigbpcIiwgbTogXCJOaVwiLCBveDogMiwgbDogW1tcIkgyT1wiLCA2XV19LCB7dDogXCJbVyhDSOKCgynigoZdXCIsIG06IFwiV1wiLCBveDogNiwgbDogW1tcIkNIM1wiLCA2XV19LCB7dDogXCJbQ3UoQ0jigoMp4oKCXeKBu1wiLCBtOiBcIkN1XCIsIG94OiAxLCBsOiBbW1wiQ0gzXCIsIDJdXX0sXG4gICAge3Q6IFwiW0NyKENPKeKCgyhD4oKGSOKChildXCIsIG06IFwiQ3JcIiwgb3g6IDAsIGw6IFtbXCJDNkg2XCIsIDFdLCBbXCJDT1wiLCAzXV19LCB7dDogXCJbQ28oQ08p4oKDKE5PKV1cIiwgbTogXCJDb1wiLCBveDogLTEsIGw6IFtbXCJDT1wiLCAzXSwgW1wiTk9cIiwgMV1dfV07XG5cbiAgLy8gLS0tLS0tLS0tLSBPcmJpdGFsIGZpbGxpbmdcbiAgZnVuY3Rpb24gZmlsbERpYWdyYW0oZ2VvLCBsaWcsIGQpIHtcbiAgICBjb25zdCBvY3QgPSBnZW8uc3RhcnRzV2l0aChcIk9jdFwiKSwgc3EgPSBnZW8uc3RhcnRzV2l0aChcIlNxdWFyZVwiKSwgd2VhayA9IG9jdCAmJiBTdHJpbmcobGlnKS5zdGFydHNXaXRoKFwiV2Vha1wiKSwgcGkgPSBvY3QgJiYgU3RyaW5nKGxpZykuc3RhcnRzV2l0aChcIs+AXCIpO1xuICAgIGNvbnN0IEIgPSBcImJvbmRpbmdcIiwgTiA9IFwibm9uYm9uZGluZ1wiLCBBID0gXCJhbnRpYm9uZGluZ1wiO1xuICAgIGxldCBsdjsgIC8vIFtsYWJlbCwgZGVnZW5lcmFjeSwgeSwga2luZCwgaXNNZXRhbERdXG4gICAgaWYgKG9jdCkgbHYgPSBbW1wiYTx0c3BhbiBjbGFzcz0ncyc+MWc8L3RzcGFuPlwiLCAxLCA0MDAsIEJdLCBbXCJ0PHRzcGFuIGNsYXNzPSdzJz4xdTwvdHNwYW4+XCIsIDMsIDM2NSwgQl0sIFtcImU8dHNwYW4gY2xhc3M9J3MnPmc8L3RzcGFuPlwiLCAyLCAzMzAsIEJdLFxuICAgICAgW1widDx0c3BhbiBjbGFzcz0ncyc+Mmc8L3RzcGFuPlwiLCAzLCBwaSA/IDI1MCA6IHdlYWsgPyAyMDAgOiAyMjUsIHBpID8gXCLPgCBib25kaW5nXCIgOiB3ZWFrID8gXCJ3ZWFrbHkgz4AqXCIgOiBOLCAxXSwgW1wiZTx0c3BhbiBjbGFzcz0ncyc+ZzwvdHNwYW4+KlwiLCAyLCB3ZWFrID8gMTU4IDogcGkgPyAxMTAgOiAxMTUsIHdlYWsgPyBcIndlYWtseSBhbnRpYm9uZGluZ1wiIDogQSwgMV0sXG4gICAgICBbXCJhPHRzcGFuIGNsYXNzPSdzJz4xZzwvdHNwYW4+KlwiLCAxLCA3MCwgQV0sIFtcInQ8dHNwYW4gY2xhc3M9J3MnPjF1PC90c3Bhbj4qXCIsIDMsIDQwLCBBXV07XG4gICAgZWxzZSBpZiAoc3EpIGx2ID0gW1tcImE8dHNwYW4gY2xhc3M9J3MnPjFnPC90c3Bhbj5cIiwgMSwgNDAwLCBCXSwgW1wiZTx0c3BhbiBjbGFzcz0ncyc+dTwvdHNwYW4+XCIsIDIsIDM2NSwgQl0sIFtcImI8dHNwYW4gY2xhc3M9J3MnPjFnPC90c3Bhbj5cIiwgMSwgMzMwLCBCXSxcbiAgICAgIFtcImU8dHNwYW4gY2xhc3M9J3MnPmc8L3RzcGFuPiwgYjx0c3BhbiBjbGFzcz0ncyc+Mmc8L3RzcGFuPiwgYTx0c3BhbiBjbGFzcz0ncyc+MWc8L3RzcGFuPlwiLCA0LCAyMzUsIE4sIDFdLCBbXCJiPHRzcGFuIGNsYXNzPSdzJz4xZzwvdHNwYW4+KiAoeMKy4oiSecKyKVwiLCAxLCAxMjAsIEEsIDFdLCBbXCJhPHRzcGFuIGNsYXNzPSdzJz4ydTwvdHNwYW4+IChwPHRzcGFuIGNsYXNzPSdzJz56PC90c3Bhbj4pXCIsIDEsIDgwLCBcImVtcHR5LCBub25ib25kaW5nXCJdLCBbXCJhPHRzcGFuIGNsYXNzPSdzJz4xZzwvdHNwYW4+KiwgZTx0c3BhbiBjbGFzcz0ncyc+dTwvdHNwYW4+KlwiLCAzLCA0MCwgQV1dO1xuICAgIGVsc2UgbHYgPSBbW1wiz4M8dHNwYW4gY2xhc3M9J3MnPmc8L3RzcGFuPlwiLCAxLCAzOTUsIEJdLCBbXCLPgzx0c3BhbiBjbGFzcz0ncyc+dTwvdHNwYW4+XCIsIDEsIDM0NSwgQl0sIFtcImZpdmUgZCBvcmJpdGFsc1wiLCA1LCAyNDAsIE4sIDFdLCBbXCLPgDx0c3BhbiBjbGFzcz0ncyc+dTwvdHNwYW4+IChwPHRzcGFuIGNsYXNzPSdzJz54PC90c3Bhbj4sIHA8dHNwYW4gY2xhc3M9J3MnPnk8L3RzcGFuPilcIiwgMiwgOTUsIFwiZW1wdHksIG5vbmJvbmRpbmdcIl0sIFtcIs+DKlwiLCAyLCA0NSwgQV1dO1xuICAgIGNvbnN0IG5MID0gb2N0ID8gNiA6IHNxID8gNCA6IDI7XG4gICAgY29uc3Qgb2NjID0gbHYubWFwKGwgPT4gbFszXSA9PT0gQiA/IEFycmF5KGxbMV0pLmZpbGwoMikgOiBBcnJheShsWzFdKS5maWxsKDApKTtcbiAgICBjb25zdCBkSWR4ID0gbHYubWFwKChsLCBpKSA9PiBsWzRdID8gaSA6IC0xKS5maWx0ZXIoaSA9PiBpID49IDApO1xuICAgIGxldCBsZWZ0ID0gZDtcbiAgICBjb25zdCBodW5kID0gaSA9PiB7IGZvciAoY29uc3QgcCBvZiBbMSwgMl0pIGZvciAobGV0IGsgPSAwOyBrIDwgb2NjW2ldLmxlbmd0aCAmJiBsZWZ0ID4gMDsgaysrKSBpZiAob2NjW2ldW2tdIDwgcCkgeyBvY2NbaV1ba10rKzsgbGVmdC0tOyB9IH07XG4gICAgaWYgKHdlYWspIHsgZm9yIChjb25zdCBwIG9mIFsxLCAyXSkgZm9yIChjb25zdCBpIG9mIGRJZHgpIGZvciAobGV0IGsgPSAwOyBrIDwgb2NjW2ldLmxlbmd0aCAmJiBsZWZ0ID4gMDsgaysrKSBpZiAob2NjW2ldW2tdIDwgcCkgeyBvY2NbaV1ba10rKzsgbGVmdC0tOyB9IH1cbiAgICBlbHNlIGRJZHguZm9yRWFjaChodW5kKTtcbiAgICBjb25zdCB0b3RhbCA9IDIgKiBuTCArIGQsIGlTdGFyID0gZElkeFsxXSwgblN0YXIgPSBpU3RhciA9PT0gdW5kZWZpbmVkID8gMCA6IG9jY1tpU3Rhcl0ucmVkdWNlKChhLCBiKSA9PiBhICsgYiwgMCksIG5Mb3cgPSBvY2NbZElkeFswXV0ucmVkdWNlKChhLCBiKSA9PiBhICsgYiwgMCk7XG4gICAgY29uc3QgdW5wID0gb2NjLmZsYXQoKS5maWx0ZXIoeCA9PiB4ID09PSAxKS5sZW5ndGgsIGJvID0gKDIgKiBuTCAtIG5TdGFyKSAvIDIgLyBuTDtcbiAgICBjb25zdCBXID0gNjQwLCBjeCA9IDI1MDsgbGV0IHMgPSBgPHN2ZyB2aWV3Qm94PVwiMCAwICR7V30gNDQwXCIgc3R5bGU9XCJ3aWR0aDoxMDAlO21heC13aWR0aDoke1d9cHg7YmFja2dyb3VuZDojRkZGO2JvcmRlcjoxcHggc29saWQgI2QwZDBkMDtib3JkZXItcmFkaXVzOjRweFwiIHJvbGU9XCJpbWdcIiBhcmlhLWxhYmVsPVwiT3JiaXRhbCBlbmVyZ3kgZGlhZ3JhbSB3aXRoICR7dG90YWx9IGVsZWN0cm9uc1wiPjxzdHlsZT4uc3tmb250LXNpemU6MTBweDtiYXNlbGluZS1zaGlmdDpzdWJ9PC9zdHlsZT5gO1xuICAgIHMgKz0gYDxsaW5lIHgxPVwiMjhcIiB5MT1cIjQyMFwiIHgyPVwiMjhcIiB5Mj1cIjI2XCIgc3Ryb2tlPVwiIzAwMFwiIHN0cm9rZS13aWR0aD1cIjEuNVwiLz48cGF0aCBkPVwiTTI4LDE4IGwtNSwxMCBoMTAgelwiLz48dGV4dCB4PVwiMThcIiB5PVwiMjI1XCIgdHJhbnNmb3JtPVwicm90YXRlKC05MCAxOCAyMjUpXCIgdGV4dC1hbmNob3I9XCJtaWRkbGVcIiBmb250LXNpemU9XCIxM1wiPkVuZXJneTwvdGV4dD5gO1xuICAgIGx2LmZvckVhY2goKGwsIGkpID0+IHtcbiAgICAgIGNvbnN0IFtubSwgZywgeSwga2luZCwgaXNkXSA9IGwsIHcgPSAzOCwgZ2FwID0gMTAsIHgwID0gY3ggLSAoZyAqIHcgKyAoZyAtIDEpICogZ2FwKSAvIDIsIGFudGkgPSAvYW50aXzPgFxcKi8udGVzdChraW5kKSwgY29sID0gYW50aSA/IFJFRCA6IGtpbmQgPT09IEIgPyBcIiMwMDBcIiA6IERBUks7XG4gICAgICBmb3IgKGxldCBrID0gMDsgayA8IGc7IGsrKykge1xuICAgICAgICBjb25zdCB4ID0geDAgKyBrICogKHcgKyBnYXApOyBzICs9IGA8bGluZSB4MT1cIiR7eH1cIiB4Mj1cIiR7eCArIHd9XCIgeTE9XCIke3l9XCIgeTI9XCIke3l9XCIgc3Ryb2tlPVwiJHtjb2x9XCIgc3Ryb2tlLXdpZHRoPVwiM1wiLz5gO1xuICAgICAgICBjb25zdCBhciA9IChheCwgdXApID0+IGA8cGF0aCBkPVwiTSR7YXh9LCR7eSArICh1cCA/IDExIDogLTExKX0gViR7eSArICh1cCA/IC0xMSA6IDExKX0gbS00LCR7dXAgPyA2IDogLTZ9IGw0LCR7dXAgPyAtNiA6IDZ9IGw0LCR7dXAgPyA2IDogLTZ9XCIgZmlsbD1cIm5vbmVcIiBzdHJva2U9XCIke2FudGkgPyBSRUQgOiBpc2QgPyBcIiMwMDBcIiA6IEdSRVl9XCIgc3Ryb2tlLXdpZHRoPVwiMS44XCIvPmA7XG4gICAgICAgIGlmIChvY2NbaV1ba10gPj0gMSkgcyArPSBhcih4ICsgMTMsIHRydWUpOyBpZiAob2NjW2ldW2tdID09PSAyKSBzICs9IGFyKHggKyAyNSwgZmFsc2UpO1xuICAgICAgfVxuICAgICAgcyArPSBgPHRleHQgeD1cIiR7Mzg1fVwiIHk9XCIke3kgKyA1fVwiIGZvbnQtc2l6ZT1cIjE0XCIgZmlsbD1cIiR7Y29sfVwiPiR7bm19PC90ZXh0Pjx0ZXh0IHg9XCIkezUxMH1cIiB5PVwiJHt5ICsgNX1cIiBmb250LXNpemU9XCIxMi41XCIgZmlsbD1cIiR7Y29sfVwiPiR7a2luZH08L3RleHQ+YDtcbiAgICB9KTtcbiAgICBzICs9IGA8L3N2Zz5gO1xuICAgIGNvbnN0IHN1cCA9IG4gPT4gYDxzdXA+JHtufTwvc3VwPmA7XG4gICAgY29uc3QgY2ZnID0gb2N0ID8gYHQ8c3ViPjJnPC9zdWI+JHtzdXAobkxvdyl9ZTxzdWI+Zzwvc3ViPioke3N1cChuU3Rhcil9YCA6IHNxID8gYChub25ib25kaW5nIGQpJHtzdXAobkxvdyl9KGI8c3ViPjFnPC9zdWI+Kikke3N1cChuU3Rhcil9YCA6IGBkJHtzdXAoZCl9YDtcbiAgICBsZXQgbXNnO1xuICAgIGlmIChvY3QgJiYgcGkpIG1zZyA9IHRvdGFsID09PSAxOCA/IFwiRXZlcnkgYm9uZGluZyBvcmJpdGFsLCBpbmNsdWRpbmcgdDxzdWI+Mmc8L3N1Yj4sIGlzIGZ1bGwsIGFuZCBldmVyeSBhbnRpYm9uZGluZyBvcmJpdGFsIGlzIGVtcHR5LiBUaGlzIGlzIHRoZSBpZGVhbCBjYXNlIGZvciB0aGUgMTgtZWxlY3Ryb24gcnVsZS5cIiA6IHRvdGFsIDwgMTggPyBgVGhlIHQ8c3ViPjJnPC9zdWI+IHNldCBpcyBib25kaW5nIGhlcmUsIHNvIGVhY2ggb2YgdGhlICR7MTggLSB0b3RhbH0gbWlzc2luZyBlbGVjdHJvbiR7dG90YWwgPT09IDE3ID8gXCJcIiA6IFwic1wifSBpcyBsb3N0IGJvbmRpbmcuIFRoZSBjb21wbGV4IHdpbGwgdGVuZCB0byBnYWluIGVsZWN0cm9ucyBvciBsaWdhbmRzLmAgOiBgJHtuU3Rhcn0gZWxlY3Ryb24ke25TdGFyID4gMSA/IFwicyBhcmVcIiA6IFwiIGlzXCJ9IGluIHN0cm9uZ2x5IGFudGlib25kaW5nIGU8c3ViPmc8L3N1Yj4qLiBUaGUgY29tcGxleCB3aWxsIHRlbmQgdG8gbG9zZSBhIGxpZ2FuZCBvciBhbiBlbGVjdHJvbi5gO1xuICAgIGVsc2UgaWYgKG9jdCAmJiB3ZWFrKSBtc2cgPSBgzpQ8c3ViPm88L3N1Yj4gaXMgc21hbGwsIHNvIGVsZWN0cm9ucyBzcHJlYWQgb3ZlciBib3RoIHNldHMgYmVmb3JlIHRoZXkgcGFpci4gJHtuU3RhciA/IGBUaGUgJHtuU3Rhcn0gZWxlY3Ryb24ke25TdGFyID4gMSA/IFwic1wiIDogXCJcIn0gaW4gZTxzdWI+Zzwvc3ViPiogY29zdCR7blN0YXIgPiAxID8gXCJcIiA6IFwic1wifSBsaXR0bGUuYCA6IFwiVGhlcmUgaXMgbm8gcHJlc3N1cmUgdG8gZmlsbCB0PHN1Yj4yZzwvc3ViPi5cIn0gQW55IGNvdW50IGZyb20gMTIgdG8gMjIgaXMgcG9zc2libGUsIGFuZCAxOCBpcyBub3RoaW5nIHNwZWNpYWwuYDtcbiAgICBlbHNlIGlmIChvY3QpIG1zZyA9IHRvdGFsIDw9IDE4ID8gYFRoZSB0PHN1Yj4yZzwvc3ViPiBzZXQgaXMgbm9uYm9uZGluZywgc28gaXQgY2FuIGhvbGQgYW55dGhpbmcgZnJvbSAwIHRvIDYgZWxlY3Ryb25zLiAke3RvdGFsID09PSAxOCA/IFwiSXQgaXMgbm93IGZ1bGwsIGFuZCAxOCBpcyB0aGUgdXBwZXIgbGltaXQuXCIgOiBgQSBjb3VudCBvZiAke3RvdGFsfSBpcyBhY2NlcHRhYmxlLCBhbmQgMTggaXMgdGhlIHVwcGVyIGxpbWl0LmB9YCA6IGAke25TdGFyfSBlbGVjdHJvbiR7blN0YXIgPiAxID8gXCJzIGFyZVwiIDogXCIgaXNcIn0gaW4gc3Ryb25nbHkgYW50aWJvbmRpbmcgZTxzdWI+Zzwvc3ViPiosIHNvIGNvdW50cyBhYm92ZSAxOCBhcmUgYXZvaWRlZC5gO1xuICAgIGVsc2UgaWYgKHNxKSBtc2cgPSB0b3RhbCA9PT0gMTYgPyBcIkFsbCBmb3VyIGJvbmRpbmcgYW5kIGZvdXIgbm9uYm9uZGluZyBvcmJpdGFscyBhcmUgZnVsbC4gVGhlIG5leHQgb3JiaXRhbHMgYXJlIGQ8c3ViPnjCsuKIknnCsjwvc3ViPiwgd2hpY2ggaXMgYW50aWJvbmRpbmcsIGFuZCBwPHN1Yj56PC9zdWI+LCB3aGljaCBpcyB0b28gaGlnaCBpbiBlbmVyZ3kuIFRoaXMgaXMgdGhlIDE2LWVsZWN0cm9uIHJ1bGUuXCIgOiB0b3RhbCA8IDE2ID8gYFRoZSBub25ib25kaW5nIHNldCBpcyBub3QgZnVsbC4gU3F1YXJlLXBsYW5hciBjb21wbGV4ZXMgd2l0aCBmZXdlciB0aGFuIGVpZ2h0IGQgZWxlY3Ryb25zIGFyZSBtdWNoIGxlc3MgY29tbW9uIHRoYW4gZDxzdXA+ODwvc3VwPi5gIDogYCR7blN0YXJ9IGVsZWN0cm9uJHtuU3RhciA+IDEgPyBcInMgYXJlXCIgOiBcIiBpc1wifSBpbiBzdHJvbmdseSBhbnRpYm9uZGluZyBkPHN1Yj54wrLiiJJ5wrI8L3N1Yj4uICR7ZCA9PT0gMTAgPyBcIkEgZDxzdXA+MTA8L3N1cD4gbWV0YWwgaGFzIG5vIHJlYXNvbiB0byBiZSBzcXVhcmUgcGxhbmFyLCBhbmQgaXMgdGV0cmFoZWRyYWwgb3IgbGluZWFyIGluc3RlYWQuXCIgOiBcIlNxdWFyZS1wbGFuYXIgZDxzdXA+OTwvc3VwPiBDdShJSSkgZG9lcyBleGlzdCwgdXN1YWxseSB3aXRoIG9uZSBvciB0d28gd2Vha2x5IGhlbGQgYXhpYWwgbGlnYW5kcy5cIn1gO1xuICAgIGVsc2UgbXNnID0gdG90YWwgPT09IDE0ID8gXCJCb3RoIGJvbmRpbmcgb3JiaXRhbHMgYW5kIGFsbCBmaXZlIGQgb3JiaXRhbHMgYXJlIGZ1bGwuIFRoZSB0d28gcCBvcmJpdGFscyBwZXJwZW5kaWN1bGFyIHRvIHRoZSBheGlzIHN0YXkgZW1wdHkuIEZvdXJ0ZWVuIGVsZWN0cm9ucyBpcyB0aGUgbm9ybWFsIGNvdW50IGZvciBsaW5lYXIgZDxzdXA+MTA8L3N1cD4gY29tcGxleGVzIHN1Y2ggYXMgW0F1KENOKTxzdWI+Mjwvc3ViPl08c3VwPuKIkjwvc3VwPiBhbmQgW0N1KENIPHN1Yj4zPC9zdWI+KTxzdWI+Mjwvc3ViPl08c3VwPuKIkjwvc3VwPi5cIiA6IGBUaGUgZCBzZXQgaXMgbm90IGZ1bGwuIFR3by1jb29yZGluYXRlIGNvbXBsZXhlcyB3aXRoIGZld2VyIHRoYW4gdGVuIGQgZWxlY3Ryb25zIHVzdWFsbHkgbmVlZCB2ZXJ5IGJ1bGt5IGxpZ2FuZHMuYDtcbiAgICBjb25zdCBkaXYgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpO1xuICAgIGRpdi5pbm5lckhUTUwgPSBzICsgYDxwIHN0eWxlPVwibWFyZ2luLXRvcDowLjZyZW1cIj48Yj4kezIgKiBuTH0gKGxpZ2FuZHMpICsgJHtkfSAoZDxzdXA+JHtkfTwvc3VwPikgPSAke3RvdGFsfSBlbGVjdHJvbnMuPC9iPiBDb25maWd1cmF0aW9uOiAke2NmZ30sIHdpdGggJHt1bnB9IHVucGFpcmVkIGVsZWN0cm9uJHt1bnAgPT09IDEgPyBcIlwiIDogXCJzXCJ9LiDPgyBib25kIG9yZGVyIHBlciBsaWdhbmQ6ICR7Ym8udG9GaXhlZCgyKX0uPC9wPjxwPiR7bXNnfTwvcD5gO1xuICAgIHJldHVybiBkaXY7XG4gIH1cblxuICAvLyAtLS0tLS0tLS0tIFJ1bGUga2VlcGVyIG9yIHJ1bGUgYnJlYWtlclxuICBjb25zdCByZWFzb25zID0ge2sxODogXCJPYmV5cyB0aGUgMTgtZWxlY3Ryb24gcnVsZVwiLCBrMTY6IFwiU3F1YXJlLXBsYW5hciBk4oG4OiB0aGUgMTYtZWxlY3Ryb24gcnVsZVwiLCB3ZWFrOiBcIldlYWstZmllbGQgbGlnYW5kczogzpTigpIgaXMgc21hbGxcIiwgZWFybHk6IFwiRWFybHkgbWV0YWwgaW4gYSBoaWdoIG94aWRhdGlvbiBzdGF0ZTogZmV3IGQgZWxlY3Ryb25zXCIsIGNyb3dkOiBcIkNyb3dkaW5nOiBubyByb29tIGZvciBhbm90aGVyIGxpZ2FuZCBvciBhbiBN4oCTTSBib25kXCIsIGQxMDogXCJMaW5lYXIgZMK54oGwOiB0aGUgMTQtZWxlY3Ryb24gcGF0dGVyblwiLCBjcDogXCJNZXRhbGxvY2VuZTogdGhlIGZyb250aWVyIG9yYml0YWxzIGFyZSBvbmx5IHdlYWtseSBhbnRpYm9uZGluZ1wifTtcbiAgY29uc3QgY2FzZXMgPSBbXG4gICAge2Y6IFwiW05pKEg8c3ViPjI8L3N1Yj5PKTxzdWI+Njwvc3ViPl08c3VwPjIrPC9zdXA+XCIsIG46IDIwLCB3OiBcIk5pKElJKSBpcyBkPHN1cD44PC9zdXA+OiA4ICsgNiDDlyAyID0gMjAuXCIsIHI6IFwid2Vha1wiLCB4OiBcIlR3byBlbGVjdHJvbnMgc2l0IGluIGU8c3ViPmc8L3N1Yj4qLCB3aGljaCBpcyBvbmx5IHdlYWtseSBhbnRpYm9uZGluZyB3aXRoIHdhdGVyIGFzIHRoZSBsaWdhbmQuXCJ9LFxuICAgIHtmOiBcIltQdENsPHN1Yj40PC9zdWI+XTxzdXA+MuKIkjwvc3VwPlwiLCBuOiAxNiwgdzogXCJQdChJSSkgaXMgZDxzdXA+ODwvc3VwPjogOCArIDQgw5cgMiA9IDE2LlwiLCByOiBcImsxNlwiLCB4OiBcIkEgdGhpcmQtcm93IGQ8c3VwPjg8L3N1cD4gbWV0YWwgaGFzIGEgbGFyZ2Ugc3BsaXR0aW5nLCBzbyBkPHN1Yj54wrLiiJJ5wrI8L3N1Yj4gc3RheXMgZW1wdHkuXCJ9LFxuICAgIHtmOiBcIltXKENIPHN1Yj4zPC9zdWI+KTxzdWI+Njwvc3ViPl1cIiwgbjogMTIsIHc6IFwiVyhWSSkgaXMgZDxzdXA+MDwvc3VwPjogMCArIDYgw5cgMiA9IDEyLlwiLCByOiBcImVhcmx5XCIsIHg6IFwiVHVuZ3N0ZW4gaGFzIG5vIGQgZWxlY3Ryb25zIGxlZnQsIGFuZCByZWFjaGluZyAxOCB3b3VsZCB0YWtlIHRocmVlIG1vcmUgbGlnYW5kcy5cIn0sXG4gICAge2Y6IFwiW0F1KENOKTxzdWI+Mjwvc3ViPl08c3VwPuKIkjwvc3VwPlwiLCBuOiAxNCwgdzogXCJBdShJKSBpcyBkPHN1cD4xMDwvc3VwPjogMTAgKyAyIMOXIDIgPSAxNC5cIiwgcjogXCJkMTBcIiwgeDogXCJUaGUgNnAgb3JiaXRhbHMgcGVycGVuZGljdWxhciB0byB0aGUgYXhpcyBhcmUgdG9vIGhpZ2ggaW4gZW5lcmd5IHRvIGJlIHdvcnRoIGZpbGxpbmcuIFRoZSBuYW1lIGlzIGRpY3lhbmlkb2F1cmF0ZShJKS5cIn0sXG4gICAge2Y6IFwiW1YoQ08pPHN1Yj42PC9zdWI+XVwiLCBuOiAxNywgdzogXCJWKDApIGlzIGQ8c3VwPjU8L3N1cD46IDUgKyA2IMOXIDIgPSAxNy5cIiwgcjogXCJjcm93ZFwiLCB4OiBcIkEgVuKAk1YgYm9uZCB3b3VsZCBtYWtlIGVhY2ggdmFuYWRpdW0gc2V2ZW4tY29vcmRpbmF0ZS4gSXQgaXMgZWFzaWx5IHJlZHVjZWQgdG8gdGhlIDE4LWVsZWN0cm9uIGFuaW9uLCBoZXhhY2FyYm9ueWx2YW5hZGF0ZSjiiJJJKS5cIn0sXG4gICAge2Y6IFwiW05pKM63PHN1cD41PC9zdXA+LUM8c3ViPjU8L3N1Yj5IPHN1Yj41PC9zdWI+KTxzdWI+Mjwvc3ViPl1cIiwgbjogMjAsIHc6IFwiTmkoSUkpIGlzIGQ8c3VwPjg8L3N1cD46IDggKyAyIMOXIDYgPSAyMC5cIiwgcjogXCJjcFwiLCB4OiBcIlR3byBlbGVjdHJvbnMgYXJlIGluIHdlYWtseSBhbnRpYm9uZGluZyBvcmJpdGFscy4gTmlja2Vsb2NlbmUgaXMgcGFyYW1hZ25ldGljIGFuZCByZWFjdHMgcmVhZGlseSwgb2Z0ZW4gYnkgbG9zaW5nIGEgcmluZy5cIn0sXG4gICAge2Y6IFwiW0ZlKENOKTxzdWI+Njwvc3ViPl08c3VwPjTiiJI8L3N1cD5cIiwgbjogMTgsIHc6IFwiRmUoSUkpIGlzIGQ8c3VwPjY8L3N1cD46IDYgKyA2IMOXIDIgPSAxOC5cIiwgcjogXCJrMThcIiwgeDogXCJDeWFuaWRlIGlzIGEgc3Ryb25nLWZpZWxkIGxpZ2FuZCwgc28gdGhpcyBpcyBsb3ctc3BpbiB0PHN1Yj4yZzwvc3ViPjxzdXA+Njwvc3VwPi5cIn0sXG4gICAge2Y6IFwiW0Zle04oU2lNZTxzdWI+Mzwvc3ViPik8c3ViPjI8L3N1Yj59PHN1Yj4zPC9zdWI+XVwiLCBuOiAxMSwgdzogXCJGZShJSUkpIGlzIGQ8c3VwPjU8L3N1cD46IDUgKyAzIMOXIDIgPSAxMS5cIiwgcjogXCJjcm93ZFwiLCB4OiBcIlRocmVlIHZlcnkgYnVsa3kgYW1pZGVzIGhvbGQgaXJvbiBhdCBhIGNvb3JkaW5hdGlvbiBudW1iZXIgb2YgdGhyZWUuXCJ9LFxuICAgIHtmOiBcIltGZShDTyk8c3ViPjU8L3N1Yj5dXCIsIG46IDE4LCB3OiBcIkZlKDApIGlzIGQ8c3VwPjg8L3N1cD46IDggKyA1IMOXIDIgPSAxOC5cIiwgcjogXCJrMThcIiwgeDogXCJJdCBpcyBkPHN1cD44PC9zdXA+LCBidXQgbm90IHNxdWFyZSBwbGFuYXIuIEVsZWN0cm9uLXJpY2ggRmUoMCkgYmFjay1ib25kcyB3ZWxsIGVub3VnaCB0byBob2xkIGEgZmlmdGggQ08uXCJ9LFxuICAgIHtmOiBcIltDdShDSDxzdWI+Mzwvc3ViPik8c3ViPjI8L3N1Yj5dPHN1cD7iiJI8L3N1cD5cIiwgbjogMTQsIHc6IFwiQ3UoSSkgaXMgZDxzdXA+MTA8L3N1cD46IDEwICsgMiDDlyAyID0gMTQuXCIsIHI6IFwiZDEwXCIsIHg6IFwiRGltZXRoeWxjdXByYXRlIGlzIGFsc28gYW4gYXRlIGNvbXBsZXg6IEN1Q0g8c3ViPjM8L3N1Yj4gKDEyIGVsZWN0cm9ucykgcGx1cyBDSDxzdWI+Mzwvc3ViPjxzdXA+4oiSPC9zdXA+LlwifSxcbiAgICB7ZjogXCJbQ3IoSDxzdWI+Mjwvc3ViPk8pPHN1Yj42PC9zdWI+XTxzdXA+Mys8L3N1cD5cIiwgbjogMTUsIHc6IFwiQ3IoSUlJKSBpcyBkPHN1cD4zPC9zdXA+OiAzICsgNiDDlyAyID0gMTUuXCIsIHI6IFwid2Vha1wiLCB4OiBcIldpdGggYSBzbWFsbCBzcGxpdHRpbmcgdGhlcmUgaXMgbm8gbmVlZCB0byBmaWxsIHQ8c3ViPjJnPC9zdWI+LiBJdHMgc2xvdyBsaWdhbmQgZXhjaGFuZ2UgY29tZXMgZnJvbSB0aGUgaGFsZi1maWxsZWQgdDxzdWI+Mmc8L3N1Yj48c3VwPjM8L3N1cD4gc2V0LCBub3QgZnJvbSB0aGUgZWxlY3Ryb24gY291bnQuXCJ9LFxuICAgIHtmOiBcIltSaENsKFBQaDxzdWI+Mzwvc3ViPik8c3ViPjM8L3N1Yj5dXCIsIG46IDE2LCB3OiBcIlJoKEkpIGlzIGQ8c3VwPjg8L3N1cD46IDggKyAyICsgMyDDlyAyID0gMTYuXCIsIHI6IFwiazE2XCIsIHg6IFwiVGhpcyBpcyBXaWxraW5zb24ncyBjYXRhbHlzdC4gSXRzIG9wZW4gc2l0ZSBpcyB3aGF0IGxldHMgaXQgcmVhY3Qgd2l0aCBIPHN1Yj4yPC9zdWI+LlwifSxcbiAgICB7ZjogXCJUaUNsPHN1Yj40PC9zdWI+XCIsIG46IDgsIHc6IFwiVGkoSVYpIGlzIGQ8c3VwPjA8L3N1cD46IDAgKyA0IMOXIDIgPSA4LlwiLCByOiBcImVhcmx5XCIsIHg6IFwiz4AgZG9uYXRpb24gZnJvbSBjaGxvcmlkZSBoZWxwcywgYnV0IFRpQ2w8c3ViPjQ8L3N1Yj4gaXMgc3RpbGwgYSBzdHJvbmcgTGV3aXMgYWNpZC4gSXQgYWNjZXB0cyBDbDxzdXA+4oiSPC9zdXA+IHRvIGZvcm0gW1RpQ2w8c3ViPjY8L3N1Yj5dPHN1cD4y4oiSPC9zdXA+LCBhbiBhdGUgY29tcGxleC5cIn0sXG4gICAge2Y6IFwiW0NvKM63PHN1cD41PC9zdXA+LUM8c3ViPjU8L3N1Yj5IPHN1Yj41PC9zdWI+KTxzdWI+Mjwvc3ViPl1cIiwgbjogMTksIHc6IFwiQ28oSUkpIGlzIGQ8c3VwPjc8L3N1cD46IDcgKyAyIMOXIDYgPSAxOS5cIiwgcjogXCJjcFwiLCB4OiBcIkl0IGdpdmVzIHVwIHRoZSAxOXRoIGVsZWN0cm9uIGVhc2lseSBhbmQgaXMgdXNlZCBhcyBhIHJlZHVjaW5nIGFnZW50LlwifV07XG4gIGZ1bmN0aW9uIGRpYWdub3NlKCkge1xuICAgIGNvbnN0IHJvb3QgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyBsZXQgaSA9IDAsIHJpZ2h0ID0gMCwgY2xlYW4gPSB0cnVlO1xuICAgIGNvbnN0IGJ0biA9ICh0LCBwKSA9PiB7IGNvbnN0IGIgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiYnV0dG9uXCIpOyBiLmNsYXNzTmFtZSA9IFwiZWMtYnRuXCIgKyAocCA/IFwiIGVjLXByaW1hcnlcIiA6IFwiXCIpOyBiLmlubmVySFRNTCA9IHQ7IHJldHVybiBiOyB9O1xuICAgIGNvbnN0IGJhZCA9IHQgPT4gYDxiIHN0eWxlPVwiY29sb3I6JHtSRUR9XCI+Tm90IHF1aXRlLjwvYj4gJHt0fWA7XG4gICAgZnVuY3Rpb24gc2hvdygpIHtcbiAgICAgIGNvbnN0IGMgPSBjYXNlc1tpXTsgY2xlYW4gPSB0cnVlOyByb290LnJlcGxhY2VDaGlsZHJlbigpO1xuICAgICAgY29uc3QgaGVhZCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7IGhlYWQuY2xhc3NOYW1lID0gXCJlYy1jYXJkXCI7IGhlYWQuaW5uZXJIVE1MID0gYDxkaXYgY2xhc3M9XCJlYy1zbWFsbFwiPkNvbXBsZXggJHtpICsgMX0gb2YgJHtjYXNlcy5sZW5ndGh9PC9kaXY+PGRpdiBjbGFzcz1cImVjLWZvcm11bGFcIj4ke2MuZn08L2Rpdj5gO1xuICAgICAgY29uc3QgcTEgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyBxMS5jbGFzc05hbWUgPSBcImVjLXFcIjtcbiAgICAgIGNvbnN0IGlucCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJpbnB1dFwiKTsgaW5wLnR5cGUgPSBcIm51bWJlclwiOyBpbnAubWluID0gMDsgaW5wLm1heCA9IDMwOyBpbnAuc2V0QXR0cmlidXRlKFwiYXJpYS1sYWJlbFwiLCBcIkVsZWN0cm9uIGNvdW50XCIpO1xuICAgICAgY29uc3Qgb2sgPSBidG4oXCJDaGVja1wiLCB0cnVlKSwgZmIgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwicFwiKTsgZmIuc2V0QXR0cmlidXRlKFwiYXJpYS1saXZlXCIsIFwicG9saXRlXCIpO1xuICAgICAgY29uc3QgbGFiID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImJcIik7IGxhYi50ZXh0Q29udGVudCA9IFwiMS4gSG93IG1hbnkgdmFsZW5jZSBlbGVjdHJvbnMgYXJlIGF0IHRoZSBtZXRhbD8gXCI7IHExLmFwcGVuZChsYWIsIGlucCwgb2spO1xuICAgICAgbGV0IG1pc3MgPSAwO1xuICAgICAgY29uc3QgY2hlY2sgPSAoKSA9PiB7XG4gICAgICAgIGlmIChpbnAudmFsdWUgPT09IFwiXCIpIHJldHVybjtcbiAgICAgICAgaWYgKCtpbnAudmFsdWUgPT09IGMubikgeyBpbnAuZGlzYWJsZWQgPSBvay5kaXNhYmxlZCA9IHRydWU7IGZiLmlubmVySFRNTCA9IGA8Yj5Db3JyZWN0LjwvYj4gJHtjLnd9YDsgc2Vjb25kKGMpOyB9XG4gICAgICAgIGVsc2UgeyBjbGVhbiA9IGZhbHNlOyBtaXNzKys7IGZiLmlubmVySFRNTCA9IGJhZChtaXNzID09PSAxID8gXCJGaW5kIHRoZSBveGlkYXRpb24gc3RhdGUgZmlyc3QsIHRoZW4gdGhlIGQgY291bnQgKGdyb3VwIG51bWJlciBtaW51cyBveGlkYXRpb24gc3RhdGUpLCB0aGVuIGFkZCB0aGUgZWxlY3Ryb25zIGZyb20gZWFjaCBsaWdhbmQuXCIgOiBgJHtjLnd9IEVudGVyICR7Yy5ufSB0byBjYXJyeSBvbi5gKTsgfVxuICAgICAgfTtcbiAgICAgIG9rLm9uY2xpY2sgPSBjaGVjazsgaW5wLmFkZEV2ZW50TGlzdGVuZXIoXCJrZXlkb3duXCIsIGUgPT4geyBpZiAoZS5rZXkgPT09IFwiRW50ZXJcIikgY2hlY2soKTsgfSk7IGlucC5hZGRFdmVudExpc3RlbmVyKFwiaW5wdXRcIiwgZSA9PiBlLnN0b3BQcm9wYWdhdGlvbigpKTtcbiAgICAgIHJvb3QuYXBwZW5kKGhlYWQsIHExLCBmYik7XG4gICAgfVxuICAgIGZ1bmN0aW9uIHNlY29uZChjKSB7XG4gICAgICBjb25zdCBxMiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7IHEyLmNsYXNzTmFtZSA9IFwiZWMtcVwiOyBxMi5pbm5lckhUTUwgPSBcIjxiPjIuIFdoYXQgYmVzdCBleHBsYWlucyB0aGlzIGNvdW50PzwvYj5cIjtcbiAgICAgIGNvbnN0IG9wdHMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyBvcHRzLmNsYXNzTmFtZSA9IFwiZWMtb3B0c1wiOyBjb25zdCBmYiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJwXCIpOyBmYi5zZXRBdHRyaWJ1dGUoXCJhcmlhLWxpdmVcIiwgXCJwb2xpdGVcIik7XG4gICAgICBmb3IgKGNvbnN0IGsgaW4gcmVhc29ucykgeyBjb25zdCBiID0gYnRuKHJlYXNvbnNba10pOyBiLm9uY2xpY2sgPSAoKSA9PiB7XG4gICAgICAgIGlmIChrICE9PSBjLnIpIHsgY2xlYW4gPSBmYWxzZTsgYi5kaXNhYmxlZCA9IHRydWU7IGZiLmlubmVySFRNTCA9IGJhZChcIlRoaW5rIGFib3V0IHRoZSBtZXRhbCdzIGdyb3VwLCBpdHMgZCBjb3VudCwgYW5kIHRoZSBmaWVsZCBzdHJlbmd0aCBhbmQgc2l6ZSBvZiB0aGUgbGlnYW5kcy5cIik7IHJldHVybjsgfVxuICAgICAgICBvcHRzLnF1ZXJ5U2VsZWN0b3JBbGwoXCJidXR0b25cIikuZm9yRWFjaCh4ID0+IHguZGlzYWJsZWQgPSB0cnVlKTsgYi5jbGFzc0xpc3QuYWRkKFwiZWMtcmlnaHRcIik7IGlmIChjbGVhbikgcmlnaHQrKztcbiAgICAgICAgZmIuaW5uZXJIVE1MID0gYDxiPkNvcnJlY3QuPC9iPiAke2MueH1gO1xuICAgICAgICBjb25zdCBsYXN0ID0gaSA9PT0gY2FzZXMubGVuZ3RoIC0gMSwgbnggPSBidG4obGFzdCA/IFwiU3RhcnQgYWdhaW5cIiA6IFwiTmV4dCBjb21wbGV4XCIsIHRydWUpO1xuICAgICAgICBpZiAobGFzdCkgeyBjb25zdCBwID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcInBcIik7IHAuaW5uZXJIVE1MID0gYDxiPiR7cmlnaHR9IG9mICR7Y2FzZXMubGVuZ3RofSBjb21wbGV4ZXMgcmlnaHQgZmlyc3QgdGltZS48L2I+YDsgcm9vdC5hcHBlbmQocCk7IH1cbiAgICAgICAgbngub25jbGljayA9ICgpID0+IHsgaWYgKGxhc3QpIHsgaSA9IDA7IHJpZ2h0ID0gMDsgfSBlbHNlIGkrKzsgc2hvdygpOyB9OyByb290LmFwcGVuZChueCk7IH07IG9wdHMuYXBwZW5kKGIpOyB9XG4gICAgICByb290LmFwcGVuZChxMiwgb3B0cywgZmIpO1xuICAgIH1cbiAgICBzaG93KCk7IHJldHVybiByb290O1xuICB9XG5cbiAgLy8gLS0tLS0tLS0tLSBBdGUgYnVpbGRlclxuICBjb25zdCBhY2lkcyA9IFtcbiAgICB7dDogXCJBbChDSOKCgynigoNcIiwgYzogXCJBbFwiLCBlbDogXCJhbHVtaW51bVwiLCBhdGU6IFwiYWx1bWluYXRlXCIsIGw6IFwiQ0gzXCIsIG46IDMsIGJhc2U6IDAsIG94OiAzLCBkOiBudWxsLCBtYXg6IDEsIHRhcmdldDogOCwgbm90ZTogXCJUaGUgZW1wdHkgM3Agb3JiaXRhbCBvZiBhbHVtaW51bSBpcyBub3cgZmlsbGVkLiBUaGUgbWV0aHlsIGdyb3VwcyBhcmUgbW9yZSBudWNsZW9waGlsaWMgdGhhbiBpbiBBbChDSDxzdWI+Mzwvc3ViPik8c3ViPjM8L3N1Yj4sIGFuZCB0aGUgYWx1bWludW0gaXMgbm8gbG9uZ2VyIGEgTGV3aXMgYWNpZC5cIn0sXG4gICAge3Q6IFwiQWxI4oKDXCIsIGM6IFwiQWxcIiwgZWw6IFwiYWx1bWludW1cIiwgYXRlOiBcImFsdW1pbmF0ZVwiLCBsOiBcIkhcIiwgbjogMywgYmFzZTogMCwgb3g6IDMsIGQ6IG51bGwsIG1heDogMSwgdGFyZ2V0OiA4LCBub3RlOiBcIkFsSDxzdWI+Mzwvc3ViPiBpcyBhbiBlbGVjdHJvcGhpbGUuIFRoZSBhbHVtaW5hdGUgaXMgYSBudWNsZW9waGlsZTogd2l0aCBIPHN1cD7iiJI8L3N1cD4gYXMgdGhlIGRvbm9yLCB0aGlzIGlzIHRoZSBhbmlvbiBvZiBMaUFsSDxzdWI+NDwvc3ViPiwgYSBzdHJvbmcgaHlkcmlkZSBkb25vci5cIn0sXG4gICAge3Q6IFwiQihDSOKCgynigoNcIiwgYzogXCJCXCIsIGVsOiBcImJvcmFuZVwiLCBhdGU6IFwiYm9yYXRlXCIsIGw6IFwiQ0gzXCIsIG46IDMsIGJhc2U6IDAsIG94OiAzLCBkOiBudWxsLCBtYXg6IDEsIHRhcmdldDogOCwgbm90ZTogXCJXaXRoIENIPHN1Yj4zPC9zdWI+PHN1cD7iiJI8L3N1cD4sIHRoaXMgaXMgdGhlIGNsYXNzaWMgYXRlIGNvbXBsZXgsIHRldHJhbWV0aHlsYm9yYXRlLiBGb3VyLWNvb3JkaW5hdGUgYm9yb24gaGFzIG5vIGVtcHR5IG9yYml0YWwsIHNvIGl0IGNhbiB0cmFuc2ZlciBhIGdyb3VwIGJ1dCBub3QgYWNjZXB0IG9uZS5cIn0sXG4gICAge3Q6IFwiTWcoQ0jigoMp4oKCXCIsIGM6IFwiTWdcIiwgZWw6IFwibWFnbmVzaXVtXCIsIGF0ZTogXCJtYWduZXNhdGVcIiwgbDogXCJDSDNcIiwgbjogMiwgYmFzZTogMCwgb3g6IDIsIGQ6IG51bGwsIG1heDogMiwgdGFyZ2V0OiA4LCBub3RlOiBcIk9yZ2Fub21hZ25lc2l1bSBhdGUgY29tcGxleGVzIGFyZSB1c3VhbGx5IGNhbGxlZCA8aT5tYWduZXNpYXRlczwvaT4gaW4gdGhlIGxpdGVyYXR1cmU7IDxpPm1hZ25lc2F0ZTwvaT4gaXMgdGhlIElVUEFDIGZvcm0uXCJ9LFxuICAgIHt0OiBcIlpuKENI4oKDKeKCglwiLCBjOiBcIlpuXCIsIGVsOiBcInppbmNcIiwgYXRlOiBcInppbmNhdGVcIiwgbDogXCJDSDNcIiwgbjogMiwgYmFzZTogMTAsIG94OiAyLCBkOiAxMCwgbWF4OiAyLCB0YXJnZXQ6IDE4LCBub3RlOiBcIlppbmMgaGFzIGVtcHR5IDRwIG9yYml0YWxzLCBzbyBpdCBhY2NlcHRzIG9uZSBkb25vciBhbmQgdGhlbiBhbm90aGVyLiBaaW5jYXRlcyB0cmFuc2ZlciBhbGt5bCBncm91cHMgZmFzdGVyIHRoYW4gbmV1dHJhbCBkaWFsa3lsemluY3MuXCJ9LFxuICAgIHt0OiBcIkN1Q0jigoNcIiwgYzogXCJDdVwiLCBlbDogXCJjb3BwZXJcIiwgYXRlOiBcImN1cHJhdGVcIiwgbDogXCJDSDNcIiwgbjogMSwgYmFzZTogMTAsIG94OiAxLCBkOiAxMCwgbWF4OiAxLCB0YXJnZXQ6IDE4LCBub3RlOiBcIldpdGggQ0g8c3ViPjM8L3N1Yj48c3VwPuKIkjwvc3VwPiwgdGhpcyBpcyB0aGUgYW5pb24gb2YgdGhlIEdpbG1hbiByZWFnZW50LiBUaGUgY3VwcmF0ZSBpcyBzb2x1YmxlIGluIGV0aGVyOyBtZXRoeWxjb3BwZXIgaXMgbm90LlwifSxcbiAgICB7dDogXCJUaUNs4oKEXCIsIGM6IFwiVGlcIiwgZWw6IFwidGl0YW5pdW1cIiwgYXRlOiBcInRpdGFuYXRlXCIsIGw6IFwiQ2xcIiwgbjogNCwgYmFzZTogMCwgb3g6IDQsIGQ6IDAsIG1heDogMiwgdGFyZ2V0OiAxOCwgbm90ZTogXCJDaGxvcmlkZSBnaXZlcyB3ZWxsLWtub3duIGNobG9yaWRvdGl0YW5hdGUgc2FsdHMuIFdpdGggQ0g8c3ViPjM8L3N1Yj48c3VwPuKIkjwvc3VwPiBvciBIPHN1cD7iiJI8L3N1cD4sIHN1YnN0aXR1dGlvbiBvZiBjaGxvcmlkZSBvciByZWR1Y3Rpb24gb2YgdGl0YW5pdW0gd291bGQgY29tcGV0ZS5cIn0sXG4gICAge3Q6IFwiTmkoQ08p4oKEXCIsIGM6IFwiTmlcIiwgZWw6IFwibmlja2VsXCIsIGF0ZTogXCJuaWNrZWxhdGVcIiwgbDogXCJDT1wiLCBuOiA0LCBiYXNlOiAxMCwgb3g6IDAsIGQ6IDEwLCBtYXg6IDAsIHRhcmdldDogMTgsIG5vdGU6IFwiXCJ9XTtcbiAgY29uc3QgZG9ub3JzID0ge0NIMzogXCJDSOKCg+KBu1wiLCBIOiBcIkjigbtcIiwgQ2w6IFwiQ2zigbtcIn07XG4gIGZ1bmN0aW9uIGF0ZUJ1aWxkZXIoKSB7XG4gICAgY29uc3Qgc3QgPSB7YTogMCwgeDogXCJDSDNcIiwgbjogMH0sIHJvb3QgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpLCBjdGwgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpLCBvdXQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyBjdGwuY2xhc3NOYW1lID0gXCJlYy1waWNrZXJcIjtcbiAgICBjb25zdCBzZWwgPSBwYWlycyA9PiB7IGNvbnN0IGUgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwic2VsZWN0XCIpOyBmb3IgKGNvbnN0IFt2LCB0XSBvZiBwYWlycykgZS5hcHBlbmQobmV3IE9wdGlvbih0LCB2KSk7IHJldHVybiBlOyB9O1xuICAgIGNvbnN0IG1rID0gKGxhYiwgbm9kZSkgPT4geyBjb25zdCBsID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImxhYmVsXCIpOyBjb25zdCB0ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcInNwYW5cIik7IHQudGV4dENvbnRlbnQgPSBsYWI7IGwuYXBwZW5kKHQsIG5vZGUpOyByZXR1cm4gbDsgfTtcbiAgICBjb25zdCBzQSA9IHNlbChhY2lkcy5tYXAoKGEsIGkpID0+IFtpLCBhLnRdKSksIHNYID0gc2VsKE9iamVjdC5lbnRyaWVzKGRvbm9ycykpO1xuICAgIHNBLmFkZEV2ZW50TGlzdGVuZXIoXCJpbnB1dFwiLCBlID0+IHsgZS5zdG9wUHJvcGFnYXRpb24oKTsgc3QuYSA9ICtzQS52YWx1ZTsgc3QubiA9IDA7IG1zZyA9IFwiXCI7IGRyYXcoKTsgfSk7IHNYLmFkZEV2ZW50TGlzdGVuZXIoXCJpbnB1dFwiLCBlID0+IHsgZS5zdG9wUHJvcGFnYXRpb24oKTsgc3QueCA9IHNYLnZhbHVlOyBkcmF3KCk7IH0pO1xuICAgIGNvbnN0IGJzID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTsgYnMuY2xhc3NOYW1lID0gXCJlYy1idG5zXCI7IGxldCBtc2cgPSBcIlwiO1xuICAgIGNvbnN0IHBsdXMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiYnV0dG9uXCIpLCBtaW51cyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJidXR0b25cIik7IHBsdXMuY2xhc3NOYW1lID0gXCJlYy1idG4gZWMtcHJpbWFyeVwiOyBtaW51cy5jbGFzc05hbWUgPSBcImVjLWJ0blwiOyBtaW51cy50ZXh0Q29udGVudCA9IFwiUmVtb3ZlIGRvbm9yXCI7XG4gICAgcGx1cy5vbmNsaWNrID0gKCkgPT4ge1xuICAgICAgY29uc3QgYSA9IGFjaWRzW3N0LmFdO1xuICAgICAgaWYgKHN0Lm4gPCBhLm1heCkgeyBzdC5uKys7IG1zZyA9IFwiXCI7IH1cbiAgICAgIGVsc2UgbXNnID0gYS5tYXggPT09IDAgPyBcIk5pY2tlbCBhbHJlYWR5IGhhcyAxOCBlbGVjdHJvbnMgYW5kIG5vIGxvdy1lbmVyZ3kgZW1wdHkgb3JiaXRhbC4gQSBkb25vciB3b3VsZCBoYXZlIHRvIHJlcGxhY2UgYSBDTywgb3IgYXR0YWNrIHRoZSBjYXJib24gb2YgYSBDTyBsaWdhbmQgaW5zdGVhZC5cIlxuICAgICAgICA6IGEudGFyZ2V0ID09PSA4ID8gYCR7YS5lbCA9PT0gXCJib3JhbmVcIiA/IFwiQm9yb25cIiA6IGEuZWxbMF0udG9VcHBlckNhc2UoKSArIGEuZWwuc2xpY2UoMSl9IG5vdyBoYXMgYSBmdWxsIG9jdGV0LCBzbyB0aGVyZSBpcyBubyBsb3ctZW5lcmd5IGVtcHR5IG9yYml0YWwgbGVmdCBmb3IgYW5vdGhlciBkb25vci5gXG4gICAgICAgIDogYS5jID09PSBcIkN1XCIgPyBcIldpdGggb3JkaW5hcnkgYWxreWwgZ3JvdXBzLCBjb3BwZXIoSSkgcHJlZmVycyB0byBzdG9wIGF0IHRoZSBsaW5lYXIsIDE0LWVsZWN0cm9uIGN1cHJhdGUuXCJcbiAgICAgICAgOiBhLmMgPT09IFwiVGlcIiA/IFwiVGl0YW5pdW0gaXMgbm93IHNpeC1jb29yZGluYXRlLiBJdCBoYXMgb25seSAxMiBlbGVjdHJvbnMsIGJ1dCB0aGVyZSBpcyBubyByb29tIGZvciBtb3JlIGxpZ2FuZHM6IGNvb3JkaW5hdGlvbiBudW1iZXIsIG5vdCBlbGVjdHJvbiBjb3VudCwgc2V0cyB0aGUgbGltaXQuXCJcbiAgICAgICAgOiBcIlppbmMgbm93IGhhcyAxOCBlbGVjdHJvbnMsIGFuZCBhbGwgb2YgaXRzIHZhbGVuY2Ugb3JiaXRhbHMgYXJlIGluIHVzZS5cIjtcbiAgICAgIGRyYXcoKTsgfTtcbiAgICBtaW51cy5vbmNsaWNrID0gKCkgPT4geyBpZiAoc3QubiA+IDApIHN0Lm4tLTsgbXNnID0gXCJcIjsgZHJhdygpOyB9O1xuICAgIGJzLmFwcGVuZChwbHVzLCBtaW51cyk7IGN0bC5hcHBlbmQobWsoXCJMZXdpcyBhY2lkXCIsIHNBKSwgbWsoXCJBbmlvbmljIGRvbm9yXCIsIHNYKSk7IHJvb3QuYXBwZW5kKGN0bCwgYnMsIG91dCk7XG4gICAgZnVuY3Rpb24gZHJhdygpIHtcbiAgICAgIGNvbnN0IGEgPSBhY2lkc1tzdC5hXSwgY24gPSBhLm4gKyBzdC5uLCBxID0gLXN0Lm47IHBsdXMuaW5uZXJIVE1MID0gYEFkZCAke2Rvbm9yc1tzdC54XX1gOyBtaW51cy5kaXNhYmxlZCA9IHN0Lm4gPT09IDA7XG4gICAgICBjb25zdCB0ID0ge307IHRbYS5sXSA9IGEubjsgaWYgKHN0Lm4pIHRbc3QueF0gPSAodFtzdC54XSB8fCAwKSArIHN0Lm47XG4gICAgICBjb25zdCBscyA9IE9iamVjdC5lbnRyaWVzKHQpLm1hcCgoW2ssIG5dKSA9PiAoe2ssIG4sIC4uLkxba119KSk7XG4gICAgICBjb25zdCBmb3JtID0gWy4uLmxzXS5zb3J0KChwLCByKSA9PiBwLnIgLSByLnIpLm1hcChsID0+IGwubiA+IDEgPyAobC5wYXIgPyBgKCR7c3ViKGwuZil9KTxzdWI+JHtsLm59PC9zdWI+YCA6IGAke2wuZn08c3ViPiR7bC5ufTwvc3ViPmApIDogKGwucGFyICYmIGxzLmxlbmd0aCA+IDEgPyBgKCR7c3ViKGwuZil9KWAgOiBzdWIobC5mKSkpLmpvaW4oXCJcIik7XG4gICAgICBjb25zdCBuYW1lID0gWy4uLmxzXS5zb3J0KChwLCByKSA9PiBwLmEgPCByLmEgPyAtMSA6IDEpLm1hcChwcmVmaXgpLmpvaW4oXCJcIik7XG4gICAgICBjb25zdCBmdWxsID0gc3QubiA/IGAke25hbWV9PGIgc3R5bGU9XCJjb2xvcjoke1JFRH1cIj4ke2EuYXRlfTwvYj4oJHtzdC5ufeKIkilgIDogYCR7bmFtZX0ke2EuZWx9YDtcbiAgICAgIGNvbnN0IGUwID0gYS5iYXNlICsgMiAqIGEubiwgZSA9IGUwICsgMiAqIHN0Lm47XG4gICAgICAvLyBkcmF3aW5nXG4gICAgICBjb25zdCBXID0gMjUwLCBIID0gMjIwLCBjeCA9IDEyNSwgY3kgPSAxMTAsIFIgPSA2NjtcbiAgICAgIGNvbnN0IGFuZyA9IHsxOiBbMF0sIDI6IFswLCAxODBdLCAzOiBbOTAsIDIxMCwgMzMwXSwgNDogWzkwLCAyMDAsIDI1MCwgMzQwXSwgNTogWzkwLCAyNzAsIDE4MCwgMzMwLCAyMF0sIDY6IFs5MCwgMjcwLCAyMCwgMTYwLCAyMDAsIDM0MF19W2NuXTtcbiAgICAgIGNvbnN0IG9yZGVyID0gYW5nLm1hcCgodiwgaSkgPT4gaSksIG53ID0gbmV3IFNldChvcmRlci5zbGljZSgtc3QubiB8fCBjbikpOyBpZiAoIXN0Lm4pIG53LmNsZWFyKCk7XG4gICAgICBsZXQgcyA9IGA8c3ZnIHZpZXdCb3g9XCIwIDAgJHtXfSAke0h9XCIgc3R5bGU9XCJ3aWR0aDoke1d9cHg7bWF4LXdpZHRoOjEwMCU7YmFja2dyb3VuZDojRkZGO2JvcmRlcjoxcHggc29saWQgI2QwZDBkMDtib3JkZXItcmFkaXVzOjRweFwiIHJvbGU9XCJpbWdcIiBhcmlhLWxhYmVsPVwiU3RydWN0dXJlIHdpdGggJHtjbn0gbGlnYW5kcywgJHtzdC5ufSBvZiB0aGVtIG5ld2x5IGFkZGVkXCI+YDtcbiAgICAgIGNvbnN0IFAgPSBhbmcubWFwKHYgPT4gW2N4ICsgUiAqIE1hdGguY29zKHYgKiBNYXRoLlBJIC8gMTgwKSwgY3kgLSBSICogTWF0aC5zaW4odiAqIE1hdGguUEkgLyAxODApXSk7XG4gICAgICBQLmZvckVhY2goKHAsIGkpID0+IHMgKz0gYDxsaW5lIHgxPVwiJHtjeH1cIiB5MT1cIiR7Y3l9XCIgeDI9XCIke3BbMF19XCIgeTI9XCIke3BbMV19XCIgc3Ryb2tlPVwiJHtudy5oYXMoaSkgPyBSRUQgOiBcIiMwMDBcIn1cIiBzdHJva2Utd2lkdGg9XCIke253LmhhcyhpKSA/IDMuNSA6IDIuNX1cIi8+YCk7XG4gICAgICBQLmZvckVhY2goKHAsIGkpID0+IHsgY29uc3QgayA9IG53LmhhcyhpKSA/IHN0LnggOiBhLmwsIFQgPSB7Q0gzOiBcIk1lXCIsIEg6IFwiSFwiLCBDbDogXCJDbFwiLCBDTzogXCJDT1wifVtrXTsgcyArPSBgPGNpcmNsZSBjeD1cIiR7cFswXX1cIiBjeT1cIiR7cFsxXX1cIiByPVwiMThcIiBmaWxsPVwiJHtudy5oYXMoaSkgPyBSRUQgOiBcIiNGRkZcIn1cIiBzdHJva2U9XCIke253LmhhcyhpKSA/IFJFRCA6IFwiIzAwMFwifVwiIHN0cm9rZS13aWR0aD1cIjEuNVwiLz48dGV4dCB4PVwiJHtwWzBdfVwiIHk9XCIke3BbMV0gKyA1fVwiIHRleHQtYW5jaG9yPVwibWlkZGxlXCIgZm9udC1zaXplPVwiMTRcIiBmb250LXdlaWdodD1cIjYwMFwiIGZpbGw9XCIke253LmhhcyhpKSA/IFwiI0ZGRlwiIDogXCIjMDAwXCJ9XCI+JHtUfTwvdGV4dD5gOyB9KTtcbiAgICAgIHMgKz0gYDxjaXJjbGUgY3g9XCIke2N4fVwiIGN5PVwiJHtjeX1cIiByPVwiMjFcIiBmaWxsPVwiJHtEQVJLfVwiLz48dGV4dCB4PVwiJHtjeH1cIiB5PVwiJHtjeSArIDV9XCIgdGV4dC1hbmNob3I9XCJtaWRkbGVcIiBmb250LXNpemU9XCIxNVwiIGZvbnQtd2VpZ2h0PVwiNjAwXCIgZmlsbD1cIiNGRkZcIj4ke2EuY308L3RleHQ+YDtcbiAgICAgIGlmIChzdC5uKSBzICs9IGA8cGF0aCBkPVwiTTI4LDE0IEgxNiBWMjA2IEgyOCBNMjEwLDE0IEgyMjIgVjIwNiBIMjEwXCIgZmlsbD1cIm5vbmVcIiBzdHJva2U9XCIjMDAwXCIgc3Ryb2tlLXdpZHRoPVwiMlwiLz48dGV4dCB4PVwiMjI2XCIgeT1cIjIyXCIgdGV4dC1hbmNob3I9XCJzdGFydFwiIGZvbnQtc2l6ZT1cIjE1XCIgZm9udC13ZWlnaHQ9XCI2MDBcIiBmaWxsPVwiJHtSRUR9XCI+JHtzdC5uID4gMSA/IHN0Lm4gOiBcIlwifeKIkjwvdGV4dD5gO1xuICAgICAgcyArPSBcIjwvc3ZnPlwiO1xuICAgICAgY29uc3Qgcm93ID0gKG5tLCB2MCwgdjEpID0+IGA8dHI+PHRkPiR7bm19PC90ZD48dGQ+JHt2MH08L3RkPjx0ZCR7djAgIT09IHYxID8gYCBzdHlsZT1cImNvbG9yOiR7UkVEfTtmb250LXdlaWdodDo2MDBcImAgOiBcIlwifT4ke3YxfTwvdGQ+PC90cj5gO1xuICAgICAgbGV0IGViID0gYDxzdmcgdmlld0JveD1cIjAgMCA0MDAgNDRcIiBzdHlsZT1cIndpZHRoOjEwMCU7bWF4LXdpZHRoOjQwMHB4O2Rpc3BsYXk6YmxvY2tcIiByb2xlPVwiaW1nXCIgYXJpYS1sYWJlbD1cIiR7ZX0gb2YgJHthLnRhcmdldH0gZWxlY3Ryb25zXCI+YDsgY29uc3QgYncgPSAzOTAgLyBhLnRhcmdldDtcbiAgICAgIGZvciAobGV0IGkgPSAwOyBpIDwgYS50YXJnZXQ7IGkrKykgZWIgKz0gYDxyZWN0IHg9XCIkezQgKyBpICogYnd9XCIgeT1cIjZcIiB3aWR0aD1cIiR7YncgLSAzfVwiIGhlaWdodD1cIjE2XCIgcng9XCIyXCIgZmlsbD1cIiR7aSA8IGUwID8gREFSSyA6IGkgPCBlID8gUkVEIDogXCIjRTNFM0UzXCJ9XCIvPmA7XG4gICAgICBlYiArPSBgPHRleHQgeD1cIjRcIiB5PVwiMzlcIiBmb250LXNpemU9XCIxM1wiIGZpbGw9XCIke0lOS31cIj4ke2V9IG9mICR7YS50YXJnZXR9IGVsZWN0cm9uczwvdGV4dD48L3N2Zz5gO1xuICAgICAgb3V0LmlubmVySFRNTCA9IGA8ZGl2IGNsYXNzPVwiZWMtYXRlXCI+PGRpdj4ke3N9PC9kaXY+PGRpdiBjbGFzcz1cImVjLWF0ZS1pbmZvXCI+PGRpdiBjbGFzcz1cImVjLWNhcmRcIj48ZGl2IGNsYXNzPVwiZWMtZm9ybXVsYVwiPiR7c3QubiA/IFwiW1wiIDogYS5jID09PSBcIk5pXCIgPyBcIltcIiA6IFwiXCJ9JHthLmN9JHtmb3JtfSR7c3QubiA/IGBdPHN1cD4ke2NoZyhxKX08L3N1cD5gIDogYS5jID09PSBcIk5pXCIgPyBcIl1cIiA6IFwiXCJ9PC9kaXY+PGRpdiBjbGFzcz1cImVjLW5hbWVcIj4ke2Z1bGx9PC9kaXY+PC9kaXY+XG4gICAgICAgIDx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtIGVjLXRhYmxlXCI+PHRoZWFkPjx0cj48dGg+PC90aD48dGg+TGV3aXMgYWNpZDwvdGg+PHRoPk5vdzwvdGg+PC90cj48L3RoZWFkPjx0Ym9keT4ke3JvdyhcIkVsZWN0cm9uIGNvdW50XCIsIGUwLCBlKX0ke3JvdyhcIkNvb3JkaW5hdGlvbiBudW1iZXJcIiwgYS5uLCBjbil9JHtyb3coXCJDaGFyZ2VcIiwgXCIwXCIsIGNoZyhxKSl9JHtyb3coXCJPeGlkYXRpb24gc3RhdGVcIiwgc2lnbmVkKGEub3gpLCBzaWduZWQoYS5veCkpfSR7YS5kID09PSBudWxsID8gXCJcIiA6IHJvdyhcImQgY291bnRcIiwgYGQ8c3VwPiR7YS5kfTwvc3VwPmAsIGBkPHN1cD4ke2EuZH08L3N1cD5gKX08L3Rib2R5PjwvdGFibGU+JHtlYn08L2Rpdj48L2Rpdj5cbiAgICAgICAgJHttc2cgPyBgPHA+PGIgc3R5bGU9XCJjb2xvcjoke1JFRH1cIj5ObyBtb3JlIGRvbm9ycy48L2I+ICR7bXNnfTwvcD5gIDogXCJcIn08cD4ke3N0Lm4gPyBhLm5vdGUgOiBhLm1heCA/IGBBIExld2lzIGFjaWQsICR7YS50YXJnZXQgLSBlMH0gZWxlY3Ryb25zIHNob3J0IG9mICR7YS50YXJnZXR9LiBBZGQgYSBkb25vci5gIDogXCJOb3QgYSBMZXdpcyBhY2lkIGluIHRoZSB1c3VhbCBzZW5zZS4gVHJ5IGFkZGluZyBhIGRvbm9yLlwifTwvcD5gO1xuICAgIH1cbiAgICBkcmF3KCk7IHJldHVybiByb290O1xuICB9XG4gIC8vIC0tLS0tLS0tLS0gV2VybmVyIGFjdGl2aXR5LiBuOiB0b3RhbCBjaGxvcmlkZXMsIGZyZWU6IHByZWNpcGl0YXRlZCBhdCBvbmNlXG4gIGNvbnN0IHdlciA9IFtcbiAgICB7ZjogXCJDb0NsPHN1Yj4zPC9zdWI+wrc2Tkg8c3ViPjM8L3N1Yj5cIiwgbTogXCJDb1wiLCBveDogMywgbjogMywgZnJlZTogMywgbDogW1wiTkgzXCIsIDZdfSwge2Y6IFwiQ29DbDxzdWI+Mzwvc3ViPsK3NE5IPHN1Yj4zPC9zdWI+XCIsIG06IFwiQ29cIiwgb3g6IDMsIG46IDMsIGZyZWU6IDEsIGw6IFtcIk5IM1wiLCA0XX0sXG4gICAge2Y6IFwiUHRDbDxzdWI+NDwvc3ViPsK3Nk5IPHN1Yj4zPC9zdWI+XCIsIG06IFwiUHRcIiwgb3g6IDQsIG46IDQsIGZyZWU6IDQsIGw6IFtcIk5IM1wiLCA2XX0sIHtmOiBcIlB0Q2w8c3ViPjQ8L3N1Yj7CtzROSDxzdWI+Mzwvc3ViPlwiLCBtOiBcIlB0XCIsIG94OiA0LCBuOiA0LCBmcmVlOiAyLCBsOiBbXCJOSDNcIiwgNF19LFxuICAgIHtmOiBcIlB0Q2w8c3ViPjQ8L3N1Yj7CtzJOSDxzdWI+Mzwvc3ViPlwiLCBtOiBcIlB0XCIsIG94OiA0LCBuOiA0LCBmcmVlOiAwLCBsOiBbXCJOSDNcIiwgMl19LCB7ZjogXCJQdENsPHN1Yj4yPC9zdWI+wrc0Tkg8c3ViPjM8L3N1Yj5cIiwgbTogXCJQdFwiLCBveDogMiwgbjogMiwgZnJlZTogMiwgbDogW1wiTkgzXCIsIDRdfSxcbiAgICB7ZjogXCJDckNsPHN1Yj4zPC9zdWI+wrc2SDxzdWI+Mjwvc3ViPk8gKHZpb2xldClcIiwgbTogXCJDclwiLCBveDogMywgbjogMywgZnJlZTogMywgbDogW1wiSDJPXCIsIDZdfSwge2Y6IFwiQ3JDbDxzdWI+Mzwvc3ViPsK3Nkg8c3ViPjI8L3N1Yj5PIChibHVlLWdyZWVuKVwiLCBtOiBcIkNyXCIsIG94OiAzLCBuOiAzLCBmcmVlOiAyLCBsOiBbXCJIMk9cIiwgNV0sIHc6IDF9LFxuICAgIHtmOiBcIkNyQ2w8c3ViPjM8L3N1Yj7CtzZIPHN1Yj4yPC9zdWI+TyAoZGFyayBncmVlbilcIiwgbTogXCJDclwiLCBveDogMywgbjogMywgZnJlZTogMSwgbDogW1wiSDJPXCIsIDRdLCB3OiAyfV07XG4gIGZ1bmN0aW9uIHdlcm5lcigpIHtcbiAgICBjb25zdCByb290ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTsgbGV0IGkgPSAwO1xuICAgIGNvbnN0IG1rID0gKHQsIGMsIGgpID0+IHsgY29uc3QgZSA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQodCk7IGlmIChjKSBlLmNsYXNzTmFtZSA9IGM7IGlmIChoICE9IG51bGwpIGUuaW5uZXJIVE1MID0gaDsgcmV0dXJuIGU7IH07XG4gICAgY29uc3QgYnRuID0gKHQsIHAsIGYpID0+IHsgY29uc3QgYiA9IG1rKFwiYnV0dG9uXCIsIFwiZWMtYnRuXCIgKyAocCA/IFwiIGVjLXByaW1hcnlcIiA6IFwiXCIpLCB0KTsgYi5vbmNsaWNrID0gZjsgcmV0dXJuIGI7IH07XG4gICAgZnVuY3Rpb24gc2hvdygpIHtcbiAgICAgIGNvbnN0IGMgPSB3ZXJbaV0sIGlvbnMgPSBjLmZyZWUgPyBjLmZyZWUgKyAxIDogMDsgcm9vdC5yZXBsYWNlQ2hpbGRyZW4oKTtcbiAgICAgIHJvb3QuYXBwZW5kKG1rKFwiZGl2XCIsIFwiZWMtY2FyZFwiLCBgPGRpdiBjbGFzcz1cImVjLXNtYWxsXCI+Q29tcG91bmQgJHtpICsgMX0gb2YgJHt3ZXIubGVuZ3RofTwvZGl2PjxkaXYgY2xhc3M9XCJlYy1mb3JtdWxhXCI+JHtjLmZ9PC9kaXY+YCkpO1xuICAgICAgY29uc3QgZXYgPSBtayhcInBcIiwgXCJcIiwgXCJcIiksIHEgPSBtayhcImRpdlwiLCBcImVjLXFcIiksIGZiID0gbWsoXCJwXCIpOyBmYi5zZXRBdHRyaWJ1dGUoXCJhcmlhLWxpdmVcIiwgXCJwb2xpdGVcIik7XG4gICAgICBjb25zdCBnbyA9IGJ0bihcIkFkZCBzaWx2ZXIgbml0cmF0ZVwiLCB0cnVlLCAoKSA9PiB7IGdvLnJlbW92ZSgpO1xuICAgICAgICBldi5pbm5lckhUTUwgPSBgPGI+JHtjLmZyZWUgPT09IDAgPyBcIk5vIHByZWNpcGl0YXRlIGZvcm1zXCIgOiBgJHtjLmZyZWV9IGVxdWl2YWxlbnQke2MuZnJlZSA+IDEgPyBcInNcIiA6IFwiXCJ9IG9mIEFnQ2wgcHJlY2lwaXRhdGUke2MuZnJlZSA+IDEgPyBcIlwiIDogXCJzXCJ9YH0gYXQgb25jZS48L2I+IFRoZSBjb25kdWN0aXZpdHkgb2YgdGhlIHNvbHV0aW9uIHNob3dzICR7aW9ucyA/IGAke2lvbnN9IGlvbnNgIDogXCJubyBpb25zXCJ9IGZvciBlYWNoIGZvcm11bGEgdW5pdC5gO1xuICAgICAgICBxLmFwcGVuZChtayhcImJcIiwgXCJcIiwgXCJIb3cgbWFueSBjaGxvcmlkZXMgYXJlIGJvbmRlZCB0byB0aGUgbWV0YWw/IFwiKSwgbWsoXCJiclwiKSk7IGZvciAobGV0IGsgPSAwOyBrIDw9IGMubjsgaysrKSBxLmFwcGVuZChidG4oaywgZmFsc2UsIGUgPT4gYW5zd2VyKGssIGUuY3VycmVudFRhcmdldCkpKTsgfSk7XG4gICAgICBmdW5jdGlvbiBhbnN3ZXIoaywgYikge1xuICAgICAgICBjb25zdCBpbm4gPSBjLm4gLSBjLmZyZWU7XG4gICAgICAgIGlmIChrICE9PSBpbm4pIHsgYi5kaXNhYmxlZCA9IHRydWU7IGZiLmlubmVySFRNTCA9IGA8YiBzdHlsZT1cImNvbG9yOiR7UkVEfVwiPk5vdCBxdWl0ZS48L2I+IFRoZXJlIGFyZSAke2Mubn0gY2hsb3JpZGVzIGluIHRoZSBmb3JtdWxhLiBUaGUgb25lcyB0aGF0IHByZWNpcGl0YXRlIGFyZSBmcmVlIGlvbnMuYDsgcmV0dXJuOyB9XG4gICAgICAgIHEucXVlcnlTZWxlY3RvckFsbChcImJ1dHRvblwiKS5mb3JFYWNoKHggPT4geC5kaXNhYmxlZCA9IHRydWUpOyBiLmNsYXNzTGlzdC5hZGQoXCJlYy1yaWdodFwiKTtcbiAgICAgICAgY29uc3QgbGlncyA9IFtjLmxdOyBpZiAoaW5uKSBsaWdzLnB1c2goW1wiQ2xcIiwgaW5uXSk7IGNvbnN0IHMgPSB7bTogYy5tLCBveDogYy5veCwgbGlnc30sIGQgPSBkZXNjcmliZShzKSwgY24gPSBkLmNuO1xuICAgICAgICAvLyBkcmF3aW5nXG4gICAgICAgIGNvbnN0IFcgPSAzMDAsIEggPSAyMzAsIGN4ID0gMTMwLCBjeSA9IDExNSwgYWxsID0gWy4uLkFycmF5KGlubikuZmlsbChcIkNsXCIpLCAuLi5BcnJheShjLmxbMV0pLmZpbGwoYy5sWzBdKV07XG4gICAgICAgIGNvbnN0IGFuZyA9IGNuID09PSA2ID8gWzkwLCAyNzAsIDI1LCAxNTUsIDIwNSwgMzM1XSA6IFs0NSwgMTM1LCAyMjUsIDMxNV07XG4gICAgICAgIGxldCBnID0gYDxzdmcgdmlld0JveD1cIjAgMCAke1d9ICR7SH1cIiBzdHlsZT1cIndpZHRoOiR7V31weDttYXgtd2lkdGg6MTAwJTtiYWNrZ3JvdW5kOiNGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4XCIgcm9sZT1cImltZ1wiIGFyaWEtbGFiZWw9XCIke2lubn0gY2hsb3JpZGUgbGlnYW5kcyBpbnNpZGUgdGhlIGlubmVyIHNwaGVyZSBhbmQgJHtjLmZyZWV9IGNobG9yaWRlIGlvbnMgb3V0c2lkZVwiPjxjaXJjbGUgY3g9XCIke2N4fVwiIGN5PVwiJHtjeX1cIiByPVwiOThcIiBmaWxsPVwibm9uZVwiIHN0cm9rZT1cIiR7R1JFWX1cIiBzdHJva2UtZGFzaGFycmF5PVwiNSA0XCIvPmA7XG4gICAgICAgIGNvbnN0IFAgPSBhbmcubWFwKGEgPT4gW2N4ICsgNjggKiBNYXRoLmNvcyhhICogTWF0aC5QSSAvIDE4MCksIGN5IC0gNjggKiBNYXRoLnNpbihhICogTWF0aC5QSSAvIDE4MCldKTtcbiAgICAgICAgUC5mb3JFYWNoKHAgPT4gZyArPSBgPGxpbmUgeDE9XCIke2N4fVwiIHkxPVwiJHtjeX1cIiB4Mj1cIiR7cFswXX1cIiB5Mj1cIiR7cFsxXX1cIiBzdHJva2U9XCIjMDAwXCIgc3Ryb2tlLXdpZHRoPVwiMi41XCIvPmApO1xuICAgICAgICBQLmZvckVhY2goKHAsIGspID0+IHsgY29uc3QgY2wgPSBhbGxba10gPT09IFwiQ2xcIjsgZyArPSBgPGNpcmNsZSBjeD1cIiR7cFswXX1cIiBjeT1cIiR7cFsxXX1cIiByPVwiMTlcIiBmaWxsPVwiJHtjbCA/IFJFRCA6IFwiI0ZGRlwifVwiIHN0cm9rZT1cIiR7Y2wgPyBSRUQgOiBcIiMwMDBcIn1cIiBzdHJva2Utd2lkdGg9XCIxLjVcIi8+PHRleHQgeD1cIiR7cFswXX1cIiB5PVwiJHtwWzFdICsgNC41fVwiIHRleHQtYW5jaG9yPVwibWlkZGxlXCIgZm9udC1zaXplPVwiMTNcIiBmb250LXdlaWdodD1cIjYwMFwiIGZpbGw9XCIke2NsID8gXCIjRkZGXCIgOiBcIiMwMDBcIn1cIj4ke3tDbDogXCJDbFwiLCBOSDM6IFwiTkjigoNcIiwgSDJPOiBcIkjigoJPXCJ9W2FsbFtrXV19PC90ZXh0PmA7IH0pO1xuICAgICAgICBnICs9IGA8Y2lyY2xlIGN4PVwiJHtjeH1cIiBjeT1cIiR7Y3l9XCIgcj1cIjIwXCIgZmlsbD1cIiR7REFSS31cIi8+PHRleHQgeD1cIiR7Y3h9XCIgeT1cIiR7Y3kgKyA1fVwiIHRleHQtYW5jaG9yPVwibWlkZGxlXCIgZm9udC1zaXplPVwiMTRcIiBmb250LXdlaWdodD1cIjYwMFwiIGZpbGw9XCIjRkZGXCI+JHtjLm19PC90ZXh0PmA7XG4gICAgICAgIGZvciAobGV0IGsgPSAwOyBrIDwgYy5mcmVlOyBrKyspIHsgY29uc3QgeSA9IGN5ICsgKGsgLSAoYy5mcmVlIC0gMSkgLyAyKSAqIDQ4OyBnICs9IGA8Y2lyY2xlIGN4PVwiMjY1XCIgY3k9XCIke3l9XCIgcj1cIjE5XCIgZmlsbD1cIiNGRkZcIiBzdHJva2U9XCIke1JFRH1cIiBzdHJva2Utd2lkdGg9XCIyXCIvPjx0ZXh0IHg9XCIyNjVcIiB5PVwiJHt5ICsgNC41fVwiIHRleHQtYW5jaG9yPVwibWlkZGxlXCIgZm9udC1zaXplPVwiMTNcIiBmb250LXdlaWdodD1cIjYwMFwiIGZpbGw9XCIke1JFRH1cIj5DbOKBuzwvdGV4dD5gOyB9XG4gICAgICAgIGcgKz0gXCI8L3N2Zz5cIjtcbiAgICAgICAgZmIuaW5uZXJIVE1MID0gYDxiPkNvcnJlY3QuPC9iPmA7XG4gICAgICAgIHJvb3QuYXBwZW5kKG1rKFwiZGl2XCIsIFwiZWMtYXRlXCIsIGA8ZGl2PiR7Z308L2Rpdj48ZGl2IGNsYXNzPVwiZWMtYXRlLWluZm9cIj48ZGl2IGNsYXNzPVwiZWMtY2FyZFwiPjxkaXYgY2xhc3M9XCJlYy1mb3JtdWxhXCI+JHtkLmZvcm11bGFIdG1sfSR7Yy53ID8gYMK3JHtjLncgPiAxID8gYy53IDogXCJcIn1IPHN1Yj4yPC9zdWI+T2AgOiBcIlwifTwvZGl2PjxkaXYgY2xhc3M9XCJlYy1uYW1lXCI+JHtkLm5hbWVIdG1sfTwvZGl2PjwvZGl2Pjx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtIGVjLXRhYmxlXCI+PHRib2R5Pjx0cj48dGQ+T3hpZGF0aW9uIHN0YXRlPC90ZD48dGQ+KyR7Yy5veH08L3RkPjwvdHI+PHRyPjx0ZD5Db29yZGluYXRpb24gbnVtYmVyPC90ZD48dGQ+JHtjbn08L3RkPjwvdHI+PHRyPjx0ZD5DaGFyZ2Ugb2YgdGhlIGNvbXBsZXg8L3RkPjx0ZD4ke2NoZyhkLnEpfTwvdGQ+PC90cj48L3Rib2R5PjwvdGFibGU+PC9kaXY+YCkpO1xuICAgICAgICBpZiAoYy53KSByb290LmFwcGVuZChtayhcInBcIiwgXCJcIiwgYFdhdGVyIGlzIGFsc28gaW4gYm90aCBwbGFjZXM6ICR7Yy5sWzFdfSBtb2xlY3VsZXMgYXJlIGxpZ2FuZHMsIGFuZCAke2Mud30gJHtjLncgPiAxID8gXCJhcmVcIiA6IFwiaXNcIn0gaGVsZCBpbiB0aGUgY3J5c3RhbCwgb3V0c2lkZSB0aGUgaW5uZXIgc3BoZXJlLmApKTtcbiAgICAgICAgY29uc3QgbGFzdCA9IGkgPT09IHdlci5sZW5ndGggLSAxOyByb290LmFwcGVuZChidG4obGFzdCA/IFwiU3RhcnQgYWdhaW5cIiA6IFwiTmV4dCBjb21wb3VuZFwiLCB0cnVlLCAoKSA9PiB7IGkgPSBsYXN0ID8gMCA6IGkgKyAxOyBzaG93KCk7IH0pKTtcbiAgICAgIH1cbiAgICAgIHJvb3QuYXBwZW5kKGdvLCBldiwgcSwgZmIpO1xuICAgIH1cbiAgICBzaG93KCk7IHJldHVybiByb290O1xuICB9XG4gIHJldHVybiB7d2VyLCB3ZXJuZXIsIE0sIEwsIHN1YiwgY2hnLCByb21hbiwgZGVzY3JpYmUsIGNvdW50LCB2ZXJkaWN0LCBiYXIsIHBpY2tlciwgbmFtZVByZXNldHMsIGNvdW50UHJlc2V0cywgZmlsbERpYWdyYW0sIGRpYWdub3NlLCBhdGVCdWlsZGVyLCBjYXNlcywgYWNpZHN9O1xufVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdmaWxsR2VvJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2ZpbGxMaWcnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnZmlsbEQnKSJ9XX0=
+</script>
+
+<nav class="pager" aria-label="Previous and next page"><a href="../chapters/02-naming-complexes.html"><small>Previous</small>2 Naming Coordination Compounds</a><a href="../chapters/04-coordination-geometry.html"><small>Next</small>4 Coordination Number and Geometry</a></nav>
+</main>
+<footer class="bl-foot"><p>© 2026 Seán Barry | <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
+</div>
+<script>window.Quarto={typesetMath:el=>window.MathJax&&window.MathJax.typeset([el])}</script>
+<script src="../vendor/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<script src="../runtime/quiz.js"></script>
+<script src="../runtime/popups.js"></script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<script type="module">
+Object.assign(window._ojs.paths,{runtimeToDoc:"../../chapters",runtimeToRoot:"../..",docToRoot:".."});
+window._ojs.selfContained=false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+/* The landing page only. Shared type and colours are in barrylab.css.
+   The photo spans the window, and its dark painted panel carries on down the page. */
+body{--panel:#171a1b;--tag:clamp(17px,1.5vw,28px);display:flex;flex-direction:column;min-height:100vh;background:var(--panel);color:var(--white)}
+.photo{display:block;flex:none;width:100%;height:clamp(41.4vw,100vh - 3.3vw - 104px - var(--tag)*2.3,48vw);object-fit:cover;object-position:bottom;
+  -webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
+
+/* The line about the lab, then the links, start 5.7vw above the photo's bottom edge: below the ledge, on the painted panel.
+   The logo is centred at the bottom of the window, and shrinks when the window is too short for it. */
+.panel{position:relative;flex:1;display:flex;flex-direction:column;margin-top:-5.7vw;padding:0 10vw 18px}
+h1{margin:auto auto 0;padding-top:16px}
+h1 img{display:block;width:clamp(50px,(100vh - 38.1vw - 64px - var(--tag)*2.3)*1.430,min(6.42vw,128px));height:auto}
+.tagline{margin-bottom:.9em;font-size:var(--tag);line-height:1.4;text-wrap:balance}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4vw}
+h2{font-size:clamp(18px,2vw,40px);font-variant-caps:small-caps;letter-spacing:.01em;white-space:nowrap}
+nav a{display:block;text-decoration:none}
+nav h2 a,.texts h2{padding:14px 0 12px;border-top:4px solid var(--red)}
+nav h2 a{transition:background .2s,padding .2s}
+nav h2 a:hover{background:var(--red);padding-inline:14px}
+nav a:focus-visible{outline-color:var(--white)}
+
+/* The books are always listed under their heading, to the right of the logo */
+.texts{position:relative}
+.texts ul{position:absolute;left:0;right:0;top:100%;padding:0;list-style:none;font-size:clamp(16px,1.4vw,20px);line-height:1.35}
+li a{padding:6px 0;text-decoration:underline;transition:background .2s,padding .2s}
+li a:hover{background:var(--red);padding-inline:14px}
+
+/* Only the photo fades in; everything else is there at once */
+@media(prefers-reduced-motion:no-preference){.photo{animation:fade 1s ease-out backwards}}
+@keyframes fade{from{opacity:0}}
+
+@media(max-width:899.98px){
+  .photo{height:48vw}
+  .panel{gap:44px;padding:20px 24px 32px;margin:0}
+  .tagline{margin-bottom:-16px;font-size:18px}
+  h1{padding:0}
+  h1 img{width:82px}
+  nav{grid-template-columns:minmax(0,1fr);gap:14px}
+  h2{font-size:27px}
+  .texts ul{position:static;font-size:19px}
+  li a{padding-block:10px}
+}

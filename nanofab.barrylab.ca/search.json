@@ -1,0 +1,121 @@
+[
+  {
+    "objectID": "thermal-testing.html",
+    "href": "thermal-testing.html",
+    "title": "Thermal Testing",
+    "section": "",
+    "text": "Thermal Testing\n\n\n\nWe have two tools that can provide a variety of thermal testing: the TGA and the DSC.\nThe most straightforward thermal testing occurs on our TA Instruments Q500 Thermogravimetric Analyser. This TGA is housed in an inert atmosphere MBraun drybox. Using as little as 10 mg, we can determine:\n\nThermal stability\nVolatilization and residual mass\nVapour pressure and mass transport curves\nThermal stressability\n\nAt a minimum, we can simply run the sample and send you the data. More in-depth analysis is of course available upon request."
+  },
+  {
+    "objectID": "tools/pe-ald.html",
+    "href": "tools/pe-ald.html",
+    "title": "PE-ALD",
+    "section": "",
+    "text": "PE-ALD\n\n\n\nOur Picosun R200 Advanced PE-ALD tool is the workhorse of the lab.\nTypical substrate size and type\n\n50–200 mm diameter wafers or similarly thin substrates\nspacious chamber for 3D objects\nadapter for deposition on optical fibers\n\nProcessing temperature\n\n50–450 °C\n\nTurnkey processes\n\nAl2O3, TiO2, ZnO, AZO, Au metal, Cu metal, laminate combinations\nmany other processes accessible upon request\n\nPrecursors\n\nliquid, solid, gas, ozone, plasma\nup to 12 sources with 7 separate inlets\n\n\n\n\nR200 in the cleanroom, with the drybox-integrated COVAP in the background"
+  },
+  {
+    "objectID": "tools/afm.html",
+    "href": "tools/afm.html",
+    "title": "AFM",
+    "section": "",
+    "text": "AFM\n\n\n\nThe Dimension 3100 Scanning Probe Microscope (SPM/AFM) is in the wetlab adjacent to the cleanroom and produces high-resolution, three-dimensional images of nanoscale surface features. It can produce sub-nanometer topographical data for up to a 50 μm-square area.\nOperating principle\nThe image is acquired by scanning a sharp tip over the sample surface. The tip is part of a flexible cantilever, and a laser is bounced off the top of the tip to monitor its movements. Voltages applied to the X and Y electrodes on a piezoelectric control system are used to produce a precise raster scan.\nMore: Wikipedia, Atomic force microscopy"
+  },
+  {
+    "objectID": "tools/covap.html",
+    "href": "tools/covap.html",
+    "title": "COVAP",
+    "section": "",
+    "text": "COVAP\n\n\n\nThe Angstrom Covap PVD platform offers a compact, robust solution for many process applications. Deposition sources are isolated to reduce thermal effects and cross contamination.\nIntegrated into a dedicated MBraun drybox, the COVAP produces repeatable, high quality PVD thin films of elemental materials, compounds, and alloys.\nFour sources are available for sequential or co-deposition recipes, with deposition rates calibrated by in-situ quartz crystal microbalances (QCMs).\nThe tool can accommodate substrate sizes of up to 100 mm in diameter."
+  },
+  {
+    "objectID": "tools/sem-tem.html",
+    "href": "tools/sem-tem.html",
+    "title": "SEM/TEM",
+    "section": "",
+    "text": "SEM/TEM\n\n\n\nThe NanoFab enjoys easy access to the Carleton Nano Imaging Facility (NIF), and characterization of samples can be incorporated into projects without requiring any additional effort on your part.\nThe NIF is home to two state-of-the-art electron microscopes: a Tescan VegaII XMU SEM and an FEI Tecnai G2 TEM. Each has EDX capability. Please see the NIF website for more details."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Contact\n\n\n\n\nPerson\nOffice\n613-520-2600\n\n\n\n\nDr. Peter Gordon, Administratorpeter_gordon@carleton.ca\n414 Steacie\next. 7561\n\n\nProf. Seán Barry, Directorsean_barry@carleton.ca\nSteacie Building\n\n\n\nProf. Steven McGarrysmcgarry@doe.carleton.ca\n5158 MacKenzie\next. 6699\n\n\nProf. Jacques Albertjacques_albert@doe.carleton.ca\n7068 Minto\next. 5578\n\n\n\n\nFind us\nThe cleanroom is MC5033 and the wetlab is MC5041B, in the MintoCASE building at Carleton University. Open the map."
+  },
+  {
+    "objectID": "rates.html",
+    "href": "rates.html",
+    "title": "Rates",
+    "section": "",
+    "text": "Rates\n\n\n\n\n\n\n\n\n\nService\nExternal rate\nInternal rate\n\n\n\n\nAtomic layer deposition (ALD)\n$100 + $100/hr\n$50 + $50/hr\n\n\nThermogravimetric analysis (TGA) and differential scanning calorimetry (DSC), raw data only\n$150 per experiment (ramp, isotherm, etc.)\n$75 per experiment\n\n\nAtomic force microscopy (AFM), raw data\n$100 + $100/hr\n$50 + $50/hr\n\n\nCOVAP (physical vapour deposition)\n$100 + $100/hr\n$50 + $50/hr\n\n\nConsulting and analysis for TGA, DSC and AFM\n$100/hr\n$50/hr\n\n\n\n\n\nDeposition times for ALD and COVAP will vary with process and desired thickness.\nALD precursors and substrates, and COVAP source materials, can incur additional cost. Contact us for details."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Publications\nSelected published works that have benefitted from the NanoFab’s resources.\n2023\nLomax, J. T.; Goodwin, E.; Gordon, P. G.; McGuiness, C.; De Campo, F.; Barry, S. T.; Ragogna, P. J. Plasma-Enhanced Molecular Layer Deposition of Phosphane–Ene Polymer Films. Chem. Mater. 2023. 10.1021/acs.chemmater.2c03036 · preprint\n2022\nLand, M. A.; Bačić, G.; Robertson, K. N.; Barry, S. T. Thermal Stability and Decomposition Pathways in Volatile Molybdenum(VI) Bis-Imides. Inorg. Chem. 2022, 61, 4980–4994. 10.1021/acs.inorgchem.1c03817 · preprint\nVarga, A. C.; Barry, S. T. Modified 3D-Printed Architectures: Effects of Coating by Alumina on ABS. J. Vac. Sci. Technol. A 2022, 40, 022407. 10.1116/6.0001595\n2021\nZanders, D.; Boysen, N.; Land, M. A.; Obenlüneschloß, J.; Masuda, J. D.; Mallick, B.; Barry, S. T.; Devi, A. Co(II) Amide, Pyrrolate, and Aminopyridinate Complexes: Assessment of their Manifold Structural Chemistry and Thermal Properties. Eur. J. Inorg. Chem. 2021, 5119–5136. 10.1002/ejic.202100851 · preprint\nGriffiths, M. B. E.; Dubrawski, Z. S.; Gordon, P. G.; Junige, M.; Barry, S. T. Thermal Ranges and Figures of Merit for Gold-Containing Precursors For ALD. J. Vac. Sci. Technol. A 2021, 39, 022401. 10.1116/6.0000707 · preprint\n2020 and earlier\nVan Daele, M.; Griffiths, M. B. E.; Minjauw, M. M.; Barry, S. T.; Detavernier, C.; Dendooven, J. Reaction Mechanism of the Me3AuPMe3-H2 Plasma-Enhanced ALD Process. Phys. Chem. Chem. Phys. 2020, 22, 11903–11914. 10.1039/C9CP06855D\nHashemi, F. S. M.; Grillo, F.; Ravikumar, V. R.; Benz, D.; Shekhar, A.; Griffiths, M. B. E.; Barry, S. T.; van Ommen, J. R. Thermal Atomic Layer Deposition of Gold Nanoparticles: Controlled Growth and Size Selection for Photocatalysis. Nanoscale 2020, 12, 9005–9013. 10.1039/D0NR01092H · preprint\n(Invited) Gordon, P. G.; Bačić, G.; Lopinski, G. P.; Barry, S. T. Workfunction of Al-Doped ZnO films deposited by atomic layer deposition. J. Mater. Res. 2019, 1–6. 10.1557/jmr.2019.334 · preprint\nVan Daele, M.; Griffiths, M. B. E.; Raza, A.; Minjauw, M. M.; Solano, E.; Feng, J.-Y.; Ramachandran, R. K.; Clemmen, S.; Baets, R.; Barry, S. T.; Detavernier, C.; Dendooven, J. Plasma-Enhanced Atomic Layer Deposition of Nanostructured Gold Near Room Temperature. ACS Appl. Mater. Interfaces 2019, 11, 37229–37238. 10.1021/acsami.9b10848\nGuay, J.-M.; Lesina, A. C.; Killaire, G.; Gordon, P. G.; Hahn, C.; Barry, S. T.; Ramunno, L.; Berini, P.; Weck, A. Laser-written colours on silver: optical effect of alumina coating. Nanophotonics 2019, 8, 807–822. 10.1515/nanoph-2018-0202 · preprint\nGuay, J.-M.; Killaire, G.; Gordon, P. G.; Barry, S. T.; Berini, P.; Weck, A. Passivation of plasmonic colors on bulk silver by atomic layer deposition of aluminum oxide. Langmuir 2018, 34, 4998–5010. 10.1021/acs.langmuir.8b00210\nGuay, J.-M.; Calà Lesina, A.; Gordon, P. G.; Baxter, J.; Barry, S. T.; Ramunno, L.; Berini, P.; Weck, A. Plasmonic Coloring of Noble Metals Rendered by Picosecond Laser Exposure. Proc. SPIE 2017, 10094. 10.1117/12.2252302\nGriffiths, M. B. E.; Pallister, P. J.; Mandia, D. J.; Barry, S. T. Atomic Layer Deposition of Gold Metal. Chem. Mater. 2016, 28, 44–46. 10.1021/acs.chemmater.5b04562\nMandia, D. J.; Zhou, W.; Ward, M. J.; Joress, H.; Sims, J. J.; Giorgi, J. B.; Albert, J.; Barry, S. T. The Effect of ALD-grown Al2O3 on the Refractive Index Sensitivity of CVD Gold-Coated Optical Fiber Sensors. Nanotechnology 2015, 26, 434002, 1–12. 10.1088/0957-4484/26/43/434002\nMandia, D. J.; Zhou, W.; Wells, A.; Albert, J.; Barry, S. T. Metallic Nanocoatings on Optical Fibers as a Sensor Platform. ECS Trans. 2015, 69, 171–179. 10.1149/06907.0171ecst\nGriffiths, M. B. E.; Koponen, S. E.; Mandia, D. J.; McLeod, J. F.; Coyle, J. P.; Sims, J. J.; Giorgi, J. B.; Sirianni, E. R.; Yap, G. P. A.; Barry, S. T. Surfactant Directed Growth of Gold Metal Nanoplates by Chemical Vapor Deposition. Chem. Mater. 2015, 27, 6116–6124. 10.1021/acs.chemmater.5b02712\nPallister, P. J.; Buttera, S. C.; Barry, S. T. Self-seeding gallium oxide nanowire growth by pulsed chemical vapour deposition. Phys. Status Solidi A 2015, 212, 1514–1518. 10.1002/pssa.201532275"
+  },
+  {
+    "objectID": "atomic-layer-deposition.html",
+    "href": "atomic-layer-deposition.html",
+    "title": "ALD",
+    "section": "",
+    "text": "ALD\n\n\n\nAtomic Layer Deposition (ALD) is a thin film technique for depositing Ångström level thicknesses of a variety of materials (here is an excellent, open-source review). We have three industrial tools, all Picosun reactors. One is a thermal tool equipped with a high-temperature precursor source, one is a similar thermal tool with a very large chamber, and one is a plasma tool equipped with a total of twelve possible precursor sources including three heated bubblers, an ozone source, and four different plasma sources.\nThermal tools\nThese tools are generally used for oxides and metals. The smaller tool has a PicoSolid booster source, letting us use precursors that require heating, and has Peltier-cooled sources for trimethyl aluminum, water, diethyl zinc, etc. The larger tool has room for bigger substrates. Ask us about the largest size each tool can take.\nPlasma tool\nOur plasma tool is equipped with several precursor lines, including two PicoSolid boosters and one PicoHot source. There is an ozone source, and plasma sources currently include O2, N2 and H2. We can accommodate novel chemistry in both the thermal bubblers and on the plasma line.\nCost\nRuns cost $100 + $100/hr on each tool. See Rates.\nIf you require exotic precursors, or are curious about a discount for multiple runs, these can be incorporated into your quote. If you are not providing substrates, those costs can be included as well."
+  },
+  {
+    "objectID": "services.html",
+    "href": "services.html",
+    "title": "Services",
+    "section": "",
+    "text": "Services\n\n\n\nThe NanoFab has several tools and services that we employ in a for-fee fashion:\n\nMicro-fabrication: the Carleton University Microfabrication Facility can be used by outside users. Training and extended use are available. See access for external users.\nThermal characterization: thermal characterization of precursor compounds is almost always done in a thermogravimetric analyser. Our system (TA Q500 TGA) is housed in an inert atmosphere glove box and can be used to determine several aspects of a precursor’s thermal behaviour.\nAtomic layer deposition (ALD): we have Picosun reactors for thermal processes, and an advanced tool for thermal, ozone, and plasma processes.\nConsultation: generally, data interpretation and sample shipping are included in for-fee costs, but if you need further help (e.g., defining a process, inventing a precursor), then we can help.\n\nSee Rates for pricing."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "The Facility",
+    "section": "",
+    "text": "The Facility\n\n\n\nCarleton University’s NanoFab (formerly the Facility for Nanoscience, Surfaces, and Sensor Interfaces) is a nanofabrication facility located in the MintoCASE building on the Carleton University campus. MC5033 houses the cleanroom, and the wetlab for sample preparation and characterization is adjacent in room MC5041B.\nOur mandate is to work in collaboration with academia and industrial partners for collaborative research and development projects as well as for-fee manufacturing, characterization, and consulting services.\nJointly funded initially by the CFI and ORF with 20% contributions from various industries and tool manufacturers, the facility features a 600 ft², ISO 6–7 (class 1,000–10,000) clean-room facility housing a variety of nanoscale fabrication and characterization tools and instruments.\nThe NanoFab enjoys a close relationship with the Carleton University Microfabrication Facility, and thus has access to full CMOS fabrication, including plasma and thermal CVD."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CU Nanofab",
+    "section": "",
+    "text": "CU Nanofab\nFacility for Nanoscience, Surfaces and Sensor Interfaces\nThis laboratory is a joint effort between the Faculty of Science and the Faculty of Engineering and Design. We design and fabricate a variety of organic and inorganic surfaces with specific materials, nanofeatures, or other characteristics. Our laboratory works in collaboration with several industrial and academic partners, as well as providing for-fee fabrication services and consultation.\nWe are closely integrated with the Carleton University MicroFabrication Facility and so have access to a full CMOS fabrication line, including lithography.\nTools and services\n\nChemical synthesis\nThermal characterization\nFilm characterization (EDX and AFM)\nThin film deposition\n\nChemical vapour deposition (CVD)\nAtomic layer deposition (ALD)\nPhysical vapour deposition (COVAP)\n\nNearby access to collaborative resources, including spectroscopic ellipsometry, TEM, BET\n\nSee the rates or get in touch."
+  },
+  {
+    "objectID": "tools/dsc.html",
+    "href": "tools/dsc.html",
+    "title": "DSC",
+    "section": "",
+    "text": "DSC\nIn tandem with TGA, we routinely use the DSC to assess thermal stability of samples. Each experiment requires no more than 10 mg of sample (ideally less), and consists of heating the sample and a reference pan at the same rate very carefully. Any endo- or exothermic changes the sample goes through are recorded as changes in the amount of energy needed to heat the sample pan at the exact same rate as the reference pan. In this way we can very carefully detect the difference between a phase change and a decomposition event.\nWith data from both the TGA and the DSC we can get a very clear picture of how a compound behaves under heating. This provides critical knowledge for vapour phase deposition process development.\nMore: Wikipedia, Differential scanning calorimetry"
+  },
+  {
+    "objectID": "tools/thermal-ald.html",
+    "href": "tools/thermal-ald.html",
+    "title": "Thermal ALD",
+    "section": "",
+    "text": "Thermal ALD\n\n\n\nWe have two thermal Picosun tools.\nTypical substrate size and type\n\nwafers from 50 mm in diameter, or similarly thin substrates (ask us about the largest size)\nspacious chamber for 3D objects\n\nProcessing temperature\n\n50–450 °C\n\nTurnkey processes\n\nAl2O3, TiO2, ZnO, AZO, laminate combinations\nmany other processes accessible upon request\n\nPrecursors\n\nliquid, solid, gas\nup to 3 sources"
+  },
+  {
+    "objectID": "tools/tga.html",
+    "href": "tools/tga.html",
+    "title": "TGA",
+    "section": "",
+    "text": "TGA\n\n\n\nWe routinely use the TGA (and DSC) to assess volatility and thermal stability of samples. Each experiment requires as little as 10 mg. Many tests are available but the most commonly used are ramps, isotherms, and “stress tests”. From this data we can calculate vapour pressures, identify thermal decomposition, and qualitatively assess purity.\nMore: Wikipedia, Thermogravimetric analysis"
+  },
+  {
+    "objectID": "tools/index.html",
+    "href": "tools/index.html",
+    "title": "Tools",
+    "section": "",
+    "text": "Tools\n\n\n\n\nTool\nWhat it does\n\n\n\n\nPE-ALD\nPlasma-enhanced ALD on a Picosun R200 Advanced\n\n\nThermal ALD\nTwo thermal Picosun tools\n\n\nCOVAP\nPhysical vapour deposition in a drybox\n\n\nTGA\nVolatility and thermal stability\n\n\nDSC\nPhase changes and decomposition\n\n\nAFM\nNanoscale surface imaging\n\n\nSEM/TEM\nThrough the Nano Imaging Facility\n\n\n\n\nSee Services and Rates for using them."
+  },
+  {
+    "objectID": "consultation.html",
+    "href": "consultation.html",
+    "title": "Consultation",
+    "section": "",
+    "text": "Consultation\nIn general, the Barry Lab research group can help develop novel precursors and processes for deposition processes. Typically, collaborations operate through Canadian and international funding opportunities.\nOne opportunity is the NSERC Alliance grants program, which supports research partnerships between universities and industry.\nAs well, the NanoFab and the Barry Lab can provide for-fee consultation on small projects.\nContact Peter or Seán to discuss this in detail."
+  }
+]

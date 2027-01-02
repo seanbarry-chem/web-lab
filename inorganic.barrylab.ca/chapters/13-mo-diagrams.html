@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>10. Building Molecular Orbital Diagrams – Structure and Bonding</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Structure and Bonding, a free, interactive inorganic chemistry textbook by Seán Barry, Carleton University.">
+<link rel="canonical" href="https://inorganic.barrylab.ca/chapters/13-mo-diagrams.html">
+<link rel="icon" href="../brand/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../brand/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="../barrylab.css">
+<link rel="stylesheet" href="../site_libs/quarto-html/tippy.css">
+<link rel="stylesheet" href="../site_libs/quarto-ojs/quarto-ojs.css">
+<link rel="stylesheet" href="../book.css">
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:99999;background:#fff3a0;color:#000;font:600 13px/1.6 system-ui,sans-serif;text-align:center;padding:2px 8px;border-bottom:1px solid #c9b800">LAB PREVIEW · inorganic.barrylab.ca @ regular-font-and-pages (932090a) · built 2027-01-02 14:21 UTC · not live</div>
+<header class="bl-logo"><a href="https://barrylab.ca"><img src="../brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<div class="bl-page">
+<nav class="bl-menu" aria-label="Contents">
+<details class="contents" open><summary>Contents</summary>
+<ul><li class="top"><a class="name" href="../index.html"><span>Welcome</span></a></li><li class="top"><span class="name">Chapters</span><ul class="sub"><li class="top"><a class="name" href="../chapters/01-elements-and-ions.html"><span class="n">1</span><span>Elements, Ions, and Oxidation States</span></a></li><li class="top"><a class="name" href="../chapters/02-naming-complexes.html"><span class="n">2</span><span>Naming Coordination Compounds</span></a></li><li class="top"><a class="name" href="../chapters/03-electron-counting.html"><span class="n">3</span><span>Electron Counting</span></a></li><li class="top"><a class="name" href="../chapters/04-coordination-geometry.html"><span class="n">4</span><span>Coordination Number and Geometry</span></a></li><li class="top"><a class="name" href="../chapters/05-isomerism.html"><span class="n">5</span><span>Isomerism</span></a></li><li class="top"><a class="name" href="../chapters/06-thermodynamics.html"><span class="n">6</span><span>Thermodynamics of Complexes</span></a></li><li class="top"><a class="name" href="../chapters/07-symmetry.html"><span class="n">7</span><span>Symmetry and Point Groups</span></a></li><li class="top"><a class="name" href="../chapters/08-group-theory.html"><span class="n">8</span><span>Group Theory and Character Tables</span></a></li><li class="top"><a class="name" href="../chapters/09-crystal-field.html"><span class="n">9</span><span>Crystal Field Theory</span></a></li><li class="top"><a class="name" href="../chapters/13-mo-diagrams.html" aria-current=page><span class="n">10</span><span>Building Molecular Orbital Diagrams</span></a><ul class="in"><li><a href="#sec-two-orbital">10.1 Two-orbital interactions, overlap, and the 12 eV rule of thumb</a></li><li><a href="#sec-diatomics">10.2 Diatomic molecules</a></li><li><a href="#sec-salc-methods">10.3 Two ways to build SALCs</a></li><li><a href="#sec-mo-recipe">10.4 The general recipe, with water as the worked example</a></li><li><a href="#sec-mo-methane">10.5 Worked example: methane</a></li><li><a href="#sec-pi-systems">10.6 Adding π orbitals: carbonate and benzene</a></li><li><a href="#sec-mo-tma">10.7 Application: why monomeric Al(CH<sub>3</sub>)<sub>3</sub> is a Lewis acid</a></li><li><a href="#check-your-understanding">10.8 Check your understanding</a></li><li><a href="#further-reading">10.9 Further reading</a></li></ul></li><li class="top"><a class="name" href="../chapters/14-mo-complexes.html"><span class="n">11</span><span>Molecular Orbitals of Metal Complexes</span></a></li><li class="top"><a class="name" href="../chapters/15-molecular-motion.html"><span class="n">12</span><span>Symmetry and Molecular Motion</span></a></li><li class="top"><a class="name" href="../chapters/16-term-symbols.html"><span class="n">13</span><span>Microstates and Term Symbols</span></a></li><li class="top"><a class="name" href="../chapters/17-ligand-field-spectroscopy.html"><span class="n">14</span><span>Ligand Field Spectroscopy</span></a></li></ul></li><li class="top"><a class="name" href="../references.html"><span>References</span></a></li><li class="top"><a class="name" href="../search.html">Search</a></li></ul>
+</details>
+</nav>
+<script>if(matchMedia("(max-width:760px)").matches)document.querySelector(".contents").open=false</script>
+<main class="bl-text content" id="quarto-document-content">
+<h1><span class="n">10</span> Building Molecular Orbital Diagrams</h1>
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>After this chapter you should be able to:</p>
+<ol type="1">
+<li>Decide which orbitals interact by symmetry, energy, and overlap, and predict which MOs are bonding, nonbonding, and antibonding.</li>
+<li>Build and fill the MO diagrams of diatomic molecules, use them to find bond order and magnetism, and connect their labels to the D<sub>∞h</sub> character table.</li>
+<li>Build symmetry-adapted linear combinations (SALCs) from fragments whose orbitals you already know, or with the projection operator.</li>
+<li>Follow a general recipe, using a character table and a reducible representation, to build a qualitative molecular orbital (MO) diagram for a molecule with a central atom, such as water and methane, and compare it with a calculation and a photoelectron spectrum.</li>
+<li>Add a π system to a σ framework, as in carbonate and benzene.</li>
+<li>Use an MO argument to explain why monomeric trimethylaluminum is a Lewis acid.</li>
+</ol>
+</div>
+</div>
+<p>The chapter starts with two orbitals on two atoms, because every larger diagram is made of that one event repeated. It then adds complexity in steps: diatomic molecules, combinations of outer-atom orbitals (SALCs), molecules with a central atom, and π systems. Chapter 11 applies the same method to transition-metal complexes.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What you need first
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This chapter assumes that you can assign a point group (<a href="07-symmetry.html#sec-point-group" class="quarto-xref"><span>Section 7.2</span></a>), read a character table (<a href="08-group-theory.html#sec-char-table" class="quarto-xref"><span>Section 8.4</span></a>), and reduce a representation (<a href="08-group-theory.html#sec-reduction" class="quarto-xref"><span>Section 8.5.2</span></a>). Exercise 8.2 shows the character tables for the point groups used here (C<sub>2v</sub>, T<sub>d</sub>, D<sub>3h</sub>, and O<sub>h</sub>), and <span class="citation" data-cites="Miessler2014">Miessler, Fischer, and Tarr (<a href="../references.html#ref-Miessler2014" role="doc-biblioref">2014</a>)</span> and <span class="citation" data-cites="Cotton1990">Cotton (<a href="../references.html#ref-Cotton1990" role="doc-biblioref">1990</a>)</span> have full sets.</p>
+</div>
+</div>
+<section id="sec-two-orbital" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="sec-two-orbital"><span class="header-section-number">10.1</span> Two-orbital interactions, overlap, and the 12 eV rule of thumb</h2>
+<p>When two atomic orbitals (AOs) on different atoms overlap, they form two MOs. In the <strong>bonding</strong> MO, the orbitals are in phase, electron density builds up between the nuclei, and the energy is lower than that of either AO. In the <strong>antibonding</strong> MO, they are out of phase, there is a node between the nuclei, and the energy is higher. An orbital that has nothing to interact with stays where it was and is <strong>nonbonding</strong>.</p>
+<p>Three conditions decide how strong the interaction is:</p>
+<ul>
+<li><strong>Symmetry.</strong> The two orbitals must have the same symmetry. If one is symmetric and the other antisymmetric with respect to an operation that the molecule has, their overlap is exactly zero.</li>
+<li><strong>Overlap.</strong> They must be close enough, and point in the right directions, to overlap well. Orbitals that meet head-on (σ) usually overlap better than orbitals that meet side by side (π).</li>
+<li><strong>Energy.</strong> They must be similar in energy. For the same overlap, the stabilization of the bonding MO shrinks as the gap between the AOs grows.</li>
+</ul>
+<p>A useful <strong>rule of thumb</strong> is that two orbitals more than about 12 eV apart interact only weakly, and the deeper orbital is then treated as nonbonding. Each MO takes on the character of whichever parent orbital is closer to it in energy. Lower orbital energy goes with higher electronegativity, so bonding MOs sit mostly on the more electronegative atom, and antibonding MOs mostly on the less electronegative one.</p>
+<p>Two more rules hold in every diagram:</p>
+<ul>
+<li><strong>Orbitals in equals orbitals out.</strong> Two AOs always give two MOs.</li>
+<li><strong>Antibonding orbitals are pushed up more than bonding orbitals are pushed down.</strong> This is a consequence of overlap, and it is why filling both MOs of a pair is net repulsive (as in He<sub>2</sub>).</li>
+</ul>
+<p>Simulation 10.1 shows the basic event of every MO diagram: two orbitals of the same symmetry interacting.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 10.1: Two-orbital interaction</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-2" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Model: a two-orbital extended-Hückel-type calculation with the Wolfsberg–Helmholz approximation, <em>H</em><sub>AB</sub> = 1.75 <em>S</em> (<em>H</em><sub>AA</sub> + <em>H</em><sub>BB</sub>)/2, solved with overlap included. Energies are illustrative, not fitted to any molecule. The defaults are the valence orbital ionization energies of O 2p and H 1s <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Set <em>S</em> to zero. The orbitals do not mix. This is what a symmetry mismatch does: it forces the overlap to zero no matter how close the energies are.</li>
+<li>With equal energies, the bonding MO is stabilized less than the antibonding MO is destabilized.</li>
+<li>Move orbital A down to about −32 eV (an O 2s orbital) and watch the interaction with H 1s fade.</li>
+</ul>
+</section>
+<section id="sec-diatomics" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="sec-diatomics"><span class="header-section-number">10.2</span> Diatomic molecules</h2>
+<section id="sec-h2" class="level3" data-number="10.2.1">
+<h3 data-number="10.2.1" class="anchored" data-anchor-id="sec-h2"><span class="header-section-number">10.2.1</span> Hydrogen, helium, and bond order</h3>
+<p>In H<sub>2</sub>, two 1s orbitals give one bonding MO (σ<sub>g</sub>) and one antibonding MO (σ<sub>u</sub>*). The letters describe symmetry:</p>
+<ul>
+<li><strong>σ</strong> MOs are unchanged by rotation about the bond axis. <strong>π</strong> MOs have a nodal plane that contains the axis.</li>
+<li><strong>g</strong> (<em>gerade</em>, even) MOs are unchanged by inversion through the centre of the molecule, and <strong>u</strong> (<em>ungerade</em>, odd) MOs change sign. These labels apply only if the two atoms are the same.</li>
+</ul>
+<p>The two electrons of H<sub>2</sub> fill σ<sub>g</sub>. The <strong>bond order</strong> is</p>
+<p><span id="eq-bond-order"><span class="math display">\[
+\text{bond order} = \tfrac{1}{2}\,(\text{bonding electrons} - \text{antibonding electrons}),
+\qquad(10.1)\]</span></span></p>
+<p>so H<sub>2</sub> has a bond order of 1. He<sub>2</sub> has four electrons, which fill both MOs. Its bond order is 0, and no covalent bond forms.</p>
+</section>
+<section id="sec-second-row" class="level3" data-number="10.2.2">
+<h3 data-number="10.2.2" class="anchored" data-anchor-id="sec-second-row"><span class="header-section-number">10.2.2</span> The second row</h3>
+<p>Each atom now has a 2s and three 2p orbitals. Take the bond axis as <em>z</em>:</p>
+<ul>
+<li>The 2s orbitals and the 2p<sub><em>z</em></sub> orbitals all have σ symmetry. They give four σ MOs.</li>
+<li>The 2p<sub><em>x</em></sub> and 2p<sub><em>y</em></sub> orbitals have π symmetry. They give a bonding pair (π<sub>u</sub>) and an antibonding pair (π<sub>g</sub>*), each doubly degenerate.</li>
+</ul>
+<p><strong>These labels come from a character table.</strong> A homonuclear diatomic belongs to D<sub>∞h</sub>, and σ<sub>g</sub>, σ<sub>u</sub>, π<sub>u</sub>, and π<sub>g</sub> are lower-case versions of its irreducible representations Σ<sub>g</sub><sup>+</sup>, Σ<sub>u</sub><sup>+</sup>, Π<sub>u</sub>, and Π<sub>g</sub> (<a href="#tbl-dinfh" class="quarto-xref">Table&nbsp;<span>10.1</span></a>).</p>
+<div id="tbl-dinfh" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-dinfh-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;10.1: Part of the D<sub>∞h</sub> character table <span class="citation" data-cites="Cotton1990">(<a href="../references.html#ref-Cotton1990" role="doc-biblioref">Cotton 1990</a>)</span>: the four irreducible representations needed for s and p orbitals. φ is any angle of rotation about the bond axis.
+</figcaption>
+<div aria-describedby="tbl-dinfh-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 9%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">D<sub>∞h</sub></th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">2C<sub>∞</sub><sup>φ</sup></th>
+<th style="text-align: center;">∞σ<sub>v</sub></th>
+<th style="text-align: center;">i</th>
+<th style="text-align: center;">2S<sub>∞</sub><sup>φ</sup></th>
+<th style="text-align: center;">∞C<sub>2</sub></th>
+<th style="text-align: left;"></th>
+<th style="text-align: left;"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Σ<sub>g</sub><sup>+</sup></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><em>x</em><sup>2</sup> + <em>y</em><sup>2</sup>, <em>z</em><sup>2</sup></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Σ<sub>u</sub><sup>+</sup></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: left;"><em>z</em></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Π<sub>g</sub></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2 cos φ</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">−2 cos φ</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;">(<em>R</em><sub><em>x</em></sub>, <em>R</em><sub><em>y</em></sub>)</td>
+<td style="text-align: left;">(<em>xz</em>, <em>yz</em>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Π<sub>u</sub></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2 cos φ</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−2</td>
+<td style="text-align: center;">2 cos φ</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;">(<em>x</em>, <em>y</em>)</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The function columns do the assigning. Put the bond along <em>z</em>, with both 2p<sub><em>z</em></sub> orbitals pointing in the +<em>z</em> direction. Inversion turns 2p<sub><em>z</em></sub>(A) into −2p<sub><em>z</em></sub>(B), so the sum 2p<sub><em>z</em></sub>(A) + 2p<sub><em>z</em></sub>(B) changes sign, like <em>z</em> (Σ<sub>u</sub><sup>+</sup>, antibonding), and the difference is unchanged, like <em>z</em><sup>2</sup> (Σ<sub>g</sub><sup>+</sup>, bonding). The 2p<sub><em>x</em></sub> and 2p<sub><em>y</em></sub> pairs combine in phase as (<em>x</em>, <em>y</em>), Π<sub>u</sub>, and out of phase as (<em>xz</em>, <em>yz</em>), Π<sub>g</sub>. The order of D<sub>∞h</sub> is infinite, so the reduction formula cannot be used directly; in practice the labels are read off by inspection, or the problem is worked in the subgroup D<sub>2h</sub> and correlated back. A heteronuclear diatomic such as CO belongs to C<sub>∞v</sub>, which has no inversion centre, so its MOs lose the g and u labels and become σ and π.</p>
+<p>MOs of the same symmetry are numbered from the bottom, counting from the valence shell only: 1σ<sub>g</sub>, 1σ<sub>u</sub>*, 2σ<sub>g</sub>, 2σ<sub>u</sub>*, 1π<sub>u</sub>, and 1π<sub>g</sub>*. Some books count the 1s orbitals too, which adds one to each σ number.</p>
+<p>If 2s mixed only with 2s, and 2p<sub><em>z</em></sub> only with 2p<sub><em>z</em></sub>, the 2σ<sub>g</sub> MO would lie below 1π<sub>u</sub> in every molecule, because head-on overlap is better. But 2s and 2p<sub><em>z</em></sub> have the same symmetry, so they mix. <strong>s–p mixing</strong> pushes 1σ<sub>g</sub> down and 2σ<sub>g</sub> up. The size of the effect depends on the energy gap between 2s and 2p, which grows across the period:</p>
+<ul>
+<li><strong>B<sub>2</sub>, C<sub>2</sub>, and N<sub>2</sub>:</strong> the gap is small, mixing is strong, and 2σ<sub>g</sub> is pushed <em>above</em> 1π<sub>u</sub>.</li>
+<li><strong>O<sub>2</sub> and F<sub>2</sub>:</strong> the gap is large, mixing is weak, and 2σ<sub>g</sub> stays <em>below</em> 1π<sub>u</sub>.</li>
+</ul>
+<p>The evidence is magnetic. B<sub>2</sub> has two electrons for this pair of levels. They are unpaired, as they must be if the degenerate 1π<sub>u</sub> level is the lower one. If 2σ<sub>g</sub> were lower, B<sub>2</sub> would be diamagnetic.</p>
+</section>
+<section id="sec-bond-order" class="level3" data-number="10.2.3">
+<h3 data-number="10.2.3" class="anchored" data-anchor-id="sec-bond-order"><span class="header-section-number">10.2.3</span> Bond order, length, and magnetism</h3>
+<p>The diagrams agree well with measurement (<a href="#tbl-diatomics" class="quarto-xref">Table&nbsp;<span>10.2</span></a>). A higher bond order goes with a shorter bond, in particular between atoms of similar size.</p>
+<div id="tbl-diatomics" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-diatomics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;10.2: Bond orders and bond lengths of some diatomic species <span class="citation" data-cites="NISTdiatomics">(<a href="../references.html#ref-NISTdiatomics" role="doc-biblioref">Huber and Herzberg, n.d.</a>)</span>. The peroxide value is a typical one from the literature <span class="citation" data-cites="Pan2021">(<a href="../references.html#ref-Pan2021" role="doc-biblioref">Pan et al. 2021</a>)</span>, and the rest are for free molecules and ions in the gas phase.
+</figcaption>
+<div aria-describedby="tbl-diatomics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Species</th>
+<th style="text-align: center;">Valence electrons</th>
+<th style="text-align: center;">Bond order</th>
+<th style="text-align: center;">Bond length (pm)</th>
+<th style="text-align: center;">Unpaired electrons</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">B<sub>2</sub></td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">159</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">C<sub>2</sub></td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">124</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N<sub>2</sub></td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">110</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">O<sub>2</sub><sup>+</sup></td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">112</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">O<sub>2</sub></td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">121</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">O<sub>2</sub><sup>−</sup> (superoxide)</td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">135</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">O<sub>2</sub><sup>2−</sup> (peroxide)</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">149</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">F<sub>2</sub></td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">141</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">NO</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">115</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CO</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">113</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Oxygen is the classic test.</strong> A Lewis structure for O<sub>2</sub> has a double bond and no unpaired electrons, but liquid oxygen is attracted to a magnet. In the MO diagram, the last two electrons enter the degenerate 1π<sub>g</sub>* pair one at a time, so O<sub>2</sub> has a bond order of 2 <em>and</em> two unpaired electrons. The same orbital explains the ions. Removing an electron from 1π<sub>g</sub>* strengthens the bond (O<sub>2</sub><sup>+</sup>), and adding electrons weakens it (superoxide and peroxide).</p>
+</section>
+<section id="sec-co-mo" class="level3" data-number="10.2.4">
+<h3 data-number="10.2.4" class="anchored" data-anchor-id="sec-co-mo"><span class="header-section-number">10.2.4</span> Different atoms: why CO binds through carbon</h3>
+<p>When the atoms differ, the more electronegative one has the lower AOs. Bonding MOs are then mostly on that atom, and antibonding MOs mostly on the other. There is no inversion centre, so the g and u labels are dropped.</p>
+<p>CO has ten valence electrons, like N<sub>2</sub>, and a bond order of 3. Its frontier orbitals make it one of the most important ligands in this resource:</p>
+<ul>
+<li><strong>The HOMO is 3σ,</strong> which is mostly on <em>carbon</em>: a lone pair pointing away from the bond. This is the σ donor.</li>
+<li><strong>The LUMO is 2π*,</strong> a degenerate pair that is also mostly on carbon. This is the π acceptor.</li>
+</ul>
+<p>Both point to carbon as the donor atom, although oxygen is more electronegative. When a metal back-bonds into 2π*, it adds antibonding character, so the C–O bond gets weaker and its stretching frequency falls.</p>
+<p>NO has one more electron, and it goes into 2π*. Losing that electron gives NO<sup>+</sup>, which is isoelectronic with CO. This is why a linear nitrosyl is counted as NO<sup>+</sup> in <a href="03-electron-counting.html#sec-counting" class="quarto-xref"><span>Section 3.1</span></a>.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 10.2: Build a diatomic molecule</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-3-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-3-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-4" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Model: a Hückel-type calculation with the valence orbital ionization energies of the atoms <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span> and interaction energies chosen to give the observed order of the MOs. Overlap is neglected, so bonding and antibonding shifts are equal. An ion uses the same energies as the neutral molecule. The order and the filling are meaningful, and the energies are not quantitative.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Switch off the mixing in N<sub>2</sub> and in O<sub>2</sub>. In which one does the order of the levels change?</li>
+<li>Switch off the mixing in B<sub>2</sub>. What happens to the number of unpaired electrons? B<sub>2</sub> is known to be paramagnetic, so which diagram is right?</li>
+<li>Go from O<sub>2</sub><sup>+</sup> to O<sub>2</sub><sup>2−</sup>. Which orbital is being filled, and what happens to the bond order?</li>
+</ul>
+</section>
+</section>
+<section id="sec-salc-methods" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="sec-salc-methods"><span class="header-section-number">10.3</span> Two ways to build SALCs</h2>
+<p>A diatomic molecule has one orbital meeting one orbital. With a central atom and several outer atoms, the outer orbitals have to be combined first, into sets that match the symmetry of the molecule. These sets are called <strong>symmetry-adapted linear combinations</strong> (SALCs). Each SALC then behaves like a single orbital, and the two-orbital picture applies again.</p>
+<p>There are two common ways to find SALCs, and they suit different molecules (<a href="#tbl-salc-methods" class="quarto-xref">Table&nbsp;<span>10.3</span></a>). The projection operator is a systematic calculation that works for any basis once the point group is known. Fragment molecular orbitals are a qualitative shortcut that builds a molecule from pieces whose orbitals are already familiar. The two are complementary, and this chapter uses both.</p>
+<div id="tbl-salc-methods" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-salc-methods-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;10.3: Two ways to build SALCs.
+</figcaption>
+<div aria-describedby="tbl-salc-methods-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Projection operator</th>
+<th style="text-align: left;">Fragment molecular orbitals</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">What it does</td>
+<td style="text-align: left;">Produces the SALCs directly, as explicit linear combinations of the outer-atom orbitals.</td>
+<td style="text-align: left;">Builds the MOs of a larger molecule by combining the known MOs of smaller pieces.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Kind of method</td>
+<td style="text-align: left;">A systematic group-theory calculation.</td>
+<td style="text-align: left;">Qualitative reasoning with building blocks.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Starting point</td>
+<td style="text-align: left;">The separate orbitals of the outer atoms, such as the four H 1s orbitals of CH<sub>4</sub>.</td>
+<td style="text-align: left;">The MOs of whole fragments, such as two H<sub>2</sub> molecules for square H<sub>4</sub>, or CH<sub>3</sub> and OH for methanol.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Works best for</td>
+<td style="text-align: left;">Symmetric molecules with sets of equivalent outer orbitals, such as CH<sub>4</sub>, SF<sub>6</sub>, and the π system of benzene.</td>
+<td style="text-align: left;">Large, less symmetric, or organometallic molecules, such as metal carbonyls and metal–metal dimers.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<section id="sec-fmo" class="level3" data-number="10.3.1">
+<h3 data-number="10.3.1" class="anchored" data-anchor-id="sec-fmo"><span class="header-section-number">10.3.1</span> Fragment molecular orbitals</h3>
+<section id="sec-fmo-idea" class="level4" data-number="10.3.1.1">
+<h4 data-number="10.3.1.1" class="anchored" data-anchor-id="sec-fmo-idea"><span class="header-section-number">10.3.1.1</span> The idea</h4>
+<p>A large molecule can be broken into pieces whose MOs are already known. The MOs of the whole molecule are then built by letting the fragment orbitals interact. Roald Hoffmann used this approach to build a library of orbitals for organic and organometallic fragments, which led to the isolobal analogy linking the two fields <span class="citation" data-cites="Hoffmann1982">(<a href="../references.html#ref-Hoffmann1982" role="doc-biblioref">Hoffmann 1982</a>)</span>. The conditions for two AOs (<a href="#sec-two-orbital" class="quarto-xref"><span>Section 10.1</span></a>) also govern a pair of large fragments. One more pattern helps to put the results in order: <strong>more nodes means higher energy.</strong> Moving up an MO diagram, the orbitals go from bonding (no nodes between atoms) to nonbonding to antibonding (nodes between every pair of neighbouring atoms).</p>
+<p>Whether a fragment orbital was bonding or antibonding in the fragment does not matter. The σ* orbital of an H<sub>2</sub> fragment is just an orbital with a particular symmetry, and it can become bonding, nonbonding, or antibonding in the larger molecule.</p>
+</section>
+<section id="sec-fmo-hydrogen" class="level4" data-number="10.3.1.2">
+<h4 data-number="10.3.1.2" class="anchored" data-anchor-id="sec-fmo-hydrogen"><span class="header-section-number">10.3.1.2</span> Building up from small pieces</h4>
+<p>Small hydrogen clusters make the rules concrete.</p>
+<p><strong>Linear H<sub>3</sub></strong> can be built from an H<sub>2</sub> fragment and an H atom placed between the two ends. The H atom’s 1s orbital has the same symmetry as the σ orbital of the H<sub>2</sub> fragment and the opposite symmetry to its σ* orbital, so it interacts only with σ. The result is one bonding MO, one nonbonding MO (the old σ*, which has a node at the central atom), and one antibonding MO, showing the general sequence of bonding, nonbonding, and antibonding with more nodes at each step. Because the two outer atoms are far apart, the σ and σ* orbitals of the stretched fragment are close in energy to begin with.</p>
+<p><strong>Triangular H<sub>3</sub></strong> uses the same fragments, but now the outer atoms are close enough to overlap. The H atom again interacts only with σ, but the σ* orbital of the fragment ends up with the same energy as one of the new MOs. The two orbitals have the same number of nodes, and the threefold symmetry makes them degenerate even though they do not look alike.</p>
+<p><strong>H<sub>4</sub></strong> can be built from two H<sub>2</sub> fragments. Bonding fragment orbitals interact only with each other, and antibonding fragment orbitals only with each other. Square-planar H<sub>4</sub> has a degenerate pair in the middle of its diagram, and stretching the square into a rectangle splits that pair: degeneracy is a consequence of symmetry, and lowering the symmetry removes it.</p>
+<p>Simulation 10.3 builds square H<sub>4</sub> this way. Press <em>Play</em> to bring the two fragments together, or choose a fragment orbital from each side and how to combine them. Where the two H<sub>2</sub> fragments meet there are two contacts, one at the top and one at the bottom. Two fragment orbitals can only form an MO if their overlaps at those contacts add up rather than cancel.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 10.3: Square H<sub>4</sub> from two H<sub>2</sub> fragments</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-5" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Model: Hückel-type energies with nearest-neighbour interactions only. The interaction within each fragment is β. The interaction between fragments, β′, falls off exponentially with distance and equals β when the four atoms form a square. Energies are relative to the H 1s energy, α, and overlap is neglected. Red lobes are positive and grey lobes are negative. Symmetry labels use D<sub>4h</sub>, with the C<sub>2</sub>′ axes through the midpoints of the edges.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Pair σ with σ*, then flip the combination. One contact is always in phase and the other out of phase, so the overlap stays zero.</li>
+<li>Watch φ2 and φ3 as the fragments approach. In the square they become degenerate, even though one comes from σ and the other from σ*.</li>
+<li>Compare the nodal planes of φ1 to φ4 with the point-down method in <a href="#sec-point-down" class="quarto-xref"><span>Section 10.3.1.3</span></a>: the same four SALCs appear.</li>
+</ul>
+<p><strong>Methane</strong> is the payoff. Tetrahedral H<sub>4</sub>, built from two H<sub>2</sub> fragments set at right angles, gives one orbital with no nodes (a<sub>1</sub>) and three degenerate orbitals with one node each (t<sub>2</sub>). Each lines up with exactly one carbon AO: the a<sub>1</sub> combination with C 2s, and each t<sub>2</sub> combination with one C 2p orbital. <a href="#sec-mo-methane" class="quarto-xref"><span>Section 10.5</span></a> gets the same result from the T<sub>d</sub> character table and compares it with a calculation and with experiment.</p>
+</section>
+<section id="sec-point-down" class="level4" data-number="10.3.1.3">
+<h4 data-number="10.3.1.3" class="anchored" data-anchor-id="sec-point-down"><span class="header-section-number">10.3.1.3</span> Rings and planar sets</h4>
+<p>When the outer orbitals lie on a regular polygon, the SALCs can be written down by inspection. One SALC has every orbital in phase. The others are found by adding nodal planes perpendicular to the ring, arranged symmetrically, one, then two, and so on, until there are as many SALCs as starting orbitals. This “point-down” method gives the π system of benzene (<a href="#sec-pi-benzene" class="quarto-xref"><span>Section 10.6.3</span></a>), the SALCs of a square-planar complex, and the σ SALCs of any regular ring in a few minutes.</p>
+</section>
+<section id="sec-fmo-metal" class="level4" data-number="10.3.1.4">
+<h4 data-number="10.3.1.4" class="anchored" data-anchor-id="sec-fmo-metal"><span class="header-section-number">10.3.1.4</span> Fragments of transition-metal complexes</h4>
+<p>The fragment approach is most powerful for organometallic compounds. An ML<sub><em>n</em></sub> fragment can be seen as an octahedron with some ligands removed. Each missing ligand leaves behind a hybrid orbital pointing where the ligand used to be, just as removing hydrogen atoms from methane leaves the frontier orbitals of CH<sub>3</sub>, CH<sub>2</sub>, and CH. Fragments with frontier orbitals of similar number, symmetry, energy, shape, and occupancy are called <em>isolobal</em>. They tend to bond in similar ways <span class="citation" data-cites="Hoffmann1982">(<a href="../references.html#ref-Hoffmann1982" role="doc-biblioref">Hoffmann 1982</a>)</span>. This is a useful way to think about a precursor and the surface fragment it leaves behind after its first ligand exchange.</p>
+</section>
+</section>
+<section id="sec-projection" class="level3" data-number="10.3.2">
+<h3 data-number="10.3.2" class="anchored" data-anchor-id="sec-projection"><span class="header-section-number">10.3.2</span> The projection operator</h3>
+<p>The fragment approach relies on recognizing the right fragments. The projection operator does not. Applied to any one orbital in the basis, it returns the part of that orbital that belongs to a chosen irreducible representation, Γ<sub><em>i</em></sub>:</p>
+<p><span id="eq-projection"><span class="math display">\[
+\hat{P}^{\,i}\phi = \frac{l_i}{h}\sum_{R} \chi_i(R)\,\hat{R}\,\phi,
+\qquad(10.2)\]</span></span></p>
+<p>where the sum runs over every symmetry operation <em>R</em> individually (not by class), <em>l</em><sub><em>i</em></sub> is the dimension of Γ<sub><em>i</em></sub>, and <span class="math inline">\(\hat{R}\phi\)</span> is the orbital that <em>ϕ</em> is moved onto by <em>R</em> <span class="citation" data-cites="Cotton1990 Vallance2024">(<a href="../references.html#ref-Cotton1990" role="doc-biblioref">Cotton 1990</a>; <a href="../references.html#ref-Vallance2024" role="doc-biblioref">Vallance, n.d.</a>)</span>. The prefactor only scales the result, so it can be dropped and the SALC normalized at the end.</p>
+<p>The procedure is:</p>
+<ol type="1">
+<li>Number the outer-atom orbitals and pick one as the generating orbital, <em>ϕ</em><sub>1</sub>.</li>
+<li>Write out every operation of the group. For each, record which orbital <em>ϕ</em><sub>1</sub> is carried onto.</li>
+<li>Multiply each entry by the character of Γ<sub><em>i</em></sub> for that operation, and add.</li>
+<li>Normalize. Neglecting overlap between outer-atom orbitals, divide by the square root of the sum of the squared coefficients.</li>
+<li>If the result is zero, Γ<sub><em>i</em></sub> does not occur in this basis. That is a useful check on the reduction (<a href="#eq-reduction" class="quarto-xref">Eq.&nbsp;<span>10.3</span></a>).</li>
+</ol>
+<p>Two practical tips make this faster:</p>
+<ul>
+<li><strong>Use a rotational subgroup.</strong> For σ orbitals, the proper rotations already capture every distinct mixing, so O<sub>h</sub> (48 operations) can be replaced by O (24 operations), and D<sub>4h</sub> by D<sub>4</sub> <span class="citation" data-cites="Nocera2024">(<a href="../references.html#ref-Nocera2024" role="doc-biblioref">Nocera, n.d.</a>)</span>. The g and u labels are put back at the end by matching each SALC to a central-atom orbital.</li>
+<li><strong>Degenerate sets need more than one generator.</strong> For a doubly or triply degenerate representation, a single generating orbital gives one member of the set. Apply the operator to a second orbital to get another member, and if the two are not orthogonal, take a linear combination of them that is. Often, the shape of the matching central-atom orbital tells you what the missing members must look like.</li>
+</ul>
+<p>Simulation 10.4 carries out the projection operator for water (<a href="#sec-mo-water" class="quarto-xref"><span>Section 10.4.2</span></a>) and for an octahedral complex, which <a href="14-mo-complexes.html#sec-mo-ml6" class="quarto-xref"><span>Section 11.1</span></a> in the next chapter uses. Choose a molecule, an irreducible representation, and a generating orbital. The table lists every operation, where it sends the generating orbital, and the character that multiplies it. The drawing shows the SALC that results: red lobes are positive, grey lobes are negative, and lobe size scales with the coefficient.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 10.4: The projection operator, step by step</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-6" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-7-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-7-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-7-3" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-8" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Normalization neglects overlap between outer-atom orbitals. For the octahedron, the projection is carried out in the rotational subgroup O; the O<sub>h</sub> labels are A<sub>1</sub> → a<sub>1g</sub>, E → e<sub>g</sub>, T<sub>1</sub> → t<sub>1u</sub>, and T<sub>2</sub> → t<sub>2g</sub>. Ligands σ<sub>1</sub> and σ<sub>2</sub> lie on +<em>x</em> and −<em>x</em>, σ<sub>3</sub> and σ<sub>4</sub> on +<em>y</em> and −<em>y</em>, and σ<sub>5</sub> and σ<sub>6</sub> on +<em>z</em> and −<em>z</em>.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-mo-recipe" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="sec-mo-recipe"><span class="header-section-number">10.4</span> The general recipe, with water as the worked example</h2>
+<section id="sec-recipe-steps" class="level3" data-number="10.4.1">
+<h3 data-number="10.4.1" class="anchored" data-anchor-id="sec-recipe-steps"><span class="header-section-number">10.4.1</span> The steps</h3>
+<p>Every qualitative MO diagram for a molecule with a central atom follows the same steps:</p>
+<ol type="1">
+<li><p><strong>Find the point group</strong> (<a href="07-symmetry.html#sec-point-group" class="quarto-xref"><span>Section 7.2</span></a>) and set up axes. By convention, <em>z</em> is the principal rotation axis.</p></li>
+<li><p><strong>Choose a basis.</strong> Use the valence atomic orbitals (AOs) of the central atom and, for each outer atom, the orbitals that point at the central atom (σ orbitals). π orbitals can be added later as a separate set.</p></li>
+<li><p><strong>Find the reducible representation</strong> (Γ) of the outer-atom orbitals. For each class of symmetry operations, count the outer-atom orbitals that do not move. That count is the character of Γ for that class.</p></li>
+<li><p><strong>Reduce Γ</strong> to its irreducible representations with the reduction formula,</p>
+<p><span id="eq-reduction"><span class="math display">\[
+n_i = \frac{1}{h}\sum_{R} g_R\,\chi_i(R)\,\chi_\Gamma(R),
+  \qquad(10.3)\]</span></span></p>
+<p>where <em>n</em><sub><em>i</em></sub> is the number of times irreducible representation <em>i</em> appears, <em>h</em> is the order of the group, <em>g</em><sub><em>R</em></sub> is the number of operations in class <em>R</em>, and <em>χ</em><sub><em>i</em></sub>(<em>R</em>) and <em>χ</em><sub>Γ</sub>(<em>R</em>) are the characters of the irreducible and reducible representations. The total of the <em>n</em><sub><em>i</em></sub>, counting degeneracy, must equal the number of basis orbitals.</p>
+<p><a href="08-group-theory.html#sec-reduction" class="quarto-xref"><span>Section 8.5.2</span></a> explains where the formula comes from and works through it for water.</p></li>
+<li><p><strong>Assign the central-atom AOs</strong> to irreducible representations by reading the right-hand columns of the character table: s is always totally symmetric, p<sub><em>x</em></sub>, p<sub><em>y</em></sub>, and p<sub><em>z</em></sub> transform as <em>x</em>, <em>y</em>, and <em>z</em>, and the d orbitals transform as the matching quadratic functions.</p></li>
+<li><p><strong>Build the SALCs</strong> of the outer-atom orbitals, either from fragments (<a href="#sec-fmo" class="quarto-xref"><span>Section 10.3.1</span></a>) or with the projection operator (<a href="#sec-projection" class="quarto-xref"><span>Section 10.3.2</span></a>).</p></li>
+<li><p><strong>Combine orbitals of the same symmetry.</strong> A central-atom AO and a SALC of the same symmetry form a bonding and an antibonding MO. An orbital with no partner of its symmetry is nonbonding.</p></li>
+<li><p><strong>Add the electrons</strong> and check the count: the number of MOs must equal the number of orbitals you started with.</p></li>
+</ol>
+<p>Step 7 hides a judgement about energy as well as symmetry: use the three conditions and the 12 eV rule of thumb from <a href="#sec-two-orbital" class="quarto-xref"><span>Section 10.1</span></a>.</p>
+</section>
+<section id="sec-mo-water" class="level3" data-number="10.4.2">
+<h3 data-number="10.4.2" class="anchored" data-anchor-id="sec-mo-water"><span class="header-section-number">10.4.2</span> Worked example: water</h3>
+<p><strong>Steps 1 and 2.</strong> Water belongs to C<sub>2v</sub>. Put the C<sub>2</sub> axis along <em>z</em> and the molecule in the <em>xz</em> plane. The basis is the O 2s and 2p orbitals and the two H 1s orbitals, H<sub>a</sub> and H<sub>b</sub>.</p>
+<p><strong>Steps 3 and 4.</strong> Under E and σ<sub>v</sub>(<em>xz</em>), both H 1s orbitals stay put; under C<sub>2</sub> and σ<sub>v</sub>′(<em>yz</em>), they swap. So Γ = 2, 0, 2, 0. Writing Γ under the character table makes the reduction easy to follow:</p>
+<div id="tbl-water-gamma-mo" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-water-gamma-mo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;10.4: The C<sub>2v</sub> character table (<a href="08-group-theory.html#tbl-c2v-chars" class="quarto-xref">Table&nbsp;<span>8.2</span></a>), with the reducible representation of the two H 1s orbitals of water.
+</figcaption>
+<div aria-describedby="tbl-water-gamma-mo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">C<sub>2v</sub></th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">C<sub>2</sub></th>
+<th style="text-align: center;">σ<sub>v</sub>(<em>xz</em>)</th>
+<th style="text-align: center;">σ<sub>v</sub>′(<em>yz</em>)</th>
+<th style="text-align: left;"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A<sub>1</sub></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><em>z</em></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A<sub>2</sub></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: left;"><em>R</em><sub><em>z</em></sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">B<sub>1</sub></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: left;"><em>x</em>, <em>R</em><sub><em>y</em></sub></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B<sub>2</sub></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><em>y</em>, <em>R</em><sub><em>x</em></sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Γ<sub>H&nbsp;1s</sub></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Multiplying each row by Γ, column by column, and dividing by <em>h</em> = 4 gives</p>
+<p><span class="math display">\[
+n_{A_1} = \tfrac14[2 + 0 + 2 + 0] = 1, \quad n_{B_1} = \tfrac14[2 - 0 + 2 - 0] = 1, \quad n_{A_2} = n_{B_2} = 0,
+\]</span></p>
+<p>so Γ = a<sub>1</sub> + b<sub>1</sub>.</p>
+<p><strong>Step 5.</strong> From the C<sub>2v</sub> character table, O 2s and 2p<sub><em>z</em></sub> are a<sub>1</sub>, 2p<sub><em>x</em></sub> is b<sub>1</sub>, and 2p<sub><em>y</em></sub> is b<sub>2</sub>.</p>
+<p><strong>Step 6.</strong> The projection operator applied to H<sub>a</sub> (Simulation 10.4) gives</p>
+<p><span class="math display">\[
+\phi(a_1) = \tfrac{1}{\sqrt2}(\mathrm{H_a} + \mathrm{H_b}), \qquad \phi(b_1) = \tfrac{1}{\sqrt2}(\mathrm{H_a} - \mathrm{H_b}).
+\]</span></p>
+<p>These are the σ and σ* orbitals of a stretched H<sub>2</sub> fragment: the fragment approach and the projection operator give the same answer, as they must.</p>
+<p><strong>Step 7.</strong> The a<sub>1</sub> SALC can mix with both O 2s and O 2p<sub><em>z</em></sub>, giving three a<sub>1</sub> MOs. The b<sub>1</sub> SALC mixes with O 2p<sub><em>x</em></sub>, giving a bonding and an antibonding b<sub>1</sub> MO. O 2p<sub><em>y</em></sub> has no partner and stays nonbonding as 1b<sub>2</sub>. O 2s lies about 19 eV below H 1s, outside the 12 eV rule of thumb, so it is only weakly involved and the lowest MO, 1a<sub>1</sub>, is mostly O 2s.</p>
+<p><strong>Step 8.</strong> Eight valence electrons fill 1a<sub>1</sub>, 1b<sub>1</sub>, 2a<sub>1</sub>, and 1b<sub>2</sub>. The result is not two identical “lone pairs”, as a Lewis structure suggests. The highest occupied MO (HOMO) is the nonbonding O 2p<sub><em>y</em></sub> orbital, perpendicular to the molecular plane. Below it, 2a<sub>1</sub> is mostly O 2p<sub><em>z</em></sub> and weakly O–H bonding. The photoelectron spectrum of water shows four distinct valence ionizations, one for each occupied valence MO. The lowest unoccupied MO (LUMO) is the antibonding 3a<sub>1</sub>.</p>
+<p>The MOs here are numbered from the valence orbitals only. Counting the O 1s core orbital as 1a<sub>1</sub> shifts every a<sub>1</sub> label up by one, so the same orbitals are often called 2a<sub>1</sub>, 1b<sub>1</sub>, 3a<sub>1</sub>, 1b<sub>2</sub>, 4a<sub>1</sub>, and 2b<sub>1</sub>. Labels also depend on the choice of axes. Many textbooks put the molecule in the <em>yz</em> plane, which swaps the b<sub>1</sub> and b<sub>2</sub> labels, so the HOMO is called 1b<sub>1</sub>. The orbitals are the same either way.</p>
+<p>Simulation 10.5 draws this diagram, and lets you switch the O 2s mixing on and off.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 10.5: Build the MO diagram of water</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-9" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-10" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Model: extended-Hückel-type calculations with the Wolfsberg–Helmholz approximation (<em>K</em> = 1.75), solved block by block with overlap included. Water uses the valence orbital ionization energies of O 2s, O 2p, and H 1s <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span> and fixed overlaps chosen to give the observed MO order. Levels very close in energy are nudged apart so that their labels can be read, but a bonding MO is never drawn above, nor an antibonding MO below, the orbitals it comes from. The model gives the right ordering and trends, not quantitative energies.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>Turn off O 2s mixing. Only 1a<sub>1</sub> and 2a<sub>1</sub> change much. This is the 12 eV rule of thumb in action.</li>
+</ul>
+</section>
+</section>
+<section id="sec-mo-methane" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="sec-mo-methane"><span class="header-section-number">10.5</span> Worked example: methane</h2>
+<p>Methane is the molecule that the hybridization model describes as four identical sp<sup>3</sup> bonds. Its MO diagram tells a different story, and the photoelectron spectrum shows that the MO diagram is right. The fragment approach of <a href="#sec-fmo-hydrogen" class="quarto-xref"><span>Section 10.3.1.2</span></a> already gave the answer qualitatively; here the recipe of <a href="#sec-recipe-steps" class="quarto-xref"><span>Section 10.4.1</span></a> gets it from the character table.</p>
+<p><strong>Steps 1 and 2.</strong> CH<sub>4</sub> is tetrahedral and belongs to T<sub>d</sub> (<a href="07-symmetry.html#sec-point-group" class="quarto-xref"><span>Section 7.2</span></a>). Carbon has 2s and 2p valence orbitals, and the basis is the four H 1s orbitals, labelled 1 to 4.</p>
+<div id="tbl-td-methane" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-td-methane-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;10.5: The T<sub>d</sub> character table <span class="citation" data-cites="Cotton1990">(<a href="../references.html#ref-Cotton1990" role="doc-biblioref">Cotton 1990</a>)</span>, with the reducible representation of the four H 1s orbitals of methane in the last row. Exercise 8.2 explains each part of the table.
+</figcaption>
+<div aria-describedby="tbl-td-methane-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 10%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 10%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">T<sub>d</sub></th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">8C<sub>3</sub></th>
+<th style="text-align: center;">3C<sub>2</sub></th>
+<th style="text-align: center;">6S<sub>4</sub></th>
+<th style="text-align: center;">6σ<sub>d</sub></th>
+<th style="text-align: left;"></th>
+<th style="text-align: left;"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A<sub>1</sub></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><em>x</em><sup>2</sup> + <em>y</em><sup>2</sup> + <em>z</em><sup>2</sup></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A<sub>2</sub></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">E</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">(2<em>z</em><sup>2</sup> − <em>x</em><sup>2</sup> − <em>y</em><sup>2</sup>, <em>x</em><sup>2</sup> − <em>y</em><sup>2</sup>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">T<sub>1</sub></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: left;">(<em>R</em><sub><em>x</em></sub>, <em>R</em><sub><em>y</em></sub>, <em>R</em><sub><em>z</em></sub>)</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">T<sub>2</sub></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">(<em>x</em>, <em>y</em>, <em>z</em>)</td>
+<td style="text-align: left;">(<em>xy</em>, <em>xz</em>, <em>yz</em>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Γ<sub>H&nbsp;1s</sub></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Step 3.</strong> Count the H 1s orbitals that stay put (<a href="08-group-theory.html#sec-gt-basis" class="quarto-xref"><span>Section 8.2.1</span></a>). E leaves all four. Each C<sub>3</sub> axis runs along one C–H bond and leaves that hydrogen alone. Each C<sub>2</sub> and S<sub>4</sub> axis lies between the bonds and moves every hydrogen. Each σ<sub>d</sub> plane contains two C–H bonds. So Γ<sub>H&nbsp;1s</sub> = 4, 1, 0, 0, 2 (<a href="#tbl-td-methane" class="quarto-xref">Table&nbsp;<span>10.5</span></a>).</p>
+<p><strong>Step 4.</strong> With <em>h</em> = 24, the reduction formula (<a href="08-group-theory.html#eq-gt-reduction" class="quarto-xref">Eq.&nbsp;<span>8.4</span></a>) gives</p>
+<p><span id="eq-methane-reduction"><span class="math display">\[
+\begin{aligned}
+n(\mathrm{A}_1) &amp;= \tfrac{1}{24}\left[1(1)(4) + 8(1)(1) + 3(1)(0) + 6(1)(0) + 6(1)(2)\right] = 1, \\
+n(\mathrm{A}_2) &amp;= \tfrac{1}{24}\left[1(1)(4) + 8(1)(1) + 3(1)(0) + 6(-1)(0) + 6(-1)(2)\right] = 0, \\
+n(\mathrm{E}) &amp;= \tfrac{1}{24}\left[1(2)(4) + 8(-1)(1) + 3(2)(0) + 6(0)(0) + 6(0)(2)\right] = 0, \\
+n(\mathrm{T}_1) &amp;= \tfrac{1}{24}\left[1(3)(4) + 8(0)(1) + 3(-1)(0) + 6(1)(0) + 6(-1)(2)\right] = 0, \\
+n(\mathrm{T}_2) &amp;= \tfrac{1}{24}\left[1(3)(4) + 8(0)(1) + 3(-1)(0) + 6(-1)(0) + 6(1)(2)\right] = 1,
+\end{aligned}
+\qquad(10.4)\]</span></span></p>
+<p>so Γ<sub>H&nbsp;1s</sub> = a<sub>1</sub> + t<sub>2</sub>: one SALC of a<sub>1</sub> symmetry and a set of three of t<sub>2</sub> symmetry. The dimensions add up to 1 + 3 = 4, the number of hydrogen atoms.</p>
+<p><strong>The SALCs.</strong> The projection operator (<a href="#sec-projection" class="quarto-xref"><span>Section 10.3.2</span></a>) gives them in full. With hydrogen atoms at (1, 1, 1), (1, −1, −1), (−1, 1, −1), and (−1, −1, 1), in the frame of <a href="09-crystal-field.html#sec-cf-tetrahedral" class="quarto-xref"><span>Section 9.6.1</span></a>,</p>
+<p><span id="eq-methane-salcs"><span class="math display">\[
+\begin{aligned}
+\phi(\mathrm{a}_1) &amp;= \tfrac{1}{2}(1 + 2 + 3 + 4), \\
+\phi(\mathrm{t}_2, x) &amp;= \tfrac{1}{2}(1 + 2 - 3 - 4), \quad
+\phi(\mathrm{t}_2, y) = \tfrac{1}{2}(1 - 2 + 3 - 4), \quad
+\phi(\mathrm{t}_2, z) = \tfrac{1}{2}(1 - 2 - 3 + 4).
+\end{aligned}
+\qquad(10.5)\]</span></span></p>
+<p>Each t<sub>2</sub> SALC has the signs of one p orbital: the hydrogens on the positive side of the <em>x</em> axis have a + sign in φ(t<sub>2</sub>, <em>x</em>), and so on. These are the same four combinations that fragment orbital theory gave for tetrahedral H<sub>4</sub>.</p>
+<p><strong>Step 5.</strong> The T<sub>d</sub> table assigns the carbon orbitals: 2s, like any s orbital, is a<sub>1</sub>, and (<em>x</em>, <em>y</em>, <em>z</em>) together are t<sub>2</sub>, so the three 2p orbitals are a degenerate t<sub>2</sub> set.</p>
+<p><strong>Steps 6 and 7.</strong> Each SALC has exactly one carbon partner. C 2s and the a<sub>1</sub> SALC give a bonding 2a<sub>1</sub> MO and an antibonding 3a<sub>1</sub>* MO. The 2p set and the t<sub>2</sub> SALCs give a triply degenerate bonding set, 1t<sub>2</sub>, and an antibonding set, 2t<sub>2</sub>*. (The 1a<sub>1</sub> MO is the carbon 1s core.) Eight valence electrons fill 2a<sub>1</sub> and 1t<sub>2</sub>, and every bonding MO is full: four bonding pairs, the same bond order as the Lewis structure, but in <strong>two</strong> energy levels, not one.</p>
+<div id="fig-methane-mo" class="quarto-float quarto-figure quarto-figure-center anchored" alt="MO diagram of methane. Carbon 2s and 2p on the left, four hydrogen 1s orbitals of a1 plus t2 symmetry on the right. In the centre, a filled 2a1 bonding MO near minus 25 eV, a filled triply degenerate 1t2 set near minus 14 eV, and empty 2t2 star and 3a1 star antibonding MOs near plus 20 eV.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-methane-mo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../assets/methane-mo/methane-mo.svg" class="img-fluid figure-img" alt="MO diagram of methane. Carbon 2s and 2p on the left, four hydrogen 1s orbitals of a1 plus t2 symmetry on the right. In the centre, a filled 2a1 bonding MO near minus 25 eV, a filled triply degenerate 1t2 set near minus 14 eV, and empty 2t2 star and 3a1 star antibonding MOs near plus 20 eV.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-methane-mo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;10.1: MO diagram of methane. Atomic orbital energies are valence orbital ionization energies <span class="citation" data-cites="Miessler2014">(<a href="../references.html#ref-Miessler2014" role="doc-biblioref">Miessler, Fischer, and Tarr 2014</a>)</span>. MO energies are from a Hartree–Fock calculation with the STO-3G basis set, made for this resource with PySCF <span class="citation" data-cites="Sun2018">(<a href="../references.html#ref-Sun2018" role="doc-biblioref">Sun et al. 2018</a>)</span>; their order matches the Gaussian calculation in the author’s course notes. The 1a<sub>1</sub> core MO (C 1s) is not shown.
+</figcaption>
+</figure>
+</div>
+<section id="sec-methane-calculated" class="level3" data-number="10.5.1">
+<h3 data-number="10.5.1" class="anchored" data-anchor-id="sec-methane-calculated"><span class="header-section-number">10.5.1</span> The calculated orbitals</h3>
+<p><a href="#fig-methane-gaussian" class="quarto-xref">Figure&nbsp;<span>10.2</span></a> shows the valence MOs of methane from a Gaussian calculation in the author’s course notes. They look just as the SALCs predict. 2a<sub>1</sub> has no nodes: carbon 2s and all four H 1s orbitals in phase. Each of the three 1t<sub>2</sub> MOs looks like a carbon 2p orbital, with the hydrogens on each side joining the lobe of matching sign. The antibonding MOs have the same shapes with the carbon and hydrogen contributions out of phase, which adds a node around carbon.</p>
+<div id="fig-methane-gaussian" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-methane-gaussian-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="methane-mo-grid">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/methane-mo/3a1.png" class="img-fluid figure-img" alt="Isosurface of the 3a1 antibonding MO of methane: a small central lobe of one sign surrounded by four lobes of the opposite sign, one on each hydrogen."></p>
+<figcaption>3a<sub>1</sub>* (antibonding)</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/methane-mo/2t2-a.png" class="img-fluid figure-img" alt="One of the three 2t2 antibonding MOs of methane, a p-like shape broken by extra nodes between carbon and hydrogen."></p>
+<figcaption>2t<sub>2</sub>* (antibonding)</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/methane-mo/2t2-b.png" class="img-fluid figure-img" alt="Second of the three 2t2 antibonding MOs of methane."></p>
+<figcaption>2t<sub>2</sub>*</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/methane-mo/2t2-c.png" class="img-fluid figure-img" alt="Third of the three 2t2 antibonding MOs of methane."></p>
+<figcaption>2t<sub>2</sub>*</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/methane-mo/1t2-a.png" class="img-fluid figure-img" alt="One of the three 1t2 bonding MOs of methane, shaped like a large p orbital with two lobes of opposite sign."></p>
+<figcaption>1t<sub>2</sub> (bonding)</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/methane-mo/1t2-b.png" class="img-fluid figure-img" alt="Second of the three 1t2 bonding MOs of methane, a p-like shape pointing along another axis."></p>
+<figcaption>1t<sub>2</sub></figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/methane-mo/1t2-c.png" class="img-fluid figure-img" alt="Third of the three 1t2 bonding MOs of methane, a p-like shape pointing along the third axis."></p>
+<figcaption>1t<sub>2</sub></figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/methane-mo/2a1.png" class="img-fluid figure-img" alt="The 2a1 bonding MO of methane: a single rounded lobe of one sign enclosing the whole molecule."></p>
+<figcaption>2a<sub>1</sub> (bonding)</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-methane-gaussian-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;10.2: The valence MOs of methane, from a Gaussian calculation in the author’s course notes, drawn with the antibonding MOs at the top. Red and green are the two signs of the wavefunction. The course notes label these 1σ, 1π, 2π*, and 2σ*; the T<sub>d</sub> labels used here are 2a<sub>1</sub>, 1t<sub>2</sub>, 2t<sub>2</sub>*, and 3a<sub>1</sub>*.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-methane-pes" class="level3" data-number="10.5.2">
+<h3 data-number="10.5.2" class="anchored" data-anchor-id="sec-methane-pes"><span class="header-section-number">10.5.2</span> The evidence: the photoelectron spectrum</h3>
+<p>If methane had four equivalent sp<sup>3</sup> bonds, all eight valence electrons would have the same energy, and its photoelectron spectrum would show one band. It shows two: one near 14 eV, from the three degenerate 1t<sub>2</sub> MOs, and one at 23 eV, from 2a<sub>1</sub> <span class="citation" data-cites="Pullen1970 BannaShirley1975">(<a href="../references.html#ref-Pullen1970" role="doc-biblioref">Pullen et al. 1970</a>; <a href="../references.html#ref-BannaShirley1975" role="doc-biblioref">Banna and Shirley 1975</a>)</span>. The calculation in <a href="#fig-methane-mo" class="quarto-xref">Figure&nbsp;<span>10.1</span></a>, read with Koopmans’ approximation (ionization energy ≈ −ε), gives 14.1 and 24.8 eV, close to both. The 1t<sub>2</sub> band is broad because CH<sub>4</sub><sup>+</sup>, with a t<sub>2</sub><sup>5</sup> configuration, is degenerate and undergoes a Jahn–Teller distortion (<a href="09-crystal-field.html#sec-jahn-teller" class="quarto-xref"><span>Section 9.7</span></a>) <span class="citation" data-cites="Pullen1970 CarlssonGothe1991">(<a href="../references.html#ref-Pullen1970" role="doc-biblioref">Pullen et al. 1970</a>; <a href="../references.html#ref-CarlssonGothe1991" role="doc-biblioref">Carlsson Göthe et al. 1991</a>)</span>.</p>
+<p>Hybrid orbitals are not wrong, only a different choice of basis. Mixing the four occupied MOs into four equivalent combinations gives four localized sp<sup>3</sup> bonds with exactly the same total energy and electron density. What the hybrid picture cannot do is say how much energy it takes to remove any one electron, and the spectrum measures that.</p>
+</section>
+</section>
+<section id="sec-pi-systems" class="level2" data-number="10.6">
+<h2 data-number="10.6" class="anchored" data-anchor-id="sec-pi-systems"><span class="header-section-number">10.6</span> Adding π orbitals: carbonate and benzene</h2>
+<section id="sec-pi-separate" class="level3" data-number="10.6.1">
+<h3 data-number="10.6.1" class="anchored" data-anchor-id="sec-pi-separate"><span class="header-section-number">10.6.1</span> Two separate problems</h3>
+<p>In a planar molecule, the orbitals divide into two sets that cannot mix. The σ orbitals lie in the plane and are unchanged by reflection through it. The p orbitals perpendicular to the plane change sign. Because the two sets differ in symmetry, the π system can be worked out on its own and added to a finished σ framework.</p>
+</section>
+<section id="sec-pi-carbonate" class="level3" data-number="10.6.2">
+<h3 data-number="10.6.2" class="anchored" data-anchor-id="sec-pi-carbonate"><span class="header-section-number">10.6.2</span> Carbonate</h3>
+<p><strong>The σ framework.</strong> Carbonate, CO<sub>3</sub><sup>2−</sup>, is planar and belongs to D<sub>3h</sub> (<a href="#tbl-d3h-carbonate" class="quarto-xref">Table&nbsp;<span>10.6</span></a>). Take one oxygen orbital pointing at carbon as the σ basis. E and σ<sub>h</sub> leave all three in place, each C<sub>2</sub>′ axis and each σ<sub>v</sub> plane passes through one oxygen, and C<sub>3</sub> and S<sub>3</sub> move them all, so Γ<sub>σ</sub> = 3, 0, 1, 3, 0, 1. It reduces to a<sub>1</sub>′ + e′. Carbon has a match for each: 2s is a<sub>1</sub>′, and 2p<sub><em>x</em></sub> and 2p<sub><em>y</em></sub> are e′. This makes three C–O σ bonds.</p>
+<p><strong>The π SALCs.</strong> The basis is one p orbital on each oxygen, perpendicular to the plane. Count the orbitals that stay put, with a minus sign for each one that is turned upside down:</p>
+<div id="tbl-d3h-carbonate" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-d3h-carbonate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;10.6: The D<sub>3h</sub> character table <span class="citation" data-cites="Cotton1990">(<a href="../references.html#ref-Cotton1990" role="doc-biblioref">Cotton 1990</a>)</span>, with the reducible representations of the σ and π orbitals of the three oxygen atoms of carbonate.
+</figcaption>
+<div aria-describedby="tbl-d3h-carbonate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">D<sub>3h</sub></th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">2C<sub>3</sub></th>
+<th style="text-align: center;">3C<sub>2</sub>′</th>
+<th style="text-align: center;">σ<sub>h</sub></th>
+<th style="text-align: center;">2S<sub>3</sub></th>
+<th style="text-align: center;">3σ<sub>v</sub></th>
+<th style="text-align: left;"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A<sub>1</sub>′</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><em>x</em><sup>2</sup> + <em>y</em><sup>2</sup>, <em>z</em><sup>2</sup></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A<sub>2</sub>′</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: left;"><em>R</em><sub><em>z</em></sub></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">E′</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;">(<em>x</em>, <em>y</em>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A<sub>1</sub>″</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">A<sub>2</sub>″</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><em>z</em></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">E″</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;">(<em>R</em><sub><em>x</em></sub>, <em>R</em><sub><em>y</em></sub>), (<em>xz</em>, <em>yz</em>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Γ<sub>σ</sub></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Γ<sub>π</sub></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−1</td>
+<td style="text-align: center;">−3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The reduction formula (<em>h</em> = 12) gives Γ<sub>π</sub> = a<sub>2</sub>″ + e″. For example,</p>
+<p><span class="math display">\[
+n_{A_2''} = \tfrac{1}{12}[3 + 0 + 3(-1)(-1) + (-1)(-3) + 0 + 3(1)(1)] = 1.
+\]</span></p>
+<p><strong>Combining with carbon.</strong> The carbon 2p<sub><em>z</em></sub> orbital is a<sub>2</sub>″. It interacts with the a<sub>2</sub>″ SALC to give one bonding and one antibonding MO. Carbon has no valence orbital of e″ symmetry, so the e″ pair is nonbonding and stays on the oxygen atoms.</p>
+<p><strong>Filling.</strong> Carbonate has 24 valence electrons. Six are in the C–O σ bonds, and twelve are in oxygen orbitals that lie in the plane. The last six fill a<sub>2</sub>″ and e″. Only the a<sub>2</sub>″ pair is π bonding, and it is spread equally over three C–O bonds. This is what the three resonance structures of carbonate are trying to show: three equal bonds, each with one σ bond and a third of a π bond.</p>
+<p>The same diagram fits NO<sub>3</sub><sup>−</sup> and BF<sub>3</sub>. In BF<sub>3</sub>, the empty a<sub>2</sub>″* MO is mostly on boron, and it is the orbital that accepts a Lewis base.</p>
+</section>
+<section id="sec-pi-benzene" class="level3" data-number="10.6.3">
+<h3 data-number="10.6.3" class="anchored" data-anchor-id="sec-pi-benzene"><span class="header-section-number">10.6.3</span> Benzene</h3>
+<p>Benzene has no central atom, so the SALCs <em>are</em> the π MOs. Benzene belongs to D<sub>6h</sub> (<em>h</em> = 24). Counting the six C 2p<sub><em>z</em></sub> orbitals that stay put, with −1 for each one turned upside down, gives</p>
+<div id="tbl-benzene-gamma" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-benzene-gamma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;10.7: The reducible representation of the six C 2p<sub><em>z</em></sub> orbitals of benzene. The C<sub>2</sub>′ axes and σ<sub>v</sub> planes pass through carbon atoms; the C<sub>2</sub>″ axes and σ<sub>d</sub> planes pass between them.
+</figcaption>
+<div aria-describedby="tbl-benzene-gamma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">D<sub>6h</sub></th>
+<th style="text-align: center;">E</th>
+<th style="text-align: center;">2C<sub>6</sub></th>
+<th style="text-align: center;">2C<sub>3</sub></th>
+<th style="text-align: center;">C<sub>2</sub></th>
+<th style="text-align: center;">3C<sub>2</sub>′</th>
+<th style="text-align: center;">3C<sub>2</sub>″</th>
+<th style="text-align: center;">i</th>
+<th style="text-align: center;">2S<sub>3</sub></th>
+<th style="text-align: center;">2S<sub>6</sub></th>
+<th style="text-align: center;">σ<sub>h</sub></th>
+<th style="text-align: center;">3σ<sub>d</sub></th>
+<th style="text-align: center;">3σ<sub>v</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Γ<sub>π</sub></td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−6</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Only four classes have nonzero characters, so each reduction is short. For example, with the A<sub>2u</sub> characters (1, 1, 1, 1, −1, −1, −1, −1, −1, −1, 1, 1),</p>
+<p><span class="math display">\[
+n(\mathrm{A}_{2u}) = \tfrac{1}{24}\left[1(1)(6) + 3(-1)(-2) + 1(-1)(-6) + 3(1)(2)\right] = 1.
+\]</span></p>
+<p>The full reduction gives Γ<sub>π</sub> = a<sub>2u</sub> + b<sub>2g</sub> + e<sub>1g</sub> + e<sub>2u</sub>: two single MOs and two degenerate pairs, six in all. The point-down method gives the same six by adding nodal planes, as in <a href="#sec-point-down" class="quarto-xref"><span>Section 10.3.1.3</span></a>, and puts them in order of energy:</p>
+<div id="tbl-benzene-pi" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-benzene-pi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;10.8: The π MOs of benzene. α is the energy of a carbon 2p orbital, and β (negative) is the interaction between neighbours.
+</figcaption>
+<div aria-describedby="tbl-benzene-pi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Nodal planes (besides the ring plane)</th>
+<th style="text-align: center;">MOs</th>
+<th style="text-align: center;">Label (D<sub>6h</sub>)</th>
+<th style="text-align: center;">Energy</th>
+<th style="text-align: center;">Electrons</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">a<sub>2u</sub></td>
+<td style="text-align: center;">α + 2β</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">e<sub>1g</sub></td>
+<td style="text-align: center;">α + β</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">e<sub>2u</sub></td>
+<td style="text-align: center;">α − β</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">b<sub>2g</sub></td>
+<td style="text-align: center;">α − 2β</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Six electrons fill the three bonding MOs exactly. Every ring has a single lowest MO, and the levels above it come in degenerate pairs (except for the top level of an even-membered ring). Closed shells therefore need 2, 6, 10, … electrons: this is Hückel’s 4<em>n</em> + 2 rule.</p>
+<p><strong>Why this matters for ligands.</strong> The cyclopentadienyl anion, C<sub>5</sub>H<sub>5</sub><sup>−</sup>, also has six π electrons, in a<sub>2</sub>″ and e<sub>1</sub>″ MOs. Those three filled MOs are what η<sup>5</sup>-Cp and η<sup>6</sup>-benzene use to bind a metal, and they are the six electrons counted for each in <a href="03-electron-counting.html#tbl-ligand-electrons" class="quarto-xref">Table&nbsp;<span>3.1</span></a>.</p>
+<div class="sim-box">
+<p><span class="sim-title">Simulation 10.6: π orbitals seen from above</span></p>
+<div class="cell">
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-11" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+<div class="assumptions">
+<p>Model: Hückel theory, with interactions between neighbouring atoms only and overlap neglected. Energies are in units of |β|, measured from a carbon 2p orbital. Oxygen 2p is set 1 |β| lower. Circles show the top lobes of the p orbitals; their area is proportional to the square of the coefficient. Every π MO also has a node in the plane of the molecule, which is not drawn. Cyclobutadiene is drawn as a regular square, although the real molecule is rectangular.</p>
+</div>
+</div>
+<p>Try these:</p>
+<ul>
+<li>In benzene, step up through the MOs and count the dashed nodal planes.</li>
+<li>In carbonate, look at the e″ pair. What is the coefficient on carbon, and why?</li>
+<li>Compare the number of electrons in the degenerate pair for C<sub>5</sub>H<sub>5</sub><sup>−</sup> and for cyclobutadiene. Which one is a closed shell?</li>
+</ul>
+</section>
+</section>
+<section id="sec-mo-tma" class="level2" data-number="10.7">
+<h2 data-number="10.7" class="anchored" data-anchor-id="sec-mo-tma"><span class="header-section-number">10.7</span> Application: why monomeric Al(CH<sub>3</sub>)<sub>3</sub> is a Lewis acid</h2>
+<p>Monomeric trimethylaluminum (TMA), Al(CH<sub>3</sub>)<sub>3</sub>, is planar and belongs to D<sub>3h</sub>. The three carbon σ-donor orbitals have the same Γ<sub>σ</sub> = 3, 0, 1, 3, 0, 1 as the oxygen σ orbitals of carbonate (<a href="#tbl-d3h-carbonate" class="quarto-xref">Table&nbsp;<span>10.6</span></a>), so they form SALCs of a<sub>1</sub>′ + e′ symmetry. Reading the function column of the same table, aluminum 3s is a<sub>1</sub>′, 3p<sub><em>x</em></sub> and 3p<sub><em>y</em></sub> are e′ (<em>x</em>, <em>y</em>), and 3p<sub><em>z</em></sub> is a<sub>2</sub>″ (<em>z</em>). The a<sub>1</sub>′ and e′ orbitals form three Al–C bonding MOs that hold the six bonding electrons. The Al 3p<sub><em>z</em></sub> orbital, perpendicular to the molecular plane, has no partner of a<sub>2</sub>″ symmetry among the σ SALCs. Unlike the oxygen atoms of carbonate, the methyl groups have no lone pairs to offer it, so it stays nonbonding and empty. That empty, low-lying orbital is the LUMO. It is why TMA dimerizes through bridging methyl groups, and why it binds readily to the lone pair of a surface hydroxyl oxygen before any proton is transferred. The same argument applies to any planar, three-coordinate, group 13 precursor.</p>
+</section>
+<section id="check-your-understanding" class="level2" data-number="10.8">
+<h2 data-number="10.8" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">10.8</span> Check your understanding</h2>
+<div class="quiz">
+<p>The photoelectron spectrum of methane has two valence bands, near 14 eV and 23 eV. Why two, if all four C–H bonds are equivalent?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Two of the four C–H bonds are shorter than the others.</label></li>
+<li><label><input type="checkbox">The 14 eV band comes from carbon 2p lone pairs.</label></li>
+<li><label><input type="checkbox" checked="">Γ<sub>H&nbsp;1s</sub> reduces to a<sub>1</sub> + t<sub>2</sub>, so the eight bonding electrons occupy two levels: 2a<sub>1</sub> (one MO) and 1t<sub>2</sub> (three MOs).</label></li>
+<li><label><input type="checkbox">Ionization from 2a<sub>1</sub> and 1t<sub>2</sub> leaves the same ion state.</label></li>
+</ul>
+<div class="explanation">
+<p>In T<sub>d</sub>, Γ<sub>H&nbsp;1s</sub> = 4, 1, 0, 0, 2 = a<sub>1</sub> + t<sub>2</sub>. C 2s pairs with the a<sub>1</sub> SALC and C 2p with the t<sub>2</sub> set, giving two bonding levels at different energies (<a href="#sec-mo-methane" class="quarto-xref"><span>Section 10.5</span></a>). Equivalent bonds and equivalent electrons are not the same thing.</p>
+</div>
+</div>
+<div class="quiz">
+<p>O<sub>2</sub> is paramagnetic. Which feature of its MO diagram explains this?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The 2σ<sub>g</sub> MO lies below 1π<sub>u</sub>.</label></li>
+<li><label><input type="checkbox">Its bond order is 2.</label></li>
+<li><label><input type="checkbox" checked="">The last two electrons enter a degenerate pair of π* MOs, one in each.</label></li>
+<li><label><input type="checkbox">It has an odd number of electrons.</label></li>
+</ul>
+<div class="explanation">
+<p>1π<sub>g</sub>* is doubly degenerate, so Hund’s rule puts one electron in each orbital with parallel spins. The order of 2σ<sub>g</sub> and 1π<sub>u</sub> does not matter in O<sub>2</sub>, because both are full (<a href="#sec-bond-order" class="quarto-xref"><span>Section 10.2.3</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Why does CO bind to metals through carbon, although oxygen is more electronegative?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Oxygen has no lone pair.</label></li>
+<li><label><input type="checkbox" checked="">The HOMO and the LUMO of CO are both mostly on carbon.</label></li>
+<li><label><input type="checkbox">The carbon atom has a formal charge of +1.</label></li>
+<li><label><input type="checkbox">The 1σ MO is mostly on oxygen.</label></li>
+</ul>
+<div class="explanation">
+<p>Bonding MOs are mostly on oxygen, so the highest filled MO (3σ) and the empty 2π* pair are left mostly on carbon (<a href="#sec-co-mo" class="quarto-xref"><span>Section 10.2.4</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>In carbonate, why is the e″ pair of π MOs nonbonding?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The e″ SALCs are too far in energy from the carbon 2p orbitals.</label></li>
+<li><label><input type="checkbox">The e″ MOs are empty.</label></li>
+<li><label><input type="checkbox" checked="">Carbon has no valence orbital of e″ symmetry.</label></li>
+<li><label><input type="checkbox">They lie in the plane of the molecule.</label></li>
+</ul>
+<div class="explanation">
+<p>Carbon 2s and 2p transform as a<sub>1</sub>′, e′, and a<sub>2</sub>″. With no partner, the e″ SALCs stay on oxygen (<a href="#sec-pi-carbonate" class="quarto-xref"><span>Section 10.6.2</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>In water, why does the O 2p<sub><em>y</em></sub> orbital (perpendicular to the molecular plane) stay nonbonding?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">It is too far in energy from H 1s.</label></li>
+<li><label><input type="checkbox" checked="">It transforms as b<sub>2</sub>, and neither H 1s SALC has b<sub>2</sub> symmetry, so its overlap with both SALCs is zero.</label></li>
+<li><label><input type="checkbox">It is already full of electrons, so it cannot bond.</label></li>
+<li><label><input type="checkbox">It is a d orbital in disguise.</label></li>
+</ul>
+<div class="explanation">
+<p>The H 1s orbitals form only a<sub>1</sub> and b<sub>1</sub> SALCs (<a href="#sec-mo-water" class="quarto-xref"><span>Section 10.4.2</span></a>). Symmetry forbids the interaction, whatever the energies.</p>
+</div>
+</div>
+<div class="quiz">
+<p>Applying the projection operator for B<sub>2</sub> to H<sub>a</sub> in water gives H<sub>a</sub> − H<sub>b</sub> − H<sub>a</sub> + H<sub>b</sub>. What does that mean?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">The B<sub>2</sub> SALC is H<sub>a</sub> − H<sub>b</sub>.</label></li>
+<li><label><input type="checkbox">A mistake was made: the operator never returns zero.</label></li>
+<li><label><input type="checkbox" checked="">The sum is zero, so the H 1s basis contains no B<sub>2</sub> combination, in agreement with the reduction Γ = a<sub>1</sub> + b<sub>1</sub>.</label></li>
+<li><label><input type="checkbox">The B<sub>2</sub> SALC is degenerate with the B<sub>1</sub> SALC.</label></li>
+</ul>
+<div class="explanation">
+<p>A zero result is a check on the reduction step (<a href="#sec-projection" class="quarto-xref"><span>Section 10.3.2</span></a>).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Two orbitals of the same symmetry differ in energy by 18 eV. What does the 12 eV rule of thumb suggest?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">They cannot interact, because symmetry forbids it.</label></li>
+<li><label><input type="checkbox" checked="">They interact only weakly, so the lower one can be treated as nearly nonbonding.</label></li>
+<li><label><input type="checkbox">They interact strongly, giving a large bonding–antibonding splitting.</label></li>
+<li><label><input type="checkbox">The bonding MO will be mostly the higher-energy orbital.</label></li>
+</ul>
+<div class="explanation">
+<p>Symmetry allows the interaction, but a large energy gap makes it weak. Each MO looks mostly like its nearer parent orbital (Simulation 10.1).</p>
+</div>
+</div>
+<div class="quiz">
+<p>Projecting the E representation of O from σ<sub>5</sub> gives the d<sub><em>z</em>²</sub>-like SALC. Why is a second generator needed?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Because σ<sub>5</sub> is not a ligand orbital.</label></li>
+<li><label><input type="checkbox" checked="">E is doubly degenerate, and one generating orbital gives only one member of the pair. A second generator, made orthogonal to the first result, gives the d<sub><em>x</em>²−<em>y</em>²</sub>-like partner.</label></li>
+<li><label><input type="checkbox">Because the result from σ<sub>5</sub> is not normalized.</label></li>
+<li><label><input type="checkbox">Because the E SALCs have u symmetry.</label></li>
+</ul>
+<div class="explanation">
+<p>See <a href="#sec-projection" class="quarto-xref"><span>Section 10.3.2</span></a> and Simulation 10.4.</p>
+</div>
+</div>
+<div class="quiz">
+<p>Why is monomeric trimethylaluminum a strong Lewis acid?</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Its Al–C bonds are ionic.</label></li>
+<li><label><input type="checkbox">Its HOMO is an Al 3s lone pair.</label></li>
+<li><label><input type="checkbox" checked="">The Al 3p<sub><em>z</em></sub> orbital has a<sub>2</sub>″ symmetry, which no carbon σ SALC shares, so it stays empty and nonbonding as a low-lying LUMO.</label></li>
+<li><label><input type="checkbox">The methyl groups withdraw electron density through π bonds.</label></li>
+</ul>
+<div class="explanation">
+<p>See <a href="#sec-mo-tma" class="quarto-xref"><span>Section 10.7</span></a>. The same empty orbital drives dimerization and the first step of the reaction with surface hydroxyls.</p>
+</div>
+</div>
+</section>
+<section id="further-reading" class="level2" data-number="10.9">
+<h2 data-number="10.9" class="anchored" data-anchor-id="further-reading"><span class="header-section-number">10.9</span> Further reading</h2>
+<ul>
+<li><span class="citation" data-cites="Albright2013">Albright, Burdett, and Whangbo (<a href="../references.html#ref-Albright2013" role="doc-biblioref">2013</a>)</span>: the standard reference for fragment orbital analysis across organic, inorganic, organometallic, and solid-state chemistry.</li>
+<li><span class="citation" data-cites="Hoffmann1982">Hoffmann (<a href="../references.html#ref-Hoffmann1982" role="doc-biblioref">1982</a>)</span>: Hoffmann’s Nobel lecture on fragments and the isolobal analogy. Readable and still the best introduction to the idea.</li>
+<li><span class="citation" data-cites="Cotton1990">Cotton (<a href="../references.html#ref-Cotton1990" role="doc-biblioref">1990</a>)</span>: the projection operator and group theory, developed carefully.</li>
+<li><span class="citation" data-cites="Miessler2014">Miessler, Fischer, and Tarr (<a href="../references.html#ref-Miessler2014" role="doc-biblioref">2014</a>)</span>: worked MO diagrams for main-group molecules and coordination compounds, with tables of orbital energies.</li>
+<li><span class="citation" data-cites="Vallance2024">Vallance (<a href="../references.html#ref-Vallance2024" role="doc-biblioref">n.d.</a>)</span> and <span class="citation" data-cites="Nocera2024">Nocera (<a href="../references.html#ref-Nocera2024" role="doc-biblioref">n.d.</a>)</span>: free online treatments of SALCs and of the octahedral σ-only complex with projection operators.</li>
+</ul>
+<div class="cell hidden">
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-12" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell hidden">
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-13" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Albright2013" class="csl-entry" role="listitem">
+Albright, Thomas A., Jeremy K. Burdett, and Myung-Hwan Whangbo. 2013. <em>Orbital Interactions in Chemistry</em>. 2nd ed. Hoboken, NJ: Wiley.
+</div>
+<div id="ref-BannaShirley1975" class="csl-entry" role="listitem">
+Banna, M. S., and D. A. Shirley. 1975. <span>“Molecular Photoelectron Spectroscopy at 132.3 eV. Methane, the Fluorinated Methanes and Hydrogen Fluoride.”</span> <em>Chemical Physics Letters</em> 33 (3): 441–46.
+</div>
+<div id="ref-CarlssonGothe1991" class="csl-entry" role="listitem">
+Carlsson Göthe, M., B. Wannberg, L. Karlsson, S. Svensson, P. Baltzer, F. T. Chau, and M.-Y. Adam. 1991. <span>“X-Ray, Ultraviolet, and Synchrotron Radiation Excited Inner-Valence Photoelectron Spectra of <span>CH₄</span>.”</span> <em>The Journal of Chemical Physics</em> 94 (4): 2536–42. <a href="https://doi.org/10.1063/1.459880">https://doi.org/10.1063/1.459880</a>.
+</div>
+<div id="ref-Cotton1990" class="csl-entry" role="listitem">
+Cotton, F. Albert. 1990. <em>Chemical Applications of Group Theory</em>. 3rd ed. New York: Wiley.
+</div>
+<div id="ref-Hoffmann1982" class="csl-entry" role="listitem">
+Hoffmann, Roald. 1982. <span>“Building Bridges Between Inorganic and Organic Chemistry (Nobel Lecture).”</span> <em>Angewandte Chemie International Edition in English</em> 21 (10): 711–24. <a href="https://doi.org/10.1002/anie.198207113">https://doi.org/10.1002/anie.198207113</a>.
+</div>
+<div id="ref-NISTdiatomics" class="csl-entry" role="listitem">
+Huber, K. P., and G. Herzberg. n.d. <span>“Constants of Diatomic Molecules.”</span> NIST Chemistry WebBook, NIST Standard Reference Database Number 69. <a href="https://webbook.nist.gov/chemistry/">https://webbook.nist.gov/chemistry/</a>.
+</div>
+<div id="ref-Miessler2014" class="csl-entry" role="listitem">
+Miessler, Gary L., Paul J. Fischer, and Donald A. Tarr. 2014. <em>Inorganic Chemistry</em>. 5th ed. Boston: Pearson.
+</div>
+<div id="ref-Nocera2024" class="csl-entry" role="listitem">
+Nocera, Daniel G. n.d. <span>“Octahedral <span>ML</span><span class="math inline">\(_6\)</span> Sigma Complexes.”</span> Chemistry LibreTexts, Principles of Inorganic Chemistry II (Nocera), Section 1.12. <a href="https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Principles_of_Inorganic_Chemistry_II_(Nocera)/01%3A_Chapters/1.12%3A_Octahedral_ML_Sigma_Complexes">https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Principles_of_Inorganic_Chemistry_II_(Nocera)/01%3A_Chapters/1.12%3A_Octahedral_ML_Sigma_Complexes</a>.
+</div>
+<div id="ref-Pan2021" class="csl-entry" role="listitem">
+Pan, Hung-Ruei, Hsin-Jou Chen, Zong-Han Wu, Pu Ge, Shengfa Ye, Gene-Hsiang Lee, and Hua-Fen Hsu. 2021. <span>“Structural and Spectroscopic Evidence for a Side-on <span>Fe(III)</span>–Superoxo Complex Featuring Discrete <span>O–O</span> Bond Distances.”</span> <em>JACS Au</em> 1 (9): 1389–98. <a href="https://doi.org/10.1021/jacsau.1c00184">https://doi.org/10.1021/jacsau.1c00184</a>.
+</div>
+<div id="ref-Pullen1970" class="csl-entry" role="listitem">
+Pullen, B. P., Thomas A. Carlson, W. E. Moddeman, G. K. Schweitzer, W. E. Bull, and F. A. Grimm. 1970. <span>“Photoelectron Spectra of Methane, Silane, Germane, Methyl Fluoride, Difluoromethane, and Trifluoromethane.”</span> <em>The Journal of Chemical Physics</em> 53 (2): 768–82. <a href="https://doi.org/10.1063/1.1674057">https://doi.org/10.1063/1.1674057</a>.
+</div>
+<div id="ref-Sun2018" class="csl-entry" role="listitem">
+Sun, Qiming, Timothy C. Berkelbach, Nick S. Blunt, George H. Booth, Sheng Guo, Zhendong Li, Junzi Liu, et al. 2018. <span>“<span>PySCF</span>: The Python-Based Simulations of Chemistry Framework.”</span> <em>WIREs Computational Molecular Science</em> 8 (1): e1340. <a href="https://doi.org/10.1002/wcms.1340">https://doi.org/10.1002/wcms.1340</a>.
+</div>
+<div id="ref-Vallance2024" class="csl-entry" role="listitem">
+Vallance, Claire. n.d. <span>“Symmetry Adapted Linear Combinations (<span>SALCs</span>).”</span> Chemistry LibreTexts, Symmetry (Vallance), Section 1.16. <a href="https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Symmetry_(Vallance)/01%3A_Chapters/1.16%3A_Symmetry_Adapted_Linear_Combinations_(SALCs)">https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Symmetry_(Vallance)/01%3A_Chapters/1.16%3A_Symmetry_Adapted_Linear_Combinations_(SALCs)</a>.
+</div>
+</div>
+</section>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiB0d29FQSA9IElucHV0cy5yYW5nZShbLTM1LCAtNV0sIHtzdGVwOiAwLjEsIHZhbHVlOiAtMTUuOSwgbGFiZWw6IFwiRW5lcmd5IG9mIG9yYml0YWwgQSAoZVYpXCJ9KVxudmlld29mIHR3b0VCID0gSW5wdXRzLnJhbmdlKFstMzUsIC01XSwge3N0ZXA6IDAuMSwgdmFsdWU6IC0xMy42LCBsYWJlbDogXCJFbmVyZ3kgb2Ygb3JiaXRhbCBCIChlVilcIn0pXG52aWV3b2YgdHdvUyA9IElucHV0cy5yYW5nZShbMCwgMC42XSwge3N0ZXA6IDAuMDEsIHZhbHVlOiAwLjMsIGxhYmVsOiBcIk92ZXJsYXAgaW50ZWdyYWwsIFNcIn0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTIiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ7XG4gIGNvbnN0IGJsb2NrcyA9IFt7c3ltOiBcIs+DXCIsIGRlZzogMSwgYmFzaXM6IFt7c2lkZTogXCJMXCIsIGc6IDB9LCB7c2lkZTogXCJSXCIsIGc6IDB9XSxcbiAgICBIOiBbdHdvRUEsIHR3b0VCXSwgUzogW1sxLCB0d29TXSwgW3R3b1MsIDFdXX1dO1xuICBjb25zdCByZXMgPSBtb0xpYi5zb2x2ZUJsb2NrcyhibG9ja3MsIHtlbGVjdHJvbnM6IDJ9KTtcbiAgY29uc3QgW2IsIGFdID0gcmVzLm1vcztcbiAgY29uc3QgbG8gPSBNYXRoLm1pbih0d29FQSwgdHdvRUIpLCBoaSA9IE1hdGgubWF4KHR3b0VBLCB0d29FQik7XG4gIGNvbnN0IGdhcCA9IGhpIC0gbG87XG4gIGNvbnN0IHBjdEIgPSBNYXRoLnJvdW5kKDEwMCAqIGIucG9wWzBdKSwgcGN0QSA9IE1hdGgucm91bmQoMTAwICogYS5wb3BbMF0pO1xuICBjb25zdCBmaWcgPSBtb0xpYi5kcmF3KHtcbiAgICBsZWZ0OiBbe2xhYmVsOiBcIkFcIiwgRTogdHdvRUEsIGNvbXBzOiBbXCLPg1wiXX1dLFxuICAgIHJpZ2h0OiBbe2xhYmVsOiBcIkJcIiwgRTogdHdvRUIsIGNvbXBzOiBbXCLPg1wiXX1dLFxuICAgIG1vczogcmVzLm1vcy5tYXAoKG0sIGkpID0+ICh7Li4ubSwgbmFtZTogaSA9PT0gMCA/IFwiYm9uZGluZ1wiIDogXCJhbnRpYm9uZGluZ1wiLCBwbGFpbjogdHJ1ZX0pKSxcbiAgICBoZWlnaHQ6IDM2MCwgbGVmdFRpdGxlOiBcIk9yYml0YWwgQVwiLCByaWdodFRpdGxlOiBcIk9yYml0YWwgQlwiXG4gIH0pO1xuICBjb25zdCBub3RlID0gdHdvUyA9PT0gMFxuICAgID8gXCJXaXRoIFMgPSAwIHRoZSBvcmJpdGFscyBkbyBub3QgaW50ZXJhY3Q6IGJvdGggc3RheSB3aGVyZSB0aGV5IHN0YXJ0ZWQsIGFzIG5vbmJvbmRpbmcgb3JiaXRhbHMuXCJcbiAgICA6IGBUaGUgYm9uZGluZyBNTyBpcyAkeyhsbyAtIGIuRSkudG9GaXhlZCgyKX0gZVYgYmVsb3cgdGhlIGxvd2VyIG9yYml0YWw7IHRoZSBhbnRpYm9uZGluZyBNTyBpcyAkeyhhLkUgLSBoaSkudG9GaXhlZCgyKX0gZVYgYWJvdmUgdGhlIHVwcGVyIG9yYml0YWwuIFRoZSBib25kaW5nIE1PIGlzICR7cGN0Qn0lIG9yYml0YWwgQTsgdGhlIGFudGlib25kaW5nIE1PIGlzICR7cGN0QX0lIG9yYml0YWwgQS5gO1xuICBjb25zdCBydWxlID0gZ2FwID4gMTJcbiAgICA/IGAgVGhlIGdhcCBpcyAke2dhcC50b0ZpeGVkKDEpfSBlViwgbW9yZSB0aGFuIHRoZSAxMiBlViBydWxlIG9mIHRodW1iOiB0aGUgaW50ZXJhY3Rpb24gaXMgd2VhayBhbmQgYm90aCBNT3MgbG9vayBsaWtlIHRoZWlyIHBhcmVudCBvcmJpdGFscy5gXG4gICAgOiBgIFRoZSBnYXAgaXMgJHtnYXAudG9GaXhlZCgxKX0gZVYsIHdpdGhpbiB0aGUgMTIgZVYgcnVsZSBvZiB0aHVtYi5gO1xuICByZXR1cm4gaHRtbGA8ZGl2PiR7ZmlnfTxwIHN0eWxlPVwibWFyZ2luLXRvcDowLjVyZW1cIj4ke25vdGV9JHt0d29TID09PSAwID8gXCJcIiA6IHJ1bGV9PC9wPjwvZGl2PmA7XG59XG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTMiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgZGlTcCA9IElucHV0cy5zZWxlY3QoZGlMaWIuc3BlY2llcywge2xhYmVsOiBcIlNwZWNpZXNcIiwgZm9ybWF0OiBkID0+IGQudCwgdmFsdWU6IGRpTGliLnNwZWNpZXMuZmluZChkID0+IGQudCA9PT0gXCJP4oKCXCIpfSlcbnZpZXdvZiBkaU1peCA9IElucHV0cy50b2dnbGUoe2xhYmVsOiBcIkxldCAycyBhbmQgMnAgbWl4XCIsIHZhbHVlOiB0cnVlfSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNCIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImRpTGliLmRpYWdyYW0oZGlTcCwgZGlNaXgpXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTUiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ7XG4gIGNvbnN0IFIgPSBcIiNFOTFDMjRcIiwgRyA9IFwiIzhDOEM4Q1wiLCBLID0gXCIjMDAwMDAwXCIsIEdEID0gXCIjNEQ0RDREXCI7XG4gIC8vIGZyYWdtZW50IG9yYml0YWxzOiBzaWducyBvbiBbdG9wLCBib3R0b21dIGF0b21zXG4gIGNvbnN0IEZPID0ge1wiz4NcIjogWzEsIDFdLCBcIs+DKlwiOiBbMSwgLTFdfTtcbiAgY29uc3QgcmVzdWx0ID0ge1xuICAgIFwiz4N8z4N8K1wiOiAgIHtuYW1lOiBcIs+GMVwiLCBzeW06IFwiYTxzdWI+MWc8L3N1Yj5cIiwga2luZDogXCJib25kaW5nXCIsIG5vZGVzOiAwfSxcbiAgICBcIs+DfM+DfOKIklwiOiAgIHtuYW1lOiBcIs+GMlwiLCBzeW06IFwiZTxzdWI+dTwvc3ViPlwiLCBraW5kOiBcIm5vbmJvbmRpbmdcIiwgbm9kZXM6IDF9LFxuICAgIFwiz4MqfM+DKnwrXCI6IHtuYW1lOiBcIs+GM1wiLCBzeW06IFwiZTxzdWI+dTwvc3ViPlwiLCBraW5kOiBcIm5vbmJvbmRpbmdcIiwgbm9kZXM6IDF9LFxuICAgIFwiz4MqfM+DKnziiJJcIjoge25hbWU6IFwiz4Y0XCIsIHN5bTogXCJiPHN1Yj4yZzwvc3ViPlwiLCBraW5kOiBcImFudGlib25kaW5nXCIsIG5vZGVzOiAyfVxuICB9O1xuICBjb25zdCBzdGF0ZSA9IHtMOiBcIs+DXCIsIFJ0OiBcIs+DXCIsIGM6IFwiK1wiLCBkOiAxfTtcbiAgY29uc3QgYnAgPSBkID0+IE1hdGguZXhwKC0zICogKGQgLSAxKSk7ICAgICAgICAgICAgICAgICAgLy8gfM6y4oCyfCByZWxhdGl2ZSB0byB8zrJ8XG4gIGNvbnN0IGVuZXJnaWVzID0gZCA9PiB7ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gzrEgPSAwLCDOsiA9IOKIkjFcbiAgICBjb25zdCBiMiA9IGJwKGQpO1xuICAgIHJldHVybiB7XCLPg3zPg3wrXCI6IC0xIC0gYjIsIFwiz4N8z4N84oiSXCI6IC0xICsgYjIsIFwiz4MqfM+DKnwrXCI6IDEgLSBiMiwgXCLPgyp8z4MqfOKIklwiOiAxICsgYjJ9O1xuICB9O1xuXG4gIC8vIC0tLS0tLS0tLS0gY29udHJvbHNcbiAgY29uc3QgbWtSYWRpbyA9IChsYWJlbCwgb3B0cywga2V5KSA9PiB7XG4gICAgY29uc3QgciA9IElucHV0cy5yYWRpbyhvcHRzLCB7bGFiZWwsIHZhbHVlOiBzdGF0ZVtrZXldfSk7XG4gICAgci5hZGRFdmVudExpc3RlbmVyKFwiaW5wdXRcIiwgKCkgPT4geyBzdG9wKCk7IHN0YXRlW2tleV0gPSByLnZhbHVlOyBkcmF3KCk7IH0pO1xuICAgIHJldHVybiByO1xuICB9O1xuICBjb25zdCByTCA9IG1rUmFkaW8oXCJGcmFnbWVudCBBIG9yYml0YWxcIiwgW1wiz4NcIiwgXCLPgypcIl0sIFwiTFwiKTtcbiAgY29uc3QgclIgPSBta1JhZGlvKFwiRnJhZ21lbnQgQiBvcmJpdGFsXCIsIFtcIs+DXCIsIFwiz4MqXCJdLCBcIlJ0XCIpO1xuICBjb25zdCByQyA9IElucHV0cy5yYWRpbyhbXCIrXCIsIFwi4oiSXCJdLCB7bGFiZWw6IFwiQ29tYmluZVwiLCB2YWx1ZTogc3RhdGUuYywgZm9ybWF0OiB4ID0+IHggPT09IFwiK1wiID8gXCIrIChpbiBwaGFzZSlcIiA6IFwi4oiSIChvdXQgb2YgcGhhc2UpXCJ9KTtcbiAgckMuYWRkRXZlbnRMaXN0ZW5lcihcImlucHV0XCIsICgpID0+IHsgc3RvcCgpOyBzdGF0ZS5jID0gckMudmFsdWU7IGRyYXcoKTsgfSk7XG4gIGNvbnN0IGRSYW5nZSA9IElucHV0cy5yYW5nZShbMSwgMi41XSwge3N0ZXA6IDAuMDEsIHZhbHVlOiBzdGF0ZS5kLCBsYWJlbDogXCJGcmFnbWVudCBzZXBhcmF0aW9uICjDlyBI4oCTSCBib25kIGxlbmd0aClcIn0pO1xuICBkUmFuZ2UuYWRkRXZlbnRMaXN0ZW5lcihcImlucHV0XCIsICgpID0+IHsgc3RvcCgpOyBzdGF0ZS5kID0gZFJhbmdlLnZhbHVlOyBkcmF3KCk7IH0pO1xuICBjb25zdCBidG5TdHlsZSA9IHAgPT4gYGZvbnQ6aW5oZXJpdDtmb250LXNpemU6MC45NXJlbTtwYWRkaW5nOjAuM3JlbSAwLjlyZW07bWFyZ2luLXJpZ2h0OjAuNXJlbTtib3JkZXItcmFkaXVzOjRweDtjdXJzb3I6cG9pbnRlcjtib3JkZXI6MXB4IHNvbGlkICR7cCA/IFIgOiBLfTtiYWNrZ3JvdW5kOiR7cCA/IFIgOiBcIiNGRkZcIn07Y29sb3I6JHtwID8gXCIjRkZGXCIgOiBLfWA7XG4gIGNvbnN0IHBsYXkgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiYnV0dG9uXCIpOyBwbGF5LnRleHRDb250ZW50ID0gXCJQbGF5OiBicmluZyBmcmFnbWVudHMgdG9nZXRoZXJcIjsgcGxheS5zdHlsZS5jc3NUZXh0ID0gYnRuU3R5bGUodHJ1ZSk7XG4gIGNvbnN0IGN5Y2xlID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImJ1dHRvblwiKTsgY3ljbGUudGV4dENvbnRlbnQgPSBcIlNob3cgZWFjaCBwYWlyaW5nXCI7IGN5Y2xlLnN0eWxlLmNzc1RleHQgPSBidG5TdHlsZShmYWxzZSk7XG4gIGNvbnN0IGJ0bnMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyBidG5zLnN0eWxlLm1hcmdpbiA9IFwiMC40cmVtIDAgMC42cmVtXCI7IGJ0bnMuYXBwZW5kKHBsYXksIGN5Y2xlKTtcblxuICBsZXQgdGltZXIgPSBudWxsO1xuICBmdW5jdGlvbiBzdG9wKCkgeyBpZiAodGltZXIpIHsgY2xlYXJJbnRlcnZhbCh0aW1lcik7IHRpbWVyID0gbnVsbDsgfSB9XG4gIGNvbnN0IHNldFJhZGlvID0gKHIsIHYpID0+IHsgci52YWx1ZSA9IHY7IH07XG4gIHBsYXkub25jbGljayA9ICgpID0+IHtcbiAgICBzdG9wKCk7IGxldCB0ID0gMDsgY29uc3QgVCA9IDkwO1xuICAgIHRpbWVyID0gc2V0SW50ZXJ2YWwoKCkgPT4ge1xuICAgICAgdCsrOyBzdGF0ZS5kID0gMi41IC0gMS41ICogTWF0aC5taW4oMSwgdCAvIFQpICoqIDAuODsgZFJhbmdlLnZhbHVlID0gc3RhdGUuZDsgZHJhdygpO1xuICAgICAgaWYgKHQgPj0gVCkgc3RvcCgpO1xuICAgIH0sIDMwKTtcbiAgfTtcbiAgY29uc3QgcGFpcmluZ3MgPSBbW1wiz4NcIiwgXCLPg1wiLCBcIitcIl0sIFtcIs+DXCIsIFwiz4NcIiwgXCLiiJJcIl0sIFtcIs+DKlwiLCBcIs+DKlwiLCBcIitcIl0sIFtcIs+DKlwiLCBcIs+DKlwiLCBcIuKIklwiXSwgW1wiz4NcIiwgXCLPgypcIiwgXCIrXCJdXTtcbiAgY3ljbGUub25jbGljayA9ICgpID0+IHtcbiAgICBzdG9wKCk7IGxldCBpID0gMDtcbiAgICBjb25zdCBzaG93ID0gKCkgPT4ge1xuICAgICAgY29uc3QgW2EsIGIsIGNdID0gcGFpcmluZ3NbaSAlIHBhaXJpbmdzLmxlbmd0aF07XG4gICAgICBzdGF0ZS5MID0gYTsgc3RhdGUuUnQgPSBiOyBzdGF0ZS5jID0gYzsgc2V0UmFkaW8ockwsIGEpOyBzZXRSYWRpbyhyUiwgYik7IHNldFJhZGlvKHJDLCBjKTtcbiAgICAgIGRyYXcoKTsgaSsrO1xuICAgICAgaWYgKGkgPiBwYWlyaW5ncy5sZW5ndGgpIHN0b3AoKTtcbiAgICB9O1xuICAgIHN0YXRlLmQgPSAxOyBkUmFuZ2UudmFsdWUgPSAxOyBzaG93KCk7IHRpbWVyID0gc2V0SW50ZXJ2YWwoc2hvdywgMjYwMCk7XG4gIH07XG5cbiAgLy8gLS0tLS0tLS0tLSBkcmF3aW5nXG4gIGNvbnN0IE5TID0gXCJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Z1wiO1xuICBjb25zdCBlbCA9ICh0YWcsIGF0LCB0eHQpID0+IHsgY29uc3QgbiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnROUyhOUywgdGFnKTsgZm9yIChjb25zdCBrIGluIGF0KSBuLnNldEF0dHJpYnV0ZShrLCBhdFtrXSk7IGlmICh0eHQgIT0gbnVsbCkgbi5pbm5lckhUTUwgPSB0eHQ7IHJldHVybiBuOyB9O1xuICBjb25zdCBXID0gNzYwLCBIID0gMzYwO1xuICBjb25zdCBzdmcgPSBlbChcInN2Z1wiLCB7dmlld0JveDogYDAgMCAke1d9ICR7SH1gLCB3aWR0aDogXCIxMDAlXCIsIHN0eWxlOiBcIm1heC13aWR0aDo3NjBweDtiYWNrZ3JvdW5kOiNGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4O2ZvbnQtZmFtaWx5OmluaGVyaXRcIn0pO1xuICBjb25zdCBtc2cgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwicFwiKTsgbXNnLnN0eWxlLmNzc1RleHQgPSBcIm1hcmdpbi10b3A6MC41cmVtO21pbi1oZWlnaHQ6M2VtXCI7XG5cbiAgZnVuY3Rpb24gZHJhdygpIHtcbiAgICBzdmcucmVwbGFjZUNoaWxkcmVuKCk7XG4gICAgY29uc3Qgc0EgPSBGT1tzdGF0ZS5MXSwgc0JyYXcgPSBGT1tzdGF0ZS5SdF0sIGNzID0gc3RhdGUuYyA9PT0gXCIrXCIgPyAxIDogLTE7XG4gICAgY29uc3Qgc0IgPSBzQnJhdy5tYXAodiA9PiB2ICogY3MpO1xuICAgIGNvbnN0IG1hdGNoID0gc3RhdGUuTCA9PT0gc3RhdGUuUnQ7XG4gICAgY29uc3Qga2V5ID0gYCR7c3RhdGUuTH18JHtzdGF0ZS5SdH18JHtzdGF0ZS5jfWA7XG4gICAgY29uc3QgcmVzID0gbWF0Y2ggPyByZXN1bHRba2V5XSA6IG51bGw7XG5cbiAgICAvLyAtLS0gbW9sZWN1bGUgcGFuZWwgKGxlZnQpXG4gICAgY29uc3QgY3ggPSAxNjAsIGN5ID0gMTg1LCByMCA9IDc2LCByYWQgPSAyMztcbiAgICBjb25zdCBoYWxmID0gc3RhdGUuZCAqIHIwIC8gMjtcbiAgICBjb25zdCBwb3MgPSB7QXQ6IFtjeCAtIGhhbGYsIGN5IC0gcjAgLyAyXSwgQWI6IFtjeCAtIGhhbGYsIGN5ICsgcjAgLyAyXSwgQnQ6IFtjeCArIGhhbGYsIGN5IC0gcjAgLyAyXSwgQmI6IFtjeCArIGhhbGYsIGN5ICsgcjAgLyAyXX07XG4gICAgc3ZnLmFwcGVuZChlbChcInRleHRcIiwge3g6IGN4LCB5OiAyOCwgXCJ0ZXh0LWFuY2hvclwiOiBcIm1pZGRsZVwiLCBcImZvbnQtc2l6ZVwiOiAxNSwgXCJmb250LXdlaWdodFwiOiA2MDAsIGZpbGw6IEt9LCBtYXRjaCA/IGAke3Jlcy5uYW1lfTogJHtzdGF0ZS5MfSAke3N0YXRlLmN9ICR7c3RhdGUuUnR9YCA6IGAke3N0YXRlLkx9IHdpdGggJHtzdGF0ZS5SdH1gKSk7XG4gICAgZm9yIChjb25zdCBbZiwgeF0gb2YgW1tcIkFcIiwgY3ggLSBoYWxmXSwgW1wiQlwiLCBjeCArIGhhbGZdXSkge1xuICAgICAgc3ZnLmFwcGVuZChlbChcInJlY3RcIiwge3g6IHggLSByYWQgLSA5LCB5OiBjeSAtIHIwIC8gMiAtIHJhZCAtIDksIHdpZHRoOiAyICogcmFkICsgMTgsIGhlaWdodDogcjAgKyAyICogcmFkICsgMTgsIHJ4OiAxMCwgZmlsbDogXCJub25lXCIsIHN0cm9rZTogR0QsIFwic3Ryb2tlLXdpZHRoXCI6IDEuMiwgXCJzdHJva2UtZGFzaGFycmF5XCI6IFwiNCAzXCJ9KSk7XG4gICAgICBzdmcuYXBwZW5kKGVsKFwidGV4dFwiLCB7eCwgeTogY3kgKyByMCAvIDIgKyByYWQgKyAyOCwgXCJ0ZXh0LWFuY2hvclwiOiBcIm1pZGRsZVwiLCBcImZvbnQtc2l6ZVwiOiAxMywgZmlsbDogR0R9LCBgSDx0c3BhbiBkeT1cIjRcIiBmb250LXNpemU9XCIxMFwiPjI8L3RzcGFuPjx0c3BhbiBkeT1cIi00XCI+ICgke2Z9KTwvdHNwYW4+YCkpO1xuICAgIH1cbiAgICAvLyBjb250YWN0cyBiZXR3ZWVuIGZyYWdtZW50c1xuICAgIGNvbnN0IGNvbnRhY3QgPSAocCwgcSwgcywgbGFiZWwpID0+IHtcbiAgICAgIGNvbnN0IGJvbmRpbmcgPSBzID4gMDtcbiAgICAgIHN2Zy5hcHBlbmQoZWwoXCJsaW5lXCIsIHt4MTogcFswXSArIHJhZCwgeTE6IHBbMV0sIHgyOiBxWzBdIC0gcmFkLCB5MjogcVsxXSwgc3Ryb2tlOiBib25kaW5nID8gSyA6IFIsIFwic3Ryb2tlLXdpZHRoXCI6IDMsIFwic3Ryb2tlLWRhc2hhcnJheVwiOiBib25kaW5nID8gXCJcIiA6IFwiNiA0XCJ9KSk7XG4gICAgICBzdmcuYXBwZW5kKGVsKFwidGV4dFwiLCB7eDogKHBbMF0gKyBxWzBdKSAvIDIsIHk6IHBbMV0gKyAobGFiZWwgPT09IFwidG9wXCIgPyAtMTAgOiAyMCksIFwidGV4dC1hbmNob3JcIjogXCJtaWRkbGVcIiwgXCJmb250LXNpemVcIjogMTMsIFwiZm9udC13ZWlnaHRcIjogNzAwLCBmaWxsOiBib25kaW5nID8gSyA6IFJ9LCBib25kaW5nID8gXCIrXCIgOiBcIuKIklwiKSk7XG4gICAgfTtcbiAgICBpZiAoc3RhdGUuZCA8IDIuMikge1xuICAgICAgY29udGFjdChwb3MuQXQsIHBvcy5CdCwgc0FbMF0gKiBzQlswXSwgXCJ0b3BcIik7XG4gICAgICBjb250YWN0KHBvcy5BYiwgcG9zLkJiLCBzQVsxXSAqIHNCWzFdLCBcImJvdHRvbVwiKTtcbiAgICB9XG4gICAgLy8gaW50cmEtZnJhZ21lbnQgYm9uZHNcbiAgICBmb3IgKGNvbnN0IFtwLCBxXSBvZiBbW3Bvcy5BdCwgcG9zLkFiXSwgW3Bvcy5CdCwgcG9zLkJiXV0pIHN2Zy5hcHBlbmQoZWwoXCJsaW5lXCIsIHt4MTogcFswXSwgeTE6IHBbMV0gKyByYWQsIHgyOiBxWzBdLCB5MjogcVsxXSAtIHJhZCwgc3Ryb2tlOiBcIiNCREJEQkRcIiwgXCJzdHJva2Utd2lkdGhcIjogMn0pKTtcbiAgICAvLyBub2RhbCBwbGFuZXMgZm9yIGEgZm9ybWVkIFNBTENcbiAgICBpZiAobWF0Y2ggJiYgc3RhdGUuZCA8IDEuMDUpIHtcbiAgICAgIGNvbnN0IG5vZGVTdHlsZSA9IHtzdHJva2U6IEssIFwic3Ryb2tlLXdpZHRoXCI6IDEuNCwgXCJzdHJva2UtZGFzaGFycmF5XCI6IFwiMyA0XCJ9O1xuICAgICAgaWYgKGNzIDwgMCkgc3ZnLmFwcGVuZChlbChcImxpbmVcIiwge3gxOiBjeCwgeTE6IGN5IC0gcjAgLyAyIC0gcmFkIC0gMTgsIHgyOiBjeCwgeTI6IGN5ICsgcjAgLyAyICsgcmFkICsgMTIsIC4uLm5vZGVTdHlsZX0pKTtcbiAgICAgIGlmIChzdGF0ZS5MID09PSBcIs+DKlwiKSBzdmcuYXBwZW5kKGVsKFwibGluZVwiLCB7eDE6IGN4IC0gaGFsZiAtIHJhZCAtIDE4LCB5MTogY3ksIHgyOiBjeCArIGhhbGYgKyByYWQgKyAxOCwgeTI6IGN5LCAuLi5ub2RlU3R5bGV9KSk7XG4gICAgfVxuICAgIC8vIG9yYml0YWxzXG4gICAgY29uc3Qgb3JiID0gKHAsIHMpID0+IHtcbiAgICAgIHN2Zy5hcHBlbmQoZWwoXCJjaXJjbGVcIiwge2N4OiBwWzBdLCBjeTogcFsxXSwgcjogcmFkLCBmaWxsOiBzID4gMCA/IFIgOiBHLCBcImZpbGwtb3BhY2l0eVwiOiAwLjksIHN0cm9rZTogSywgXCJzdHJva2Utd2lkdGhcIjogMX0pKTtcbiAgICAgIHN2Zy5hcHBlbmQoZWwoXCJ0ZXh0XCIsIHt4OiBwWzBdLCB5OiBwWzFdICsgNSwgXCJ0ZXh0LWFuY2hvclwiOiBcIm1pZGRsZVwiLCBcImZvbnQtc2l6ZVwiOiAxNCwgXCJmb250LXdlaWdodFwiOiA2MDAsIGZpbGw6IFwiI0ZGRlwifSwgXCJIXCIpKTtcbiAgICB9O1xuICAgIG9yYihwb3MuQXQsIHNBWzBdKTsgb3JiKHBvcy5BYiwgc0FbMV0pOyBvcmIocG9zLkJ0LCBzQlswXSk7IG9yYihwb3MuQmIsIHNCWzFdKTtcblxuICAgIC8vIC0tLSBlbmVyZ3kgZGlhZ3JhbSAocmlnaHQpXG4gICAgY29uc3QgeDAgPSAzNjAsIHgxID0gNzQwLCB5TWlkID0gMTkwLCB5cyA9IDYyOyAgICAgICAgICAgIC8vIHkgPSB5TWlkIC0geXMgKiBFXG4gICAgY29uc3QgbGV2ID0gKHgsIEUsIHcsIGNvbCwgc3cpID0+IHN2Zy5hcHBlbmQoZWwoXCJsaW5lXCIsIHt4MTogeCAtIHcgLyAyLCB5MTogeU1pZCAtIHlzICogRSwgeDI6IHggKyB3IC8gMiwgeTI6IHlNaWQgLSB5cyAqIEUsIHN0cm9rZTogY29sLCBcInN0cm9rZS13aWR0aFwiOiBzd30pKTtcbiAgICBjb25zdCB4QSA9IHgwICsgNDAsIHhNID0gKHgwICsgeDEpIC8gMiwgeEIgPSB4MSAtIDQwLCB3ID0gNTY7XG4gICAgc3ZnLmFwcGVuZChlbChcInRleHRcIiwge3g6IHhBLCB5OiAyOCwgXCJ0ZXh0LWFuY2hvclwiOiBcIm1pZGRsZVwiLCBcImZvbnQtc2l6ZVwiOiAxMywgZmlsbDogR0R9LCBcIkZyYWdtZW50IEFcIikpO1xuICAgIHN2Zy5hcHBlbmQoZWwoXCJ0ZXh0XCIsIHt4OiB4TSwgeTogMjgsIFwidGV4dC1hbmNob3JcIjogXCJtaWRkbGVcIiwgXCJmb250LXNpemVcIjogMTMsIGZpbGw6IEdEfSwgXCJIPHRzcGFuIGR5PSc0JyBmb250LXNpemU9JzEwJz40PC90c3Bhbj5cIikpO1xuICAgIHN2Zy5hcHBlbmQoZWwoXCJ0ZXh0XCIsIHt4OiB4QiwgeTogMjgsIFwidGV4dC1hbmNob3JcIjogXCJtaWRkbGVcIiwgXCJmb250LXNpemVcIjogMTMsIGZpbGw6IEdEfSwgXCJGcmFnbWVudCBCXCIpKTtcbiAgICBjb25zdCBFZiA9IHtcIs+DXCI6IC0xLCBcIs+DKlwiOiAxfTtcbiAgICBjb25zdCBFID0gZW5lcmdpZXMoc3RhdGUuZCk7XG4gICAgY29uc3Qgb24gPSAoZiwgc2lkZSkgPT4gKHNpZGUgPT09IFwiQVwiID8gc3RhdGUuTCA6IHN0YXRlLlJ0KSA9PT0gZjtcbiAgICBmb3IgKGNvbnN0IGYgb2YgW1wiz4NcIiwgXCLPgypcIl0pIHtcbiAgICAgIGxldih4QSwgRWZbZl0sIHcsIG9uKGYsIFwiQVwiKSA/IFIgOiBLLCBvbihmLCBcIkFcIikgPyAzLjUgOiAyKTtcbiAgICAgIGxldih4QiwgRWZbZl0sIHcsIG9uKGYsIFwiQlwiKSA/IFIgOiBLLCBvbihmLCBcIkJcIikgPyAzLjUgOiAyKTtcbiAgICAgIHN2Zy5hcHBlbmQoZWwoXCJ0ZXh0XCIsIHt4OiB4QSAtIHcgLyAyIC0gOCwgeTogeU1pZCAtIHlzICogRWZbZl0gKyA0LCBcInRleHQtYW5jaG9yXCI6IFwiZW5kXCIsIFwiZm9udC1zaXplXCI6IDEzfSwgZikpO1xuICAgICAgc3ZnLmFwcGVuZChlbChcInRleHRcIiwge3g6IHhCICsgdyAvIDIgKyA4LCB5OiB5TWlkIC0geXMgKiBFZltmXSArIDQsIFwiZm9udC1zaXplXCI6IDEzfSwgZikpO1xuICAgIH1cbiAgICBjb25zdCBtb3MgPSBbW1wiz4N8z4N8K1wiLCBcIs+DXCJdLCBbXCLPg3zPg3ziiJJcIiwgXCLPg1wiXSwgW1wiz4MqfM+DKnwrXCIsIFwiz4MqXCJdLCBbXCLPgyp8z4MqfOKIklwiLCBcIs+DKlwiXV07XG4gICAgY29uc3QgZGVnZW4gPSBNYXRoLmFicyhFW1wiz4N8z4N84oiSXCJdIC0gRVtcIs+DKnzPgyp8K1wiXSkgPCAwLjAyO1xuICAgIGZvciAoY29uc3QgW2ssIGZdIG9mIG1vcykge1xuICAgICAgY29uc3QgeSA9IHlNaWQgLSB5cyAqIEVba10sIGhsID0gbWF0Y2ggJiYgayA9PT0ga2V5O1xuICAgICAgY29uc3QgcGFpciA9IGRlZ2VuICYmIChrID09PSBcIs+DfM+DfOKIklwiIHx8IGsgPT09IFwiz4MqfM+DKnwrXCIpO1xuICAgICAgY29uc3QgdzIgPSA0NCwgZ2FwID0gNTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBkZWdlbmVyYXRlIHBhaXI6IHR3byBsaW5lcyBzaWRlIGJ5IHNpZGVcbiAgICAgIGNvbnN0IHNlZyA9ICFwYWlyID8gW3hNIC0gdyAvIDIsIHhNICsgdyAvIDJdIDogKGsgPT09IFwiz4N8z4N84oiSXCIgPyBbeE0gLSBnYXAgLSB3MiwgeE0gLSBnYXBdIDogW3hNICsgZ2FwLCB4TSArIGdhcCArIHcyXSk7XG4gICAgICBjb25zdCBvdXRlciA9IHBhaXIgPyBbeE0gLSBnYXAgLSB3MiwgeE0gKyBnYXAgKyB3Ml0gOiBzZWc7XG4gICAgICAvLyBjb3JyZWxhdGlvbiBsaW5lcyBmcm9tIGJvdGggZnJhZ21lbnQgbGV2ZWxzIHRvIHRoZSBvdXRlciBlbmRzIG9mIHRoZSBsZXZlbCAob3IgcGFpcilcbiAgICAgIGZvciAoY29uc3QgW3hmLCB4ZV0gb2YgW1t4QSArIHcgLyAyLCBvdXRlclswXV0sIFt4QiAtIHcgLyAyLCBvdXRlclsxXV1dKVxuICAgICAgICBzdmcuYXBwZW5kKGVsKFwibGluZVwiLCB7eDE6IHhmLCB5MTogeU1pZCAtIHlzICogRWZbZl0sIHgyOiB4ZSwgeTI6IHksIHN0cm9rZTogaGwgPyBSIDogXCIjQkRCREJEXCIsIFwic3Ryb2tlLXdpZHRoXCI6IGhsID8gMS44IDogMSwgXCJzdHJva2UtZGFzaGFycmF5XCI6IFwiMiAzXCJ9KSk7XG4gICAgICBzdmcuYXBwZW5kKGVsKFwibGluZVwiLCB7eDE6IHNlZ1swXSwgeTE6IHksIHgyOiBzZWdbMV0sIHkyOiB5LCBzdHJva2U6IGhsID8gUiA6IEssIFwic3Ryb2tlLXdpZHRoXCI6IGhsID8gMy41IDogMn0pKTtcbiAgICAgIGNvbnN0IHIgPSByZXN1bHRba107XG4gICAgICBjb25zdCBsZWZ0ID0gcGFpciAmJiBrID09PSBcIs+DfM+DfOKIklwiO1xuICAgICAgc3ZnLmFwcGVuZChlbChcInRleHRcIiwge3g6IGxlZnQgPyBzZWdbMF0gLSA2IDogc2VnWzFdICsgKHBhaXIgPyA2IDogMTIpLCB5OiB5IC0gKHBhaXIgPyA3IDogLTQpLCBcInRleHQtYW5jaG9yXCI6IGxlZnQgPyBcImVuZFwiIDogXCJzdGFydFwiLCBcImZvbnQtc2l6ZVwiOiAxMiwgZmlsbDogaGwgPyBSIDogS30sIGAke3IubmFtZX1gKSk7XG4gICAgfVxuICAgIHN2Zy5hcHBlbmQoZWwoXCJ0ZXh0XCIsIHt4OiB4MSAtIDQsIHk6IEggLSAxMCwgXCJ0ZXh0LWFuY2hvclwiOiBcImVuZFwiLCBcImZvbnQtc2l6ZVwiOiAxMSwgZmlsbDogR0R9LCBcIkVuZXJneSDihpEgKM6xID0gSCAxcywgbGV2ZWxzIGF0IM6xIMKxIHzOsnwgYW5kIM6xIMKxIHzOsnwgwrEgfM6y4oCyfClcIikpO1xuXG4gICAgLy8gLS0tIG1lc3NhZ2VcbiAgICBjb25zdCBib3RoID0gc0FbMF0gKiBzQlswXSArIHNBWzFdICogc0JbMV07XG4gICAgaWYgKCFtYXRjaCkge1xuICAgICAgbXNnLmlubmVySFRNTCA9IGA8Yj5ObyBuZXQgb3ZlcmxhcC48L2I+IE9uZSBjb250YWN0IGlzIGluIHBoYXNlICgrKSBhbmQgdGhlIG90aGVyIGlzIG91dCBvZiBwaGFzZSAo4oiSKSwgc28gdGhlIHR3byBvdmVybGFwcyBjYW5jZWwgd2hpY2hldmVyIHdheSB0aGUgb3JiaXRhbHMgYXJlIGNvbWJpbmVkLiDPgyBhbmQgz4MqIGhhdmUgZGlmZmVyZW50IHN5bW1ldHJ5LCBzbyB0aGV5IGNhbm5vdCBtaXg6IHRoaXMgcGFpciBmb3JtcyBubyBNTy5gO1xuICAgIH0gZWxzZSBpZiAoc3RhdGUuZCA+IDIuMikge1xuICAgICAgbXNnLmlubmVySFRNTCA9IGBUaGUgZnJhZ21lbnRzIGFyZSB0b28gZmFyIGFwYXJ0IHRvIG92ZXJsYXAuIFRoZWlyIG9yYml0YWxzIHN0YXkgYXMgdGhleSB3ZXJlOiB0d28gz4MgbGV2ZWxzIGFuZCB0d28gz4MqIGxldmVscywgZWFjaCBhIGRlZ2VuZXJhdGUgcGFpci5gO1xuICAgIH0gZWxzZSB7XG4gICAgICBjb25zdCBzaGlmdCA9IHJlcy5raW5kID09PSBcImJvbmRpbmdcIiB8fCAoc3RhdGUuTCA9PT0gXCLPgypcIiAmJiBjcyA+IDApID8gXCJsb3dlcnNcIiA6IFwicmFpc2VzXCI7XG4gICAgICBjb25zdCBzcSA9IHN0YXRlLmQgPCAxLjAyO1xuICAgICAgbXNnLmlubmVySFRNTCA9IGA8Yj4ke3Jlcy5uYW1lfTwvYj4gPSAke3N0YXRlLkx9KEEpICR7c3RhdGUuY30gJHtzdGF0ZS5SdH0oQikuIEJvdGggY29udGFjdHMgYXJlICR7Ym90aCA+IDAgPyBcImluIHBoYXNlXCIgOiBcIm91dCBvZiBwaGFzZVwifSwgc28gdGhlIG92ZXJsYXBzIGFkZCwgYW5kIHRoZSBpbnRlcmFjdGlvbiAke3NoaWZ0fSB0aGUgZW5lcmd5IGJ5IHzOsuKAsnwuIGAgK1xuICAgICAgICAoc3EgPyBgSW4gdGhlIHNxdWFyZSB0aGlzIGlzIHRoZSAke3Jlcy5zeW19IFNBTEMgb2YgZm91ciBIIDFzIG9yYml0YWxzLCB3aXRoICR7cmVzLm5vZGVzfSBub2RhbCBwbGFuZSR7cmVzLm5vZGVzID09PSAxID8gXCJcIiA6IFwic1wifSR7cmVzLm5vZGVzID8gXCIgKGRhc2hlZClcIiA6IFwiXCJ9LiAke3Jlcy5uYW1lID09PSBcIs+GMlwiIHx8IHJlcy5uYW1lID09PSBcIs+GM1wiID8gXCLPhjIgYW5kIM+GMyBlYWNoIGhhdmUgb25lIG5vZGUgYW5kIG1lZXQgYXQgdGhlIHNhbWUgZW5lcmd5OiBhIGRlZ2VuZXJhdGUgZTxzdWI+dTwvc3ViPiBwYWlyLlwiIDogXCJcIn1gXG4gICAgICAgICAgICA6IGBCcmluZyB0aGUgZnJhZ21lbnRzIGFsbCB0aGUgd2F5IHRvZ2V0aGVyIHRvIHNlZSB0aGUgU0FMQyBpdCBiZWNvbWVzIGluIHRoZSBzcXVhcmUuYCk7XG4gICAgfVxuICB9XG4gIGRyYXcoKTtcbiAgY29uc3Qgd3JhcCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7XG4gIGNvbnN0IGN0ciA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7IGN0ci5hcHBlbmQockwsIHJSLCByQywgZFJhbmdlKTtcbiAgd3JhcC5hcHBlbmQoY3RyLCBidG5zLCBzdmcsIG1zZyk7XG4gIGludmFsaWRhdGlvbi50aGVuKHN0b3ApO1xuICByZXR1cm4gd3JhcDtcbn1cbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBwcm9qU3lzID0gSW5wdXRzLnJhZGlvKFtcIldhdGVyIChDMnYpLCBIIDFzXCIsIFwiT2N0YWhlZHJhbCBNTDYgKE8pLCBsaWdhbmQgz4NcIl0sIHt2YWx1ZTogXCJXYXRlciAoQzJ2KSwgSCAxc1wiLCBsYWJlbDogXCJCYXNpc1wifSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNyIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InByb2pHcm91cCA9IHByb2pTeXMuc3RhcnRzV2l0aChcIldhdGVyXCIpID8gbW9MaWIuZ3JvdXBDMnYoKSA6IG1vTGliLmdyb3VwTygpXG52aWV3b2YgcHJvaklycmVwID0gSW5wdXRzLnNlbGVjdChwcm9qR3JvdXAuaXJyZXBzLm1hcChkID0+IGQubmFtZSksIHtsYWJlbDogXCJJcnJlZHVjaWJsZSByZXByZXNlbnRhdGlvblwiLCB2YWx1ZTogcHJvakdyb3VwLmlycmVwc1twcm9qR3JvdXAuaXJyZXBzLmxlbmd0aCA+IDQgPyAyIDogMF0ubmFtZX0pXG52aWV3b2YgcHJvakdlbiA9IElucHV0cy5zZWxlY3QocHJvakdyb3VwLm9yYml0YWxzLCB7bGFiZWw6IFwiR2VuZXJhdGluZyBvcmJpdGFsXCIsIHZhbHVlOiBwcm9qR3JvdXAub3JiaXRhbHNbcHJvakdyb3VwLm9yYml0YWxzLmxlbmd0aCA+IDIgPyA0IDogMF19KVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC04IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoie1xuICBjb25zdCBnID0gcHJvakdyb3VwO1xuICBjb25zdCBpciA9IGcuaXJyZXBzLmZpbmQoZCA9PiBkLm5hbWUgPT09IHByb2pJcnJlcCk7XG4gIGNvbnN0IGdpID0gZy5vcmJpdGFscy5pbmRleE9mKHByb2pHZW4pO1xuICBjb25zdCBjb2VmID0gbmV3IEFycmF5KGcub3JiaXRhbHMubGVuZ3RoKS5maWxsKDApO1xuICBjb25zdCByb3dzID0gZy5vcHMubWFwKG9wID0+IHtcbiAgICBjb25zdCB0byA9IG9wLnBlcm1bZ2ldO1xuICAgIGNvbnN0IGNoaSA9IGlyLmNoYXJzW29wLmNsc107XG4gICAgY29lZlt0b10gKz0gY2hpO1xuICAgIHJldHVybiB7b3A6IG9wLm5hbWUsIHRvOiBnLm9yYml0YWxzW3RvXSwgY2hpfTtcbiAgfSk7XG4gIGNvbnN0IG5vcm0gPSBNYXRoLnNxcnQoY29lZi5yZWR1Y2UoKHMsIGMpID0+IHMgKyBjICogYywgMCkpO1xuICBjb25zdCBzYWxjID0gbW9MaWIuc2FsY1N0cmluZyhjb2VmLCBnLm9yYml0YWxzKTtcbiAgY29uc3Qgbm9ybVN0ciA9IG5vcm0gPT09IDAgPyBcIlwiIDogbW9MaWIubm9ybVN0cmluZyhjb2VmLCBnLm9yYml0YWxzKTtcbiAgY29uc3QgZmlnID0gZy5kcmF3U2FsYyhjb2VmKTtcbiAgY29uc3QgdGJsID0gYDx0YWJsZSBjbGFzcz1cInRhYmxlIHRhYmxlLXNtXCIgc3R5bGU9XCJmb250LXNpemU6MC44NXJlbTttYXgtd2lkdGg6NTIwcHhcIj48dGhlYWQ+PHRyPjx0aD5PcGVyYXRpb24sIFI8L3RoPjx0aD5SICR7cHJvakdlbn08L3RoPjx0aD7PhyhSKTwvdGg+PHRoPs+HKFIpIMK3IFIgJHtwcm9qR2VufTwvdGg+PC90cj48L3RoZWFkPjx0Ym9keT4ke1xuICAgIHJvd3MubWFwKHIgPT4gYDx0cj48dGQ+JHtyLm9wfTwvdGQ+PHRkPiR7ci50b308L3RkPjx0ZD4ke3IuY2hpfTwvdGQ+PHRkPiR7ci5jaGkgPT09IDAgPyBcIjBcIiA6IChyLmNoaSA9PT0gMSA/IFwiXCIgOiByLmNoaSA9PT0gLTEgPyBcIuKIklwiIDogci5jaGkgPCAwID8gXCLiiJJcIiArICgtci5jaGkpIDogci5jaGkpICsgci50b308L3RkPjwvdHI+YCkuam9pbihcIlwiKVxuICB9PC90Ym9keT48L3RhYmxlPmA7XG4gIGNvbnN0IGRpdiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7XG4gIGRpdi5pbm5lckhUTUwgPSBgPGRpdiBzdHlsZT1cImRpc3BsYXk6ZmxleDtmbGV4LXdyYXA6d3JhcDtnYXA6MS41cmVtO2FsaWduLWl0ZW1zOmZsZXgtc3RhcnRcIj5cbiAgICA8ZGl2IHN0eWxlPVwibWF4LWhlaWdodDozNjBweDtvdmVyZmxvdy15OmF1dG9cIj4ke3RibH08L2Rpdj5cbiAgICA8ZGl2PiR7ZmlnfTwvZGl2PjwvZGl2PlxuICAgIDxwIHN0eWxlPVwibWFyZ2luLXRvcDowLjVyZW1cIj48Yj5TdW06PC9iPiAke25vcm0gPT09IDAgPyBgMC4gJHtpci5sYWJlbH0gZG9lcyBub3Qgb2NjdXIgaW4gdGhpcyBiYXNpcy5gIDogc2FsY308L3A+XG4gICAgJHtub3JtID09PSAwID8gXCJcIiA6IGA8cD48Yj5Ob3JtYWxpemVkIFNBTEMgKCR7aXIubGFiZWx9KTo8L2I+ICR7bm9ybVN0cn08L3A+YH1cbiAgICAke2cubm90ZSA/IGA8cCBjbGFzcz1cImFzc3VtcHRpb25zXCI+JHtnLm5vdGV9PC9wPmAgOiBcIlwifWA7XG4gIHJldHVybiBkaXY7XG59XG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTkiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2YgbW9PcHRzID0gSW5wdXRzLmZvcm0oe1xuICAgICAgbWl4MnM6IElucHV0cy50b2dnbGUoe2xhYmVsOiBcIkxldCBPIDJzIG1peCB3aXRoIHRoZSBIIDFzIFNBTENcIiwgdmFsdWU6IHRydWV9KVxuICAgIH0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTEwIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoie1xuICBjb25zdCBvID0gbW9PcHRzO1xuICB7XG4gICAgY29uc3QgczJzID0gby5taXgycyA/IDAuMjUgOiAwO1xuICAgIGNvbnN0IGJsb2NrcyA9IFtcbiAgICAgIHtzeW06IFwiYTFcIiwgZGVnOiAxLCBiYXNpczogW3tzaWRlOiBcIkxcIiwgZzogMH0sIHtzaWRlOiBcIkxcIiwgZzogMX0sIHtzaWRlOiBcIlJcIiwgZzogMH1dLFxuICAgICAgICBIOiBbLTMyLjQsIC0xNS45LCAtMTMuNl0sIFM6IFtbMSwgMCwgczJzXSwgWzAsIDEsIDAuMjVdLCBbczJzLCAwLjI1LCAxXV19LFxuICAgICAge3N5bTogXCJiMVwiLCBkZWc6IDEsIGJhc2lzOiBbe3NpZGU6IFwiTFwiLCBnOiAxfSwge3NpZGU6IFwiUlwiLCBnOiAwfV0sXG4gICAgICAgIEg6IFstMTUuOSwgLTEzLjZdLCBTOiBbWzEsIDAuNV0sIFswLjUsIDFdXX0sXG4gICAgICB7c3ltOiBcImIyXCIsIGRlZzogMSwgYmFzaXM6IFt7c2lkZTogXCJMXCIsIGc6IDF9XSwgSDogWy0xNS45XSwgUzogW1sxXV19XG4gICAgXTtcbiAgICBjb25zdCByZXMgPSBtb0xpYi5zb2x2ZUJsb2NrcyhibG9ja3MsIHtlbGVjdHJvbnM6IDh9KTtcbiAgICBjb25zdCBmaWcgPSBtb0xpYi5kcmF3KHtcbiAgICAgIGxlZnQ6IFt7bGFiZWw6IFwiMnNcIiwgRTogLTMyLjQsIGNvbXBzOiBbXCJhMVwiXX0sIHtsYWJlbDogXCIycFwiLCBFOiAtMTUuOSwgY29tcHM6IFtcImIxXCIsIFwiYjJcIiwgXCJhMVwiXX1dLFxuICAgICAgcmlnaHQ6IFt7bGFiZWw6IFwiXCIsIEU6IC0xMy42LCBjb21wczogW1wiYTFcIiwgXCJiMVwiXSwgY29tcExhYmVsczogdHJ1ZX1dLFxuICAgICAgbW9zOiByZXMubW9zLCBoZWlnaHQ6IDQ2MCwgbGVmdFRpdGxlOiBcIk9cIiwgcmlnaHRUaXRsZTogXCIyIEggKFNBTENzKVwiXG4gICAgfSk7XG4gICAgY29uc3QgaG9tbyA9IHJlcy5tb3MuZmlsdGVyKG0gPT4gbS5vY2MgPiAwKS5hdCgtMSk7XG4gICAgY29uc3QgcCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJwXCIpO1xuICAgIHAuc3R5bGUubWFyZ2luVG9wID0gXCIwLjVyZW1cIjtcbiAgICBwLmlubmVySFRNTCA9IGBIT01POiAke21vTGliLmh0bWxMYWJlbChob21vKX0gKCR7aG9tby5FLnRvRml4ZWQoMSl9IGVWKS4gYCArIChvLm1peDJzXG4gICAgICA/IFwiV2l0aCBPIDJzIGFsbG93ZWQgdG8gbWl4LCAxYTxzdWI+MTwvc3ViPiBpcyBwdWxsZWQgc2xpZ2h0bHkgZG93biBhbmQgMmE8c3ViPjE8L3N1Yj4gaXMgcHVzaGVkIHVwIHRvd2FyZCB0aGUgbm9uYm9uZGluZyAxYjxzdWI+Mjwvc3ViPi5cIlxuICAgICAgOiBcIldpdGggTyAycyBoZWxkIGJhY2ssIGFzIHRoZSAxMiBlViBydWxlIG9mIHRodW1iIHN1Z2dlc3RzLCAxYTxzdWI+MTwvc3ViPiBpcyBhIHB1cmUgTyAycyBsb25lIHBhaXIsIGFuZCB0aGUgYTxzdWI+MTwvc3ViPiBzZXQgYmVjb21lcyBhIHNpbXBsZSBib25kaW5n4oCTYW50aWJvbmRpbmcgcGFpciBmcm9tIE8gMnA8c3ViPjxpPno8L2k+PC9zdWI+IGFuZCB0aGUgSCAxcyBTQUxDLlwiKTtcbiAgICByZXR1cm4gaHRtbGA8ZGl2PiR7ZmlnfSR7cH08L2Rpdj5gO1xuICB9XG59XG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTExIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiZGlMaWIucGlWaWV3ZXIoKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0xMiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Im1vTGliID0ge1xuICBjb25zdCBSRUQgPSBcIiNFOTFDMjRcIiwgR1JFWSA9IFwiIzhDOEM4Q1wiLCBEQVJLID0gXCIjNEQ0RDREXCIsIElOSyA9IFwiIzFBMUExQVwiO1xuICBjb25zdCBLID0gMS43NTtcblxuICAvLyBTeW1tZXRyaWMgSmFjb2JpIGVpZ2Vuc29sdmVyOiByZXR1cm5zIHt2YWxzLCB2ZWNzfSB3aXRoIHZlY3NbaV1ba10gPSBjb21wb25lbnQgaSBvZiBlaWdlbnZlY3RvciBrXG4gIGZ1bmN0aW9uIGphY29iaShBMCkge1xuICAgIGNvbnN0IG4gPSBBMC5sZW5ndGgsIEEgPSBBMC5tYXAociA9PiByLnNsaWNlKCkpO1xuICAgIGNvbnN0IFYgPSBBcnJheS5mcm9tKHtsZW5ndGg6IG59LCAoXywgaSkgPT4gQXJyYXkuZnJvbSh7bGVuZ3RoOiBufSwgKF8sIGopID0+ICsoaSA9PT0gaikpKTtcbiAgICBmb3IgKGxldCBzd2VlcCA9IDA7IHN3ZWVwIDwgMTAwOyBzd2VlcCsrKSB7XG4gICAgICBsZXQgb2ZmID0gMDtcbiAgICAgIGZvciAobGV0IHAgPSAwOyBwIDwgbjsgcCsrKSBmb3IgKGxldCBxID0gcCArIDE7IHEgPCBuOyBxKyspIG9mZiArPSBBW3BdW3FdICoqIDI7XG4gICAgICBpZiAob2ZmIDwgMWUtMjIpIGJyZWFrO1xuICAgICAgZm9yIChsZXQgcCA9IDA7IHAgPCBuOyBwKyspIGZvciAobGV0IHEgPSBwICsgMTsgcSA8IG47IHErKykge1xuICAgICAgICBpZiAoTWF0aC5hYnMoQVtwXVtxXSkgPCAxZS0xNSkgY29udGludWU7XG4gICAgICAgIGNvbnN0IHRoID0gKEFbcV1bcV0gLSBBW3BdW3BdKSAvICgyICogQVtwXVtxXSk7XG4gICAgICAgIGNvbnN0IHQgPSBNYXRoLnNpZ24odGggfHwgMSkgLyAoTWF0aC5hYnModGgpICsgTWF0aC5zcXJ0KHRoICogdGggKyAxKSk7XG4gICAgICAgIGNvbnN0IGMgPSAxIC8gTWF0aC5zcXJ0KHQgKiB0ICsgMSksIHMgPSB0ICogYztcbiAgICAgICAgZm9yIChsZXQgayA9IDA7IGsgPCBuOyBrKyspIHtcbiAgICAgICAgICBjb25zdCBha3AgPSBBW2tdW3BdLCBha3EgPSBBW2tdW3FdO1xuICAgICAgICAgIEFba11bcF0gPSBjICogYWtwIC0gcyAqIGFrcTsgQVtrXVtxXSA9IHMgKiBha3AgKyBjICogYWtxO1xuICAgICAgICB9XG4gICAgICAgIGZvciAobGV0IGsgPSAwOyBrIDwgbjsgaysrKSB7XG4gICAgICAgICAgY29uc3QgYXBrID0gQVtwXVtrXSwgYXFrID0gQVtxXVtrXTtcbiAgICAgICAgICBBW3BdW2tdID0gYyAqIGFwayAtIHMgKiBhcWs7IEFbcV1ba10gPSBzICogYXBrICsgYyAqIGFxaztcbiAgICAgICAgfVxuICAgICAgICBmb3IgKGxldCBrID0gMDsgayA8IG47IGsrKykge1xuICAgICAgICAgIGNvbnN0IHZrcCA9IFZba11bcF0sIHZrcSA9IFZba11bcV07XG4gICAgICAgICAgVltrXVtwXSA9IGMgKiB2a3AgLSBzICogdmtxOyBWW2tdW3FdID0gcyAqIHZrcCArIGMgKiB2a3E7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gICAgcmV0dXJuIHt2YWxzOiBBLm1hcCgociwgaSkgPT4gcltpXSksIHZlY3M6IFZ9O1xuICB9XG4gIGNvbnN0IG1tID0gKEEsIEIpID0+IEEubWFwKHIgPT4gQlswXS5tYXAoKF8sIGopID0+IHIucmVkdWNlKChzLCBhLCBrKSA9PiBzICsgYSAqIEJba11bal0sIDApKSk7XG4gIGNvbnN0IHRyID0gQSA9PiBBWzBdLm1hcCgoXywgaikgPT4gQS5tYXAociA9PiByW2pdKSk7XG5cbiAgLy8gR2VuZXJhbGl6ZWQgZWlnZW5wcm9ibGVtIEhDID0gU0NFIGJ5IEzDtndkaW4gb3J0aG9nb25hbGl6YXRpb25cbiAgZnVuY3Rpb24gZ2VuZWlnKEgsIFMpIHtcbiAgICBjb25zdCBuID0gSC5sZW5ndGg7XG4gICAgY29uc3QgZXMgPSBqYWNvYmkoUyk7XG4gICAgY29uc3QgRCA9IGVzLnZhbHMubWFwKHYgPT4gMSAvIE1hdGguc3FydCh2KSk7XG4gICAgY29uc3QgWCA9IG1tKG1tKGVzLnZlY3MsIGVzLnZhbHMubWFwKChfLCBpKSA9PiBlcy52YWxzLm1hcCgoX18sIGopID0+IGkgPT09IGogPyBEW2ldIDogMCkpKSwgdHIoZXMudmVjcykpO1xuICAgIGNvbnN0IEhwID0gbW0obW0oWCwgSCksIFgpO1xuICAgIGNvbnN0IGVoID0gamFjb2JpKEhwKTtcbiAgICBjb25zdCBDID0gbW0oWCwgZWgudmVjcyk7XG4gICAgY29uc3QgaWR4ID0gZWgudmFscy5tYXAoKHYsIGkpID0+IGkpLnNvcnQoKGEsIGIpID0+IGVoLnZhbHNbYV0gLSBlaC52YWxzW2JdKTtcbiAgICByZXR1cm4gaWR4Lm1hcChrID0+IHtcbiAgICAgIGNvbnN0IGMgPSBDLm1hcChyID0+IHJba10pO1xuICAgICAgY29uc3QgU2MgPSBTLm1hcChyID0+IHIucmVkdWNlKChzLCB4LCBqKSA9PiBzICsgeCAqIGNbal0sIDApKTtcbiAgICAgIGNvbnN0IHBvcCA9IGMubWFwKCh4LCBpKSA9PiB4ICogU2NbaV0pO1xuICAgICAgcmV0dXJuIHtFOiBlaC52YWxzW2tdLCBjLCBwb3B9O1xuICAgIH0pO1xuICB9XG5cbiAgZnVuY3Rpb24gc29sdmVCbG9ja3MoYmxvY2tzLCBvcHRzID0ge30pIHtcbiAgICBsZXQgbW9zID0gW107XG4gICAgZm9yIChjb25zdCBiIG9mIGJsb2Nrcykge1xuICAgICAgY29uc3QgbiA9IGIuSC5sZW5ndGg7XG4gICAgICBjb25zdCBIID0gQXJyYXkuZnJvbSh7bGVuZ3RoOiBufSwgKF8sIGkpID0+IEFycmF5LmZyb20oe2xlbmd0aDogbn0sIChfLCBqKSA9PlxuICAgICAgICBpID09PSBqID8gYi5IW2ldIDogSyAqIGIuU1tpXVtqXSAqIChiLkhbaV0gKyBiLkhbal0pIC8gMikpO1xuICAgICAgZ2VuZWlnKEgsIGIuUykuZm9yRWFjaChyID0+IG1vcy5wdXNoKHsuLi5yLCBzeW06IGIuc3ltLCBkZWc6IGIuZGVnLCBiYXNpczogYi5iYXNpc30pKTtcbiAgICB9XG4gICAgbW9zLnNvcnQoKGEsIGIpID0+IGEuRSAtIGIuRSk7XG4gICAgLy8gbnVtYmVyIHdpdGhpbiBlYWNoIHN5bW1ldHJ5XG4gICAgY29uc3QgY291bnQgPSB7fTtcbiAgICBmb3IgKGNvbnN0IG0gb2YgbW9zKSB7IGNvdW50W20uc3ltXSA9IChjb3VudFttLnN5bV0gfHwgMCkgKyAxOyBtLm51bSA9IGNvdW50W20uc3ltXTsgfVxuICAgIC8vIG9jY3VwYXRpb25cbiAgICBjb25zdCBuZWwgPSBvcHRzLmVsZWN0cm9ucztcbiAgICBsZXQgb2NjID0gbnVsbCwgdW5wYWlyZWQgPSAwLCBkQ29uZmlnID0ge3QyZzogMCwgZWc6IDB9O1xuICAgIGlmIChuZWwgIT09IHVuZGVmaW5lZCkge1xuICAgICAgb2NjID0gbW9zLm1hcChtID0+IG5ldyBBcnJheShtLmRlZykuZmlsbCgwKSk7XG4gICAgICBsZXQgbGVmdCA9IG5lbDtcbiAgICAgIC8vIGZpbGwgbm9uLWQgb3JiaXRhbHMgZmlyc3QgaW4gZW5lcmd5IG9yZGVyLCB0aGUgZCBibG9jayBieSB0aGUgY2hvc2VuIHNwaW4gcnVsZVxuICAgICAgY29uc3QgZWdJZHggPSBtb3MubWFwKChtLCBpKSA9PiBpKS5maWx0ZXIoaSA9PiBtb3NbaV0uc3ltID09PSBcImVnXCIpO1xuICAgICAgY29uc3QgZElkeCA9IG9wdHMuZEJsb2NrID8gbW9zLm1hcCgobSwgaSkgPT4gaSkuZmlsdGVyKGkgPT4gbW9zW2ldLnN5bSA9PT0gXCJ0MmdcIiB8fCBpID09PSBlZ0lkeC5hdCgtMSkpIDogW107XG4gICAgICBjb25zdCBvcmRlciA9IG1vcy5tYXAoKG0sIGkpID0+IGkpLmZpbHRlcihpID0+ICFkSWR4LmluY2x1ZGVzKGkpKTtcbiAgICAgIGlmIChkSWR4Lmxlbmd0aCkge1xuICAgICAgICAvLyB0aGUgc2l4IGxpZ2FuZC1iYXNlZCBib25kaW5nIE1PcyB0YWtlIHRoZSB0d2VsdmUgbGlnYW5kIGVsZWN0cm9uc1xuICAgICAgICBsZXQgbGlnID0gTWF0aC5taW4oMTIsIGxlZnQpO1xuICAgICAgICBmb3IgKGNvbnN0IGkgb2Ygb3JkZXIpIHtcbiAgICAgICAgICBmb3IgKGxldCBrID0gMDsgayA8IG1vc1tpXS5kZWcgJiYgbGlnID4gMDsgaysrKSB7IGNvbnN0IGFkZCA9IE1hdGgubWluKDIsIGxpZyk7IG9jY1tpXVtrXSA9IGFkZDsgbGlnIC09IGFkZDsgbGVmdCAtPSBhZGQ7IH1cbiAgICAgICAgfVxuICAgICAgICBjb25zdCBzbG90cyA9IGRJZHguZmxhdE1hcChpID0+IEFycmF5LmZyb20oe2xlbmd0aDogbW9zW2ldLmRlZ30sIChfLCBrKSA9PiBbaSwga10pKTtcbiAgICAgICAgY29uc3QgdDJnU2xvdHMgPSBzbG90cy5maWx0ZXIoKFtpXSkgPT4gbW9zW2ldLnN5bSA9PT0gXCJ0MmdcIiksIGVnU2xvdHMgPSBzbG90cy5maWx0ZXIoKFtpXSkgPT4gbW9zW2ldLnN5bSA9PT0gXCJlZ1wiKTtcbiAgICAgICAgY29uc3Qgc2VxID0gb3B0cy5oaWdoU3BpblxuICAgICAgICAgID8gWy4uLnQyZ1Nsb3RzLCAuLi5lZ1Nsb3RzLCAuLi50MmdTbG90cywgLi4uZWdTbG90c11cbiAgICAgICAgICA6IFsuLi50MmdTbG90cywgLi4udDJnU2xvdHMsIC4uLmVnU2xvdHMsIC4uLmVnU2xvdHNdO1xuICAgICAgICBmb3IgKGNvbnN0IFtpLCBrXSBvZiBzZXEpIHsgaWYgKGxlZnQgPD0gMCkgYnJlYWs7IGlmIChvY2NbaV1ba10gPCAyKSB7IG9jY1tpXVtrXSArPSAxOyBsZWZ0IC09IDE7IH0gfVxuICAgICAgICBmb3IgKGNvbnN0IFtpLCBrXSBvZiBzbG90cykge1xuICAgICAgICAgIGlmIChvY2NbaV1ba10gPT09IDEpIHVucGFpcmVkKys7XG4gICAgICAgICAgZENvbmZpZ1ttb3NbaV0uc3ltXSArPSBvY2NbaV1ba107XG4gICAgICAgIH1cbiAgICAgIH0gZWxzZSB7XG4gICAgICAgIC8vIHNpbXBsZSBhdWZiYXUgd2l0aCBIdW5kJ3MgcnVsZSBpbnNpZGUgZGVnZW5lcmF0ZSBzZXRzXG4gICAgICAgIGZvciAobGV0IGkgPSAwOyBpIDwgbW9zLmxlbmd0aCAmJiBsZWZ0ID4gMDsgaSsrKSB7XG4gICAgICAgICAgZm9yIChsZXQgayA9IDA7IGsgPCBtb3NbaV0uZGVnICYmIGxlZnQgPiAwOyBrKyspIHsgb2NjW2ldW2tdICs9IDE7IGxlZnQtLTsgfVxuICAgICAgICAgIGZvciAobGV0IGsgPSAwOyBrIDwgbW9zW2ldLmRlZyAmJiBsZWZ0ID4gMDsgaysrKSB7IG9jY1tpXVtrXSArPSAxOyBsZWZ0LS07IH1cbiAgICAgICAgfVxuICAgICAgfVxuICAgICAgbW9zLmZvckVhY2goKG0sIGkpID0+IHsgbS5vY2NBcnIgPSBvY2NbaV07IG0ub2NjID0gb2NjW2ldLnJlZHVjZSgoYSwgYikgPT4gYSArIGIsIDApOyB9KTtcbiAgICB9XG4gICAgcmV0dXJuIHttb3MsIG9jYywgdW5wYWlyZWQsIGRDb25maWd9O1xuICB9XG5cbiAgY29uc3QgZXNjID0gcyA9PiBTdHJpbmcocykucmVwbGFjZSgvJi9nLCBcIiZhbXA7XCIpLnJlcGxhY2UoLzwvZywgXCImbHQ7XCIpO1xuICAvLyBcImExZ1wiIC0+IGEgd2l0aCBzdWJzY3JpcHQgMWc7IFwiZWdcIiAtPiBlIHdpdGggc3Vic2NyaXB0IGdcbiAgZnVuY3Rpb24gc3ltU3ZnKHN5bSwgbnVtID0gXCJcIiwgc3RhciA9IGZhbHNlKSB7XG4gICAgaWYgKCEvXlthYmV0XS8udGVzdChzeW0pKSByZXR1cm4gZXNjKG51bSArIHN5bSArIChzdGFyID8gXCIqXCIgOiBcIlwiKSk7XG4gICAgcmV0dXJuIGAke251bX0ke3N5bVswXX08dHNwYW4gZHk9XCI0XCIgZm9udC1zaXplPVwiNzIlXCI+JHtzeW0uc2xpY2UoMSl9PC90c3Bhbj4ke3N0YXIgPyBgPHRzcGFuIGR5PVwiLTRcIj4qPC90c3Bhbj5gIDogXCJcIn1gO1xuICB9XG4gIGZ1bmN0aW9uIGh0bWxMYWJlbChtKSB7XG4gICAgcmV0dXJuIGAke20ubnVtfSR7bS5zeW1bMF19PHN1Yj4ke20uc3ltLnNsaWNlKDEpfTwvc3ViPmA7XG4gIH1cblxuICAvLyBTcHJlYWQgZHJhd24geSBwb3NpdGlvbnMgYXBhcnQgc28gbGFiZWxzIGNhbiBiZSByZWFkLiBLZWVwcyB0aGUgZW5lcmd5IG9yZGVyLCBhbmRcbiAgLy8gcmVzcGVjdHMgYm91bmRzOiBhbiBpdGVtIHdpdGggLmxvIGlzIG5ldmVyIGRyYXduIGFib3ZlIHkgPSBsbyAoYm9uZGluZyBNT3Mgc3RheSBiZWxvd1xuICAvLyB0aGVpciBsb3dlc3QgcGFyZW50KTsgb25lIHdpdGggLmhpIGlzIG5ldmVyIGRyYXduIGJlbG93IHkgPSBoaSAoYW50aWJvbmRpbmcgTU9zIHN0YXlcbiAgLy8gYWJvdmUgdGhlaXIgaGlnaGVzdCBwYXJlbnQpLiBPdmVybGFwcGluZyBsZXZlbHMgbW92ZSBhcyBibG9ja3MgY2VudHJlZCBvbiB0aGVpciBlbmVyZ2llcy5cbiAgZnVuY3Rpb24gc3ByZWFkKGl0ZW1zLCBtaW5HYXApIHtcbiAgICBjb25zdCBzID0gaXRlbXMuc2xpY2UoKS5zb3J0KChhLCBiKSA9PiBhLnkgLSBiLnkpOyAgIC8vIHRvcCAoc21hbGxlc3QgeSkgZmlyc3RcbiAgICBjb25zdCBwbGFjZSA9IGIgPT4ge1xuICAgICAgY29uc3QgbiA9IGIuaXRlbXMubGVuZ3RoO1xuICAgICAgY29uc3QgbG8gPSBNYXRoLm1heCguLi5iLml0ZW1zLm1hcCgoaXQsIGspID0+IChpdC5sbyA/PyAtSW5maW5pdHkpIC0gayAqIG1pbkdhcCkpO1xuICAgICAgY29uc3QgaGkgPSBNYXRoLm1pbiguLi5iLml0ZW1zLm1hcCgoaXQsIGspID0+IChpdC5oaSA/PyBJbmZpbml0eSkgLSBrICogbWluR2FwKSk7XG4gICAgICBjb25zdCBtZWFuID0gYi5pdGVtcy5yZWR1Y2UoKHQsIGl0LCBrKSA9PiB0ICsgaXQueSAtIGsgKiBtaW5HYXAsIDApIC8gbjtcbiAgICAgIGIucCA9IE1hdGgubWluKE1hdGgubWF4KG1lYW4sIGxvKSwgTWF0aC5tYXgobG8sIGhpKSk7ICAgLy8gaWYgYm91bmRzIGNsYXNoLCBrZWVwIGJvbmRpbmcgTU9zIGxvd1xuICAgIH07XG4gICAgY29uc3QgYmxvY2tzID0gcy5tYXAoaXQgPT4gKHtpdGVtczogW2l0XX0pKTtcbiAgICBibG9ja3MuZm9yRWFjaChwbGFjZSk7XG4gICAgZm9yIChsZXQgbWVyZ2VkID0gdHJ1ZTsgbWVyZ2VkOykge1xuICAgICAgbWVyZ2VkID0gZmFsc2U7XG4gICAgICBmb3IgKGxldCBpID0gMDsgaSArIDEgPCBibG9ja3MubGVuZ3RoOyBpKyspIHtcbiAgICAgICAgY29uc3QgYSA9IGJsb2Nrc1tpXSwgYiA9IGJsb2Nrc1tpICsgMV07XG4gICAgICAgIGlmIChhLnAgKyBhLml0ZW1zLmxlbmd0aCAqIG1pbkdhcCA+IGIucCArIDFlLTYpIHtcbiAgICAgICAgICBhLml0ZW1zID0gYS5pdGVtcy5jb25jYXQoYi5pdGVtcyk7IGJsb2Nrcy5zcGxpY2UoaSArIDEsIDEpOyBwbGFjZShhKTsgbWVyZ2VkID0gdHJ1ZTsgYnJlYWs7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gICAgYmxvY2tzLmZvckVhY2goYiA9PiBiLml0ZW1zLmZvckVhY2goKGl0LCBrKSA9PiB7IGl0LnkgPSBiLnAgKyBrICogbWluR2FwOyB9KSk7XG4gICAgcmV0dXJuIGl0ZW1zO1xuICB9XG5cbiAgbGV0IGFyck4gPSAwO1xuICBmdW5jdGlvbiBkcmF3KHNwZWMpIHtcbiAgICBjb25zdCBhaWQgPSBcIm1vYXJyXCIgKyAoKythcnJOKTtcbiAgICBjb25zdCBXID0gNjQwLCB0b3AgPSAzNCwgYm90ID0gMTg7XG4gICAgbGV0IEhoID0gc3BlYy5oZWlnaHQgfHwgNDIwO1xuICAgIGNvbnN0IEVzID0gWy4uLnNwZWMubGVmdC5tYXAoZCA9PiBkLkUpLCAuLi5zcGVjLnJpZ2h0Lm1hcChkID0+IGQuRSksIC4uLnNwZWMubW9zLm1hcChkID0+IGQuRSldO1xuICAgIGNvbnN0IGxvID0gTWF0aC5taW4oLi4uRXMpIC0gMSwgaGkgPSBNYXRoLm1heCguLi5FcykgKyAxO1xuICAgIGNvbnN0IHkgPSBFID0+IHRvcCArIChoaSAtIEUpIC8gKGhpIC0gbG8pICogKEhoIC0gdG9wIC0gYm90KTtcbiAgICBjb25zdCBMVyA9IDI2LCBHQVAgPSA1O1xuICAgIGNvbnN0IHhMID0gMTIwLCB4TSA9IDMzMCwgeFIgPSA1NDA7XG4gICAgY29uc3Qgc2V0VyA9IG4gPT4gbiAqIExXICsgKG4gLSAxKSAqIEdBUDtcbiAgICAvLyBwb3NpdGlvbnNcbiAgICBjb25zdCBMID0gc3BlYy5sZWZ0Lm1hcCgoZCwgaSkgPT4gKHsuLi5kLCBpLCB5OiB5KGQuRSl9KSk7XG4gICAgY29uc3QgUiA9IHNwZWMucmlnaHQubWFwKChkLCBpKSA9PiAoey4uLmQsIGksIHk6IHkoZC5FKX0pKTtcbiAgICAvLyBncm91cCBkZWdlbmVyYXRlIE1PcyBvZiB0aGUgc2FtZSBzeW0gYW5kIGVuZXJneSAoZGVnIGFscmVhZHkpIC0+IG9uZSBzZXQgZWFjaFxuICAgIGNvbnN0IE0gPSBzcGVjLm1vcy5tYXAoKG0sIGkpID0+ICh7Li4ubSwgaSwgeTogeShtLkUpLCB5MDogeShtLkUpfSkpO1xuICAgIC8vIGJvdW5kczogYm9uZGluZyBNT3MgbmV2ZXIgYWJvdmUgdGhlaXIgbG93ZXN0IHBhcmVudCwgYW50aWJvbmRpbmcgbmV2ZXIgYmVsb3cgdGhlaXIgaGlnaGVzdFxuICAgIGZvciAoY29uc3QgbSBvZiBNKSB7XG4gICAgICBjb25zdCBwYXIgPSBtLmJhc2lzLm1hcChiID0+IChiLnNpZGUgPT09IFwiTFwiID8gTCA6IFIpW2IuZ10pLmZpbHRlcihCb29sZWFuKTtcbiAgICAgIGlmIChwYXIubGVuZ3RoIDwgMikgY29udGludWU7XG4gICAgICBjb25zdCBFbWluID0gTWF0aC5taW4oLi4ucGFyLm1hcChwID0+IHAuRSkpLCBFbWF4ID0gTWF0aC5tYXgoLi4ucGFyLm1hcChwID0+IHAuRSkpO1xuICAgICAgaWYgKG0uRSA8IEVtaW4pIG0ubG8gPSBNYXRoLm1heCguLi5wYXIubWFwKHAgPT4gcC55KSkgKyA0O1xuICAgICAgaWYgKG0uRSA+IEVtYXgpIG0uaGkgPSBNYXRoLm1pbiguLi5wYXIubWFwKHAgPT4gcC55KSkgLSA0O1xuICAgIH1cbiAgICBzcHJlYWQoTSwgMjEpO1xuICAgIC8vIG1ha2Ugcm9vbSBpZiBzcHJlYWRpbmcgcHVzaGVkIGxldmVscyBwYXN0IHRoZSBwbG90IGVkZ2VzXG4gICAgY29uc3QgYWxsID0gWy4uLkwsIC4uLlIsIC4uLk1dLm1hcChkID0+IGQueSk7XG4gICAgY29uc3Qgc2hpZnQgPSBNYXRoLm1heCgwLCB0b3AgKyA2IC0gTWF0aC5taW4oLi4uYWxsKSk7XG4gICAgaWYgKHNoaWZ0KSBbLi4uTCwgLi4uUiwgLi4uTV0uZm9yRWFjaChkID0+IHsgZC55ICs9IHNoaWZ0OyB9KTtcbiAgICBIaCA9IE1hdGgubWF4KEhoLCBNYXRoLm1heCguLi5bLi4uTCwgLi4uUiwgLi4uTV0ubWFwKGQgPT4gZC55KSkgKyBib3QgKyA2KTtcbiAgICBsZXQgb3V0ID0gYDxzdmcgdmlld0JveD1cIjAgMCAke1d9ICR7SGh9XCIgd2lkdGg9XCIxMDAlXCIgc3R5bGU9XCJtaW4td2lkdGg6JHtNYXRoLm1pbihXLCA1MDApfXB4O21heC13aWR0aDoke1d9cHg7Zm9udC1mYW1pbHk6J1NvdXJjZSBTYW5zIDMnLHN5c3RlbS11aSxzYW5zLXNlcmlmXCIgeG1sbnM9XCJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Z1wiPmA7XG4gICAgb3V0ICs9IGA8dGV4dCB4PVwiJHt4TH1cIiB5PVwiMTZcIiB0ZXh0LWFuY2hvcj1cIm1pZGRsZVwiIGZvbnQtd2VpZ2h0PVwiNjAwXCIgZm9udC1zaXplPVwiMTRcIiBmaWxsPVwiJHtJTkt9XCI+JHtlc2Moc3BlYy5sZWZ0VGl0bGUgfHwgXCJcIil9PC90ZXh0PmA7XG4gICAgb3V0ICs9IGA8dGV4dCB4PVwiJHt4TX1cIiB5PVwiMTZcIiB0ZXh0LWFuY2hvcj1cIm1pZGRsZVwiIGZvbnQtd2VpZ2h0PVwiNjAwXCIgZm9udC1zaXplPVwiMTRcIiBmaWxsPVwiJHtJTkt9XCI+TU9zPC90ZXh0PmA7XG4gICAgb3V0ICs9IGA8dGV4dCB4PVwiJHt4Un1cIiB5PVwiMTZcIiB0ZXh0LWFuY2hvcj1cIm1pZGRsZVwiIGZvbnQtd2VpZ2h0PVwiNjAwXCIgZm9udC1zaXplPVwiMTRcIiBmaWxsPVwiJHtJTkt9XCI+JHtlc2Moc3BlYy5yaWdodFRpdGxlIHx8IFwiXCIpfTwvdGV4dD5gO1xuICAgIC8vIGVuZXJneSBheGlzXG4gICAgb3V0ICs9IGA8bGluZSB4MT1cIjE4XCIgeTE9XCIke0hoIC0gYm90fVwiIHgyPVwiMThcIiB5Mj1cIiR7dG9wIC0gNn1cIiBzdHJva2U9XCIke0dSRVl9XCIgc3Ryb2tlLXdpZHRoPVwiMS4yXCIgbWFya2VyLWVuZD1cInVybCgjJHthaWR9KVwiLz5gO1xuICAgIG91dCArPSBgPGRlZnM+PG1hcmtlciBpZD1cIiR7YWlkfVwiIG1hcmtlcldpZHRoPVwiOFwiIG1hcmtlckhlaWdodD1cIjhcIiByZWZYPVwiNFwiIHJlZlk9XCI0XCIgb3JpZW50PVwiYXV0b1wiPjxwYXRoIGQ9XCJNMCwwIEw4LDQgTDAsOCB6XCIgZmlsbD1cIiR7R1JFWX1cIi8+PC9tYXJrZXI+PC9kZWZzPmA7XG4gICAgb3V0ICs9IGA8dGV4dCB4PVwiMTJcIiB5PVwiJHsodG9wICsgSGgpIC8gMn1cIiB0cmFuc2Zvcm09XCJyb3RhdGUoLTkwIDEyICR7KHRvcCArIEhoKSAvIDJ9KVwiIHRleHQtYW5jaG9yPVwibWlkZGxlXCIgZm9udC1zaXplPVwiMTJcIiBmaWxsPVwiJHtEQVJLfVwiPkVuZXJneTwvdGV4dD5gO1xuICAgIC8vIGNvbm5lY3Rpb24gbGluZXMgKGRyYXcgZmlyc3QpXG4gICAgZm9yIChjb25zdCBtIG9mIE0pIHtcbiAgICAgIG0uYmFzaXMuZm9yRWFjaCgoYiwgYmkpID0+IHtcbiAgICAgICAgaWYgKG0ucG9wW2JpXSA8IDAuMDgpIHJldHVybjtcbiAgICAgICAgY29uc3QgaXNMID0gYi5zaWRlID09PSBcIkxcIjtcbiAgICAgICAgY29uc3Qgc3JjID0gKGlzTCA/IEwgOiBSKVtiLmddO1xuICAgICAgICBjb25zdCBuID0gc3JjLmNvbXBzLmxlbmd0aDtcbiAgICAgICAgY29uc3QgeDEgPSBpc0wgPyB4TCArIHNldFcobikgLyAyIDogeFIgLSBzZXRXKG4pIC8gMjtcbiAgICAgICAgY29uc3QgeDIgPSBpc0wgPyB4TSAtIHNldFcobS5kZWcpIC8gMiA6IHhNICsgc2V0VyhtLmRlZykgLyAyO1xuICAgICAgICBvdXQgKz0gYDxsaW5lIHgxPVwiJHt4MX1cIiB5MT1cIiR7c3JjLnl9XCIgeDI9XCIke3gyfVwiIHkyPVwiJHttLnl9XCIgc3Ryb2tlPVwiJHtHUkVZfVwiIHN0cm9rZS13aWR0aD1cIjFcIiBzdHJva2UtZGFzaGFycmF5PVwiNCAzXCIgb3BhY2l0eT1cIiR7MC4zNSArIDAuNjUgKiBNYXRoLm1pbigxLCBtLnBvcFtiaV0pfVwiLz5gO1xuICAgICAgfSk7XG4gICAgfVxuICAgIC8vIEFPIHNldHNcbiAgICBjb25zdCBkcmF3U2V0ID0gKGN4LCB5eSwgY29tcHMsIGNvbG9yKSA9PiB7XG4gICAgICBjb25zdCBuID0gY29tcHMubGVuZ3RoLCB3ID0gc2V0VyhuKTsgbGV0IHMgPSBcIlwiO1xuICAgICAgZm9yIChsZXQgayA9IDA7IGsgPCBuOyBrKyspIHtcbiAgICAgICAgY29uc3QgeDAgPSBjeCAtIHcgLyAyICsgayAqIChMVyArIEdBUCk7XG4gICAgICAgIHMgKz0gYDxsaW5lIHgxPVwiJHt4MH1cIiB5MT1cIiR7eXl9XCIgeDI9XCIke3gwICsgTFd9XCIgeTI9XCIke3l5fVwiIHN0cm9rZT1cIiR7Y29sb3J9XCIgc3Ryb2tlLXdpZHRoPVwiMi41XCIvPmA7XG4gICAgICB9XG4gICAgICByZXR1cm4gcztcbiAgICB9O1xuICAgIGZvciAoY29uc3QgZCBvZiBMKSB7XG4gICAgICBvdXQgKz0gZHJhd1NldCh4TCwgZC55LCBkLmNvbXBzLCBJTkspO1xuICAgICAgb3V0ICs9IGA8dGV4dCB4PVwiJHt4TCAtIHNldFcoZC5jb21wcy5sZW5ndGgpIC8gMiAtIDh9XCIgeT1cIiR7ZC55ICsgNH1cIiB0ZXh0LWFuY2hvcj1cImVuZFwiIGZvbnQtc2l6ZT1cIjEzXCIgZmlsbD1cIiR7SU5LfVwiPiR7ZXNjKGQubGFiZWwpfTwvdGV4dD5gO1xuICAgIH1cbiAgICBmb3IgKGNvbnN0IGQgb2YgUikge1xuICAgICAgb3V0ICs9IGRyYXdTZXQoeFIsIGQueSwgZC5jb21wcywgSU5LKTtcbiAgICAgIGNvbnN0IGxhYiA9IGQuY29tcExhYmVscyA/IFsuLi5uZXcgU2V0KGQuY29tcHMpXS5tYXAoYyA9PiBzeW1TdmcoYykpLmpvaW4oXCIsIFwiKSA6IGVzYyhkLmxhYmVsKTtcbiAgICAgIG91dCArPSBkLmNvbXBMYWJlbHNcbiAgICAgICAgPyBgPHRleHQgeD1cIiR7eFJ9XCIgeT1cIiR7ZC55ICsgMTh9XCIgdGV4dC1hbmNob3I9XCJtaWRkbGVcIiBmb250LXNpemU9XCIxM1wiIGZpbGw9XCIke0lOS31cIj4ke2xhYn08L3RleHQ+YFxuICAgICAgICA6IGA8dGV4dCB4PVwiJHt4UiArIHNldFcoZC5jb21wcy5sZW5ndGgpIC8gMiArIDh9XCIgeT1cIiR7ZC55ICsgNH1cIiBmb250LXNpemU9XCIxM1wiIGZpbGw9XCIke0lOS31cIj4ke2xhYn08L3RleHQ+YDtcbiAgICB9XG4gICAgLy8gTU9zXG4gICAgZm9yIChjb25zdCBtIG9mIE0pIHtcbiAgICAgIGNvbnN0IGJvbmRpbmcgPSBtLmJhc2lzLmxlbmd0aCA+IDE7XG4gICAgICBjb25zdCBuYiA9ICFib25kaW5nO1xuICAgICAgLy8gYW50aWJvbmRpbmcgaWYgaXQgaXMgdGhlIGhpZ2hlc3QgTU8gb2YgYSBibG9jayB3aXRoIG1vcmUgdGhhbiBvbmUgYmFzaXMgZnVuY3Rpb25cbiAgICAgIGNvbnN0IGJsb2NrU2l6ZSA9IG0uYmFzaXMubGVuZ3RoO1xuICAgICAgY29uc3QgaXNUb3AgPSBibG9ja1NpemUgPiAxICYmIG0ubnVtID09PSBNLmZpbHRlcih4ID0+IHguc3ltID09PSBtLnN5bSkubGVuZ3RoO1xuICAgICAgY29uc3QgY29sb3IgPSBtLmNvbG9yIHx8IChpc1RvcCA/IFJFRCA6IChuYiA/IERBUksgOiBJTkspKTtcbiAgICAgIG91dCArPSBkcmF3U2V0KHhNLCBtLnksIG5ldyBBcnJheShtLmRlZykuZmlsbCgwKSwgY29sb3IpO1xuICAgICAgY29uc3QgdyA9IHNldFcobS5kZWcpO1xuICAgICAgLy8gZWxlY3Ryb25zXG4gICAgICBjb25zdCBvY2MgPSBtLm9jY0FyciB8fCBbXTtcbiAgICAgIGZvciAobGV0IGsgPSAwOyBrIDwgbS5kZWc7IGsrKykge1xuICAgICAgICBjb25zdCB4MCA9IHhNIC0gdyAvIDIgKyBrICogKExXICsgR0FQKSArIExXIC8gMjtcbiAgICAgICAgaWYgKG9jY1trXSA+PSAxKSBvdXQgKz0gYDx0ZXh0IHg9XCIke3gwIC0gKG9jY1trXSA9PT0gMiA/IDQgOiAwKX1cIiB5PVwiJHttLnkgKyA1fVwiIHRleHQtYW5jaG9yPVwibWlkZGxlXCIgZm9udC1zaXplPVwiMTVcIiBmaWxsPVwiJHtJTkt9XCI+4oaRPC90ZXh0PmA7XG4gICAgICAgIGlmIChvY2Nba10gPT09IDIpIG91dCArPSBgPHRleHQgeD1cIiR7eDAgKyA0fVwiIHk9XCIke20ueSArIDV9XCIgdGV4dC1hbmNob3I9XCJtaWRkbGVcIiBmb250LXNpemU9XCIxNVwiIGZpbGw9XCIke0lOS31cIj7ihpM8L3RleHQ+YDtcbiAgICAgIH1cbiAgICAgIGNvbnN0IGxhYmVsID0gbS5zdmdOYW1lID8gbS5zdmdOYW1lIDogbS5wbGFpbiA/IGVzYyhtLm5hbWUpIDogc3ltU3ZnKG0uc3ltLCBtLm51bSwgaXNUb3ApO1xuICAgICAgb3V0ICs9IGA8dGV4dCB4PVwiJHt4TSArIHcgLyAyICsgOH1cIiB5PVwiJHttLnkgKyA0fVwiIGZvbnQtc2l6ZT1cIjEzXCIgZmlsbD1cIiR7Y29sb3J9XCI+JHtsYWJlbH08L3RleHQ+YDtcbiAgICAgIG91dCArPSBgPHRleHQgeD1cIiR7eE0gLSB3IC8gMiAtIDh9XCIgeT1cIiR7bS55ICsgNH1cIiB0ZXh0LWFuY2hvcj1cImVuZFwiIGZvbnQtc2l6ZT1cIjExXCIgZmlsbD1cIiR7R1JFWX1cIj4ke20uRS50b0ZpeGVkKDEpfTwvdGV4dD5gO1xuICAgIH1cbiAgICBvdXQgKz0gYDwvc3ZnPmA7XG4gICAgY29uc3QgZGl2ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKTtcbiAgICBkaXYuaW5uZXJIVE1MID0gb3V0O1xuICAgIGRpdi5zdHlsZS5vdmVyZmxvd1ggPSBcImF1dG9cIjsgcmV0dXJuIGRpdjtcbiAgfVxuXG4gIC8vIC0tLS0tLS0tLS0gR3JvdXBzIGZvciB0aGUgcHJvamVjdGlvbiBvcGVyYXRvciAtLS0tLS0tLS0tXG4gIGZ1bmN0aW9uIGdyb3VwQzJ2KCkge1xuICAgIC8vIEhfYSBhdCAreCwgSF9iIGF0IC14OyBtb2xlY3VsZSBpbiB0aGUgeHogcGxhbmVcbiAgICBjb25zdCBvcHMgPSBbXG4gICAgICB7bmFtZTogXCJFXCIsIGNsczogMCwgcGVybTogWzAsIDFdfSxcbiAgICAgIHtuYW1lOiBcIkPigoIoeilcIiwgY2xzOiAxLCBwZXJtOiBbMSwgMF19LFxuICAgICAge25hbWU6IFwiz4PhtaUoeHopXCIsIGNsczogMiwgcGVybTogWzAsIDFdfSxcbiAgICAgIHtuYW1lOiBcIs+D4bWl4oCyKHl6KVwiLCBjbHM6IDMsIHBlcm06IFsxLCAwXX1cbiAgICBdO1xuICAgIGNvbnN0IGlycmVwcyA9IFtcbiAgICAgIHtuYW1lOiBcIkExXCIsIGxhYmVsOiBcImE8c3ViPjE8L3N1Yj5cIiwgY2hhcnM6IFsxLCAxLCAxLCAxXX0sXG4gICAgICB7bmFtZTogXCJBMlwiLCBsYWJlbDogXCJhPHN1Yj4yPC9zdWI+XCIsIGNoYXJzOiBbMSwgMSwgLTEsIC0xXX0sXG4gICAgICB7bmFtZTogXCJCMVwiLCBsYWJlbDogXCJiPHN1Yj4xPC9zdWI+XCIsIGNoYXJzOiBbMSwgLTEsIDEsIC0xXX0sXG4gICAgICB7bmFtZTogXCJCMlwiLCBsYWJlbDogXCJiPHN1Yj4yPC9zdWI+XCIsIGNoYXJzOiBbMSwgLTEsIC0xLCAxXX1cbiAgICBdO1xuICAgIGZ1bmN0aW9uIGRyYXdTYWxjKGMpIHtcbiAgICAgIGNvbnN0IFcgPSAyNjAsIEggPSAyMDAsIE8gPSBbMTMwLCA3MF0sIHBvcyA9IFtbMjAwLCAxNDBdLCBbNjAsIDE0MF1dO1xuICAgICAgbGV0IHMgPSBgPHN2ZyB2aWV3Qm94PVwiMCAwICR7V30gJHtIfVwiIHdpZHRoPVwiJHtXfVwiIHhtbG5zPVwiaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmdcIiBzdHlsZT1cImZvbnQtZmFtaWx5OidTb3VyY2UgU2FucyAzJyxzeXN0ZW0tdWksc2Fucy1zZXJpZlwiPmA7XG4gICAgICBmb3IgKGNvbnN0IHAgb2YgcG9zKSBzICs9IGA8bGluZSB4MT1cIiR7T1swXX1cIiB5MT1cIiR7T1sxXX1cIiB4Mj1cIiR7cFswXX1cIiB5Mj1cIiR7cFsxXX1cIiBzdHJva2U9XCIke0dSRVl9XCIgc3Ryb2tlLXdpZHRoPVwiMlwiLz5gO1xuICAgICAgcyArPSBgPGNpcmNsZSBjeD1cIiR7T1swXX1cIiBjeT1cIiR7T1sxXX1cIiByPVwiMTBcIiBmaWxsPVwid2hpdGVcIiBzdHJva2U9XCIke0lOS31cIiBzdHJva2Utd2lkdGg9XCIxLjVcIi8+PHRleHQgeD1cIiR7T1swXX1cIiB5PVwiJHtPWzFdICsgNH1cIiB0ZXh0LWFuY2hvcj1cIm1pZGRsZVwiIGZvbnQtc2l6ZT1cIjExXCI+TzwvdGV4dD5gO1xuICAgICAgY29uc3QgbXggPSBNYXRoLm1heCgxLCAuLi5jLm1hcChNYXRoLmFicykpO1xuICAgICAgcG9zLmZvckVhY2goKHAsIGkpID0+IHtcbiAgICAgICAgaWYgKGNbaV0gIT09IDApIHMgKz0gYDxjaXJjbGUgY3g9XCIke3BbMF19XCIgY3k9XCIke3BbMV19XCIgcj1cIiR7OCArIDIyICogTWF0aC5hYnMoY1tpXSkgLyBteH1cIiBmaWxsPVwiJHtjW2ldID4gMCA/IFJFRCA6IEdSRVl9XCIgZmlsbC1vcGFjaXR5PVwiMC43NVwiLz5gO1xuICAgICAgICBlbHNlIHMgKz0gYDxjaXJjbGUgY3g9XCIke3BbMF19XCIgY3k9XCIke3BbMV19XCIgcj1cIjVcIiBmaWxsPVwibm9uZVwiIHN0cm9rZT1cIiR7R1JFWX1cIi8+YDtcbiAgICAgICAgcyArPSBgPHRleHQgeD1cIiR7cFswXX1cIiB5PVwiJHtwWzFdICsgNDR9XCIgdGV4dC1hbmNob3I9XCJtaWRkbGVcIiBmb250LXNpemU9XCIxMlwiPiR7aSA9PT0gMCA/IFwiSDx0c3BhbiBkeT0nNCcgZm9udC1zaXplPSc3MiUnPmE8L3RzcGFuPlwiIDogXCJIPHRzcGFuIGR5PSc0JyBmb250LXNpemU9JzcyJSc+YjwvdHNwYW4+XCJ9PC90ZXh0PmA7XG4gICAgICB9KTtcbiAgICAgIHMgKz0gYDx0ZXh0IHg9XCIxMFwiIHk9XCIxNlwiIGZvbnQtc2l6ZT1cIjExXCIgZmlsbD1cIiR7REFSS31cIj56IOKGkSwgeCDihpI8L3RleHQ+PC9zdmc+YDtcbiAgICAgIHJldHVybiBzO1xuICAgIH1cbiAgICByZXR1cm4ge29wcywgaXJyZXBzLCBvcmJpdGFsczogW1wiSGFcIiwgXCJIYlwiXSwgZHJhd1NhbGN9O1xuICB9XG5cbiAgZnVuY3Rpb24gZ3JvdXBPKCkge1xuICAgIGNvbnN0IHZlY3MgPSBbWzEsMCwwXSxbLTEsMCwwXSxbMCwxLDBdLFswLC0xLDBdLFswLDAsMV0sWzAsMCwtMV1dO1xuICAgIGNvbnN0IGtleSA9IHYgPT4gdi5qb2luKFwiLFwiKTtcbiAgICBjb25zdCBpZHggPSBPYmplY3QuZnJvbUVudHJpZXModmVjcy5tYXAoKHYsIGkpID0+IFtrZXkodiksIGldKSk7XG4gICAgLy8gYWxsIHNpZ25lZCBwZXJtdXRhdGlvbiBtYXRyaWNlcyB3aXRoIGRldCArMVxuICAgIGNvbnN0IHBlcm1zID0gW1swLDEsMl0sWzAsMiwxXSxbMSwwLDJdLFsxLDIsMF0sWzIsMCwxXSxbMiwxLDBdXTtcbiAgICBjb25zdCBtYXRzID0gW107XG4gICAgZm9yIChjb25zdCBwIG9mIHBlcm1zKSBmb3IgKGxldCBzZyA9IDA7IHNnIDwgODsgc2crKykge1xuICAgICAgY29uc3QgcyA9IFsoc2cgJiAxKSA/IC0xIDogMSwgKHNnICYgMikgPyAtMSA6IDEsIChzZyAmIDQpID8gLTEgOiAxXTtcbiAgICAgIGNvbnN0IE0gPSBbWzAsMCwwXSxbMCwwLDBdLFswLDAsMF1dO1xuICAgICAgZm9yIChsZXQgciA9IDA7IHIgPCAzOyByKyspIE1bcl1bcFtyXV0gPSBzW3JdO1xuICAgICAgY29uc3QgZGV0ID0gTVswXVswXSooTVsxXVsxXSpNWzJdWzJdLU1bMV1bMl0qTVsyXVsxXSkgLSBNWzBdWzFdKihNWzFdWzBdKk1bMl1bMl0tTVsxXVsyXSpNWzJdWzBdKSArIE1bMF1bMl0qKE1bMV1bMF0qTVsyXVsxXS1NWzFdWzFdKk1bMl1bMF0pO1xuICAgICAgaWYgKGRldCA9PT0gMSkgbWF0cy5wdXNoKE0pO1xuICAgIH1cbiAgICBjb25zdCBhcHBseSA9IChNLCB2KSA9PiBNLm1hcChyID0+IHJbMF0gKiB2WzBdICsgclsxXSAqIHZbMV0gKyByWzJdICogdlsyXSk7XG4gICAgY29uc3QgZm10QXhpcyA9IGEgPT4gXCJbXCIgKyBhLm1hcCh4ID0+IHggPCAwID8gXCLiiJJcIiArIE1hdGguYWJzKHgpIDogeCkuam9pbihcIiBcIikgKyBcIl1cIjtcbiAgICBjb25zdCBheGlzTmFtZSA9IGEgPT4ge1xuICAgICAgY29uc3QgbnogPSBhLmZpbHRlcih4ID0+IHggIT09IDApLmxlbmd0aDtcbiAgICAgIGlmIChueiA9PT0gMSkgcmV0dXJuIGFbMF0gPyAoYVswXSA+IDAgPyBcInhcIiA6IFwi4oiSeFwiKSA6IGFbMV0gPyAoYVsxXSA+IDAgPyBcInlcIiA6IFwi4oiSeVwiKSA6IChhWzJdID4gMCA/IFwielwiIDogXCLiiJJ6XCIpO1xuICAgICAgcmV0dXJuIGZtdEF4aXMoYSk7XG4gICAgfTtcbiAgICBjb25zdCBvcHMgPSBtYXRzLm1hcChNID0+IHtcbiAgICAgIGNvbnN0IHRyYyA9IE1bMF1bMF0gKyBNWzFdWzFdICsgTVsyXVsyXTtcbiAgICAgIGNvbnN0IGRpYWcgPSBNLmV2ZXJ5KChyLCBpKSA9PiByLmV2ZXJ5KCh4LCBqKSA9PiBpID09PSBqIHx8IHggPT09IDApKTtcbiAgICAgIGxldCBjbHMsIG5hbWU7XG4gICAgICBpZiAodHJjID09PSAzKSB7IGNscyA9IDA7IG5hbWUgPSBcIkVcIjsgfVxuICAgICAgZWxzZSBpZiAodHJjID09PSAwKSB7XG4gICAgICAgIGNscyA9IDE7XG4gICAgICAgIGNvbnN0IGEgPSBbTVsyXVsxXSAtIE1bMV1bMl0sIE1bMF1bMl0gLSBNWzJdWzBdLCBNWzFdWzBdIC0gTVswXVsxXV0ubWFwKE1hdGguc2lnbik7XG4gICAgICAgIG5hbWUgPSBcIkPigoMgXCIgKyBmbXRBeGlzKGEpO1xuICAgICAgfSBlbHNlIGlmICh0cmMgPT09IDEpIHtcbiAgICAgICAgY2xzID0gMztcbiAgICAgICAgY29uc3QgYSA9IFtNWzJdWzFdIC0gTVsxXVsyXSwgTVswXVsyXSAtIE1bMl1bMF0sIE1bMV1bMF0gLSBNWzBdWzFdXS5tYXAoTWF0aC5zaWduKTtcbiAgICAgICAgbmFtZSA9IFwiQ+KChChcIiArIGF4aXNOYW1lKGEpICsgXCIpXCI7XG4gICAgICB9IGVsc2UgaWYgKGRpYWcpIHtcbiAgICAgICAgY2xzID0gMjtcbiAgICAgICAgY29uc3QgYSA9IFswLCAxLCAyXS5tYXAoaSA9PiBNW2ldW2ldID09PSAxID8gMSA6IDApO1xuICAgICAgICBuYW1lID0gXCJD4oKCID0gQ+KChMKyKFwiICsgYXhpc05hbWUoYSkgKyBcIilcIjtcbiAgICAgIH0gZWxzZSB7XG4gICAgICAgIGNscyA9IDQ7XG4gICAgICAgIC8vIGF4aXM6IGNvbHVtbiBvZiAoTSArIEkpIHRoYXQgaXMgbm9uemVyb1xuICAgICAgICBjb25zdCBBID0gTS5tYXAoKHIsIGkpID0+IHIubWFwKCh4LCBqKSA9PiB4ICsgKGkgPT09IGogPyAxIDogMCkpKTtcbiAgICAgICAgbGV0IGEgPSBbMCwgMSwgMl0ubWFwKGogPT4gW0FbMF1bal0sIEFbMV1bal0sIEFbMl1bal1dKS5maW5kKGMgPT4gYy5zb21lKHggPT4geCAhPT0gMCkpO1xuICAgICAgICBpZiAoYS5maW5kKHggPT4geCAhPT0gMCkgPCAwKSBhID0gYS5tYXAoeCA9PiAteCk7XG4gICAgICAgIG5hbWUgPSBcIkPigoLigLIgXCIgKyBmbXRBeGlzKGEpO1xuICAgICAgfVxuICAgICAgY29uc3QgcGVybSA9IHZlY3MubWFwKHYgPT4gaWR4W2tleShhcHBseShNLCB2KSldKTtcbiAgICAgIHJldHVybiB7bmFtZSwgY2xzLCBwZXJtfTtcbiAgICB9KS5zb3J0KChhLCBiKSA9PiBhLmNscyAtIGIuY2xzIHx8IGEubmFtZS5sb2NhbGVDb21wYXJlKGIubmFtZSkpO1xuICAgIGNvbnN0IGlycmVwcyA9IFtcbiAgICAgIHtuYW1lOiBcIkExICjihpIgYTFnKVwiLCBsYWJlbDogXCJhPHN1Yj4xZzwvc3ViPlwiLCBjaGFyczogWzEsIDEsIDEsIDEsIDFdfSxcbiAgICAgIHtuYW1lOiBcIkEyXCIsIGxhYmVsOiBcImE8c3ViPjI8L3N1Yj5cIiwgY2hhcnM6IFsxLCAxLCAxLCAtMSwgLTFdfSxcbiAgICAgIHtuYW1lOiBcIkUgKOKGkiBlZylcIiwgbGFiZWw6IFwiZTxzdWI+Zzwvc3ViPlwiLCBjaGFyczogWzIsIC0xLCAyLCAwLCAwXX0sXG4gICAgICB7bmFtZTogXCJUMSAo4oaSIHQxdSlcIiwgbGFiZWw6IFwidDxzdWI+MXU8L3N1Yj5cIiwgY2hhcnM6IFszLCAwLCAtMSwgMSwgLTFdfSxcbiAgICAgIHtuYW1lOiBcIlQyICjihpIgdDJnKVwiLCBsYWJlbDogXCJ0PHN1Yj4yZzwvc3ViPlwiLCBjaGFyczogWzMsIDAsIC0xLCAtMSwgMV19XG4gICAgXTtcbiAgICAvLyBjbGFzcyBvcmRlciBpbiBjaGFyczogRSwgQzMsIEMyKD1DNMKyKSwgQzQsIEMyJ1xuICAgIGNvbnN0IG9yYml0YWxzID0gW1wiz4MxXCIsIFwiz4MyXCIsIFwiz4MzXCIsIFwiz4M0XCIsIFwiz4M1XCIsIFwiz4M2XCJdO1xuICAgIGZ1bmN0aW9uIGRyYXdTYWxjKGMpIHtcbiAgICAgIGNvbnN0IFcgPSAyODAsIEggPSAyNjAsIE8gPSBbMTQwLCAxMzBdO1xuICAgICAgY29uc3QgcHJvaiA9IHYgPT4gW09bMF0gKyA5NSAqIHZbMV0gLSA0OCAqIHZbMF0sIE9bMV0gLSA5NSAqIHZbMl0gKyAzNiAqIHZbMF1dO1xuICAgICAgbGV0IHMgPSBgPHN2ZyB2aWV3Qm94PVwiMCAwICR7V30gJHtIfVwiIHdpZHRoPVwiJHtXfVwiIHhtbG5zPVwiaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmdcIiBzdHlsZT1cImZvbnQtZmFtaWx5OidTb3VyY2UgU2FucyAzJyxzeXN0ZW0tdWksc2Fucy1zZXJpZlwiPmA7XG4gICAgICBjb25zdCBwdHMgPSB2ZWNzLm1hcChwcm9qKTtcbiAgICAgIC8vIGRyYXcgYmFjayBsaWdhbmRzIGZpcnN0ICh0aG9zZSB3aXRoIC14LCBpLmUuLCBmYXJ0aGVyKVxuICAgICAgY29uc3Qgb3JkZXIgPSBbMSwgMywgNSwgNCwgMiwgMF07XG4gICAgICBmb3IgKGNvbnN0IGkgb2Ygb3JkZXIpIHMgKz0gYDxsaW5lIHgxPVwiJHtPWzBdfVwiIHkxPVwiJHtPWzFdfVwiIHgyPVwiJHtwdHNbaV1bMF19XCIgeTI9XCIke3B0c1tpXVsxXX1cIiBzdHJva2U9XCIke0dSRVl9XCIgc3Ryb2tlLXdpZHRoPVwiMlwiLz5gO1xuICAgICAgcyArPSBgPGNpcmNsZSBjeD1cIiR7T1swXX1cIiBjeT1cIiR7T1sxXX1cIiByPVwiMTFcIiBmaWxsPVwid2hpdGVcIiBzdHJva2U9XCIke0lOS31cIiBzdHJva2Utd2lkdGg9XCIxLjVcIi8+PHRleHQgeD1cIiR7T1swXX1cIiB5PVwiJHtPWzFdICsgNH1cIiB0ZXh0LWFuY2hvcj1cIm1pZGRsZVwiIGZvbnQtc2l6ZT1cIjExXCI+TTwvdGV4dD5gO1xuICAgICAgY29uc3QgbXggPSBNYXRoLm1heCgxLCAuLi5jLm1hcChNYXRoLmFicykpO1xuICAgICAgZm9yIChjb25zdCBpIG9mIG9yZGVyKSB7XG4gICAgICAgIGNvbnN0IHAgPSBwdHNbaV07XG4gICAgICAgIGlmIChjW2ldICE9PSAwKSBzICs9IGA8Y2lyY2xlIGN4PVwiJHtwWzBdfVwiIGN5PVwiJHtwWzFdfVwiIHI9XCIkezcgKyAxNyAqIE1hdGguYWJzKGNbaV0pIC8gbXh9XCIgZmlsbD1cIiR7Y1tpXSA+IDAgPyBSRUQgOiBHUkVZfVwiIGZpbGwtb3BhY2l0eT1cIjAuNzVcIi8+YDtcbiAgICAgICAgZWxzZSBzICs9IGA8Y2lyY2xlIGN4PVwiJHtwWzBdfVwiIGN5PVwiJHtwWzFdfVwiIHI9XCI1XCIgZmlsbD1cIm5vbmVcIiBzdHJva2U9XCIke0dSRVl9XCIvPmA7XG4gICAgICAgIGNvbnN0IGxhYiA9IFtwWzBdICsgKGkgPT09IDIgPyAzMCA6IGkgPT09IDMgPyAtMzAgOiAyNiksIHBbMV0gKyAoaSA9PT0gNCA/IC02IDogaSA9PT0gNSA/IDE0IDogMjApXTtcbiAgICAgICAgcyArPSBgPHRleHQgeD1cIiR7bGFiWzBdfVwiIHk9XCIke2xhYlsxXX1cIiB0ZXh0LWFuY2hvcj1cIm1pZGRsZVwiIGZvbnQtc2l6ZT1cIjEyXCI+z4M8dHNwYW4gZHk9XCI0XCIgZm9udC1zaXplPVwiNzIlXCI+JHtpICsgMX08L3RzcGFuPjwvdGV4dD5gO1xuICAgICAgfVxuICAgICAgcyArPSBgPHRleHQgeD1cIjhcIiB5PVwiJHtIIC0gOH1cIiBmb250LXNpemU9XCIxMVwiIGZpbGw9XCIke0RBUkt9XCI+eCB0b3dhcmQgeW91LCB5IOKGkiwgeiDihpE8L3RleHQ+PC9zdmc+YDtcbiAgICAgIHJldHVybiBzO1xuICAgIH1cbiAgICByZXR1cm4ge29wcywgaXJyZXBzLCBvcmJpdGFscywgZHJhd1NhbGMsXG4gICAgICBub3RlOiBcIlQ8c3ViPjI8L3N1Yj4gKHQ8c3ViPjJnPC9zdWI+KSBhbmQgQTxzdWI+Mjwvc3ViPiByZXR1cm4gemVybzogz4Mgb3JiaXRhbHMgaGF2ZSBubyBjb21iaW5hdGlvbiB3aXRoIHRob3NlIHN5bW1ldHJpZXMuXCJ9O1xuICB9XG5cbiAgY29uc3QgZm10Q29lZiA9IChjLCBmaXJzdCkgPT4ge1xuICAgIGlmIChjID09PSAxKSByZXR1cm4gZmlyc3QgPyBcIlwiIDogXCIgKyBcIjtcbiAgICBpZiAoYyA9PT0gLTEpIHJldHVybiBmaXJzdCA/IFwi4oiSXCIgOiBcIiDiiJIgXCI7XG4gICAgaWYgKGMgPCAwKSByZXR1cm4gKGZpcnN0ID8gXCLiiJJcIiA6IFwiIOKIkiBcIikgKyBNYXRoLmFicyhjKTtcbiAgICByZXR1cm4gKGZpcnN0ID8gXCJcIiA6IFwiICsgXCIpICsgYztcbiAgfTtcbiAgZnVuY3Rpb24gc2FsY1N0cmluZyhjb2VmLCBuYW1lcykge1xuICAgIGxldCBzID0gXCJcIiwgZmlyc3QgPSB0cnVlO1xuICAgIGNvZWYuZm9yRWFjaCgoYywgaSkgPT4geyBpZiAoYyAhPT0gMCkgeyBzICs9IGZtdENvZWYoYywgZmlyc3QpICsgbmFtZXNbaV07IGZpcnN0ID0gZmFsc2U7IH0gfSk7XG4gICAgcmV0dXJuIHMgfHwgXCIwXCI7XG4gIH1cbiAgZnVuY3Rpb24gbm9ybVN0cmluZyhjb2VmLCBuYW1lcykge1xuICAgIGNvbnN0IGcgPSBjb2VmLmZpbHRlcihjID0+IGMgIT09IDApLm1hcChNYXRoLmFicykucmVkdWNlKChhLCBiKSA9PiB7IHdoaWxlIChiKSBbYSwgYl0gPSBbYiwgYSAlIGJdOyByZXR1cm4gYTsgfSk7XG4gICAgY29uc3QgcmVkID0gY29lZi5tYXAoYyA9PiBjIC8gZyk7XG4gICAgY29uc3QgbjIgPSByZWQucmVkdWNlKChzLCBjKSA9PiBzICsgYyAqIGMsIDApO1xuICAgIGNvbnN0IHByZSA9IG4yID09PSAxID8gXCJcIiA6IChOdW1iZXIuaXNJbnRlZ2VyKE1hdGguc3FydChuMikpID8gYCgxLyR7TWF0aC5zcXJ0KG4yKX0pYCA6IGAoMS/iiJoke24yfSlgKTtcbiAgICByZXR1cm4gYCR7cHJlfSgke3NhbGNTdHJpbmcocmVkLCBuYW1lcyl9KWA7XG4gIH1cblxuICByZXR1cm4ge2phY29iaSwgc29sdmVCbG9ja3MsIGRyYXcsIGh0bWxMYWJlbCwgZ3JvdXBDMnYsIGdyb3VwTywgc2FsY1N0cmluZywgbm9ybVN0cmluZ307XG59XG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTEzIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiZGlMaWIgPSB7XG4gIGNvbnN0IFJFRCA9IFwiI0U5MUMyNFwiLCBHUkVZID0gXCIjOEM4QzhDXCIsIERBUksgPSBcIiM0RDRENERcIiwgSU5LID0gXCIjMUExQTFBXCI7XG4gIGNvbnN0IEUycyA9IHtCOiAtMTQuMDUsIEM6IC0xOS40MywgTjogLTI1LjU2LCBPOiAtMzIuMzgsIEY6IC00MC4xNywgTmU6IC00OC40N30sIEUycCA9IHtCOiAtOC4zMCwgQzogLTEwLjY2LCBOOiAtMTMuMTgsIE86IC0xNS44NSwgRjogLTE4LjY1LCBOZTogLTIxLjU5fTtcbiAgY29uc3QgVkUgPSB7SDogMSwgSGU6IDIsIEI6IDMsIEM6IDQsIE46IDUsIE86IDYsIEY6IDcsIE5lOiA4fSwgRTFzID0ge0g6IC0xMy42MSwgSGU6IC0yNC41OX07XG4gIGNvbnN0IEIgPSB7c3M6IDQuMCwgc3A6IDMuMSwgcHA6IDQuNSwgcGk6IDMuOX07ICAgLy8gaW50ZXJhY3Rpb24gZW5lcmdpZXMgKGVWKSBmb3IgTjI7IGYgc2NhbGVzIHRoZW0gd2l0aCBib25kIHN0cmVuZ3RoXG4gIGNvbnN0IHNwZWNpZXMgPSBbXG4gICAge3Q6IFwiSOKCglwiLCBhOiBcIkhcIiwgYjogXCJIXCIsIHE6IDAsIGxlbjogNzR9LCB7dDogXCJIZeKCglwiLCBhOiBcIkhlXCIsIGI6IFwiSGVcIiwgcTogMH0sIHt0OiBcIkLigoJcIiwgYTogXCJCXCIsIGI6IFwiQlwiLCBxOiAwLCBmOiAuNTUsIGxlbjogMTU5LCBtYWc6IDJ9LCB7dDogXCJD4oKCXCIsIGE6IFwiQ1wiLCBiOiBcIkNcIiwgcTogMCwgZjogLjg1LCBsZW46IDEyNCwgbWFnOiAwfSxcbiAgICB7dDogXCJO4oKCXCIsIGE6IFwiTlwiLCBiOiBcIk5cIiwgcTogMCwgZjogMSwgbGVuOiAxMTAsIG1hZzogMH0sIHt0OiBcIk/igoLigbpcIiwgYTogXCJPXCIsIGI6IFwiT1wiLCBxOiAxLCBmOiAuOCwgbGVuOiAxMTJ9LCB7dDogXCJP4oKCXCIsIGE6IFwiT1wiLCBiOiBcIk9cIiwgcTogMCwgZjogLjgsIGxlbjogMTIxLCBtYWc6IDJ9LCB7dDogXCJP4oKC4oG7IChzdXBlcm94aWRlKVwiLCBhOiBcIk9cIiwgYjogXCJPXCIsIHE6IC0xLCBmOiAuOCwgbGVuOiAxMzV9LFxuICAgIHt0OiBcIk/igoLCsuKBuyAocGVyb3hpZGUpXCIsIGE6IFwiT1wiLCBiOiBcIk9cIiwgcTogLTIsIGY6IC44LCBsZW46IDE0OX0sIHt0OiBcIkbigoJcIiwgYTogXCJGXCIsIGI6IFwiRlwiLCBxOiAwLCBmOiAuNSwgbGVuOiAxNDF9LCB7dDogXCJOZeKCglwiLCBhOiBcIk5lXCIsIGI6IFwiTmVcIiwgcTogMCwgZjogLjN9LFxuICAgIHt0OiBcIkNPXCIsIGE6IFwiQ1wiLCBiOiBcIk9cIiwgcTogMCwgZjogMSwgbGVuOiAxMTN9LCB7dDogXCJDTuKBu1wiLCBhOiBcIkNcIiwgYjogXCJOXCIsIHE6IC0xLCBmOiAxfSwge3Q6IFwiTk9cIiwgYTogXCJOXCIsIGI6IFwiT1wiLCBxOiAwLCBmOiAuOTUsIGxlbjogMTE1fSwge3Q6IFwiTk/igbpcIiwgYTogXCJOXCIsIGI6IFwiT1wiLCBxOiAxLCBmOiAuOTV9XTtcbiAgY29uc3Qgc2IgPSBzID0+IGA8dHNwYW4gZHk9XCI0XCIgZm9udC1zaXplPVwiNzIlXCI+JHtzfTwvdHNwYW4+YCwgc3QgPSBsb3cgPT4gbG93ID8gYDx0c3BhbiBkeT1cIi00XCI+KjwvdHNwYW4+YCA6IFwiKlwiO1xuICBmdW5jdGlvbiBzb2x2ZShIKSB7IGNvbnN0IHIgPSBtb0xpYi5qYWNvYmkoSCk7IHJldHVybiByLnZhbHMubWFwKCh2LCBrKSA9PiAoe0U6IHYsIHBvcDogci52ZWNzLm1hcCh4ID0+IHhba10gKiogMil9KSkuc29ydCgoeCwgeSkgPT4geC5FIC0geS5FKTsgfVxuICBmdW5jdGlvbiBsZXZlbHMoZCwgbWl4ID0gdHJ1ZSkge1xuICAgIGNvbnN0IGhvbW8gPSBkLmEgPT09IGQuYjsgbGV0IG1vcztcbiAgICBpZiAoZC5hID09PSBcIkhcIiB8fCBkLmEgPT09IFwiSGVcIikge1xuICAgICAgY29uc3QgZSA9IEUxc1tkLmFdLCB2ID0gNC41OyBtb3MgPSBzb2x2ZShbW2UsIC12XSwgWy12LCBlXV0pLm1hcCgobSwgaSkgPT4gKHsuLi5tLCBkZWc6IDEsIGJhc2U6IGkgPyBcIjHPg1wiIDogXCIxz4NcIiwgc3ViOiBpID8gXCJ1XCIgOiBcImdcIiwgYW50aTogaSA9PT0gMSwga2luZDogXCLPg1wiLCBiYXNpczogW3tzaWRlOiBcIkxcIiwgZzogMH0sIHtzaWRlOiBcIlJcIiwgZzogMH1dfSkpO1xuICAgIH0gZWxzZSB7XG4gICAgICBjb25zdCBmID0gZC5mLCBzcCA9IG1peCA/IEIuc3AgKiBmIDogMCwgeiA9IDA7XG4gICAgICBjb25zdCBTID0gc29sdmUoW1tFMnNbZC5hXSwgeiwgLUIuc3MgKiBmLCAtc3BdLCBbeiwgRTJwW2QuYV0sIC1zcCwgLUIucHAgKiBmXSwgWy1CLnNzICogZiwgLXNwLCBFMnNbZC5iXSwgel0sIFstc3AsIC1CLnBwICogZiwgeiwgRTJwW2QuYl1dXSk7XG4gICAgICBjb25zdCBQID0gc29sdmUoW1tFMnBbZC5hXSwgLUIucGkgKiBmXSwgWy1CLnBpICogZiwgRTJwW2QuYl1dXSk7XG4gICAgICBjb25zdCBuUyA9IGhvbW8gPyBbW1wiMc+DXCIsIFwiZ1wiXSwgW1wiMc+DXCIsIFwidVwiXSwgW1wiMs+DXCIsIFwiZ1wiXSwgW1wiMs+DXCIsIFwidVwiXV0gOiBbW1wiMc+DXCIsIFwiXCJdLCBbXCIyz4NcIiwgXCJcIl0sIFtcIjPPg1wiLCBcIlwiXSwgW1wiNM+DXCIsIFwiXCJdXSwgblAgPSBob21vID8gW1tcIjHPgFwiLCBcInVcIl0sIFtcIjHPgFwiLCBcImdcIl1dIDogW1tcIjHPgFwiLCBcIlwiXSwgW1wiMs+AXCIsIFwiXCJdXTtcbiAgICAgIG1vcyA9IFsuLi5TLm1hcCgobSwgaSkgPT4gKHsuLi5tLCBkZWc6IDEsIGJhc2U6IG5TW2ldWzBdLCBzdWI6IG5TW2ldWzFdLCBhbnRpOiBpID09PSAxIHx8IGkgPT09IDMsIGtpbmQ6IFwiz4NcIiwgYmFzaXM6IFt7c2lkZTogXCJMXCIsIGc6IDB9LCB7c2lkZTogXCJMXCIsIGc6IDF9LCB7c2lkZTogXCJSXCIsIGc6IDB9LCB7c2lkZTogXCJSXCIsIGc6IDF9XX0pKSxcbiAgICAgICAgLi4uUC5tYXAoKG0sIGkpID0+ICh7Li4ubSwgZGVnOiAyLCBiYXNlOiBuUFtpXVswXSwgc3ViOiBuUFtpXVsxXSwgYW50aTogaSA9PT0gMSwga2luZDogXCLPgFwiLCBiYXNpczogW3tzaWRlOiBcIkxcIiwgZzogMX0sIHtzaWRlOiBcIlJcIiwgZzogMX1dfSkpXS5zb3J0KCh4LCB5KSA9PiB4LkUgLSB5LkUpO1xuICAgIH1cbiAgICBtb3MuZm9yRWFjaChtID0+IHsgbS5zdGFyID0gbS5hbnRpICYmICEobS5iYXNlID09PSBcIjLPg1wiICYmICFob21vKTsgfSk7ICAgLy8gMs+DIG9mIGEgaGV0ZXJvbnVjbGVhciBtb2xlY3VsZSBpcyBjbG9zZSB0byBub25ib25kaW5nXG4gICAgbGV0IGxlZnQgPSBWRVtkLmFdICsgVkVbZC5iXSAtIGQucSwgYm8gPSAwLCB1bnAgPSAwOyBjb25zdCBuZWwgPSBsZWZ0O1xuICAgIGZvciAoY29uc3QgbSBvZiBtb3MpIHsgbS5vY2NBcnIgPSBuZXcgQXJyYXkobS5kZWcpLmZpbGwoMCk7IGZvciAobGV0IHAgPSAwOyBwIDwgMjsgcCsrKSBmb3IgKGxldCBrID0gMDsgayA8IG0uZGVnICYmIGxlZnQgPiAwOyBrKyspIHsgbS5vY2NBcnJba10rKzsgbGVmdC0tOyB9IG0ub2NjID0gbS5vY2NBcnIucmVkdWNlKCh4LCB5KSA9PiB4ICsgeSwgMCk7IGJvICs9IChtLmFudGkgPyAtMSA6IDEpICogbS5vY2MgLyAyOyB1bnAgKz0gbS5vY2NBcnIuZmlsdGVyKHggPT4geCA9PT0gMSkubGVuZ3RoOyB9XG4gICAgcmV0dXJuIHttb3MsIG5lbCwgYm8sIHVucCwgaG9tb307XG4gIH1cbiAgY29uc3Qgbm0gPSBtID0+IGAke20uYmFzZX0ke20uc3ViID8gYDxzdWI+JHttLnN1Yn08L3N1Yj5gIDogXCJcIn0ke20uc3RhciA/IFwiKlwiIDogXCJcIn1gO1xuICBmdW5jdGlvbiBkaWFncmFtKGQsIG1peCkge1xuICAgIGNvbnN0IHIgPSBsZXZlbHMoZCwgbWl4KSwgczEgPSBkLmEgPT09IFwiSFwiIHx8IGQuYSA9PT0gXCJIZVwiLCBkaXYgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpO1xuICAgIGNvbnN0IHNpZGUgPSB4ID0+IHMxID8gW3tsYWJlbDogXCIxc1wiLCBFOiBFMXNbeF0sIGNvbXBzOiBbXCLPg1wiXX1dIDogW3tsYWJlbDogXCIyc1wiLCBFOiBFMnNbeF0sIGNvbXBzOiBbXCLPg1wiXX0sIHtsYWJlbDogXCIycFwiLCBFOiBFMnBbeF0sIGNvbXBzOiBbXCLPg1wiLCBcIs+AXCIsIFwiz4BcIl19XTtcbiAgICBkaXYuYXBwZW5kKG1vTGliLmRyYXcoe2xlZnQ6IHNpZGUoZC5hKSwgcmlnaHQ6IHNpZGUoZC5iKSwgbW9zOiByLm1vcy5tYXAoKG0sIGkpID0+ICh7Li4ubSwgc3ltOiBtLmtpbmQsIG51bTogaSwgc3ZnTmFtZTogYCR7bS5iYXNlfSR7bS5zdWIgPyBzYihtLnN1YikgOiBcIlwifSR7bS5zdGFyID8gc3QobS5zdWIpIDogXCJcIn1gLCBjb2xvcjogbS5zdGFyID8gUkVEIDogSU5LfSkpLCBoZWlnaHQ6IHMxID8gMzAwIDogNDgwLCBsZWZ0VGl0bGU6IGQuYSwgcmlnaHRUaXRsZTogZC5ifSkpO1xuICAgIGNvbnN0IGZpbGxlZCA9IHIubW9zLmZpbHRlcihtID0+IG0ub2NjID4gMCksIGhvbW8gPSBmaWxsZWQuYXQoLTEpLCBvcGVuID0gaG9tby5vY2MgPCAyICogaG9tby5kZWcsIGx1bW8gPSByLm1vcy5maW5kKG0gPT4gbS5vY2MgPT09IDApO1xuICAgIGNvbnN0IGNmZyA9IGZpbGxlZC5tYXAobSA9PiBgKCR7bm0obSl9KTxzdXA+JHttLm9jY308L3N1cD5gKS5qb2luKFwiIFwiKTtcbiAgICBjb25zdCBwY3QgPSBtID0+IE1hdGgucm91bmQoMTAwICogbS5wb3Auc2xpY2UoMCwgbS5wb3AubGVuZ3RoIC8gMikucmVkdWNlKCh4LCB5KSA9PiB4ICsgeSwgMCkpO1xuICAgIGxldCB0ID0gYDxwIHN0eWxlPVwibWFyZ2luLXRvcDowLjVyZW1cIj48Yj4ke3IubmVsfSB2YWxlbmNlIGVsZWN0cm9uczo8L2I+ICR7Y2ZnfTwvcD48cD48Yj5Cb25kIG9yZGVyICR7ci5ib308L2I+LCB3aXRoICR7ci51bnB9IHVucGFpcmVkIGVsZWN0cm9uJHtyLnVucCA9PT0gMSA/IFwiXCIgOiBcInNcIn06ICR7ci51bnAgPyBcInBhcmFtYWduZXRpY1wiIDogXCJkaWFtYWduZXRpY1wifS4ke2QubGVuID8gYCBPYnNlcnZlZCBib25kIGxlbmd0aDogJHtkLmxlbn0gcG0uYCA6IHIuYm8gPT09IDAgPyBcIiBObyBjb3ZhbGVudCBib25kIGlzIGV4cGVjdGVkLlwiIDogXCJcIn08L3A+YDtcbiAgICBpZiAoIXMxICYmICFtaXgpIHsgY29uc3QgcmVhbCA9IGxldmVscyhkLCB0cnVlKTsgdCArPSBgPHA+JHtyZWFsLnVucCAhPT0gci51bnAgPyBgPGIgc3R5bGU9XCJjb2xvcjoke1JFRH1cIj5XaXRob3V0IG1peGluZywgdGhlIHByZWRpY3Rpb24gaXMgd3JvbmcuPC9iPiBUaGUgcmVhbCBtb2xlY3VsZSBoYXMgJHtyZWFsLnVucH0gdW5wYWlyZWQgZWxlY3Ryb24ke3JlYWwudW5wID09PSAxID8gXCJcIiA6IFwic1wifS5gIDogcmVhbC5tb3MubWFwKG0gPT4gbS5iYXNlICsgbS5zdWIgKyBtLnN0YXIpLmpvaW4oKSAhPT0gci5tb3MubWFwKG0gPT4gbS5iYXNlICsgbS5zdWIgKyBtLnN0YXIpLmpvaW4oKSA/IFwiV2l0aG91dCBtaXhpbmcsIHRoZSBvcmRlciBvZiB0aGUgbGV2ZWxzIGNoYW5nZXMsIGFsdGhvdWdoIHRoZSBib25kIG9yZGVyIGFuZCBtYWduZXRpc20gZG8gbm90LlwiIDogXCJNaXhpbmcgc2hpZnRzIHRoZSBsZXZlbHMgaGVyZSwgYnV0IGl0IGRvZXMgbm90IGNoYW5nZSB0aGVpciBvcmRlci5cIn08L3A+YDsgfVxuICAgIGlmICghci5ob21vKSB0ICs9IGA8cD4ke29wZW4gPyBcIlRoZSBzaW5nbHkgb2NjdXBpZWQgTU9cIiA6IFwiVGhlIEhPTU9cIn0sICR7bm0oaG9tbyl9LCBpcyAke3BjdChob21vKX0lIG9uICR7ZC5hfS4gJHtsdW1vICYmICFvcGVuID8gYFRoZSBMVU1PLCAke25tKGx1bW8pfSwgaXMgJHtwY3QobHVtbyl9JSBvbiAke2QuYX0uYCA6IFwiXCJ9PC9wPmA7XG4gICAgY29uc3QgcCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJkaXZcIik7IHAuaW5uZXJIVE1MID0gdDsgZGl2LmFwcGVuZChwKTsgcmV0dXJuIGRpdjtcbiAgfVxuXG4gIC8vIC0tLS0tLS0tLS0gz4Agc3lzdGVtcyBzZWVuIGZyb20gYWJvdmVcbiAgY29uc3QgcmluZyA9IChuLCBsYWJlbHMpID0+IHsgY29uc3QgbyA9IFtdLCBjID0gayA9PiBbLi4uQXJyYXkobikua2V5cygpXS5tYXAoaiA9PiAyICogTWF0aC5QSSAqIGogKiBrIC8gbik7XG4gICAgZm9yIChsZXQgayA9IDA7IGsgPD0gbiAvIDI7IGsrKykgeyBjb25zdCBFID0gLTIgKiBNYXRoLmNvcygyICogTWF0aC5QSSAqIGsgLyBuKSwgbmQgPSBrLCBvbmUgPSBrID09PSAwIHx8IDIgKiBrID09PSBuO1xuICAgICAgY29uc3QgbWsgPSAoZiwgb2ZmKSA9PiB7IGNvbnN0IHYgPSBjKGspLm1hcChmKSwgTiA9IE1hdGguaHlwb3QoLi4udik7IG8ucHVzaCh7RSwgYzogdi5tYXAoeCA9PiB4IC8gTiksIG5vZGVzOiBbLi4uQXJyYXkobmQpLmtleXMoKV0ubWFwKG0gPT4gb2ZmICsgbSAqIE1hdGguUEkgLyBNYXRoLm1heCgxLCBrKSksIGxhYmVsOiBsYWJlbHNba10sIGRlZzogb25lID8gMSA6IDJ9KTsgfTtcbiAgICAgIG1rKE1hdGguY29zLCBrID8gTWF0aC5QSSAvICgyICogaykgOiAwKTsgaWYgKCFvbmUpIG1rKE1hdGguc2luLCAwKTsgfVxuICAgIHJldHVybiBvOyB9O1xuICBjb25zdCBzMTMgPSBNYXRoLnNxcnQoMTMpLCBjbyA9IFsoLTEgLSBzMTMpIC8gMiwgKC0xICsgczEzKSAvIDJdLm1hcChFID0+IHsgY29uc3QgYiA9IC1FIC8gTWF0aC5zcXJ0KDMpLCBOID0gTWF0aC5oeXBvdCgxLCBiKTsgcmV0dXJuIHtFLCBDOiAxIC8gTiwgTzogYiAvIE4gLyBNYXRoLnNxcnQoMyl9OyB9KTtcbiAgY29uc3Qgc3lzdGVtcyA9IFtcbiAgICB7dDogXCJDYXJib25hdGUsIENP4oKDwrLigbtcIiwgZWw6IDYsIGF0b21zOiBbXCJDXCIsIFwiT1wiLCBcIk9cIiwgXCJPXCJdLCBzdGFyOiB0cnVlLCBtb3M6IFt7RTogY29bMF0uRSwgYzogW2NvWzBdLkMsIGNvWzBdLk8sIGNvWzBdLk8sIGNvWzBdLk9dLCBub2RlczogW10sIGxhYmVsOiBbXCJhXCIsIFwiMlwiLCBcIuKAs1wiXSwga2luZDogXCJib25kaW5nXCIsIGRlZzogMX0sXG4gICAgICB7RTogLTEsIGM6IFswLCAyLCAtMSwgLTFdLm1hcCh4ID0+IHggLyBNYXRoLnNxcnQoNikpLCBub2RlczogW10sIGxhYmVsOiBbXCJlXCIsIFwiXCIsIFwi4oCzXCJdLCBraW5kOiBcIm5vbmJvbmRpbmdcIiwgZGVnOiAyfSwge0U6IC0xLCBjOiBbMCwgMCwgMSwgLTFdLm1hcCh4ID0+IHggLyBNYXRoLlNRUlQyKSwgbm9kZXM6IFswXSwgbGFiZWw6IFtcImVcIiwgXCJcIiwgXCLigLNcIl0sIGtpbmQ6IFwibm9uYm9uZGluZ1wiLCBkZWc6IDJ9LFxuICAgICAge0U6IGNvWzFdLkUsIGM6IFtjb1sxXS5DLCBjb1sxXS5PLCBjb1sxXS5PLCBjb1sxXS5PXSwgbm9kZXM6IFtdLCBsYWJlbDogW1wiYVwiLCBcIjJcIiwgXCLigLMqXCJdLCBraW5kOiBcImFudGlib25kaW5nXCIsIGRlZzogMX1dfSxcbiAgICB7dDogXCJCZW56ZW5lLCBD4oKGSOKChlwiLCBlbDogNiwgbjogNiwgbGFiZWxzOiBbW1wiYVwiLCBcIjJ1XCIsIFwiXCJdLCBbXCJlXCIsIFwiMWdcIiwgXCJcIl0sIFtcImVcIiwgXCIydVwiLCBcIlwiXSwgW1wiYlwiLCBcIjJnXCIsIFwiXCJdXX0sXG4gICAge3Q6IFwiQ3ljbG9wZW50YWRpZW55bCwgQ+KChUjigoXigbtcIiwgZWw6IDYsIG46IDUsIGxhYmVsczogW1tcImFcIiwgXCIyXCIsIFwi4oCzXCJdLCBbXCJlXCIsIFwiMVwiLCBcIuKAs1wiXSwgW1wiZVwiLCBcIjJcIiwgXCLigLNcIl1dfSxcbiAgICB7dDogXCJDeWNsb2J1dGFkaWVuZSwgQ+KChEjigoQgKHNxdWFyZSlcIiwgZWw6IDQsIG46IDQsIGxhYmVsczogW1tcImFcIiwgXCIydVwiLCBcIlwiXSwgW1wiZVwiLCBcImdcIiwgXCJcIl0sIFtcImJcIiwgXCIydVwiLCBcIlwiXV19XTtcbiAgc3lzdGVtcy5mb3JFYWNoKHMgPT4geyBpZiAocy5uKSB7IHMuYXRvbXMgPSBBcnJheShzLm4pLmZpbGwoXCJDXCIpOyBzLm1vcyA9IHJpbmcocy5uLCBzLmxhYmVscykubWFwKG0gPT4gKHsuLi5tLCBraW5kOiBtLkUgPCAtMWUtOSA/IFwiYm9uZGluZ1wiIDogbS5FID4gMWUtOSA/IFwiYW50aWJvbmRpbmdcIiA6IFwibm9uYm9uZGluZ1wifSkpOyB9XG4gICAgbGV0IGxlZnQgPSBzLmVsOyBzLm1vcy5mb3JFYWNoKG0gPT4gbS5vY2MgPSAwKTsgY29uc3QgbHYgPSBbLi4ubmV3IFNldChzLm1vcy5tYXAobSA9PiBtLkUudG9GaXhlZCg2KSkpXTsgZm9yIChjb25zdCBlIG9mIGx2KSB7IGNvbnN0IGcgPSBzLm1vcy5maWx0ZXIobSA9PiBtLkUudG9GaXhlZCg2KSA9PT0gZSk7IGZvciAobGV0IHAgPSAwOyBwIDwgMjsgcCsrKSBmb3IgKGNvbnN0IG0gb2YgZykgaWYgKGxlZnQgPiAwKSB7IG0ub2NjKys7IGxlZnQtLTsgfSB9IH0pO1xuICBmdW5jdGlvbiBwaVZpZXdlcigpIHtcbiAgICBjb25zdCByb290ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKSwgY3RsID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcImRpdlwiKSwgYnMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpLCBvdXQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpOyBjdGwuY2xhc3NOYW1lID0gXCJlYy1waWNrZXJcIjsgbGV0IHNpID0gMSwgbWkgPSAwO1xuICAgIGNvbnN0IHNlbCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoXCJzZWxlY3RcIik7IHN5c3RlbXMuZm9yRWFjaCgocywgaSkgPT4gc2VsLmFwcGVuZChuZXcgT3B0aW9uKHMudCwgaSkpKTsgc2VsLnZhbHVlID0gc2k7IGNvbnN0IGwgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwibGFiZWxcIiksIHNwID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcInNwYW5cIik7IHNwLnRleHRDb250ZW50ID0gXCJTcGVjaWVzXCI7IGwuYXBwZW5kKHNwLCBzZWwpOyBjdGwuYXBwZW5kKGwpO1xuICAgIHNlbC5hZGRFdmVudExpc3RlbmVyKFwiaW5wdXRcIiwgZSA9PiB7IGUuc3RvcFByb3BhZ2F0aW9uKCk7IHNpID0gK3NlbC52YWx1ZTsgbWkgPSAwOyBkcmF3KCk7IH0pO1xuICAgIGNvbnN0IG1rYiA9ICh0LCBwLCBmKSA9PiB7IGNvbnN0IGIgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiYnV0dG9uXCIpOyBiLmNsYXNzTmFtZSA9IFwiZWMtYnRuXCIgKyAocCA/IFwiIGVjLXByaW1hcnlcIiA6IFwiXCIpOyBiLnRleHRDb250ZW50ID0gdDsgYi5vbmNsaWNrID0gZjsgcmV0dXJuIGI7IH07XG4gICAgY29uc3QgZG4gPSBta2IoXCJMb3dlciBNT1wiLCBmYWxzZSwgKCkgPT4geyBpZiAobWkgPiAwKSB7IG1pLS07IGRyYXcoKTsgfSB9KSwgdXAgPSBta2IoXCJIaWdoZXIgTU9cIiwgdHJ1ZSwgKCkgPT4geyBpZiAobWkgPCBzeXN0ZW1zW3NpXS5tb3MubGVuZ3RoIC0gMSkgeyBtaSsrOyBkcmF3KCk7IH0gfSk7IGJzLmFwcGVuZChkbiwgdXApOyByb290LmFwcGVuZChjdGwsIGJzLCBvdXQpO1xuICAgIGZ1bmN0aW9uIGRyYXcoKSB7XG4gICAgICBjb25zdCBzID0gc3lzdGVtc1tzaV0sIG0gPSBzLm1vc1ttaV0sIFcgPSAyNzAsIEggPSAyNzAsIGMwID0gMTM1LCBSID0gNzg7IGRuLmRpc2FibGVkID0gbWkgPT09IDA7IHVwLmRpc2FibGVkID0gbWkgPT09IHMubW9zLmxlbmd0aCAtIDE7XG4gICAgICBjb25zdCBwb3MgPSBzLnN0YXIgPyBbW2MwLCBjMF0sIC4uLls5MCwgMjEwLCAzMzBdLm1hcChhID0+IFtjMCArIFIgKiBNYXRoLmNvcyhhICogTWF0aC5QSSAvIDE4MCksIGMwIC0gUiAqIE1hdGguc2luKGEgKiBNYXRoLlBJIC8gMTgwKV0pXSA6IHMuYXRvbXMubWFwKChfLCBqKSA9PiB7IGNvbnN0IGEgPSBNYXRoLlBJIC8gMiArIDIgKiBNYXRoLlBJICogaiAvIHMubjsgcmV0dXJuIFtjMCArIFIgKiBNYXRoLmNvcyhhKSwgYzAgLSBSICogTWF0aC5zaW4oYSldOyB9KTtcbiAgICAgIGxldCBnID0gYDxzdmcgdmlld0JveD1cIjAgMCAke1d9ICR7SH1cIiBzdHlsZT1cIndpZHRoOiR7V31weDttYXgtd2lkdGg6MTAwJTtiYWNrZ3JvdW5kOiNGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4XCIgcm9sZT1cImltZ1wiIGFyaWEtbGFiZWw9XCJPcmJpdGFsICR7bWkgKyAxfSBvZiAke3MubW9zLmxlbmd0aH0gc2VlbiBmcm9tIGFib3ZlLCBjb2VmZmljaWVudHMgJHttLmMubWFwKHggPT4geC50b0ZpeGVkKDIpKS5qb2luKFwiLCBcIil9XCI+YDtcbiAgICAgIGNvbnN0IGJkID0gcy5zdGFyID8gW1swLCAxXSwgWzAsIDJdLCBbMCwgM11dIDogcy5hdG9tcy5tYXAoKF8sIGopID0+IFtqLCAoaiArIDEpICUgcy5uXSk7XG4gICAgICBiZC5mb3JFYWNoKChbaSwgal0pID0+IGcgKz0gYDxsaW5lIHgxPVwiJHtwb3NbaV1bMF19XCIgeTE9XCIke3Bvc1tpXVsxXX1cIiB4Mj1cIiR7cG9zW2pdWzBdfVwiIHkyPVwiJHtwb3Nbal1bMV19XCIgc3Ryb2tlPVwiI0JEQkRCRFwiIHN0cm9rZS13aWR0aD1cIjNcIi8+YCk7XG4gICAgICBtLm5vZGVzLmZvckVhY2godCA9PiB7IGNvbnN0IGEgPSBNYXRoLlBJIC8gMiArIHQ7IGcgKz0gYDxsaW5lIHgxPVwiJHtjMCAtIDEyNSAqIE1hdGguY29zKGEpfVwiIHkxPVwiJHtjMCArIDEyNSAqIE1hdGguc2luKGEpfVwiIHgyPVwiJHtjMCArIDEyNSAqIE1hdGguY29zKGEpfVwiIHkyPVwiJHtjMCAtIDEyNSAqIE1hdGguc2luKGEpfVwiIHN0cm9rZT1cIiR7SU5LfVwiIHN0cm9rZS13aWR0aD1cIjEuNlwiIHN0cm9rZS1kYXNoYXJyYXk9XCI2IDRcIi8+YDsgfSk7XG4gICAgICBwb3MuZm9yRWFjaCgocCwgaSkgPT4geyBjb25zdCB4ID0gbS5jW2ldOyBnICs9IE1hdGguYWJzKHgpIDwgMWUtNiA/IGA8Y2lyY2xlIGN4PVwiJHtwWzBdfVwiIGN5PVwiJHtwWzFdfVwiIHI9XCI5XCIgZmlsbD1cIiNGRkZcIiBzdHJva2U9XCIke0dSRVl9XCIvPmAgOiBgPGNpcmNsZSBjeD1cIiR7cFswXX1cIiBjeT1cIiR7cFsxXX1cIiByPVwiJHs0NiAqIE1hdGguYWJzKHgpfVwiIGZpbGw9XCIke3ggPiAwID8gUkVEIDogR1JFWX1cIiBmaWxsLW9wYWNpdHk9XCIwLjhcIi8+YDsgZyArPSBgPHRleHQgeD1cIiR7cFswXX1cIiB5PVwiJHtwWzFdICsgNC41fVwiIHRleHQtYW5jaG9yPVwibWlkZGxlXCIgZm9udC1zaXplPVwiMTJcIiBmb250LXdlaWdodD1cIjYwMFwiIGZpbGw9XCIke01hdGguYWJzKHgpIDwgLjI2ID8gSU5LIDogXCIjRkZGXCJ9XCI+JHtzLmF0b21zW2ldfTwvdGV4dD5gOyB9KTtcbiAgICAgIGcgKz0gXCI8L3N2Zz5cIjtcbiAgICAgIGNvbnN0IEVzID0gcy5tb3MubWFwKHggPT4geC5FKSwgbG8gPSBNYXRoLm1pbiguLi5FcyksIGhpID0gTWF0aC5tYXgoLi4uRXMpLCB5ID0gZSA9PiAyMzIgLSAoZSAtIGxvKSAvIChoaSAtIGxvKSAqIDE5NTtcbiAgICAgIGxldCB2ID0gYDxzdmcgdmlld0JveD1cIjAgMCAyNzAgMjcwXCIgc3R5bGU9XCJ3aWR0aDoyNzBweDttYXgtd2lkdGg6MTAwJTtiYWNrZ3JvdW5kOiNGRkY7Ym9yZGVyOjFweCBzb2xpZCAjZDBkMGQwO2JvcmRlci1yYWRpdXM6NHB4XCIgcm9sZT1cImltZ1wiIGFyaWEtbGFiZWw9XCJFbmVyZ3kgbGV2ZWxzLCB3aXRoIG9yYml0YWwgJHttaSArIDF9IHNlbGVjdGVkXCI+PGxpbmUgeDE9XCIyMFwiIHgyPVwiMjBcIiB5MT1cIjI1MFwiIHkyPVwiMThcIiBzdHJva2U9XCIke0lOS31cIiBzdHJva2Utd2lkdGg9XCIxLjNcIi8+PHBhdGggZD1cIk0yMCwxMCBsLTQsOSBoOCB6XCIvPjxsaW5lIHgxPVwiMjhcIiB4Mj1cIjI2MlwiIHkxPVwiJHt5KDApfVwiIHkyPVwiJHt5KDApfVwiIHN0cm9rZT1cIiNCREJEQkRcIiBzdHJva2UtZGFzaGFycmF5PVwiNCAzXCIvPjx0ZXh0IHg9XCIyNjJcIiB5PVwiJHt5KDApIC0gNX1cIiB0ZXh0LWFuY2hvcj1cImVuZFwiIGZvbnQtc2l6ZT1cIjExXCIgZmlsbD1cIiR7REFSS31cIj5DIDJwPC90ZXh0PmA7XG4gICAgICBzLm1vcy5mb3JFYWNoKCh4LCBpKSA9PiB7IGNvbnN0IGcyID0gcy5tb3MuZmlsdGVyKHUgPT4gTWF0aC5hYnModS5FIC0geC5FKSA8IDFlLTYpLCBrID0gZzIuaW5kZXhPZih4KSwgbiA9IGcyLmxlbmd0aCwgY3ggPSAxMTIgKyAoayAtIChuIC0gMSkgLyAyKSAqIDU2LCBvbiA9IGkgPT09IG1pOyB2ICs9IGA8bGluZSB4MT1cIiR7Y3ggLSAyMX1cIiB4Mj1cIiR7Y3ggKyAyMX1cIiB5MT1cIiR7eSh4LkUpfVwiIHkyPVwiJHt5KHguRSl9XCIgc3Ryb2tlPVwiJHtvbiA/IFJFRCA6IElOS31cIiBzdHJva2Utd2lkdGg9XCIke29uID8gNSA6IDIuNX1cIi8+YDtcbiAgICAgICAgY29uc3QgYXIgPSAoYSwgdSkgPT4gYDxwYXRoIGQ9XCJNJHthfSwke3koeC5FKSArICh1ID8gMTEgOiAtMTEpfSB2JHt1ID8gLTIyIDogMjJ9IG0tNCwke3UgPyA2IDogLTZ9IGw0LCR7dSA/IC02IDogNn0gbDQsJHt1ID8gNiA6IC02fVwiIGZpbGw9XCJub25lXCIgc3Ryb2tlPVwiJHtJTkt9XCIgc3Ryb2tlLXdpZHRoPVwiMS41XCIvPmA7IGlmICh4Lm9jYyA+IDApIHYgKz0gYXIoY3ggLSA2LCB0cnVlKTsgaWYgKHgub2NjID4gMSkgdiArPSBhcihjeCArIDYsIGZhbHNlKTtcbiAgICAgICAgaWYgKGsgPT09IG4gLSAxKSB2ICs9IGA8dGV4dCB4PVwiMTc2XCIgeT1cIiR7eSh4LkUpICsgNX1cIiBmb250LXNpemU9XCIxNFwiPiR7eC5sYWJlbFswXX0ke3gubGFiZWxbMl0ucmVwbGFjZShcIipcIiwgXCJcIil9JHt4LmxhYmVsWzFdID8gc2IoeC5sYWJlbFsxXSkgOiBcIlwifSR7eC5sYWJlbFsyXS5pbmNsdWRlcyhcIipcIikgPyBzdCh4LmxhYmVsWzFdKSA6IFwiXCJ9PC90ZXh0PmA7IH0pO1xuICAgICAgdiArPSBcIjwvc3ZnPlwiO1xuICAgICAgY29uc3QgbGFiID0gYCR7bS5sYWJlbFswXX0ke20ubGFiZWxbMV0gPyBgPHN1Yj4ke20ubGFiZWxbMV19PC9zdWI+YCA6IFwiXCJ9JHttLmxhYmVsWzJdfWAsIHN3ID0gcy5tb3MuZmlsdGVyKHggPT4geC5vY2MgPT09IDEpLmxlbmd0aDtcbiAgICAgIGNvbnN0IG5kID0gcy5zdGFyID8gKG0ua2luZCA9PT0gXCJib25kaW5nXCIgPyBcIkFsbCBmb3VyIHAgb3JiaXRhbHMgYXJlIGluIHBoYXNlLlwiIDogbS5raW5kID09PSBcImFudGlib25kaW5nXCIgPyBcIkNhcmJvbiBpcyBvdXQgb2YgcGhhc2Ugd2l0aCBhbGwgdGhyZWUgb3h5Z2VuIGF0b21zLlwiIDogXCJUaGUgY2FyYm9uIGNvZWZmaWNpZW50IGlzIHplcm8sIHNvIHRoZXJlIGlzIG5vIEPigJNPIM+AIGJvbmRpbmcgaGVyZTogdGhlc2UgYXJlIG94eWdlbiBsb25lIHBhaXJzLlwiKSA6IGAke20ubm9kZXMubGVuZ3RoID09PSAwID8gXCJObyBub2RhbCBwbGFuZXNcIiA6IG0ubm9kZXMubGVuZ3RoID09PSAxID8gXCJPbmUgbm9kYWwgcGxhbmVcIiA6IGAke1tcIlwiLCBcIlwiLCBcIlR3b1wiLCBcIlRocmVlXCJdW20ubm9kZXMubGVuZ3RoXX0gbm9kYWwgcGxhbmVzYH0gcGVycGVuZGljdWxhciB0byB0aGUgcmluZy5gO1xuICAgICAgb3V0LmlubmVySFRNTCA9IGA8ZGl2IGNsYXNzPVwiZWMtYXRlXCI+PGRpdj4ke3Z9PC9kaXY+PGRpdj4ke2d9PC9kaXY+PC9kaXY+PHAgc3R5bGU9XCJtYXJnaW4tdG9wOjAuNnJlbVwiPjxiPiR7bGFifTwvYj46ICR7bS5raW5kfSwgZW5lcmd5ICR7bS5FID4gMCA/IFwiK1wiIDogbS5FIDwgLTFlLTkgPyBcIuKIklwiIDogXCJcIn0ke01hdGguYWJzKG0uRSkudG9GaXhlZCgyKX0gfM6yfCwgJHttLm9jY30gZWxlY3Ryb24ke20ub2NjID09PSAxID8gXCJcIiA6IFwic1wifS4gJHtuZH08L3A+PHA+JHtzLmVsfSDPgCBlbGVjdHJvbnMgaW4gdG90YWw6ICR7c3cgPyBgJHtzd30gYXJlIHVucGFpcmVkIGluIHRoaXMgc3F1YXJlIGdlb21ldHJ5LCBzbyB0aGUgc2hlbGwgaXMgb3Blbi4gVGhlIHJlYWwgbW9sZWN1bGUgZGlzdG9ydHMgdG8gYSByZWN0YW5nbGUgYW5kIHBhaXJzIHRoZW0uYCA6IFwiYSBjbG9zZWQgc2hlbGwuXCJ9PC9wPmA7XG4gICAgfVxuICAgIGRyYXcoKTsgcmV0dXJuIHJvb3Q7XG4gIH1cbiAgcmV0dXJuIHtzcGVjaWVzLCBsZXZlbHMsIGRpYWdyYW0sIHN5c3RlbXMsIHBpVmlld2VyfTtcbn1cbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgndHdvRUEnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgndHdvRUInKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgndHdvUycpIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdkaVNwJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ2RpTWl4JykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3Byb2pTeXMnKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgncHJvaklycmVwJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3Byb2pHZW4nKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnbW9PcHRzJykifV19
+</script>
+
+<nav class="pager" aria-label="Previous and next page"><a href="../chapters/09-crystal-field.html"><small>Previous</small>9 Crystal Field Theory</a><a href="../chapters/14-mo-complexes.html"><small>Next</small>11 Molecular Orbitals of Metal Complexes</a></nav>
+</main>
+<footer class="bl-foot"><p>© 2026 Seán Barry | <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
+</div>
+<script>window.Quarto={typesetMath:el=>window.MathJax&&window.MathJax.typeset([el])}</script>
+<script src="../vendor/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<script src="../runtime/quiz.js"></script>
+<script src="../runtime/popups.js"></script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<script type="module">
+Object.assign(window._ojs.paths,{runtimeToDoc:"../../chapters",runtimeToRoot:"../..",docToRoot:".."});
+window._ojs.selfContained=false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+
+</body>
+</html>
