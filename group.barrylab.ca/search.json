@@ -102,7 +102,7 @@
     "href": "research.html#precursors",
     "title": "Research",
     "section": "Precursors",
-    "text": "Precursors\nA good precursor is volatile, thermally stable, and reactive at the right surface. Designing one is not complicated, but it is difficult.\n\n\nMolybdenum carbide film loses carbon as carbon monoxide during annealing, leaving molybdenum metal.\n\nLately, molybdenum has been our main target. With the Lee group, we made a new molybdenum imido cyclopentadienyl chloride called “MoNNICa” that deposits molybdenum carbide by ALD. Annealing converts the film to metal (&gt; 90% molybdenum), and the result depends on the substrate. It also turns out that oxygen in the film helps to remove the carbon.\nOur overall understanding of mechanism informs this deposition work. Each decomposition pathway we identify can become a design rule for the next precursor."
+    "text": "Precursors\nA good precursor is volatile, thermally stable, and reactive at the right surface. Designing one is not complicated, but it is difficult.\n\n\nMolybdenum carbide film loses carbon as carbon monoxide during annealing, leaving molybdenum metal.\n\nLately, molybdenum has been our main target. With the Lee group, we made a new molybdenum imido cyclopentadienyl chloride called “MoNICCa” that deposits molybdenum carbide by ALD. Annealing converts the film to metal (&gt; 90% molybdenum), and the result depends on the substrate. It also turns out that oxygen in the film helps to remove the carbon.\nOur overall understanding of mechanism informs this deposition work. Each decomposition pathway we identify can become a design rule for the next precursor."
   },
   {
     "objectID": "research.html#funding",
